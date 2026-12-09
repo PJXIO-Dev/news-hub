@@ -2,7 +2,7 @@ import React from 'react';
 import { Bookmark, Eye, Heart, MessageCircle, MoreVertical, Share2 } from 'lucide-react';
 import PublisherBadge from './PublisherBadge.jsx';
 import { tField } from '../data/newsData.js';
-import { fallbackImage, resolveAsset } from '../lib/news.js';
+import StoryImage from './StoryImage.jsx';
 
 export default function NewsCard({
   article,
@@ -56,17 +56,12 @@ export default function NewsCard({
           {article.trending && <span className="ms-1" aria-label="Trending">🔥</span>}
         </h3>
 
-        <div className="mt-3 overflow-hidden rounded-[18px] bg-zinc-100 dark:bg-zinc-900 aspect-[16/10]">
-          <img
-            src={resolveAsset(article.image) || fallbackImage(article.category)}
-            onError={(e) => {
-              const fb = fallbackImage(article.category);
-              if (e.currentTarget.src !== new URL(fb, window.location.href).href) e.currentTarget.src = fb;
-            }}
-            alt={headline}
-            className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
-          />
-        </div>
+        <StoryImage
+          image={article.image}
+          alt={headline}
+          frameClassName="mt-3 overflow-hidden rounded-[18px] aspect-[16/10]"
+          className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+        />
       </button>
 
       {variant === 'full' && (

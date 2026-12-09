@@ -1,4 +1,4 @@
-import { FALLBACK_IMAGES, SOURCE_STYLES, tField } from '../data/newsData.js';
+import { SOURCE_STYLES, tField } from '../data/newsData.js';
 
 const BASE = import.meta.env.BASE_URL;
 const TIME_ZONE = 'Asia/Riyadh';
@@ -8,10 +8,6 @@ export function resolveAsset(path) {
   if (!path) return '';
   if (/^(https?:)?\/\//i.test(path) || path.startsWith('data:')) return path;
   return `${BASE}${path.replace(/^\//, '')}`;
-}
-
-export function fallbackImage(categoryId) {
-  return resolveAsset(FALLBACK_IMAGES[categoryId] || FALLBACK_IMAGES.all);
 }
 
 // Fills defaults so stories written by an automated feed only need the required fields.

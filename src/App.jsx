@@ -34,7 +34,7 @@ export default function App() {
   const [searchQuery, setSearchQuery] = useState('');
   const [alertsOpen, setAlertsOpen] = useState(false);
   const [likedIds, setLikedIds] = useState([]);
-  const [savedIds, setSavedIds] = useState(['n1']);
+  const [savedIds, setSavedIds] = useState([]);
   const [openArticleId, setOpenArticleId] = useState(null);
   const [toast, setToast] = useState('');
 

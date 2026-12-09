@@ -100,19 +100,6 @@ export const UI_COPY = {
   },
 };
 
-// Image shown when a story has no image url (or its image fails to load).
-// Paths are relative to public/ and resolved against import.meta.env.BASE_URL.
-export const FALLBACK_IMAGES = {
-  all: 'images/world-summit.jpg',
-  saudi: 'images/city-energy.jpg',
-  economy: 'images/markets-chips.jpg',
-  politics: 'images/world-summit.jpg',
-  gold: 'images/markets-chips.jpg',
-  tech: 'images/markets-chips.jpg',
-  ai: 'images/markets-chips.jpg',
-  forwife: 'images/sports-stadium.jpg',
-};
-
 // Known brand colours for the source badge; unknown sources get a colour derived from the name.
 export const SOURCE_STYLES = {
   'bbc news': { monogram: 'BBC', bg: '#b91c1c' },

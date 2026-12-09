@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import {
   Bookmark,
@@ -12,7 +12,15 @@ import {
 } from 'lucide-react';
 import PublisherBadge from './PublisherBadge.jsx';
 import { tField } from '../data/newsData.js';
-import { fallbackImage, resolveAsset } from '../lib/news.js';
+import StoryImage from './StoryImage.jsx';
+
+const SWIPE_LOCK_PX = 10;
+const SWIPE_COMMIT_PX = 42;
+
+// Bookmark, like, and share stay clicks. The headline surface can still be swiped.
+function isSwipeIgnored(target) {
+  return target instanceof Element && Boolean(target.closest('[data-swipe-ignore]'));
+}
 
 export default function PopularDeck({
   articles,
@@ -27,12 +35,73 @@ export default function PopularDeck({
   onSeeAll,
 }) {
   const [frontIdx, setFrontIdx] = useState(0);
+  const [dragX, setDragX] = useState(0);
+  const [dragging, setDragging] = useState(false);
+  const gesture = useRef(null);
+  const suppressClick = useRef(false);
   const total = articles.length;
   if (!total) return null;
 
   const safeFront = frontIdx % total;
   const cycleNext = () => setFrontIdx((prev) => (prev + 1) % total);
   const cyclePrev = () => setFrontIdx((prev) => (prev - 1 + total) % total);
+
+  // The deck had no pointer gesture at all, so a finger swipe never changed cards.
+  // touch-action: pan-y (class touch-pan-y) keeps vertical scrolling with the page
+  // and leaves horizontal movement to this handler — iOS Safari otherwise keeps the
+  // gesture for scrolling and the card never sees a completed swipe.
+  // clientX is physical: LTR advances on a leftward drag; RTL advances on a
+  // rightward drag, matching the mirrored next control.
+  const onPointerDown = (event) => {
+    if (event.pointerType === 'mouse' && event.button !== 0) return;
+    if (isSwipeIgnored(event.target)) return;
+    gesture.current = {
+      id: event.pointerId,
+      x: event.clientX,
+      y: event.clientY,
+      axis: null,
+    };
+    setDragging(false);
+    setDragX(0);
+  };
+
+  const onPointerMove = (event) => {
+    const current = gesture.current;
+    if (!current || event.pointerId !== current.id) return;
+    const dx = event.clientX - current.x;
+    const dy = event.clientY - current.y;
+    if (!current.axis) {
+      if (Math.abs(dx) < SWIPE_LOCK_PX && Math.abs(dy) < SWIPE_LOCK_PX) return;
+      current.axis = Math.abs(dx) > Math.abs(dy) ? 'x' : 'y';
+      if (current.axis === 'y') {
+        gesture.current = null;
+        return;
+      }
+      setDragging(true);
+      event.currentTarget.setPointerCapture?.(event.pointerId);
+    }
+    if (current.axis !== 'x') return;
+    setDragX(Math.max(-160, Math.min(160, dx)));
+  };
+
+  const finishPointer = (event, commit) => {
+    const current = gesture.current;
+    if (!current || event.pointerId !== current.id) return;
+    const dx = event.clientX - current.x;
+    const axis = current.axis;
+    gesture.current = null;
+    setDragging(false);
+    setDragX(0);
+    if (event.currentTarget.hasPointerCapture?.(event.pointerId)) {
+      event.currentTarget.releasePointerCapture(event.pointerId);
+    }
+    if (axis !== 'x') return;
+    suppressClick.current = true;
+    if (!commit || Math.abs(dx) < SWIPE_COMMIT_PX) return;
+    const toNext = lang === 'ar' ? dx > 0 : dx < 0;
+    if (toNext) cycleNext();
+    else cyclePrev();
+  };
 
   const stackCount = Math.min(3, total);
   const offsets = Array.from({ length: stackCount }, (_, i) => stackCount - 1 - i);
@@ -76,7 +145,20 @@ export default function PopularDeck({
         </button>
       </div>
 
-      <div className="relative pt-14">
+      <div
+        className="relative touch-pan-y pt-14"
+        style={{ touchAction: 'pan-y' }}
+        onPointerDown={onPointerDown}
+        onPointerMove={onPointerMove}
+        onPointerUp={(event) => finishPointer(event, true)}
+        onPointerCancel={(event) => finishPointer(event, false)}
+        onClickCapture={(event) => {
+          if (!suppressClick.current) return;
+          suppressClick.current = false;
+          event.preventDefault();
+          event.stopPropagation();
+        }}
+      >
         {ordered.map(({ article, offset }) => {
           const isFront = offset === 0;
           const isLiked = likedIds.includes(article.id);
@@ -98,7 +180,7 @@ export default function PopularDeck({
                 animate={{ scale, y: translateY, opacity }}
                 transition={{ type: 'spring', stiffness: 320, damping: 28 }}
                 style={{ zIndex }}
-                className="absolute inset-x-0 top-14 h-[360px] origin-top rounded-[24px] bg-white p-4 text-start shadow-card dark:bg-[#171d1b] dark:shadow-card-dark transition-shadow"
+                className="absolute inset-x-0 top-14 h-[76px] origin-top overflow-hidden rounded-[24px] bg-white p-4 text-start shadow-card dark:bg-[#171d1b] dark:shadow-card-dark transition-shadow"
               >
                 <div className="flex items-center justify-between">
                   <PublisherBadge
@@ -118,10 +200,10 @@ export default function PopularDeck({
               key={article.id}
               layout
               initial={{ opacity: 0.8, y: 12, scale: 0.97 }}
-              animate={{ opacity: 1, y: 0, scale: 1 }}
-              transition={{ type: 'spring', stiffness: 340, damping: 28 }}
-              style={{ zIndex }}
-              className="relative rounded-[24px] bg-white p-4 sm:p-5 shadow-card dark:bg-[#171d1b] dark:shadow-card-dark"
+              animate={{ opacity: 1, y: 0, scale: 1, x: dragX }}
+              transition={dragging ? { duration: 0 } : { type: 'spring', stiffness: 340, damping: 28 }}
+              style={{ zIndex, touchAction: 'pan-y' }}
+              className="relative touch-pan-y rounded-[24px] bg-white p-4 sm:p-5 shadow-card dark:bg-[#171d1b] dark:shadow-card-dark"
             >
               <div className="flex items-center justify-between gap-2">
                 <PublisherBadge
@@ -132,6 +214,7 @@ export default function PopularDeck({
                 <div className="flex items-center gap-1">
                   <button
                     type="button"
+                    data-swipe-ignore="true"
                     onClick={() => onToggleSave(article.id)}
                     aria-label="Bookmark story"
                     className={`flex h-8 w-8 items-center justify-center rounded-full border transition ${
@@ -144,6 +227,7 @@ export default function PopularDeck({
                   </button>
                   <button
                     type="button"
+                    data-swipe-ignore="true"
                     onClick={cycleNext}
                     aria-label="Cycle to next popular story"
                     className="flex h-8 w-8 items-center justify-center rounded-full text-muted hover:bg-zinc-100 hover:text-ink dark:text-[#96a39d] dark:hover:bg-white/[0.06] dark:hover:text-[#eef3f0] transition"
@@ -163,23 +247,19 @@ export default function PopularDeck({
                   {article.trending && <span className="ms-1" aria-label="Trending">🔥</span>}
                 </h3>
 
-                <div className="mt-3 overflow-hidden rounded-[18px] bg-zinc-100 dark:bg-zinc-900 aspect-[16/10]">
-                  <img
-                    src={resolveAsset(article.image) || fallbackImage(article.category)}
-                    onError={(e) => {
-                      const fb = fallbackImage(article.category);
-                      if (e.currentTarget.src !== new URL(fb, window.location.href).href) e.currentTarget.src = fb;
-                    }}
-                    alt={headline}
-                    className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
-                  />
-                </div>
+                <StoryImage
+                  image={article.image}
+                  alt={headline}
+                  frameClassName="mt-3 overflow-hidden rounded-[18px] aspect-[16/10]"
+                  className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                />
               </button>
 
               <div className="mt-3.5 flex items-center justify-between gap-2">
                 <div className="flex items-center gap-1.5">
                   <button
                     type="button"
+                    data-swipe-ignore="true"
                     onClick={() => onToggleLike(article.id)}
                     className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11.5px] font-medium tabular-nums transition ${
                       isLiked
@@ -192,6 +272,7 @@ export default function PopularDeck({
                   </button>
                   <button
                     type="button"
+                    data-swipe-ignore="true"
                     onClick={() => onOpenArticle(article.id)}
                     className="inline-flex items-center gap-1.5 rounded-full border border-black/[0.06] bg-[#f8faf8] px-2.5 py-1 text-[11.5px] font-medium tabular-nums text-ink hover:border-black/15 dark:border-white/[0.08] dark:bg-[#1f2825] dark:text-[#eef3f0] dark:hover:border-white/20 transition"
                   >
@@ -206,6 +287,7 @@ export default function PopularDeck({
 
                 <button
                   type="button"
+                  data-swipe-ignore="true"
                   onClick={() => onShare(article)}
                   aria-label="Share story"
                   className="flex h-8 w-8 items-center justify-center rounded-full border border-black/[0.06] bg-[#f8faf8] text-ink hover:border-black/20 dark:border-white/[0.08] dark:bg-[#1f2825] dark:text-[#eef3f0] dark:hover:border-white/20 transition"
@@ -218,7 +300,7 @@ export default function PopularDeck({
         })}
       </div>
 
-      <div className="mt-3 flex items-center justify-center gap-1.5">
+      <div className="relative z-10 mt-3 flex items-center justify-center gap-1.5">
         {articles.map((a, idx) => (
           <button
             key={a.id}

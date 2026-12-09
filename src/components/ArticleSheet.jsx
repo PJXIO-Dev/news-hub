@@ -2,8 +2,9 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Bookmark, ChevronLeft, Send, Share2, ThumbsUp } from 'lucide-react';
 import PublisherBadge from './PublisherBadge.jsx';
+import { useStoryImage } from './StoryImage.jsx';
 import { CATEGORIES, tField } from '../data/newsData.js';
-import { fallbackImage, formatDateTime, resolveAsset } from '../lib/news.js';
+import { formatDateTime } from '../lib/news.js';
 
 export default function ArticleSheet({
   article,
@@ -18,6 +19,7 @@ export default function ArticleSheet({
   onAddComment,
 }) {
   const [commentInput, setCommentInput] = useState('');
+  const { src: imageSrc, show: showImage, onError: onImageError } = useStoryImage(article?.image);
   if (!article) return null;
 
   const catObj = CATEGORIES.find((c) => c.id === article.category);
@@ -40,6 +42,52 @@ export default function ArticleSheet({
     setCommentInput('');
   };
 
+  const chrome = (onPhoto) => (
+    <div
+      className={
+        onPhoto
+          ? 'absolute inset-x-0 top-0 flex items-center justify-between p-4 sm:p-5'
+          : 'flex items-center justify-between px-4 pt-4 sm:px-5'
+      }
+    >
+      <button
+        type="button"
+        onClick={onClose}
+        aria-label={copy.backToFeed}
+        className={`flex h-10 w-10 items-center justify-center rounded-full transition ${
+          onPhoto
+            ? 'bg-black/35 text-white backdrop-blur-md hover:bg-black/55'
+            : 'border border-black/[0.08] bg-white text-ink hover:border-ink dark:border-white/[0.1] dark:bg-[#1f2825] dark:text-[#eef3f0] dark:hover:border-white/30'
+        }`}
+      >
+        <ChevronLeft className="h-5 w-5 rtl:rotate-180" />
+      </button>
+
+      <span
+        className={`font-display text-sm font-semibold ${
+          onPhoto ? 'text-white drop-shadow' : 'text-ink dark:text-[#f2f6f3]'
+        }`}
+      >
+        {article.isPopular ? copy.popularNews : categoryLabel}
+      </span>
+
+      <button
+        type="button"
+        onClick={() => onToggleSave(article.id)}
+        aria-label="Save article"
+        className={`flex h-10 w-10 items-center justify-center rounded-full transition ${
+          onPhoto
+            ? `backdrop-blur-md ${isSaved ? 'bg-white text-ink' : 'bg-black/35 text-white hover:bg-black/55'}`
+            : isSaved
+              ? 'bg-ink text-white dark:bg-[#f2f6f3] dark:text-[#111315]'
+              : 'border border-black/[0.08] bg-white text-ink hover:border-ink dark:border-white/[0.1] dark:bg-[#1f2825] dark:text-[#eef3f0] dark:hover:border-white/30'
+        }`}
+      >
+        <Bookmark className={`h-4 w-4 ${isSaved ? 'fill-current' : ''}`} />
+      </button>
+    </div>
+  );
+
   return (
     <motion.div
       initial={{ opacity: 0 }}
@@ -56,46 +104,26 @@ export default function ArticleSheet({
         onClick={(e) => e.stopPropagation()}
         className="no-scrollbar relative w-full max-w-[540px] max-h-screen sm:max-h-[92vh] overflow-y-auto bg-white dark:bg-[#171d1b] sm:rounded-[32px] shadow-2xl"
       >
-        <div className="relative h-[270px] sm:h-[300px] w-full overflow-hidden bg-zinc-900">
-          <img
-            src={resolveAsset(article.image) || fallbackImage(article.category)}
-            onError={(e) => {
-              const fb = fallbackImage(article.category);
-              if (e.currentTarget.src !== new URL(fb, window.location.href).href) e.currentTarget.src = fb;
-            }}
-            alt={headline}
-            className="h-full w-full object-cover"
-          />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/10 to-black/25" />
-
-          <div className="absolute inset-x-0 top-0 flex items-center justify-between p-4 sm:p-5">
-            <button
-              type="button"
-              onClick={onClose}
-              aria-label={copy.backToFeed}
-              className="flex h-10 w-10 items-center justify-center rounded-full bg-black/35 text-white backdrop-blur-md hover:bg-black/55 transition"
-            >
-              <ChevronLeft className="h-5 w-5 rtl:rotate-180" />
-            </button>
-
-            <span className="font-display text-sm font-semibold text-white drop-shadow">
-              {article.isPopular ? copy.popularNews : categoryLabel}
-            </span>
-
-            <button
-              type="button"
-              onClick={() => onToggleSave(article.id)}
-              aria-label="Save article"
-              className={`flex h-10 w-10 items-center justify-center rounded-full backdrop-blur-md transition ${
-                isSaved ? 'bg-white text-ink' : 'bg-black/35 text-white hover:bg-black/55'
-              }`}
-            >
-              <Bookmark className={`h-4 w-4 ${isSaved ? 'fill-current' : ''}`} />
-            </button>
+        {showImage ? (
+          <div className="relative h-[270px] sm:h-[300px] w-full overflow-hidden">
+            <img
+              src={imageSrc}
+              onError={onImageError}
+              alt={headline}
+              className="h-full w-full object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/10 to-black/25" />
+            {chrome(true)}
           </div>
-        </div>
+        ) : (
+          chrome(false)
+        )}
 
-        <div className="relative z-10 -mt-8 rounded-t-[28px] bg-white dark:bg-[#171d1b] px-5 pt-6 pb-8 sm:px-7 text-start">
+        <div
+          className={`relative z-10 bg-white dark:bg-[#171d1b] px-5 pb-8 sm:px-7 text-start ${
+            showImage ? '-mt-8 rounded-t-[28px] pt-6' : 'pt-4'
+          }`}
+        >
           <div className="flex items-center justify-between gap-3">
             <PublisherBadge
               source={article.source}
