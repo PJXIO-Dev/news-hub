@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T22:41:57+03:00",
+  "lastUpdated": "2026-12-09T23:12:00+03:00",
   "alerts": [
     {
       "id": "a-20261209-kingdom-centre-strike",
@@ -12,23 +12,57 @@
     {
       "id": "a-20261209-fed-decision",
       "title": {
-        "en": "Fed rate decision tonight at 10:00 PM Riyadh; a 25bp hike to 4.00%–4.25% is expected",
-        "ar": "قرار الفيدرالي للفائدة الليلة الساعة 10:00 مساءً بتوقيت الرياض؛ ويُتوقع رفع بمقدار 25 نقطة أساس إلى 4.00%–4.25%"
+        "en": "Fed raises rates 25bp to 4.00%–4.25% and signals more hikes in 2027; Saudi Central Bank raises repo to 4.75%",
+        "ar": "الفيدرالي يرفع الفائدة 25 نقطة أساس إلى 4.00%–4.25% ويشير إلى مزيد من الرفع في 2027؛ والمركزي السعودي يرفع الريبو إلى 4.75%"
       },
-      "publishedAt": "2026-12-08T12:16:00Z"
+      "publishedAt": "2026-12-09T19:11:00Z"
     }
   ],
   "stories": [
     {
+      "id": "s-20261209-uae-solidarity-riyadh",
+      "category": "politics",
+      "title": {
+        "en": "UAE: the Houthi targeting of Riyadh is a flagrant violation of the Kingdom's sovereignty; full solidarity with Saudi Arabia",
+        "ar": "الإمارات: استهداف جماعة الحوثي الرياض يمثل انتهاكًا صارخًا لسيادة المملكة وتهديدًا لأمنها واستقرارها، ونؤكد تضامننا الكامل مع السعودية"
+      },
+      "summary": {
+        "en": "The UAE said the Houthi group's targeting of Riyadh is a flagrant violation of the Kingdom's sovereignty and a threat to its security and stability, affirming full solidarity with Saudi Arabia and support for everything that safeguards its security and stability.",
+        "ar": "الإمارات: استهداف جماعة الحوثي الرياض يمثل انتهاكًا صارخًا لسيادة المملكة وتهديدًا لأمنها واستقرارها. نؤكد تضامننا الكامل مع السعودية، ودعمها في كل ما من شأنه حفظ أمنها واستقرارها."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "إكس · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130755475943612579"
+      },
+      "publishedAt": "2026-12-09T23:04:27+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
       "id": "s-20261209-gold-live-price",
       "category": "gold",
       "title": {
-        "en": "Gold spot at $3,781.20 an ounce, up $22.90 (+0.61%) ahead of the Fed decision",
-        "ar": "الذهب الفوري عند 3,781.20 دولارًا للأونصة، مرتفعًا 22.90 دولارًا (+0.61%) قبيل قرار الفيدرالي"
+        "en": "Gold spot at $3,804.50 an ounce, up $46.20 (+1.23%) after dipping to a $3,717.10 low around the Fed decision",
+        "ar": "الذهب الفوري عند 3,804.50 دولارًا للأونصة، مرتفعًا 46.20 دولارًا (+1.23%) بعد أن لامس قاعًا عند 3,717.10 دولارًا حول قرار الفيدرالي"
       },
       "summary": {
-        "en": "Kitco's live spot bid at 1:55 PM New York (9:55 PM Riyadh): $3,781.20 per ounce, up $22.90 (+0.61%) on the day; $121.57 per gram. Converted at the 3.75 peg, that is SAR 14,179.50 per ounce and SAR 455.89 per gram. The day's range was $3,736.10–$3,817.40.",
-        "ar": "سعر الطلب الفوري لدى كيتكو حتى الساعة 1:55 مساءً بتوقيت نيويورك (9:55 مساءً بتوقيت الرياض): 3,781.20 دولارًا للأونصة، بارتفاع 22.90 دولارًا (+0.61%) خلال اليوم، و121.57 دولارًا للغرام. وبالتحويل وفق سعر الربط 3.75، يعادل ذلك 14,179.50 ريالًا للأونصة و455.89 ريالًا للغرام. وتراوح نطاق اليوم بين 3,736.10 و3,817.40 دولار."
+        "en": "Kitco's live spot bid at 3:04 PM New York (11:04 PM Riyadh): $3,804.50 per ounce, up $46.20 (+1.23%) on the day, and $122.32 per gram. Converted at the 3.75 peg: SAR 14,266.88 per ounce (+SAR 173.25) and SAR 458.70 per gram. Day range $3,717.10–$3,817.40.",
+        "ar": "سعر الطلب الفوري لدى كيتكو حتى الساعة 3:04 مساءً بتوقيت نيويورك (11:04 مساءً بتوقيت الرياض): 3,804.50 دولارًا للأونصة، بارتفاع 46.20 دولارًا (+1.23%) خلال اليوم، و122.32 دولارًا للغرام. وبالتحويل وفق سعر الربط 3.75: 14,266.88 ريالًا للأونصة (+173.25 ريالًا) و458.70 ريالًا للغرام. ونطاق اليوم بين 3,717.10 و3,817.40 دولار."
       },
       "source": {
         "name": {
@@ -37,7 +71,423 @@
         },
         "url": "https://www.kitco.com/charts/gold"
       },
-      "publishedAt": "2026-12-09T21:55:00+03:00",
+      "publishedAt": "2026-12-09T23:04:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-cold-wave-thursday",
+      "category": "saudi",
+      "title": {
+        "en": "National Center for Meteorology warns of a cold wave on Thursday with temperatures down to -3°C in the Northern Borders, Al-Jouf and Tabuk",
+        "ar": "صقيع وأجواء شديدة البرودة.. الأرصاد يحذّر من موجة باردة غدًا الخميس، تصل معها درجات الحرارة إلى 3 درجات تحت الصفر في الحدود الشمالية والجوف وتبوك"
+      },
+      "summary": {
+        "en": "Saudi weather authorities warn of frost and very cold conditions tomorrow, Thursday, with temperatures reaching 3 degrees below zero in the Northern Borders, Al-Jouf and Tabuk regions.",
+        "ar": "صقيع وأجواء شديدة البرودة.. الأرصاد يحذّر من موجة باردة غدًا الخميس، تصل معها درجات الحرارة إلى 3 درجات تحت الصفر، في المناطق التالية: الحدود الشمالية، الجوف، تبوك."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "إكس · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130749288393363688"
+      },
+      "publishedAt": "2026-12-09T22:39:52+03:00",
+      "image": "https://pbs.twimg.com/media/HZHxLeYWQAEuezC.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-saudi-tents-gaza",
+      "category": "politics",
+      "title": {
+        "en": "Saudi Arabia sets up tents to shelter the neediest families in Gaza amid the cold wave",
+        "ar": "حين يشتد البرد يمتد العطاء السعودي.. السعودية تقيم الخيام لإيواء الأسر الأكثر احتياجًا في غزة، تزامنًا مع الموجة القطبية"
+      },
+      "summary": {
+        "en": "As the cold intensifies, Saudi Arabia is erecting tents to shelter the most needy families in Gaza during the polar wave, per @SaudiNews50.",
+        "ar": "حين يشتد البرد يمتد العطاء السعودي.. السعودية تقيم الخيام لإيواء الأسر الأكثر احتياجًا في غزة، تزامنًا مع الموجة القطبية."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "إكس · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130747926863577398"
+      },
+      "publishedAt": "2026-12-09T22:34:27+03:00",
+      "image": "https://pbs.twimg.com/media/HZHv8QrXoAEt4AV.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-armsx3-1-8",
+      "category": "tech",
+      "title": {
+        "en": "ARMSX3 PS3 emulator 1.8 brings important improvements for Android devices with non-Snapdragon processors",
+        "ar": "تحديث محاكي ARMSX3 يجلب تحسينات مهمة لتشغيل ألعاب PS3 على أجهزة أندرويد المزودة بمعالجات غير Snapdragon"
+      },
+      "summary": {
+        "en": "The ARMSX3 emulator for running PlayStation 3 games on Android received version 1.8, adding support for the Vulkan-based MaliSX2 graphics driver, per Saudi Android.",
+        "ar": "تلقى محاكي ARMSX3 لتشغيل ألعاب PlayStation 3 على أندرويد تحديثًا جديدًا يحمل رقم الإصدار 1.8، يضيف دعم تعريف الرسوميات MaliSX2 المستند إلى واجهة Vulkan، بحسب سعودي أندرويد."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiAndroid",
+          "ar": "إكس · @SaudiAndroid"
+        },
+        "url": "https://x.com/SaudiAndroid/status/2130746638100492597"
+      },
+      "publishedAt": "2026-12-09T22:29:20+03:00",
+      "image": "https://pbs.twimg.com/media/HZHuxTHXgAEMPGY.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-xbox-new-features",
+      "category": "tech",
+      "title": {
+        "en": "Xbox: new features coming, including custom animated backgrounds, a redesigned \"What's New\" section and a new legendary achievement badge",
+        "ar": "عاجل ورسمي | تحديثات ومزايا جديدة قادمة إلى أجهزة Xbox: تصميم خلفيات متحركة خاصة، وواجهة جديدة كليًا لقسم \"What's New\"، وشارة إنجاز أسطورية جديدة"
+      },
+      "summary": {
+        "en": "@XboxArabs reports official updates coming to Xbox: designing your own animated backgrounds, a completely new look for the \"What's New\" section, a new legendary achievement badge, and comprehensive improvements to the achievements tracker.",
+        "ar": "عاجل ورسمي | تحديثات ومزايا جديدة قادمة إلى أجهزة Xbox: إمكانية تصميم خلفياتك المتحركة الخاصة، وواجهة وتصميم جديد كليًا لقسم \"What's New\"، وشارة إنجاز أسطورية جديدة، وتحديثات وتحسينات شاملة لمتتبع الإنجازات."
+      },
+      "source": {
+        "name": {
+          "en": "X · @XboxArabs",
+          "ar": "إكس · @XboxArabs"
+        },
+        "url": "https://x.com/XboxArabs/status/2130746552494981183"
+      },
+      "publishedAt": "2026-12-09T22:29:00+03:00",
+      "image": "https://pbs.twimg.com/media/HZHupoXWcAAepn4.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-gold-worst-year-since-2013",
+      "category": "gold",
+      "title": {
+        "en": "Gold slides on the Fed hike and tightening outlook; bullion remains on course for its worst annual performance since 2013",
+        "ar": "الذهب يتراجع مع رفع الفيدرالي وتوقعات التشديد؛ والمعدن في طريقه لأسوأ أداء سنوي منذ 2013"
+      },
+      "summary": {
+        "en": "Investing.com: spot gold fell 0.93% to $3,724.22 at 14:14 ET while US gold futures dropped 1.29% and the dollar index rose 0.35%. The Fed's dot plot shows a median 4.6% rate by end-2027 (4.1% in September). Bullion is on course for its worst year since 2013 as Iran-war energy prices fuel inflation.",
+        "ar": "إنفستنج: تراجع الذهب الفوري 0.93% إلى 3,724.22 دولارًا عند 14:14 بتوقيت نيويورك، وهبطت العقود الآجلة الأمريكية 1.29% وارتفع مؤشر الدولار 0.35%. وتُظهر توقعات الفيدرالي متوسط فائدة 4.6% بنهاية 2027 (مقابل 4.1% في سبتمبر). والمعدن في طريقه لأسوأ عام منذ 2013 مع تغذية أسعار الطاقة بسبب حرب إيران للتضخم."
+      },
+      "source": {
+        "name": {
+          "en": "Investing.com",
+          "ar": "إنفستنج"
+        },
+        "url": "https://www.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5075189"
+      },
+      "publishedAt": "2026-12-09T22:21:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-sama-repo-hike",
+      "category": "economy",
+      "title": {
+        "en": "Saudi Central Bank raises repo rate 25bp to 4.75% and reverse repo 25bp to 4.25%, following the Fed",
+        "ar": "المركزي السعودي يرفع أسعار الريبو العكسي والريبو بـ 25 نقطة أساس"
+      },
+      "summary": {
+        "en": "SAMA raised its repo rate by 25 basis points from 4.50% to 4.75% and its reverse repo rate by 25 basis points from 4.00% to 4.25%, after the Fed's hike to 4.00%–4.25%. Argaam notes SAMA typically follows the Fed because the riyal is pegged to the dollar.",
+        "ar": "قرر البنك المركزي السعودي ساما رفع معدل اتفاقيات إعادة الشراء المعاكس (الريبو العكسي) بمقدار 25 نقطة أساس من 4.00% إلى 4.25%، ورفع معدل اتفاقيات إعادة الشراء (الريبو) بمقدار 25 نقطة أساس من 4.50% إلى 4.75%، بعد أن رفع الفيدرالي الفائدة إلى النطاق بين 4.00% و4.25%. ويحذو المركزي السعودي عادة حذو الفيدرالي نظرًا للربط بين الريال والدولار."
+      },
+      "source": {
+        "name": {
+          "en": "Argaam",
+          "ar": "أرقام"
+        },
+        "url": "https://www.argaam.com/ar/article/articledetail/id/1960002"
+      },
+      "publishedAt": "2026-12-09T22:11:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-gold-selloff-fed",
+      "category": "gold",
+      "title": {
+        "en": "Gold prices hit with a wave of selling as the Fed raises rates and signals two more hikes in 2027",
+        "ar": "الذهب يتعرض لموجة بيع مع رفع الفيدرالي للفائدة وإشارته إلى رفعين إضافيين في 2027"
+      },
+      "summary": {
+        "en": "Kitco News: gold gave up its pre-decision gains of above $3,760 after the Fed raised rates to 4.00%–4.25% and signaled further tightening in 2027. Spot last traded near $3,720, down roughly 1% on the day at that point.",
+        "ar": "كيتكو نيوز: تخلى الذهب عن مكاسبه قبل القرار فوق 3,760 دولارًا بعد أن رفع الفيدرالي الفائدة إلى 4.00%–4.25% وأشار إلى مزيد من التشديد في 2027. وكان الذهب الفوري يتداول آخر مرة قرب 3,720 دولارًا، بانخفاض نحو 1% في ذلك الوقت."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco News",
+          "ar": "كيتكو نيوز"
+        },
+        "url": "https://www.kitco.com/news/article/2026-12-09/gold-prices-hit-wave-selling-fed-raises-rates-signals-two-more-hikes-2027"
+      },
+      "publishedAt": "2026-12-09T22:11:00+03:00",
+      "image": "https://images.kitco.com/img/extract_0_51_1000_563,width_1200,enlarge,format_jpeg/icms/01204ca0-fbe3-4463-a3c7-924357e708f0.jpeg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-gulf-central-banks-hike",
+      "category": "economy",
+      "title": {
+        "en": "Gulf central banks raise interest rates after the Fed's hike",
+        "ar": "بنوك مركزية خليجية ترفع أسعار الفائدة بعد قرار مماثل لـ\"الفيدرالي\""
+      },
+      "summary": {
+        "en": "Gulf central banks raised rates on Wednesday after the Fed's move, including Saudi Arabia (repo to 4.75%), per Al Arabiya. Separate @SaudiNews50 posts report 25bp hikes by the UAE, Qatar and Bahrain central banks and a 50bp rise in Kuwait's discount rate.",
+        "ar": "رفعت بنوك مركزية خليجية اليوم الأربعاء أسعار الفائدة بعد قرار مماثل للفيدرالي الأميركي، ومنها السعودية (الريبو إلى 4.75%) وفق العربية. وتفيد منشورات منفصلة لحساب @SaudiNews50 برفع مصارف الإمارات وقطر والبحرين المركزية الفائدة 25 نقطة أساس، ورفع بنك الكويت المركزي معدل الخصم 50 نقطة أساس."
+      },
+      "source": {
+        "name": {
+          "en": "Al Arabiya",
+          "ar": "العربية"
+        },
+        "url": "https://www.alarabiya.net/aswaq/economy/2026/12/09/%D8%A8%D9%86%D9%88%D9%83-%D9%85%D8%B1%D9%83%D8%B2%D9%8A%D8%A9-%D8%AE%D9%84%D9%8A%D8%AC%D9%8A%D8%A9-%D8%AA%D8%B1%D9%81%D8%B9-%D8%A7%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A8%D8%B9%D8%AF-%D9%82%D8%B1%D8%A7%D8%B1-%D9%85%D9%85%D8%A7%D8%AB%D9%84-%D9%84%D9%80%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A"
+      },
+      "publishedAt": "2026-12-09T22:05:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-fed-hikes-25bp",
+      "category": "economy",
+      "title": {
+        "en": "Federal Reserve raises interest rates by a quarter point to 4%–4.25%, despite pressure from Trump for cuts",
+        "ar": "الاحتياطي الفيدرالي يرفع أسعار الفائدة ربع نقطة إلى 4%–4.25% رغم ضغوط ترامب لخفضها"
+      },
+      "summary": {
+        "en": "The Fed raised its benchmark rate by 0.25 points to 4%–4.25%, the highest since October 2025, per CBS News. Reuters and CNBC report the vote was unanimous and that new projections show at least two more hikes in 2027; 8 of 18 officials see a third.",
+        "ar": "رفع الاحتياطي الفيدرالي سعر الفائدة القياسي 0.25 نقطة مئوية إلى نطاق 4%–4.25%، وهو الأعلى منذ أكتوبر 2025، وفق سي بي إس نيوز. وتفيد رويترز وسي إن بي سي بأن القرار كان بالإجماع وأن التوقعات الجديدة تُظهر رفعين إضافيين على الأقل في 2027، فيما يرى 8 من 18 مسؤولًا رفعًا ثالثًا."
+      },
+      "source": {
+        "name": {
+          "en": "CBS News",
+          "ar": "سي بي إس نيوز"
+        },
+        "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"
+      },
+      "publishedAt": "2026-12-09T22:00:00+03:00",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/10/28/cece5b55-98b1-4d05-97fd-aef3fe508a23/thumbnail/1200x630/37cc6eb2dd8fe71ac372025531d9fc28/gettyimages-1223805382.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-fastpan2",
+      "category": "ai",
+      "title": {
+        "en": "IFM's PAN2 is a great video model. We now have FastPAN2, a distilled, ultra-fast version of the same model",
+        "ar": "نموذج PAN2 من IFM للفيديو ممتاز، والآن لدينا FastPAN2، نسخة مقطّرة فائقة السرعة من النموذج نفسه"
+      },
+      "summary": {
+        "en": "@svpino: with PAN2 a 20-second simulation takes about 14 minutes on one GPU; with FastPAN2 it takes only 41.5 seconds.",
+        "ar": "@svpino: مع PAN2 تستغرق محاكاة مدتها 20 ثانية نحو 14 دقيقة على وحدة GPU واحدة، أما مع FastPAN2 فتستغرق 41.5 ثانية فقط."
+      },
+      "source": {
+        "name": {
+          "en": "X · @svpino",
+          "ar": "إكس · @svpino"
+        },
+        "url": "https://x.com/svpino/status/2130739035119435949"
+      },
+      "publishedAt": "2026-12-09T21:59:07+03:00",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130739014626054144/img/O6eu1OC4GYyfrVAE.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-oil-brent-lowest-two-weeks",
+      "category": "economy",
+      "title": {
+        "en": "Update: Oil falls nearly $1 on a bigger-than-expected US crude build; Brent at $89.82, on track for its lowest close in over two weeks",
+        "ar": "تحديث: النفط يتراجع قرابة دولار بعد زيادة أكبر من المتوقع في مخزونات الخام الأمريكية؛ برنت عند 89.82 دولارًا وفي طريقه لأدنى إغلاق في أكثر من أسبوعين"
+      },
+      "summary": {
+        "en": "Reuters (1:28 PM ET / 8:28 PM Riyadh): Brent futures were down 93 cents (1.02%) at $89.82 a barrel and WTI down 13 cents at $82.16. US crude stocks rose 2.4 million barrels, above the 1.3 million expected; Hormuz shipping attacks kept a floor under prices.",
+        "ar": "رويترز (1:28 مساءً بتوقيت نيويورك): هبطت العقود الآجلة لخام برنت 93 سنتًا (1.02%) إلى 89.82 دولارًا للبرميل، وخام غرب تكساس 13 سنتًا إلى 82.16 دولارًا. وارتفعت مخزونات الخام الأمريكية 2.4 مليون برميل مقابل 1.3 مليون متوقعة، فيما أبقت هجمات الشحن في مضيق هرمز على حد أدنى للأسعار."
+      },
+      "source": {
+        "name": {
+          "en": "Reuters via Investing.com",
+          "ar": "رويترز عبر إنفستنج"
+        },
+        "url": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188"
+      },
+      "publishedAt": "2026-12-09T21:48:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-forwife-ferris-wheel-kiss",
+      "category": "forwife",
+      "title": {
+        "en": "A couple's kiss in a ferris-wheel cabin at sunset (video)",
+        "ar": "قبلة بين زوجين في مقصورة عجلة دوّارة عند الغروب (فيديو)"
+      },
+      "summary": {
+        "en": "A short romantic couple video posted by @Misskittennnn: a silhouetted kiss inside a ferris-wheel cabin against a dusk sky. The post has no caption.",
+        "ar": "مقطع رومانسي قصير نشره @Misskittennnn: قبلة بين زوجين على هيئة ظلّين داخل مقصورة عجلة دوّارة على خلفية سماء الغروب. المنشور بلا تعليق نصي."
+      },
+      "source": {
+        "name": {
+          "en": "X · @Misskittennnn",
+          "ar": "إكس · @Misskittennnn"
+        },
+        "url": "https://x.com/Misskittennnn/status/2130726149479182350"
+      },
+      "publishedAt": "2026-12-09T21:07:55+03:00",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130726118537740288/img/ISOwZH_nmiW9lW8n.jpg",
       "author": {
         "en": "",
         "ar": ""
@@ -333,6 +783,40 @@
       "comments": []
     },
     {
+      "id": "s-20261209-lightrag-1-5-9rc2",
+      "category": "ai",
+      "title": {
+        "en": "LightRAG v1.5.9rc2: adds an MCP adapter (lightrag-mcp) and a tool to migrate a workspace from JSON files to PostgreSQL without re-indexing",
+        "ar": "LightRAG v1.5.9rc2: إضافة محوّل MCP (‏lightrag-mcp) وأداة لنقل مساحة العمل من ملفات JSON إلى PostgreSQL دون إعادة الفهرسة"
+      },
+      "summary": {
+        "en": "The release candidate adds lightrag-mcp, a local stdio MCP server with ten read-only tools (write tools are off by default), an offline tool to move a workspace's document data from JSON storage to PostgreSQL, and query, WebUI, chunking and evaluation fixes including a RAGAS run-comparison tool for CI. Test on a copy of your data first.",
+        "ar": "تضيف نسخة الإصدار المرشح lightrag-mcp، وهو خادم MCP محلي عبر stdio يوفر عشر أدوات للقراءة فقط (أدوات الكتابة معطلة افتراضيًا)، وأداة غير متصلة لنقل بيانات مستندات مساحة العمل من تخزين JSON إلى PostgreSQL، إضافة إلى إصلاحات في الاستعلام وواجهة الويب والتقطيع والتقييم، ومنها أداة لمقارنة نتائج RAGAS ضمن CI. يُنصح بالاختبار أولًا على نسخة من بياناتك."
+      },
+      "source": {
+        "name": {
+          "en": "GitHub · HKUDS/LightRAG",
+          "ar": "جيت هب · HKUDS/LightRAG"
+        },
+        "url": "https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2"
+      },
+      "publishedAt": "2026-12-09T17:37:25+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
       "id": "s-20261209-riyadh-deputy-governor-tower",
       "category": "saudi",
       "title": {
@@ -387,6 +871,41 @@
       },
       "publishedAt": "2026-12-09T16:34:00+03:00",
       "image": "https://media.sabq.org/news/2026/11/14356899-1c97-466e-9ae9-550bd344e491/w640.webp",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-forwife-dudu-needs-more",
+      "category": "forwife",
+      "title": {
+        "en": "Dudu needs more 💕",
+        "ar": "دودو يحتاج المزيد من الحب 💕"
+      },
+      "summary": {
+        "en": "Bubu & Dudu fan account @BubuDuduCloud: a set of four cute pink-heart illustrations of Bubu showering Dudu with hearts.",
+        "ar": "حساب المعجبين @BubuDuduCloud: أربع رسومات لطيفة بقلوب وردية يظهر فيها بوبو وهو يغمر دودو بالقلوب."
+      },
+      "source": {
+        "name": {
+          "en": "X · @BubuDuduCloud",
+          "ar": "إكس · @BubuDuduCloud"
+        },
+        "url": "https://x.com/BubuDuduCloud/status/2130649762454225198"
+      },
+      "publishedAt": "2026-12-09T16:04:23+03:00",
+      "image": "https://pbs.twimg.com/media/HZGWjZ4WAAAjKs1.jpg",
       "author": {
         "en": "",
         "ar": ""
@@ -506,110 +1025,6 @@
       "comments": []
     },
     {
-      "id": "s-20261209-paper-aptitude-test",
-      "category": "saudi",
-      "title": {
-        "en": "The paper General Aptitude Test starts tomorrow, Thursday, and runs until Monday, 14 December, with alerts for test-takers",
-        "ar": "اختبار القدرات العامة الورقي يبدأ غدًا الخميس حتى الاثنين 14 ديسمبر، وتنبيهات للمتقدمين"
-      },
-      "summary": {
-        "en": "The paper General Aptitude Test starts tomorrow, Thursday, and runs until Monday, 14 December, with important alerts issued for test-takers.",
-        "ar": "يبدأ اختبار القدرات العامة الورقي من غدٍ الخميس حتى الاثنين 14 ديسمبر، مع تنبيهات هامة للمتقدمين."
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiNews50",
-          "ar": "إكس · @SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130643395399872940"
-      },
-      "publishedAt": "2026-12-09T15:39:05+03:00",
-      "image": "https://pbs.twimg.com/media/HZGQ30uXEAEKBPw.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-us-syria-export-controls",
-      "category": "politics",
-      "title": {
-        "en": "The United States lifts the comprehensive export controls imposed on Syria, allowing exports of goods, software and technology without prior licenses for specific categories",
-        "ar": "الولايات المتحدة تلغي ضوابط التصدير الشاملة المفروضة على سوريا، وتتيح تصدير السلع والبرمجيات والتقنيات دون تراخيص مسبقة لفئات محددة"
-      },
-      "summary": {
-        "en": "The United States lifted the comprehensive export controls imposed on Syria and allowed the export of goods, software and technology without prior licenses for specific categories.",
-        "ar": "ألغت الولايات المتحدة ضوابط التصدير الشاملة المفروضة على سوريا، وأتاحت تصدير السلع والبرمجيات والتقنيات دون تراخيص مسبقة لفئات محددة."
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiNews50",
-          "ar": "إكس · @SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130634283526345114"
-      },
-      "publishedAt": "2026-12-09T15:02:53+03:00",
-      "image": "https://pbs.twimg.com/media/HZGIlcUXUAACjMX.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-gcc-condemns-houthi",
-      "category": "politics",
-      "title": {
-        "en": "Gulf Cooperation Council: The Houthi attacks on the Al-Ahliya gas station in Khamis Mushait and one of the towers in Riyadh reveal the militia's insistence on violating civilian facilities",
-        "ar": "مجلس التعاون الخليجي: الاعتداءات الحوثية على محطة الغاز الأهلية في خميس مشيط وأحد الأبراج في الرياض تكشف إصرار الميليشيا على استباحة المنشآت المدنية"
-      },
-      "summary": {
-        "en": "The Gulf Cooperation Council said the Houthi militia's attacks targeting the Al-Ahliya gas station in Khamis Mushait and one of the towers in Riyadh reveal its insistence on violating civilian facilities.",
-        "ar": "قال مجلس التعاون الخليجي إن الاعتداءات التي ارتكبتها الميليشيا الحوثية باستهداف محطة الغاز الأهلية في خميس مشيط وأحد الأبراج في الرياض تكشف إصرار الميليشيا على استباحة المنشآت المدنية."
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiNews50",
-          "ar": "إكس · @SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130615162621071374"
-      },
-      "publishedAt": "2026-12-09T13:46:54+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
       "id": "s-20261209-saudi-waicy-first",
       "category": "ai",
       "title": {
@@ -645,338 +1060,58 @@
       "comments": []
     },
     {
-      "id": "s-20261209-q3-fixed-investment",
+      "id": "s-20261209-pageindex-0-8-9",
+      "category": "ai",
+      "title": {
+        "en": "PageIndex 0.8.9: lower cost, higher accuracy than vector RAG, with a Flash engine and a unified local/cloud SDK",
+        "ar": "PageIndex 0.8.9: تكلفة أقل ودقة أعلى من RAG المعتمد على المتجهات، مع محرك Flash وحزمة SDK موحّدة محليًا وسحابيًا"
+      },
+      "summary": {
+        "en": "The vectorless RAG SDK claims to be cheaper and faster than vector RAG; local mode needs no server, vector DB or PageIndex API key. Highlights: the Flash engine as local default, one client for local and cloud, and agent-tool helpers for OpenAI, Anthropic and Claude. These are the maintainers' own claims.",
+        "ar": "حزمة RAG بلا متجهات تزعم أنها أرخص وأسرع من RAG المعتمد على المتجهات؛ ولا يحتاج الوضع المحلي إلى خادم أو قاعدة متجهات أو مفتاح API. أبرز المزايا: محرك Flash افتراضيًا محليًا، وعميل واحد للوضعين المحلي والسحابي، وأدوات وكلاء لـ OpenAI وAnthropic وClaude. وهذه ادعاءات القائمين على المشروع."
+      },
+      "source": {
+        "name": {
+          "en": "GitHub · VectifyAI/PageIndex",
+          "ar": "جيت هب · VectifyAI/PageIndex"
+        },
+        "url": "https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.9"
+      },
+      "publishedAt": "2026-12-09T12:05:28+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-wall-street-falls-after-fed",
       "category": "economy",
       "title": {
-        "en": "Saudi Arabia's fixed investment rises 3.9% in Q3 to SR361.9bn; real GDP down 3.2% y/y as oil activities fall 21%, non-oil up 2.8%",
-        "ar": "الاستثمار الثابت في السعودية يرتفع 3.9% في الربع الثالث إلى 361.9 مليار ريال؛ الناتج المحلي الإجمالي الحقيقي ينخفض 3.2% على أساس سنوي مع تراجع الأنشطة النفطية 21% ونمو غير النفطي 2.8%"
+        "en": "US stocks fall after the Fed hikes and indicates more increases to come; S&P 500 down 1%",
+        "ar": "الأسهم الأمريكية تتراجع بعد رفع الفيدرالي للفائدة وإشارته إلى مزيد من الزيادات؛ وإس آند بي 500 يهبط 1%"
       },
       "summary": {
-        "en": "Saudi Arabia's fixed investment rose 3.9% in the third quarter to SR361.9 billion, while real GDP fell 3.2% year on year as oil activities declined 21% and non-oil activities grew 2.8%.",
-        "ar": "ارتفع الاستثمار الثابت في السعودية بنسبة 3.9% في الربع الثالث إلى 361.9 مليار ريال، بينما انخفض الناتج المحلي الإجمالي الحقيقي 3.2% على أساس سنوي، مع تراجع الأنشطة النفطية 21% ونمو الأنشطة غير النفطية 2.8%."
+        "en": "AP: US stocks fell Wednesday after the Fed raised its main rate and signaled more hikes. The S&P 500 was down 1% after flipping between modest gains and losses earlier in the day, turning decisively lower when officials pointed to two more hikes in 2027.",
+        "ar": "أسوشيتد برس: تراجعت الأسهم الأمريكية الأربعاء بعد أن رفع الفيدرالي سعر الفائدة الرئيسي وأشار إلى زيادات إضافية. وهبط مؤشر إس آند بي 500 بنسبة 1% بعد تقلبه بين مكاسب وخسائر طفيفة في وقت سابق من اليوم، وتحول إلى الهبوط بوضوح عندما أشار المسؤولون إلى رفعين إضافيين في 2027."
       },
       "source": {
         "name": {
-          "en": "Arab News",
-          "ar": "عرب نيوز"
+          "en": "AP",
+          "ar": "أسوشيتد برس"
         },
-        "url": "https://www.arabnews.com/business/saudi-arabias-fixed-investment-rises-39-in-q3-3015743"
-      },
-      "publishedAt": "2026-12-09T11:06:00+03:00",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796803394909-c4ee6b8e7c6dc4f0.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-kingdom-centre-strike",
-      "category": "saudi",
-      "title": {
-        "en": "Houthi projectile hits Riyadh's Kingdom Centre tower; 13 injured (7 Saudis, 6 residents), Saudi Civil Defense says",
-        "ar": "مقذوف حوثي يصيب برج المملكة في الرياض؛ 13 مصابًا (7 سعوديين و6 مقيمين)، وفق الدفاع المدني السعودي"
-      },
-      "summary": {
-        "en": "Saudi Civil Defense said a Houthi projectile hit Riyadh's Kingdom Centre tower early Wednesday, injuring 13 people, 7 of them Saudis and 6 residents.",
-        "ar": "قال الدفاع المدني السعودي إن مقذوفًا حوثيًا أصاب برج المملكة في الرياض صباح الأربعاء، ما أسفر عن إصابة 13 شخصًا، منهم 7 سعوديين و6 مقيمين."
-      },
-      "source": {
-        "name": {
-          "en": "CNBC",
-          "ar": "CNBC"
-        },
-        "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
-      },
-      "publishedAt": "2026-12-09T09:24:00+03:00",
-      "image": "https://image.cnbcfm.com/api/v1/image/108566940-1796786554739-gettyimages-2308106102-AFP_D9PA6ZR.jpeg?v=1796790450&w=1920&h=1080",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-us-sanctions-iran-oil-qatar-lng",
-      "category": "politics",
-      "title": {
-        "en": "US Treasury sanctions 11 individuals, 2 tankers and 22 entities over Iranian oil; Qatar says Iran hit one of its LNG tankers",
-        "ar": "وزارة الخزانة الأمريكية تفرض عقوبات على 11 فردًا وناقلتين و22 كيانًا بسبب النفط الإيراني؛ وقطر تقول إن إيران أصابت إحدى ناقلات الغاز الطبيعي المسال التابعة لها"
-      },
-      "summary": {
-        "en": "The US Treasury sanctioned 11 individuals, 2 tankers and 22 entities over Iranian oil, and Qatar said Iran hit one of its LNG tankers.",
-        "ar": "فرضت وزارة الخزانة الأمريكية عقوبات على 11 فردًا وناقلتين و22 كيانًا بسبب النفط الإيراني، وقالت قطر إن إيران أصابت إحدى ناقلات الغاز الطبيعي المسال التابعة لها."
-      },
-      "source": {
-        "name": {
-          "en": "CNBC",
-          "ar": "CNBC"
-        },
-        "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
-      },
-      "publishedAt": "2026-12-09T09:24:00+03:00",
-      "image": "https://image.cnbcfm.com/api/v1/image/108566940-1796786554739-gettyimages-2308106102-AFP_D9PA6ZR.jpeg?v=1796790450&w=1920&h=1080",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-pos-spending",
-      "category": "economy",
-      "title": {
-        "en": "Weekly consumer spending in Saudi Arabia via points of sale rises to $4.25 billion",
-        "ar": "إنفاق المستهلكين الأسبوعي في السعودية عبر نقاط البيع يرتفع إلى 4.25 مليار دولار"
-      },
-      "summary": {
-        "en": "Weekly consumer spending in Saudi Arabia via points of sale rose to $4.25 billion.",
-        "ar": "ارتفع إنفاق المستهلكين الأسبوعي في السعودية عبر نقاط البيع إلى 4.25 مليار دولار."
-      },
-      "source": {
-        "name": {
-          "en": "Al Arabiya Business",
-          "ar": "العربية Business"
-        },
-        "url": "https://www.alarabiya.net/aswaq/special-stories/2026/12/09/%D8%A7%D9%86%D9%81%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%87%D9%84%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B3%D8%A8%D9%88%D8%B9%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%B9%D8%A8%D8%B1-%D9%86%D9%82%D8%A7%D8%B7-%D8%A7%D9%84%D8%A8%D9%8A%D8%B9-%D9%8A%D8%B1%D8%AA%D9%81%D8%B9-%D8%A7%D9%84%D9%89-425-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-"
+        "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed"
       },
       "publishedAt": "2026-12-09T00:00:00+03:00",
-      "image": "https://vid.alarabiya.net/images/2026/12/09/716b8c98-708b-4333-8e97-39726cbc22aa/716b8c98-708b-4333-8e97-39726cbc22aa_16x9_600x338.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-oil-little-changed",
-      "category": "economy",
-      "title": {
-        "en": "Oil prices little changed as US crude stocks rise and Hormuz shipping risks persist (Brent ~$90.7–91.1 Wednesday)",
-        "ar": "أسعار النفط شبه مستقرة مع ارتفاع مخزونات الخام الأمريكية واستمرار مخاطر الشحن في هرمز (برنت نحو 90.7–91.1 دولارًا الأربعاء)"
-      },
-      "summary": {
-        "en": "Oil prices were little changed on Wednesday as a rise in US crude stocks was offset by persistent shipping risks in the Strait of Hormuz; Brent traded around $90.7–91.1.",
-        "ar": "لم تتغير أسعار النفط كثيرًا يوم الأربعاء، إذ قابل ارتفاع مخزونات الخام الأمريكية استمرار مخاطر الشحن في مضيق هرمز؛ وتداول برنت حول 90.7–91.1 دولارًا."
-      },
-      "source": {
-        "name": {
-          "en": "Reuters (via Euronext)",
-          "ar": "رويترز (عبر يورونكست)"
-        },
-        "url": "https://live.euronext.com/en/financial-news/oil-prices-little-changed-amid-us-crude-stocks-rise-shipping-risks"
-      },
-      "publishedAt": "2026-12-09T00:00:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-banks-aramco-liquidity",
-      "category": "economy",
-      "title": {
-        "en": "Bank and Aramco shares dominate liquidity in the Saudi market at the close of trading",
-        "ar": "أسهم البنوك وأرامكو تسيطر على السيولة بالسوق السعودي في نهاية التعاملات"
-      },
-      "summary": {
-        "en": "Bank and Aramco shares dominated liquidity in the Saudi market at the close of trading.",
-        "ar": "سيطرت أسهم البنوك وأرامكو على السيولة بالسوق السعودي في نهاية التعاملات."
-      },
-      "source": {
-        "name": {
-          "en": "Mubasher",
-          "ar": "مباشر"
-        },
-        "url": "https://www.mubasher.info/news/21592053/%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D9%88%D8%A3%D8%B1%D8%A7%D9%85%D9%83%D9%88-%D8%AA%D8%B3%D9%8A%D8%B7%D8%B1-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D9%8A%D9%88%D9%84%D8%A9-%D8%A8%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%81%D9%8A-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA"
-      },
-      "publishedAt": "2026-12-09T00:00:00+03:00",
-      "image": "https://resources-community.mubasher.info/static-resources/news/21592053.png",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-saibor-6m",
-      "category": "economy",
-      "title": {
-        "en": "Six-month SAIBOR exceeds 7% for the first time in 26 years ahead of the Fed decision (7.06% on 8 December)",
-        "ar": "السايبور لأجل 6 أشهر يتجاوز 7% لأول مرة منذ 26 عاماً قبيل قرار الفيدرالي (7.06% في 8 ديسمبر)"
-      },
-      "summary": {
-        "en": "The six-month Saudi interbank offered rate (SAIBOR) exceeded 7% for the first time in 26 years ahead of the Fed decision, reaching 7.06% on 8 December.",
-        "ar": "تجاوز سعر الفائدة بين البنوك السعودية (السايبور) لأجل 6 أشهر 7% لأول مرة منذ 26 عاماً قبيل قرار الفيدرالي، مسجلًا 7.06% في 8 ديسمبر."
-      },
-      "source": {
-        "name": {
-          "en": "Argaam",
-          "ar": "أرقام"
-        },
-        "url": "https://www.argaam.com/ar/article/articledetail/id/1959871"
-      },
-      "publishedAt": "2026-12-09T00:00:00+03:00",
-      "image": "https://argaamplus.s3.amazonaws.com/865a5083-cd84-402c-b132-6eb10b13b518.png",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-hormuz-tanker-mine",
-      "category": "politics",
-      "title": {
-        "en": "Iran says another tanker caught fire after hitting a mine in the eastern Strait of Hormuz; says the strait stays closed until its demands are met",
-        "ar": "إيران تقول إن ناقلة أخرى اشتعلت فيها النيران بعد اصطدامها بلغم في شرق مضيق هرمز، وتقول إن المضيق يبقى مغلقًا حتى تلبية مطالبها"
-      },
-      "summary": {
-        "en": "Iran said another tanker caught fire after hitting a mine in the eastern Strait of Hormuz, and said the strait stays closed until its demands are met.",
-        "ar": "قالت إيران إن ناقلة أخرى اشتعلت فيها النيران بعد اصطدامها بلغم في شرق مضيق هرمز، وإن المضيق يبقى مغلقًا حتى تلبية مطالبها."
-      },
-      "source": {
-        "name": {
-          "en": "Anadolu Agency",
-          "ar": "وكالة الأناضول"
-        },
-        "url": "https://www.aa.com.tr/en/middle-east/iran-says-oil-tanker-caught-fire-after-hitting-mine-in-strait-of-hormuz/4153226"
-      },
-      "publishedAt": "2026-12-09T00:00:00+03:00",
-      "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/09/thumbs_b_c_112354b18e1d3070985a14e8dfcec87b.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-fed-poised-hike",
-      "category": "gold",
-      "title": {
-        "en": "Fed poised to unveil rate hike, updated policymakers' projections (decision 10:00 PM Riyadh)",
-        "ar": "الفيدرالي يستعد للكشف عن رفع للفائدة وتوقعات محدثة لصانعي السياسات (القرار الساعة 10:00 مساءً بتوقيت الرياض)"
-      },
-      "summary": {
-        "en": "The Fed is poised to unveil a rate hike and updated policymakers' projections; the decision is due at 10:00 PM Riyadh time.",
-        "ar": "يستعد الفيدرالي للكشف عن رفع للفائدة وتوقعات محدثة لصانعي السياسات، ومن المقرر صدور القرار الساعة 10:00 مساءً بتوقيت الرياض."
-      },
-      "source": {
-        "name": {
-          "en": "Kitco News",
-          "ar": "كيتكو نيوز"
-        },
-        "url": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-poised-unveil-rate-hike-updated-policymakers-projections"
-      },
-      "publishedAt": "2026-12-09T00:00:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-google-gemini-minis",
-      "category": "tech",
-      "title": {
-        "en": "Google rolls out its Gemini agent globally and introduces 'minis', AI co-workers with their own corporate email, calendars and app access",
-        "ar": "غوغل تطرح وكيل جيميناي عالميًا وتقدم \"مينيز\"، زملاء عمل بالذكاء الاصطناعي لديهم بريدهم الإلكتروني المؤسسي وتقويماتهم وصلاحية الوصول إلى التطبيقات"
-      },
-      "summary": {
-        "en": "Google is rolling out its Gemini agent globally and introducing \"minis\", AI co-workers that have their own corporate email, calendars and app access.",
-        "ar": "تطرح غوغل وكيل جيميناي عالميًا وتقدم \"مينيز\"، وهي زملاء عمل بالذكاء الاصطناعي لديهم بريدهم الإلكتروني المؤسسي وتقويماتهم وصلاحية الوصول إلى التطبيقات."
-      },
-      "source": {
-        "name": {
-          "en": "CNBC",
-          "ar": "CNBC"
-        },
-        "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
-      },
-      "publishedAt": "2026-12-09T00:00:00+03:00",
-      "image": "https://image.cnbcfm.com/api/v1/image/108566851-1796772507061-28390___WS___Events___GeminiWork_-__Sobi_1_Sizzle___Thumbnai_2436x1200_Option_3.png?v=1796837733&w=1920&h=1080",
       "author": {
         "en": "",
         "ar": ""
@@ -1027,24 +1162,25 @@
       "comments": []
     },
     {
-      "id": "s-20261209-kimi-k3-open-weights",
-      "category": "ai",
+      "id": "s-20261209-cjfc-two-drones-riyadh",
+      "category": "saudi",
       "title": {
-        "en": "Kimi K3 open weights are up on Hugging Face (moonshotai/Kimi-K3) under the Kimi K3 License, with a revenue threshold for commercial model-as-a-service",
-        "ar": "أوزان Kimi K3 المفتوحة متاحة على Hugging Face ‏(moonshotai/Kimi-K3) بموجب ترخيص Kimi K3، مع حد للإيرادات للاستخدام التجاري كنموذج كخدمة"
+        "en": "Coalition spokesperson: air defenses intercepted and destroyed two drones launched by the Houthi militia toward the Riyadh region",
+        "ar": "التحالف: الدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض"
       },
       "summary": {
-        "en": "Kimi K3's open weights are available on Hugging Face (moonshotai/Kimi-K3) under the Kimi K3 License, which includes a revenue threshold for commercial model-as-a-service use.",
-        "ar": "أصبحت أوزان Kimi K3 المفتوحة متاحة على Hugging Face ‏(moonshotai/Kimi-K3) بموجب ترخيص Kimi K3، الذي يتضمن حدًا للإيرادات للاستخدام التجاري كنموذج كخدمة."
+        "en": "The Coalition Forces spokesperson reported that air defenses intercepted and destroyed two drones launched by the terrorist Houthi militia toward the Riyadh region.",
+        "ar": "أعلن المتحدث الرسمي باسم قوات التحالف اعتراض وتدمير طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض."
       },
       "source": {
         "name": {
-          "en": "Hugging Face",
-          "ar": "هاغينغ فيس"
+          "en": "X · @CJFCSpox",
+          "ar": "إكس · @CJFCSpox"
         },
-        "url": "https://huggingface.co/moonshotai/Kimi-K3"
+        "url": "https://x.com/CJFCSpox/status/2130497964426547462"
       },
-      "publishedAt": "2026-12-09T00:00:00+03:00",
+      "publishedAt": "2026-12-09T06:01:12+03:00",
+      "image": "https://pbs.twimg.com/media/HZEMmonWgAEQU5n.jpg",
       "author": {
         "en": "",
         "ar": ""
@@ -1061,24 +1197,25 @@
       "comments": []
     },
     {
-      "id": "s-20261209-anthropic-cryptanalysis-minimax",
-      "category": "ai",
+      "id": "s-20261209-cjfc-cruise-west",
+      "category": "saudi",
       "title": {
-        "en": "Anthropic blocks Claude from research aimed at breaking widely used cryptography; MiniMax postpones M4 open weights over the same cryptanalysis concerns",
-        "ar": "أنثروبيك تمنع كلود من الأبحاث الهادفة إلى كسر التشفير واسع الاستخدام؛ وميني ماكس تؤجل الأوزان المفتوحة لـ M4 بسبب مخاوف تحليل الشفرات نفسها"
+        "en": "Coalition spokesperson: air defense intercepted and destroyed a cruise missile launched by the Houthi militia toward the west of the Kingdom",
+        "ar": "التحالف: الدفاع الجوي اعترض ودمر صاروخ طواف (كروز) أطلقته الميليشيا الحوثية الإرهابية باتجاه غرب المملكة"
       },
       "summary": {
-        "en": "Anthropic blocked Claude from research aimed at breaking widely used cryptography, and MiniMax postponed the release of M4's open weights over the same cryptanalysis concerns.",
-        "ar": "منعت أنثروبيك كلود من الأبحاث الهادفة إلى كسر التشفير واسع الاستخدام، وأجلت ميني ماكس إصدار الأوزان المفتوحة لـ M4 بسبب مخاوف تحليل الشفرات نفسها."
+        "en": "The Coalition Forces spokesperson reported the interception and destruction of a cruise missile launched by the terrorist Houthi militia toward the west of the Kingdom.",
+        "ar": "أعلن المتحدث الرسمي باسم قوات التحالف اعتراض وتدمير صاروخ طواف (كروز) أطلقته الميليشيا الحوثية الإرهابية باتجاه غرب المملكة."
       },
       "source": {
         "name": {
-          "en": "ToolSift",
-          "ar": "تول سيفت"
+          "en": "X · @CJFCSpox",
+          "ar": "إكس · @CJFCSpox"
         },
-        "url": "https://toolsift.ai/llm-news/2026-12-09/"
+        "url": "https://x.com/CJFCSpox/status/2130497679721435324"
       },
-      "publishedAt": "2026-12-09T00:00:00+03:00",
+      "publishedAt": "2026-12-09T06:00:04+03:00",
+      "image": "https://pbs.twimg.com/media/HZEMWGgX0AAMzEZ.jpg",
       "author": {
         "en": "",
         "ar": ""
@@ -1095,24 +1232,25 @@
       "comments": []
     },
     {
-      "id": "s-20261209-ernie-5-5-flash-base",
-      "category": "ai",
+      "id": "s-20261209-cjfc-ballistic-riyadh-tower",
+      "category": "saudi",
       "title": {
-        "en": "Baidu: ERNIE 5.5 Flash Base officially open-sourced",
-        "ar": "بايدو: فتح مصدر ERNIE 5.5 Flash Base رسميًا"
+        "en": "Coalition spokesperson: air defense intercepted and destroyed two ballistic missiles launched by the terrorist Houthi militia toward Riyadh; one tower sustained material damage",
+        "ar": "التحالف: الدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه الرياض، وتعرض أحد الأبراج لأضرار مادية وجارٍ حصرها من قبل جهات الاختصاص"
       },
       "summary": {
-        "en": "Baidu officially open-sourced ERNIE 5.5 Flash Base.",
-        "ar": "فتحت بايدو مصدر ERNIE 5.5 Flash Base رسميًا."
+        "en": "Official statement from the Coalition Forces spokesperson (@CJFCSpox): two ballistic missiles fired by the terrorist Houthi militia toward Riyadh were intercepted and destroyed. One of the towers suffered material damage, which the competent authorities are assessing. This is the official statement behind the Kingdom Centre strike covered earlier.",
+        "ar": "بيان رسمي من المتحدث الرسمي باسم قوات التحالف: اعتراض وتدمير صاروخين باليستيين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه الرياض، وتعرض أحد الأبراج لأضرار مادية وجارٍ حصرها من قبل جهات الاختصاص. وهذا هو البيان الرسمي المرتبط بحادثة برج المملكة التي نُشرت سابقًا."
       },
       "source": {
         "name": {
-          "en": "GMT Eight",
-          "ar": "GMT Eight"
+          "en": "X · @CJFCSpox",
+          "ar": "إكس · @CJFCSpox"
         },
-        "url": "https://gmteight.com/flash/detail/1594611"
+        "url": "https://x.com/CJFCSpox/status/2130443218806329718"
       },
-      "publishedAt": "2026-12-09T00:00:00+03:00",
+      "publishedAt": "2026-12-09T02:23:39+03:00",
+      "image": "https://pbs.twimg.com/media/HZDa0EgWYAE0ZDI.jpg",
       "author": {
         "en": "",
         "ar": ""
@@ -1129,25 +1267,25 @@
       "comments": []
     },
     {
-      "id": "s-20261209-fxstreet-fed-2027-outlook",
-      "category": "gold",
+      "id": "s-20261209-cjfc-drone-south",
+      "category": "saudi",
       "title": {
-        "en": "Fed preview: a 25bp hike to 4.00%–4.25% is expected tonight at 10:00 PM Riyadh; the 2027 dot plot and Warsh's tone decide gold's direction",
-        "ar": "قراءة مسبقة للفيدرالي: يُتوقع رفع بمقدار 25 نقطة أساس إلى 4.00%–4.25% الليلة الساعة 10:00 مساءً بتوقيت الرياض؛ ومخطط النقاط لعام 2027 ونبرة وارش يحددان اتجاه الذهب"
+        "en": "Coalition spokesperson: air defenses intercepted and destroyed a drone launched by the Houthi militia toward the south of the Kingdom",
+        "ar": "التحالف: الدفاعات الجوية اعترضت ودمرت طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه جنوب المملكة"
       },
       "summary": {
-        "en": "A 25bp Fed hike to 4.00%–4.25% is expected tonight at 10:00 PM Riyadh; the 2027 dot plot and Warsh's tone are set to decide gold's direction.",
-        "ar": "يُتوقع أن يرفع الفيدرالي الفائدة بمقدار 25 نقطة أساس إلى 4.00%–4.25% الليلة الساعة 10:00 مساءً بتوقيت الرياض، ومن المقرر أن يحدد مخطط النقاط لعام 2027 ونبرة وارش اتجاه الذهب."
+        "en": "The Coalition Forces spokesperson reported that air defenses intercepted and destroyed a drone launched by the terrorist Houthi militia toward the south of the Kingdom.",
+        "ar": "أعلن المتحدث الرسمي باسم قوات التحالف اعتراض وتدمير طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه جنوب المملكة."
       },
       "source": {
         "name": {
-          "en": "FXStreet",
-          "ar": "FXStreet"
+          "en": "X · @CJFCSpox",
+          "ar": "إكس · @CJFCSpox"
         },
-        "url": "https://www.fxstreet.com/analysis/gold-rebound-at-risk-as-the-feds-2027-outlook-takes-center-stage-202612081216"
+        "url": "https://x.com/CJFCSpox/status/2130414408652460216"
       },
-      "publishedAt": "2026-12-08T00:00:00+03:00",
-      "image": "https://editorial.fxsstatic.com/images/i/discover-435.png",
+      "publishedAt": "2026-12-09T00:29:10+03:00",
+      "image": "https://pbs.twimg.com/media/HZDAm5YXUAAEZ8t.jpg",
       "author": {
         "en": "",
         "ar": ""
@@ -1164,25 +1302,25 @@
       "comments": []
     },
     {
-      "id": "s-20261208-nano-banana-3",
-      "category": "tech",
+      "id": "s-20261209-cjfc-two-cruise-riyadh",
+      "category": "saudi",
       "title": {
-        "en": "Google's Nano Banana 3 AI image generator can match your custom style",
-        "ar": "مولّد الصور بالذكاء الاصطناعي Nano Banana 3 من غوغل يمكنه مطابقة أسلوبك المخصص"
+        "en": "Coalition spokesperson: air defenses intercepted and destroyed two cruise missiles launched by the Houthi militia toward the Riyadh region",
+        "ar": "التحالف: الدفاعات الجوية اعترضت ودمرت صاروخين طوافين (كروز) أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض"
       },
       "summary": {
-        "en": "Google's Nano Banana 3 AI image generator can match a user's custom style.",
-        "ar": "يمكن لمولّد الصور بالذكاء الاصطناعي Nano Banana 3 من غوغل مطابقة الأسلوب المخصص للمستخدم."
+        "en": "The Coalition Forces spokesperson reported that air defenses intercepted and destroyed two cruise missiles launched by the terrorist Houthi militia toward the Riyadh region.",
+        "ar": "أعلن المتحدث الرسمي باسم قوات التحالف اعتراض وتدمير صاروخين طوافين (كروز) أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض."
       },
       "source": {
         "name": {
-          "en": "The Verge",
-          "ar": "ذا فيرج"
+          "en": "X · @CJFCSpox",
+          "ar": "إكس · @CJFCSpox"
         },
-        "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+        "url": "https://x.com/CJFCSpox/status/2130409134876996082"
       },
-      "publishedAt": "2026-12-08T00:00:00+03:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&strip=all&crop=0%2C2.5648728292278%2C100%2C94.870254341544&w=1200",
+      "publishedAt": "2026-12-09T00:08:13+03:00",
+      "image": "https://pbs.twimg.com/media/HZC70EaXIAAaeau.jpg",
       "author": {
         "en": "",
         "ar": ""
@@ -1199,58 +1337,25 @@
       "comments": []
     },
     {
-      "id": "s-20261208-vllm-0-35-0",
-      "category": "ai",
+      "id": "s-20261209-forwife-heart-full-of-love",
+      "category": "forwife",
       "title": {
-        "en": "vLLM v0.35.0: Kimi K3.1 Pro, Tencent HY4, Inkling 2 and Nemotron Shortcut support; Docker images move to Python 3.14 and CUDA 13.2",
-        "ar": "vLLM v0.35.0: دعم Kimi K3.1 Pro وTencent HY4 وInkling 2 وNemotron Shortcut؛ وصور Docker تنتقل إلى Python 3.14 وCUDA 13.2"
+        "en": "A heart full of love ❤️",
+        "ar": "قلب مليء بالحب ❤️"
       },
       "summary": {
-        "en": "vLLM v0.35.0 adds support for Kimi K3.1 Pro, Tencent HY4, Inkling 2 and Nemotron Shortcut, and its Docker images move to Python 3.14 and CUDA 13.2.",
-        "ar": "يضيف vLLM v0.35.0 دعم Kimi K3.1 Pro وTencent HY4 وInkling 2 وNemotron Shortcut، وتنتقل صور Docker الخاصة به إلى Python 3.14 وCUDA 13.2."
+        "en": "Bubu & Dudu fan account @BubuDuduCloud: a short animation of a red truck loaded with heart balloons, with Dudu at the wheel and Bubu standing beside it.",
+        "ar": "حساب المعجبين @BubuDuduCloud: رسم متحرك قصير لشاحنة حمراء محمّلة ببالونات القلوب، ودودو خلف المقود وبوبو واقف بجانبها."
       },
       "source": {
         "name": {
-          "en": "GitHub · vllm-project/vllm",
-          "ar": "غيت هب · vllm-project/vllm"
+          "en": "X · @BubuDuduCloud",
+          "ar": "إكس · @BubuDuduCloud"
         },
-        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+        "url": "https://x.com/BubuDuduCloud/status/2130052228191031773"
       },
-      "publishedAt": "2026-12-08T00:00:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261207-ling-3-2-flash",
-      "category": "ai",
-      "title": {
-        "en": "Ling-3.2-flash weights released: 560B MIT-licensed multimodal MoE, 25B active, 1M context (maker's benchmark figures)",
-        "ar": "إصدار أوزان Ling-3.2-flash: نموذج مزيج خبراء متعدد الوسائط بترخيص MIT بحجم 560 مليار معلمة، منها 25 مليار نشطة، وسياق مليون رمز (أرقام قياس الشركة المصنّعة)"
-      },
-      "summary": {
-        "en": "The Ling-3.2-flash weights were released: a 560B-parameter multimodal mixture-of-experts model under the MIT license, with 25B active parameters and a 1M-token context. Benchmark figures are the maker's own.",
-        "ar": "صدرت أوزان Ling-3.2-flash: نموذج مزيج خبراء متعدد الوسائط بترخيص MIT بحجم 560 مليار معلمة، منها 25 مليار معلمة نشطة، وسياق بطول مليون رمز. أرقام القياس هي أرقام الشركة المصنّعة."
-      },
-      "source": {
-        "name": {
-          "en": "GPUJournal",
-          "ar": "GPUJournal"
-        },
-        "url": "https://gpujournal.ai/story/ling-3-2-flash-weights-dec-7"
-      },
-      "publishedAt": "2026-12-07T00:00:00+03:00",
+      "publishedAt": "2026-12-08T00:30:00+03:00",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130026109567688705/img/uUaLt6PEl0yAxW-5.jpg",
       "author": {
         "en": "",
         "ar": ""
@@ -1285,109 +1390,6 @@
         "url": "https://x.com/Ttrrt/status/2129543160703635541"
       },
       "publishedAt": "2026-12-06T14:47:09+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261205-forwife-companion-heart",
-      "category": "forwife",
-      "title": {
-        "en": "By God, she is not just the companion of my journey; by God, she is my heart",
-        "ar": "والله إنها مو بس رفيقة دربي، والله إنها قلبي"
-      },
-      "summary": {
-        "en": "By God, she is not just the companion of my journey; by God, she is my heart.",
-        "ar": "والله إنها مو بس رفيقة دربي، والله إنها قلبي."
-      },
-      "source": {
-        "name": {
-          "en": "X · @shh_24a",
-          "ar": "إكس · @shh_24a"
-        },
-        "url": "https://x.com/shh_24a/status/2129025599100563720"
-      },
-      "publishedAt": "2026-12-05T04:30:32+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261203-forwife-companion-soul",
-      "category": "forwife",
-      "title": {
-        "en": "Between the companion of this world and the companion of the soul, there is a difference..",
-        "ar": "بين رفيقة الدنيا ورفيقة الروح ثمة فرق.."
-      },
-      "summary": {
-        "en": "Between the companion of this world and the companion of the soul, there is a difference..",
-        "ar": "بين رفيقة الدنيا ورفيقة الروح ثمة فرق.."
-      },
-      "source": {
-        "name": {
-          "en": "X · @alabbadali_a",
-          "ar": "إكس · @alabbadali_a"
-        },
-        "url": "https://x.com/alabbadali_a/status/2128530611555938754"
-      },
-      "publishedAt": "2026-12-03T19:43:38+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261203-forwife-god-compensated",
-      "category": "forwife",
-      "title": {
-        "en": "God compensated me with you.. You are the joy that took away my sadness, and the serenity that takes away my anxiety",
-        "ar": "عوضني الله بك.. أنتِ الفرحة التي أذهبت حزني، والسكينة التي تذهب قلقي"
-      },
-      "summary": {
-        "en": "God compensated me with you.. You are the joy that took away my sadness, and the serenity that takes away my anxiety.",
-        "ar": "عوضني الله بك.. أنتِ الفرحة التي أذهبت حزني، والسكينة التي تذهب قلقي."
-      },
-      "source": {
-        "name": {
-          "en": "X · @AbdullahAehe",
-          "ar": "إكس · @AbdullahAehe"
-        },
-        "url": "https://x.com/AbdullahAehe/status/2128456391211819346"
-      },
-      "publishedAt": "2026-12-03T14:48:43+03:00",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2128456369430798336/img/GYM653HYv5MdSdJl.jpg",
       "author": {
         "en": "",
         "ar": ""
