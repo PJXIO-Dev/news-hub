@@ -1,450 +1,1421 @@
 {
-  "lastUpdated": "2026-12-09T15:15:00+03:00",
+  "lastUpdated": "2026-12-09T22:01:30+03:00",
   "alerts": [
     {
-      "id": "a1",
+      "id": "a-20261209-kingdom-centre-strike",
       "title": {
-        "en": "Geneva Energy Summit reaches final 12-nation grid accord",
-        "ar": "قمة جنيف للطاقة تتوصل لاتفاق الربط الكهربائي بين 12 دولة"
+        "en": "Houthi projectile hits Riyadh's Kingdom Centre tower; 13 injured, Saudi Civil Defense says",
+        "ar": "مقذوف حوثي يصيب برج المملكة في الرياض؛ 13 مصابًا وفق الدفاع المدني السعودي"
       },
-      "publishedAt": "2026-12-09T12:01:00Z"
+      "publishedAt": "2026-12-09T06:24:00Z"
     },
     {
-      "id": "a2",
+      "id": "a-20261209-fed-decision",
       "title": {
-        "en": "Q4 foundry bookings beat consensus by 4.2 points",
-        "ar": "حجوزات مصانع الرقائق تتجاوز التوقعات بـ 4.2 نقطة"
+        "en": "Fed rate decision tonight at 10:00 PM Riyadh; a 25bp hike to 4.00%–4.25% is expected",
+        "ar": "قرار الفيدرالي للفائدة الليلة الساعة 10:00 مساءً بتوقيت الرياض؛ ويُتوقع رفع بمقدار 25 نقطة أساس إلى 4.00%–4.25%"
       },
-      "publishedAt": "2026-12-09T11:15:00Z"
-    },
-    {
-      "id": "a3",
-      "title": {
-        "en": "Coastal express rail opens ahead of winter schedule",
-        "ar": "افتتاح القطار الساحلي السريع قبل موعده الشتوي"
-      },
-      "publishedAt": "2026-12-09T09:15:00Z"
+      "publishedAt": "2026-12-08T12:16:00Z"
     }
   ],
   "stories": [
     {
-      "id": "n1",
-      "category": "politics",
+      "id": "s-20261209-gold-live-price",
+      "category": "gold",
       "title": {
-        "en": "European Leaders Sign Joint Grid Pact at Geneva Energy Summit",
-        "ar": "قادة أوروبا يوقعون ميثاق الشبكة الموحدة في قمة جنيف للطاقة"
+        "en": "Gold spot at $3,781.20 an ounce, up $22.90 (+0.61%) ahead of the Fed decision",
+        "ar": "الذهب الفوري عند 3,781.20 دولارًا للأونصة، مرتفعًا 22.90 دولارًا (+0.61%) قبيل قرار الفيدرالي"
       },
       "summary": {
-        "en": "Twelve European nations committed to cross-border subsea power interconnects aimed at cutting peak winter price spikes by 2029.",
-        "ar": "التزمت اثنتا عشرة دولة أوروبية بمشاريع ربط كهربائي بحري عابر للحدود لخفض تقلبات الأسعار الشتوية بحلول عام 2029."
+        "en": "Kitco's live spot bid at 1:55 PM New York (9:55 PM Riyadh): $3,781.20 per ounce, up $22.90 (+0.61%) on the day; $121.57 per gram. Converted at the 3.75 peg, that is SAR 14,179.50 per ounce and SAR 455.89 per gram. The day's range was $3,736.10–$3,817.40.",
+        "ar": "سعر الطلب الفوري لدى كيتكو حتى الساعة 1:55 مساءً بتوقيت نيويورك (9:55 مساءً بتوقيت الرياض): 3,781.20 دولارًا للأونصة، بارتفاع 22.90 دولارًا (+0.61%) خلال اليوم، و121.57 دولارًا للغرام. وبالتحويل وفق سعر الربط 3.75، يعادل ذلك 14,179.50 ريالًا للأونصة و455.89 ريالًا للغرام. وتراوح نطاق اليوم بين 3,736.10 و3,817.40 دولار."
       },
       "source": {
         "name": {
-          "en": "BBC News",
-          "ar": "بي بي سي"
+          "en": "Kitco",
+          "ar": "كيتكو"
         },
-        "url": "https://www.bbc.com/news"
+        "url": "https://www.kitco.com/charts/gold"
       },
-      "publishedAt": "2026-12-09T13:15:00+03:00",
-      "image": "images/world-summit.jpg",
-      "author": {
-        "en": "Daniel Carter",
-        "ar": "دانيال كارتر"
-      },
-      "isPopular": true,
-      "trending": true,
-      "likes": 825,
-      "commentsCount": 200,
-      "views": 900,
-      "paragraphs": {
-        "en": [
-          {
-            "lead": "Rapid coordination",
-            "body": "between twelve European energy ministries produced a binding interconnect agreement on Wednesday morning, setting shared capacity targets across the North Sea and Mediterranean corridors."
-          },
-          {
-            "lead": "Grid stability and reserves",
-            "body": "formed the centerpiece of the two-day Geneva talks. Ministers approved a joint reserve pool that lets neighboring operators balance wind and hydro surpluses within minutes rather than hours."
-          },
-          {
-            "lead": "Industrial buyers welcomed",
-            "body": "the predictable multi-year tariff framework, noting that manufacturing corridors in northern Italy, Belgium, and southern Germany have pushed for unified transmission rules since early 2024."
-          },
-          {
-            "lead": "Implementation timelines",
-            "body": "begin next quarter with three subsea cable tenders, backed by shared sovereign guarantees designed to keep borrowing costs near benchmark bond rates."
-          }
-        ],
-        "ar": [
-          {
-            "lead": "التنسيق السريع",
-            "body": "بين اثنتي عشرة وزارة طاقة أوروبية أثمر صباح الأربعاء اتفاقاً ملزماً للربط الكهربائي، يحدد أهداف سعة مشتركة عبر ممرات بحر الشمال والمتوسط."
-          },
-          {
-            "lead": "استقرار الشبكات والاحتياطي",
-            "body": "كان المحور الرئيسي لمحادثات جنيف على مدى يومين، حيث وافق الوزراء على صندوق احتياطي مشترك يتيح للمشغلين موازنة فائض الرياح والطاقة المائية خلال دقائق."
-          },
-          {
-            "lead": "القطاعات الصناعية رحّبت",
-            "body": "بإطار التعرفة المستقر متعدد السنوات، مشيرة إلى أن المجمعات الصناعية في شمال إيطاليا وبلجيكا وجنوب ألمانيا كانت تطالب بقواعد نقل موحدة منذ مطلع 2024."
-          },
-          {
-            "lead": "الجدول الزمني للتنفيذ",
-            "body": "ينطلق في الربع المقبل بثلاث مناقصات للكابلات البحرية، مدعومة بضمانات سيادية مشتركة للحفاظ على تكاليف تمويل منخفضة."
-          }
-        ]
-      },
-      "comments": [
-        {
-          "id": "c1",
-          "author": {
-            "en": "Maya Lin",
-            "ar": "مايا لين"
-          },
-          "time": {
-            "en": "42m ago",
-            "ar": "منذ 42 د"
-          },
-          "text": {
-            "en": "Cross-border balancing has been the missing link for years — glad to see firm tender dates.",
-            "ar": "الربط المتوازن عبر الحدود كان الحلقة المفقودة منذ سنوات — خطوة مبشرة."
-          }
-        },
-        {
-          "id": "c2",
-          "author": {
-            "en": "Henrik Solberg",
-            "ar": "هنريك سولبرغ"
-          },
-          "time": {
-            "en": "1h ago",
-            "ar": "منذ ساعة"
-          },
-          "text": {
-            "en": "North Sea interconnect capacity already proved its value last winter.",
-            "ar": "قدرات الربط في بحر الشمال أثبتت جدواها بالفعل خلال الشتاء الماضي."
-          }
-        }
-      ]
-    },
-    {
-      "id": "n2",
-      "category": "economy",
-      "title": {
-        "en": "Semiconductor Foundry Orders Climb 18% as Edge Inference Chips Scale",
-        "ar": "ارتفاع طلبات مصانع الرقائق 18% مع توسع معالجات الذكاء الطرفي"
-      },
-      "summary": {
-        "en": "Contract chipmakers posted their steepest Q4 booking jump in three years, driven by low-power laptop and wearable processors.",
-        "ar": "سجلت مصانع أشباه الموصلات أكبر قفزة في حجوزات الربع الرابع خلال ثلاث سنوات مدفوعة بمعالجات الأجهزة المحمولة والساعات."
-      },
-      "source": {
-        "name": {
-          "en": "Al Jazeera",
-          "ar": "الجزيرة"
-        },
-        "url": "https://www.aljazeera.com"
-      },
-      "publishedAt": "2026-12-09T12:05:00+03:00",
+      "publishedAt": "2026-12-09T21:55:00+03:00",
       "image": "images/markets-chips.jpg",
       "author": {
-        "en": "Nadia Al-Mansoor",
-        "ar": "نادية المنصور"
-      },
-      "isPopular": true,
-      "trending": true,
-      "likes": 1420,
-      "commentsCount": 164,
-      "views": 2100,
-      "paragraphs": {
-        "en": [
-          {
-            "lead": "Fresh quarterly bookings",
-            "body": "across leading Asian and European wafer fabs rose 18% year-over-year, led by compact 3-nanometer and 4-nanometer orders tailored for on-device AI inference."
-          },
-          {
-            "lead": "Hardware makers are shifting",
-            "body": "workloads away from expensive remote server clusters toward local silicon inside laptops, phones, and medical sensors, cutting latency while trimming cloud inference bills."
-          },
-          {
-            "lead": "Supply chain analysts point",
-            "body": "to steadier memory inventories and shorter equipment lead times as signs that this expansion is built on real unit demand rather than panic stockpiling."
-          }
-        ],
-        "ar": [
-          {
-            "lead": "الحجوزات الفصلية الجديدة",
-            "body": "لدى أبرز مصانع الرقائق في آسيا وأوروبا ارتفعت بنسبة 18% على أساس سنوي، بقيادة طلبات تقنيات 3 و4 نانومتر المخصصة للتشغيل المحلي."
-          },
-          {
-            "lead": "شركات الأجهزة تتجه",
-            "body": "نحو نقل المهام من الخوادم السحابية المكلفة إلى المعالجات المحلية داخل الحواسيب والهواتف والمستشعرات، مما يقلص زمن الاستجابة وتكاليف التشغيل."
-          },
-          {
-            "lead": "محللو سلاسل الإمداد أشاروا",
-            "body": "إلى استقرار مخزونات الذاكرة وتقلص مدد توريد المعدات كمؤشر على أن التوسع مدفوع بطلب فعلي مستدام."
-          }
-        ]
-      },
-      "comments": [
-        {
-          "id": "c3",
-          "author": {
-            "en": "Tomasz Kowalski",
-            "ar": "توماس كوفالسكي"
-          },
-          "time": {
-            "en": "55m ago",
-            "ar": "منذ 55 د"
-          },
-          "text": {
-            "en": "On-device efficiency is finally making battery life and speed move together.",
-            "ar": "كفاءة المعالجة المحلية جعلت عمر البطارية والأداء يتحسنان معاً أخيراً."
-          }
-        }
-      ]
-    },
-    {
-      "id": "n3",
-      "category": "saudi",
-      "title": {
-        "en": "Late Stoppage-Time Strike Sends Underdogs Into Champions Quarterfinals",
-        "ar": "هدف في الوقت بدل الضائع يقود المفاجأة إلى ربع نهائي الأبطال"
-      },
-      "summary": {
-        "en": "A 93rd-minute counterattack sealed a 2–1 upset in front of 64,000 supporters under pouring floodlights.",
-        "ar": "هجمة مرتدة في الدقيقة 93 حسمت الفوز بنتيجة 2–1 أمام 64 ألف متفرج تحت أضواء الملعب الكاشفة."
-      },
-      "source": {
-        "name": {
-          "en": "Reuters",
-          "ar": "رويترز"
-        },
-        "url": "https://www.reuters.com"
-      },
-      "publishedAt": "2026-12-09T11:10:00+03:00",
-      "image": "images/sports-stadium.jpg",
-      "author": {
-        "en": "Liam O’Connor",
-        "ar": "ليام أوكونور"
-      },
-      "isPopular": true,
-      "trending": false,
-      "likes": 2310,
-      "commentsCount": 412,
-      "views": 5400,
-      "paragraphs": {
-        "en": [
-          {
-            "lead": "Electric atmosphere",
-            "body": "swept across the stadium in the 93rd minute as a sweeping three-pass counterattack ended with a curling left-footed finish inside the far post."
-          },
-          {
-            "lead": "Tactical discipline",
-            "body": "defined the visitors’ second half. Sitting in a compact mid-block after the 60th minute, they absorbed sustained wing pressure before springing forward with fresh legs off the bench."
-          },
-          {
-            "lead": "Quarterfinal draws",
-            "body": "take place Friday morning in Nyon, marking the club’s first appearance in the last eight since 2008."
-          }
-        ],
-        "ar": [
-          {
-            "lead": "أجواء استثنائية",
-            "body": "اجتاحت المدرجات في الدقيقة الثالثة والتسعين بعد هجمة مرتدة سريعة من ثلاث تمريرات انتهت بتسديدة متقنة في الزاوية البعيدة."
-          },
-          {
-            "lead": "الانضباط التكتيكي",
-            "body": "ميّز أداء الضيوف في الشوط الثاني، حيث أغلقوا المساحات في وسط الملعب بعد الدقيقة الستين قبل استغلال التبديلات الهجومية السريعة."
-          },
-          {
-            "lead": "قرعة ربع النهائي",
-            "body": "تُجرى صباح الجمعة في نيون، ليسجل النادي أول حضور له ضمن الثمانية الكبار منذ عام 2008."
-          }
-        ]
-      },
-      "comments": [
-        {
-          "id": "c4",
-          "author": {
-            "en": "Samir Patel",
-            "ar": "سمير باتيل"
-          },
-          "time": {
-            "en": "2h ago",
-            "ar": "منذ ساعتين"
-          },
-          "text": {
-            "en": "That midfield switch at 70 minutes completely changed the match.",
-            "ar": "تبديل خط الوسط في الدقيقة 70 قلب مجريات اللقاء بالكامل."
-          }
-        }
-      ]
-    },
-    {
-      "id": "n4",
-      "category": "tech",
-      "title": {
-        "en": "Coastal High-Speed Rail Link Cuts Harbor Commute to 19 Minutes",
-        "ar": "القطار الساحلي فائق السرعة يختصر رحلة الميناء إلى 19 دقيقة"
-      },
-      "summary": {
-        "en": "Automated regenerative braking and a new cable-stayed bridge span bring zero-emission regional rail to 140,000 daily riders.",
-        "ar": "أنظمة الكبح المسترد للطاقة والجسر المعلق الجديد ينقلان 140 ألف راكب يومياً دون انبعاثات."
-      },
-      "source": {
-        "name": {
-          "en": "Bloomberg",
-          "ar": "بلومبرغ"
-        },
-        "url": "https://www.bloomberg.com"
-      },
-      "publishedAt": "2026-12-09T10:20:00+03:00",
-      "image": "images/city-energy.jpg",
-      "author": {
-        "en": "Elena Rostova",
-        "ar": "إيلينا روستوفا"
+        "en": "",
+        "ar": ""
       },
       "isPopular": false,
-      "trending": true,
-      "likes": 640,
-      "commentsCount": 88,
-      "views": 1320,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
       "paragraphs": {
-        "en": [
-          {
-            "lead": "Morning commuters stepped",
-            "body": "onto the inaugural 7:00 AM electric express service across the newly opened coastal viaduct, trimming a 52-minute highway bottleneck down to 19 minutes."
-          },
-          {
-            "lead": "Regenerative power recovery",
-            "body": "captures braking energy on the bridge descent and feeds it directly into station battery banks, lowering peak grid draw by roughly 24% during rush hour."
-          },
-          {
-            "lead": "Regional transit planners",
-            "body": "confirmed two additional spur lines are already financed through 2028 after ridership projections exceeded early estimates."
-          }
-        ],
-        "ar": [
-          {
-            "lead": "ركاب الصباح استقلوا",
-            "body": "أول رحلة كهربائية سريعة عند السابعة صباحاً عبر الجسر الساحلي الجديد، ما اختصر ازدحاماً مرورياً كان يستغرق 52 دقيقة إلى 19 دقيقة فقط."
-          },
-          {
-            "lead": "استعادة طاقة الكبح",
-            "body": "تعيد توجيه الطاقة المتولدة أثناء النزول مباشرة إلى بطاريات المحطة، مما يخفض استهلاك الذروة بنحو 24% خلال ساعات الازدحام."
-          },
-          {
-            "lead": "مخططو النقل الإقليمي",
-            "body": "أكدوا تمويل مسارين فرعيين إضافيين حتى عام 2028 بعد تجاوز أعداد الركاب للتوقعات الأولية."
-          }
-        ]
+        "en": [],
+        "ar": []
       },
       "comments": []
     },
     {
-      "id": "n5",
-      "category": "tech",
+      "id": "s-20261209-rajab-crescent",
+      "category": "saudi",
       "title": {
-        "en": "Open Telemetry Standard Simplifies Wearable Battery & Sleep Exports",
-        "ar": "معيار قياس مفتوح يبسّط تصدير بيانات النوم والخطوات من الساعات الذكية"
+        "en": "Saudi Arabia: Sighting of the Rajab crescent confirmed; tomorrow, Thursday, is the first day of the month",
+        "ar": "السعودية: ثبوت رؤية هلال رجب، وغدًا الخميس أول أيام الشهر"
       },
       "summary": {
-        "en": "A new cross-vendor JSON schema lets users export sleep duration and step counts cleanly without proprietary cloud lock-in.",
-        "ar": "مخطط بيانات موحد يتيح للمستخدمين تصدير ساعات النوم والخطوات محلياً دون قيود المنصات المغلقة."
+        "en": "The sighting of the Rajab crescent has been confirmed, and tomorrow, Thursday, is the first day of the month.",
+        "ar": "ثبوت رؤية هلال رجب، وغدًا الخميس أول أيام الشهر."
+      },
+      "source": {
+        "name": {
+          "en": "X · @saudiweathergr",
+          "ar": "إكس · @saudiweathergr"
+        },
+        "url": "https://x.com/saudiweathergr/status/2130693718428590082"
+      },
+      "publishedAt": "2026-12-09T18:59:03+03:00",
+      "image": "images/city-energy.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-embassy-lebanon-fraud-warning",
+      "category": "saudi",
+      "title": {
+        "en": "Official warning from the Saudi Embassy in Lebanon: unknown persons impersonate embassy staff and spoof the caller's number to seize money",
+        "ar": "تحذير رسمي من السفارة السعودية في لبنان: مجهولون ينتحلون صفة موظفي السفارة ويستخدمون تزييف رقم المتصل للاستيلاء على الأموال"
+      },
+      "summary": {
+        "en": "The Saudi Embassy in Lebanon issued an official warning that unknown persons are impersonating embassy staff and using caller-ID spoofing to seize money.",
+        "ar": "أصدرت السفارة السعودية في لبنان تحذيرًا رسميًا من مجهولين ينتحلون صفة موظفي السفارة ويستخدمون تزييف رقم المتصل للاستيلاء على الأموال."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "إكس · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130693245306884526"
+      },
+      "publishedAt": "2026-12-09T18:57:10+03:00",
+      "image": "images/city-energy.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-turkey-condemns-houthi",
+      "category": "politics",
+      "title": {
+        "en": "Turkey: We condemn in the strongest terms the Houthi attacks on Saudi Arabia.. and your attacks must stop immediately",
+        "ar": "تركيا: ندين بأشد العبارات هجمات الحوثيين على السعودية.. ويجب وقف هجماتكم فورًا"
+      },
+      "summary": {
+        "en": "Turkey condemned in the strongest terms the Houthi attacks on Saudi Arabia and said the attacks must stop immediately.",
+        "ar": "أدانت تركيا بأشد العبارات هجمات الحوثيين على السعودية وقالت إنه يجب وقف الهجمات فورًا."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "إكس · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130692850430169326"
+      },
+      "publishedAt": "2026-12-09T18:55:36+03:00",
+      "image": "images/world-summit.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-yafrus-houthi-sites",
+      "category": "politics",
+      "title": {
+        "en": "Breaking: Houthi sites bombed in the Yafrus area of Jabal Habashi district, west of Taiz",
+        "ar": "عاجل: قصف مواقع حوثية في منطقة يفرس بمديرية جبل حبشي غربي تعز"
+      },
+      "summary": {
+        "en": "Houthi sites were bombed in the Yafrus area of Jabal Habashi district, west of Taiz.",
+        "ar": "قصف مواقع حوثية في منطقة يفرس بمديرية جبل حبشي غربي تعز."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "إكس · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130682820549099819"
+      },
+      "publishedAt": "2026-12-09T18:15:45+03:00",
+      "image": "images/world-summit.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-defense-minister-turkish-call",
+      "category": "politics",
+      "title": {
+        "en": "Minister of Defense discusses by phone with his Turkish counterpart strengthening military and defense cooperation and coordinating efforts to confront regional challenges",
+        "ar": "وزير الدفاع يبحث هاتفيًا مع نظيره التركي تعزيز التعاون العسكري والدفاعي وتنسيق الجهود لمواجهة التحديات الإقليمية"
+      },
+      "summary": {
+        "en": "The Minister of Defense held a phone call with his Turkish counterpart to discuss strengthening military and defense cooperation and coordinating efforts to confront regional challenges.",
+        "ar": "بحث وزير الدفاع هاتفيًا مع نظيره التركي تعزيز التعاون العسكري والدفاعي وتنسيق الجهود لمواجهة التحديات الإقليمية."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "إكس · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130680039897288893"
+      },
+      "publishedAt": "2026-12-09T18:04:42+03:00",
+      "image": "images/world-summit.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-mauritania-houthi",
+      "category": "politics",
+      "title": {
+        "en": "Mauritania: The international community must act urgently to stop the Houthi attacks on Saudi Arabia",
+        "ar": "موريتانيا: على المجتمع الدولي التحرك العاجل لوقف الاعتداءات الحوثية على السعودية"
+      },
+      "summary": {
+        "en": "Mauritania said the international community must act urgently to stop the Houthi attacks on Saudi Arabia.",
+        "ar": "قالت موريتانيا إن على المجتمع الدولي التحرك العاجل لوقف الاعتداءات الحوثية على السعودية."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "إكس · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130678937600626820"
+      },
+      "publishedAt": "2026-12-09T18:00:19+03:00",
+      "image": "images/world-summit.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-germany-solidarity",
+      "category": "politics",
+      "title": {
+        "en": "Germany: We stand in solidarity with Saudi Arabia following the brutal Houthi attack that hit one of Riyadh's towers",
+        "ar": "ألمانيا: نتضامن مع السعودية إثر الهجوم الحوثي الوحشي الذي طال أحد أبراج الرياض"
+      },
+      "summary": {
+        "en": "Germany expressed solidarity with Saudi Arabia following the brutal Houthi attack that hit one of Riyadh's towers.",
+        "ar": "أعربت ألمانيا عن تضامنها مع السعودية إثر الهجوم الحوثي الوحشي الذي طال أحد أبراج الرياض."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "إكس · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130678323080774092"
+      },
+      "publishedAt": "2026-12-09T17:57:52+03:00",
+      "image": "images/world-summit.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-samsung-one-ui-9-5",
+      "category": "tech",
+      "title": {
+        "en": "Samsung's One UI 9.5 interface is preparing a Dynamic Island feature (leaked video)",
+        "ar": "واجهة One UI 9.5 من سامسونج تستعد لميزة الجزيرة الديناميكية (فيديو مسرّب)"
+      },
+      "summary": {
+        "en": "Samsung's One UI 9.5 interface is preparing a Dynamic Island feature, according to a leaked video.",
+        "ar": "تستعد واجهة One UI 9.5 من سامسونج لميزة الجزيرة الديناميكية، وفق فيديو مسرّب."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiAndroid",
+          "ar": "إكس · @SaudiAndroid"
+        },
+        "url": "https://x.com/SaudiAndroid/status/2130673823771136371"
+      },
+      "publishedAt": "2026-12-09T17:40:00+03:00",
+      "image": "images/markets-chips.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-riyadh-deputy-governor-tower",
+      "category": "saudi",
+      "title": {
+        "en": "Breaking: Deputy Governor of Riyadh, after inspecting one of the towers following the Houthi attack: the attacks confirm the militia is targeting civilian objects",
+        "ar": "عاجل.. نائب أمير الرياض بعد تفقده أحد الأبراج بعد الاعتداء الحوثي: الاعتداءات تؤكد استهداف الميليشيا للأعيان المدنية"
+      },
+      "summary": {
+        "en": "After inspecting one of the towers following the Houthi attack, the Deputy Governor of Riyadh said the attacks confirm the militia is targeting civilian objects.",
+        "ar": "قال نائب أمير الرياض بعد تفقده أحد الأبراج بعد الاعتداء الحوثي إن الاعتداءات تؤكد استهداف الميليشيا للأعيان المدنية."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "إكس · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130660154748334180"
+      },
+      "publishedAt": "2026-12-09T16:45:41+03:00",
+      "image": "images/city-energy.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-tasi-close",
+      "category": "economy",
+      "title": {
+        "en": "Saudi stocks close down 54.68 points at 10,127.69, with trading value of SAR 2.4 billion (Nomu 21,330.62)",
+        "ar": "الأسهم السعودية تغلق على تراجع 54.68 نقطة عند 10127.69 نقطة بتداولات 2.4 مليار ريال (نمو 21330.62)"
+      },
+      "summary": {
+        "en": "Saudi stocks closed down 54.68 points at 10,127.69, with a trading value of SAR 2.4 billion; the Nomu parallel market index stood at 21,330.62.",
+        "ar": "أغلقت الأسهم السعودية على تراجع 54.68 نقطة عند 10127.69 نقطة، بتداولات بلغت 2.4 مليار ريال، وبلغ مؤشر السوق الموازية (نمو) 21330.62 نقطة."
+      },
+      "source": {
+        "name": {
+          "en": "Sabq",
+          "ar": "سبق"
+        },
+        "url": "https://sabq.org/article/0bw3aw4"
+      },
+      "publishedAt": "2026-12-09T16:34:00+03:00",
+      "image": "images/markets-chips.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-gold-rebounds-3800",
+      "category": "gold",
+      "title": {
+        "en": "Gold rebounds toward $3,800 before the Fed: 25bp hike ~95% priced, China's central bank buys gold for a 25th straight month",
+        "ar": "الذهب يرتد نحو 3,800 دولار قبل الفيدرالي: رفع 25 نقطة أساس مسعّر بنحو 95%، والبنك المركزي الصيني يشتري الذهب للشهر الخامس والعشرين على التوالي"
+      },
+      "summary": {
+        "en": "Gold rebounded toward $3,800 ahead of the Fed rate announcement, with a 25bp hike about 95% priced in. The dollar index was near 104.7 and the 10-year yield near 5.00%, and China's central bank bought gold for a 25th straight month (~20 tonnes in November).",
+        "ar": "ارتد الذهب نحو 3,800 دولار قبيل إعلان الفيدرالي للفائدة، مع تسعير رفع بمقدار 25 نقطة أساس بنحو 95%. وكان مؤشر الدولار قرب 104.7 وعائد السندات لأجل 10 سنوات قرب 5.00%، واشترى البنك المركزي الصيني الذهب للشهر الخامس والعشرين على التوالي (نحو 20 طنًا في نوفمبر)."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco News",
+          "ar": "كيتكو نيوز"
+        },
+        "url": "https://www.kitco.com/news/article/2026-12-09/gold-rebounds-toward-3800-silver-jumps-over-1-fed-rate-announcement-kitco"
+      },
+      "publishedAt": "2026-12-09T16:03:00+03:00",
+      "image": "images/markets-chips.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-roshn-16-foreign-players",
+      "category": "saudi",
+      "title": {
+        "en": "Officially: number of foreign players in the Saudi Roshn League raised to 16",
+        "ar": "رسميًا: زيادة عدد اللاعبين الأجانب في دوري روشن السعودي إلى 16 لاعبًا"
+      },
+      "summary": {
+        "en": "The number of foreign players in the Saudi Roshn League has officially been raised to 16.",
+        "ar": "رسميًا: زيادة عدد اللاعبين الأجانب في دوري روشن السعودي إلى 16 لاعبًا."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "إكس · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130644478717575477"
+      },
+      "publishedAt": "2026-12-09T15:43:23+03:00",
+      "image": "images/city-energy.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-aramco-stadium-complete",
+      "category": "saudi",
+      "title": {
+        "en": "Saudi Aramco announces completion of construction works on Aramco Stadium (about 47,000 spectators, home of Al-Qadsiah club, to host the 2027 Asian Cup and the 2034 World Cup)",
+        "ar": "أرامكو السعودية تعلن اكتمال الأعمال الإنشائية لملعب أرامكو (نحو 47 ألف متفرج، مقر نادي القادسية، يستضيف كأس آسيا 2027 وكأس العالم 2034)"
+      },
+      "summary": {
+        "en": "Saudi Aramco announced the completion of construction works on Aramco Stadium in the Eastern Province. The stadium holds about 47,000 spectators, is home to Al-Qadsiah club, and will host the 2027 Asian Cup and the 2034 World Cup.",
+        "ar": "أعلنت أرامكو السعودية اكتمال الأعمال الإنشائية لملعب أرامكو في المنطقة الشرقية. يتسع الملعب لنحو 47 ألف متفرج، وهو مقر نادي القادسية، وسيستضيف كأس آسيا 2027 وكأس العالم 2034."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "إكس · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130643931423547840"
+      },
+      "publishedAt": "2026-12-09T15:41:13+03:00",
+      "image": "images/city-energy.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-paper-aptitude-test",
+      "category": "saudi",
+      "title": {
+        "en": "The paper General Aptitude Test starts tomorrow, Thursday, and runs until Monday, 14 December, with alerts for test-takers",
+        "ar": "اختبار القدرات العامة الورقي يبدأ غدًا الخميس حتى الاثنين 14 ديسمبر، وتنبيهات للمتقدمين"
+      },
+      "summary": {
+        "en": "The paper General Aptitude Test starts tomorrow, Thursday, and runs until Monday, 14 December, with important alerts issued for test-takers.",
+        "ar": "يبدأ اختبار القدرات العامة الورقي من غدٍ الخميس حتى الاثنين 14 ديسمبر، مع تنبيهات هامة للمتقدمين."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "إكس · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130643395399872940"
+      },
+      "publishedAt": "2026-12-09T15:39:05+03:00",
+      "image": "images/city-energy.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-us-syria-export-controls",
+      "category": "politics",
+      "title": {
+        "en": "The United States lifts the comprehensive export controls imposed on Syria, allowing exports of goods, software and technology without prior licenses for specific categories",
+        "ar": "الولايات المتحدة تلغي ضوابط التصدير الشاملة المفروضة على سوريا، وتتيح تصدير السلع والبرمجيات والتقنيات دون تراخيص مسبقة لفئات محددة"
+      },
+      "summary": {
+        "en": "The United States lifted the comprehensive export controls imposed on Syria and allowed the export of goods, software and technology without prior licenses for specific categories.",
+        "ar": "ألغت الولايات المتحدة ضوابط التصدير الشاملة المفروضة على سوريا، وأتاحت تصدير السلع والبرمجيات والتقنيات دون تراخيص مسبقة لفئات محددة."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "إكس · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130634283526345114"
+      },
+      "publishedAt": "2026-12-09T15:02:53+03:00",
+      "image": "images/world-summit.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-gcc-condemns-houthi",
+      "category": "politics",
+      "title": {
+        "en": "Gulf Cooperation Council: The Houthi attacks on the Al-Ahliya gas station in Khamis Mushait and one of the towers in Riyadh reveal the militia's insistence on violating civilian facilities",
+        "ar": "مجلس التعاون الخليجي: الاعتداءات الحوثية على محطة الغاز الأهلية في خميس مشيط وأحد الأبراج في الرياض تكشف إصرار الميليشيا على استباحة المنشآت المدنية"
+      },
+      "summary": {
+        "en": "The Gulf Cooperation Council said the Houthi militia's attacks targeting the Al-Ahliya gas station in Khamis Mushait and one of the towers in Riyadh reveal its insistence on violating civilian facilities.",
+        "ar": "قال مجلس التعاون الخليجي إن الاعتداءات التي ارتكبتها الميليشيا الحوثية باستهداف محطة الغاز الأهلية في خميس مشيط وأحد الأبراج في الرياض تكشف إصرار الميليشيا على استباحة المنشآت المدنية."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "إكس · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130615162621071374"
+      },
+      "publishedAt": "2026-12-09T13:46:54+03:00",
+      "image": "images/world-summit.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-saudi-waicy-first",
+      "category": "ai",
+      "title": {
+        "en": "Saudi Arabia ranks first globally in the World Artificial Intelligence Competition for Youth (WAICY 2026) with 31 awards, for the fourth consecutive time",
+        "ar": "السعودية الأول على مستوى العالم في المسابقة العالمية للذكاء الاصطناعي للشباب (WAICY 2026) بعد تحقيقها 31 جائزة، للمرة الرابعة على التوالي"
+      },
+      "summary": {
+        "en": "Saudi Arabia ranked first globally in the World Artificial Intelligence Competition for Youth (WAICY 2026), winning 31 awards, for the fourth consecutive time.",
+        "ar": "حلّت السعودية في المركز الأول على مستوى العالم في المسابقة العالمية للذكاء الاصطناعي للشباب (WAICY 2026) بعد تحقيقها 31 جائزة، وذلك للمرة الرابعة على التوالي."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "إكس · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130614611074576819"
+      },
+      "publishedAt": "2026-12-09T13:44:42+03:00",
+      "image": "images/markets-chips.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-q3-fixed-investment",
+      "category": "economy",
+      "title": {
+        "en": "Saudi Arabia's fixed investment rises 3.9% in Q3 to SR361.9bn; real GDP down 3.2% y/y as oil activities fall 21%, non-oil up 2.8%",
+        "ar": "الاستثمار الثابت في السعودية يرتفع 3.9% في الربع الثالث إلى 361.9 مليار ريال؛ الناتج المحلي الإجمالي الحقيقي ينخفض 3.2% على أساس سنوي مع تراجع الأنشطة النفطية 21% ونمو غير النفطي 2.8%"
+      },
+      "summary": {
+        "en": "Saudi Arabia's fixed investment rose 3.9% in the third quarter to SR361.9 billion, while real GDP fell 3.2% year on year as oil activities declined 21% and non-oil activities grew 2.8%.",
+        "ar": "ارتفع الاستثمار الثابت في السعودية بنسبة 3.9% في الربع الثالث إلى 361.9 مليار ريال، بينما انخفض الناتج المحلي الإجمالي الحقيقي 3.2% على أساس سنوي، مع تراجع الأنشطة النفطية 21% ونمو الأنشطة غير النفطية 2.8%."
+      },
+      "source": {
+        "name": {
+          "en": "Arab News",
+          "ar": "عرب نيوز"
+        },
+        "url": "https://www.arabnews.com/business/saudi-arabias-fixed-investment-rises-39-in-q3-3015743"
+      },
+      "publishedAt": "2026-12-09T11:06:00+03:00",
+      "image": "images/markets-chips.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-kingdom-centre-strike",
+      "category": "saudi",
+      "title": {
+        "en": "Houthi projectile hits Riyadh's Kingdom Centre tower; 13 injured (7 Saudis, 6 residents), Saudi Civil Defense says",
+        "ar": "مقذوف حوثي يصيب برج المملكة في الرياض؛ 13 مصابًا (7 سعوديين و6 مقيمين)، وفق الدفاع المدني السعودي"
+      },
+      "summary": {
+        "en": "Saudi Civil Defense said a Houthi projectile hit Riyadh's Kingdom Centre tower early Wednesday, injuring 13 people, 7 of them Saudis and 6 residents.",
+        "ar": "قال الدفاع المدني السعودي إن مقذوفًا حوثيًا أصاب برج المملكة في الرياض صباح الأربعاء، ما أسفر عن إصابة 13 شخصًا، منهم 7 سعوديين و6 مقيمين."
+      },
+      "source": {
+        "name": {
+          "en": "CNBC",
+          "ar": "CNBC"
+        },
+        "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
+      },
+      "publishedAt": "2026-12-09T09:24:00+03:00",
+      "image": "images/city-energy.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-us-sanctions-iran-oil-qatar-lng",
+      "category": "politics",
+      "title": {
+        "en": "US Treasury sanctions 11 individuals, 2 tankers and 22 entities over Iranian oil; Qatar says Iran hit one of its LNG tankers",
+        "ar": "وزارة الخزانة الأمريكية تفرض عقوبات على 11 فردًا وناقلتين و22 كيانًا بسبب النفط الإيراني؛ وقطر تقول إن إيران أصابت إحدى ناقلات الغاز الطبيعي المسال التابعة لها"
+      },
+      "summary": {
+        "en": "The US Treasury sanctioned 11 individuals, 2 tankers and 22 entities over Iranian oil, and Qatar said Iran hit one of its LNG tankers.",
+        "ar": "فرضت وزارة الخزانة الأمريكية عقوبات على 11 فردًا وناقلتين و22 كيانًا بسبب النفط الإيراني، وقالت قطر إن إيران أصابت إحدى ناقلات الغاز الطبيعي المسال التابعة لها."
+      },
+      "source": {
+        "name": {
+          "en": "CNBC",
+          "ar": "CNBC"
+        },
+        "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
+      },
+      "publishedAt": "2026-12-09T09:24:00+03:00",
+      "image": "images/world-summit.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-pos-spending",
+      "category": "economy",
+      "title": {
+        "en": "Weekly consumer spending in Saudi Arabia via points of sale rises to $4.25 billion",
+        "ar": "إنفاق المستهلكين الأسبوعي في السعودية عبر نقاط البيع يرتفع إلى 4.25 مليار دولار"
+      },
+      "summary": {
+        "en": "Weekly consumer spending in Saudi Arabia via points of sale rose to $4.25 billion.",
+        "ar": "ارتفع إنفاق المستهلكين الأسبوعي في السعودية عبر نقاط البيع إلى 4.25 مليار دولار."
+      },
+      "source": {
+        "name": {
+          "en": "Al Arabiya Business",
+          "ar": "العربية Business"
+        },
+        "url": "https://www.alarabiya.net/aswaq/special-stories/2026/12/09/%D8%A7%D9%86%D9%81%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%87%D9%84%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B3%D8%A8%D9%88%D8%B9%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%B9%D8%A8%D8%B1-%D9%86%D9%82%D8%A7%D8%B7-%D8%A7%D9%84%D8%A8%D9%8A%D8%B9-%D9%8A%D8%B1%D8%AA%D9%81%D8%B9-%D8%A7%D9%84%D9%89-425-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-"
+      },
+      "publishedAt": "2026-12-09T00:00:00+03:00",
+      "image": "images/markets-chips.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-oil-little-changed",
+      "category": "economy",
+      "title": {
+        "en": "Oil prices little changed as US crude stocks rise and Hormuz shipping risks persist (Brent ~$90.7–91.1 Wednesday)",
+        "ar": "أسعار النفط شبه مستقرة مع ارتفاع مخزونات الخام الأمريكية واستمرار مخاطر الشحن في هرمز (برنت نحو 90.7–91.1 دولارًا الأربعاء)"
+      },
+      "summary": {
+        "en": "Oil prices were little changed on Wednesday as a rise in US crude stocks was offset by persistent shipping risks in the Strait of Hormuz; Brent traded around $90.7–91.1.",
+        "ar": "لم تتغير أسعار النفط كثيرًا يوم الأربعاء، إذ قابل ارتفاع مخزونات الخام الأمريكية استمرار مخاطر الشحن في مضيق هرمز؛ وتداول برنت حول 90.7–91.1 دولارًا."
+      },
+      "source": {
+        "name": {
+          "en": "Reuters (via Euronext)",
+          "ar": "رويترز (عبر يورونكست)"
+        },
+        "url": "https://live.euronext.com/en/financial-news/oil-prices-little-changed-amid-us-crude-stocks-rise-shipping-risks"
+      },
+      "publishedAt": "2026-12-09T00:00:00+03:00",
+      "image": "images/markets-chips.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-banks-aramco-liquidity",
+      "category": "economy",
+      "title": {
+        "en": "Bank and Aramco shares dominate liquidity in the Saudi market at the close of trading",
+        "ar": "أسهم البنوك وأرامكو تسيطر على السيولة بالسوق السعودي في نهاية التعاملات"
+      },
+      "summary": {
+        "en": "Bank and Aramco shares dominated liquidity in the Saudi market at the close of trading.",
+        "ar": "سيطرت أسهم البنوك وأرامكو على السيولة بالسوق السعودي في نهاية التعاملات."
+      },
+      "source": {
+        "name": {
+          "en": "Mubasher",
+          "ar": "مباشر"
+        },
+        "url": "https://www.mubasher.info/news/21592053/%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D9%88%D8%A3%D8%B1%D8%A7%D9%85%D9%83%D9%88-%D8%AA%D8%B3%D9%8A%D8%B7%D8%B1-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D9%8A%D9%88%D9%84%D8%A9-%D8%A8%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%81%D9%8A-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA"
+      },
+      "publishedAt": "2026-12-09T00:00:00+03:00",
+      "image": "images/markets-chips.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-saibor-6m",
+      "category": "economy",
+      "title": {
+        "en": "Six-month SAIBOR exceeds 7% for the first time in 26 years ahead of the Fed decision (7.06% on 8 December)",
+        "ar": "السايبور لأجل 6 أشهر يتجاوز 7% لأول مرة منذ 26 عاماً قبيل قرار الفيدرالي (7.06% في 8 ديسمبر)"
+      },
+      "summary": {
+        "en": "The six-month Saudi interbank offered rate (SAIBOR) exceeded 7% for the first time in 26 years ahead of the Fed decision, reaching 7.06% on 8 December.",
+        "ar": "تجاوز سعر الفائدة بين البنوك السعودية (السايبور) لأجل 6 أشهر 7% لأول مرة منذ 26 عاماً قبيل قرار الفيدرالي، مسجلًا 7.06% في 8 ديسمبر."
+      },
+      "source": {
+        "name": {
+          "en": "Argaam",
+          "ar": "أرقام"
+        },
+        "url": "https://www.argaam.com/ar/article/articledetail/id/1959871"
+      },
+      "publishedAt": "2026-12-09T00:00:00+03:00",
+      "image": "images/markets-chips.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-hormuz-tanker-mine",
+      "category": "politics",
+      "title": {
+        "en": "Iran says another tanker caught fire after hitting a mine in the eastern Strait of Hormuz; says the strait stays closed until its demands are met",
+        "ar": "إيران تقول إن ناقلة أخرى اشتعلت فيها النيران بعد اصطدامها بلغم في شرق مضيق هرمز، وتقول إن المضيق يبقى مغلقًا حتى تلبية مطالبها"
+      },
+      "summary": {
+        "en": "Iran said another tanker caught fire after hitting a mine in the eastern Strait of Hormuz, and said the strait stays closed until its demands are met.",
+        "ar": "قالت إيران إن ناقلة أخرى اشتعلت فيها النيران بعد اصطدامها بلغم في شرق مضيق هرمز، وإن المضيق يبقى مغلقًا حتى تلبية مطالبها."
+      },
+      "source": {
+        "name": {
+          "en": "Anadolu Agency",
+          "ar": "وكالة الأناضول"
+        },
+        "url": "https://www.aa.com.tr/en/middle-east/iran-says-oil-tanker-caught-fire-after-hitting-mine-in-strait-of-hormuz/4153226"
+      },
+      "publishedAt": "2026-12-09T00:00:00+03:00",
+      "image": "images/world-summit.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-fed-poised-hike",
+      "category": "gold",
+      "title": {
+        "en": "Fed poised to unveil rate hike, updated policymakers' projections (decision 10:00 PM Riyadh)",
+        "ar": "الفيدرالي يستعد للكشف عن رفع للفائدة وتوقعات محدثة لصانعي السياسات (القرار الساعة 10:00 مساءً بتوقيت الرياض)"
+      },
+      "summary": {
+        "en": "The Fed is poised to unveil a rate hike and updated policymakers' projections; the decision is due at 10:00 PM Riyadh time.",
+        "ar": "يستعد الفيدرالي للكشف عن رفع للفائدة وتوقعات محدثة لصانعي السياسات، ومن المقرر صدور القرار الساعة 10:00 مساءً بتوقيت الرياض."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco News",
+          "ar": "كيتكو نيوز"
+        },
+        "url": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-poised-unveil-rate-hike-updated-policymakers-projections"
+      },
+      "publishedAt": "2026-12-09T00:00:00+03:00",
+      "image": "images/markets-chips.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-google-gemini-minis",
+      "category": "tech",
+      "title": {
+        "en": "Google rolls out its Gemini agent globally and introduces 'minis', AI co-workers with their own corporate email, calendars and app access",
+        "ar": "غوغل تطرح وكيل جيميناي عالميًا وتقدم \"مينيز\"، زملاء عمل بالذكاء الاصطناعي لديهم بريدهم الإلكتروني المؤسسي وتقويماتهم وصلاحية الوصول إلى التطبيقات"
+      },
+      "summary": {
+        "en": "Google is rolling out its Gemini agent globally and introducing \"minis\", AI co-workers that have their own corporate email, calendars and app access.",
+        "ar": "تطرح غوغل وكيل جيميناي عالميًا وتقدم \"مينيز\"، وهي زملاء عمل بالذكاء الاصطناعي لديهم بريدهم الإلكتروني المؤسسي وتقويماتهم وصلاحية الوصول إلى التطبيقات."
+      },
+      "source": {
+        "name": {
+          "en": "CNBC",
+          "ar": "CNBC"
+        },
+        "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+      },
+      "publishedAt": "2026-12-09T00:00:00+03:00",
+      "image": "images/markets-chips.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-microsoft-ai-safety-plan",
+      "category": "tech",
+      "title": {
+        "en": "Microsoft's Brad Smith: new AI safety plan says bluntly 'AI is veering off course'",
+        "ar": "براد سميث من مايكروسوفت: خطة سلامة الذكاء الاصطناعي الجديدة تقول بصراحة \"الذكاء الاصطناعي ينحرف عن مساره\""
+      },
+      "summary": {
+        "en": "Microsoft's Brad Smith presented a new AI safety plan that says bluntly: \"AI is veering off course.\"",
+        "ar": "قدّم براد سميث من مايكروسوفت خطة جديدة لسلامة الذكاء الاصطناعي تقول بصراحة: \"الذكاء الاصطناعي ينحرف عن مساره\"."
+      },
+      "source": {
+        "name": {
+          "en": "Axios",
+          "ar": "أكسيوس"
+        },
+        "url": "https://www.axios.com/technology/2026/12/09"
+      },
+      "publishedAt": "2026-12-09T00:00:00+03:00",
+      "image": "images/markets-chips.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-kimi-k3-open-weights",
+      "category": "ai",
+      "title": {
+        "en": "Kimi K3 open weights are up on Hugging Face (moonshotai/Kimi-K3) under the Kimi K3 License, with a revenue threshold for commercial model-as-a-service",
+        "ar": "أوزان Kimi K3 المفتوحة متاحة على Hugging Face ‏(moonshotai/Kimi-K3) بموجب ترخيص Kimi K3، مع حد للإيرادات للاستخدام التجاري كنموذج كخدمة"
+      },
+      "summary": {
+        "en": "Kimi K3's open weights are available on Hugging Face (moonshotai/Kimi-K3) under the Kimi K3 License, which includes a revenue threshold for commercial model-as-a-service use.",
+        "ar": "أصبحت أوزان Kimi K3 المفتوحة متاحة على Hugging Face ‏(moonshotai/Kimi-K3) بموجب ترخيص Kimi K3، الذي يتضمن حدًا للإيرادات للاستخدام التجاري كنموذج كخدمة."
+      },
+      "source": {
+        "name": {
+          "en": "Hugging Face",
+          "ar": "هاغينغ فيس"
+        },
+        "url": "https://huggingface.co/moonshotai/Kimi-K3"
+      },
+      "publishedAt": "2026-12-09T00:00:00+03:00",
+      "image": "images/markets-chips.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-anthropic-cryptanalysis-minimax",
+      "category": "ai",
+      "title": {
+        "en": "Anthropic blocks Claude from research aimed at breaking widely used cryptography; MiniMax postpones M4 open weights over the same cryptanalysis concerns",
+        "ar": "أنثروبيك تمنع كلود من الأبحاث الهادفة إلى كسر التشفير واسع الاستخدام؛ وميني ماكس تؤجل الأوزان المفتوحة لـ M4 بسبب مخاوف تحليل الشفرات نفسها"
+      },
+      "summary": {
+        "en": "Anthropic blocked Claude from research aimed at breaking widely used cryptography, and MiniMax postponed the release of M4's open weights over the same cryptanalysis concerns.",
+        "ar": "منعت أنثروبيك كلود من الأبحاث الهادفة إلى كسر التشفير واسع الاستخدام، وأجلت ميني ماكس إصدار الأوزان المفتوحة لـ M4 بسبب مخاوف تحليل الشفرات نفسها."
+      },
+      "source": {
+        "name": {
+          "en": "ToolSift",
+          "ar": "تول سيفت"
+        },
+        "url": "https://toolsift.ai/llm-news/2026-12-09/"
+      },
+      "publishedAt": "2026-12-09T00:00:00+03:00",
+      "image": "images/markets-chips.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-ernie-5-5-flash-base",
+      "category": "ai",
+      "title": {
+        "en": "Baidu: ERNIE 5.5 Flash Base officially open-sourced",
+        "ar": "بايدو: فتح مصدر ERNIE 5.5 Flash Base رسميًا"
+      },
+      "summary": {
+        "en": "Baidu officially open-sourced ERNIE 5.5 Flash Base.",
+        "ar": "فتحت بايدو مصدر ERNIE 5.5 Flash Base رسميًا."
+      },
+      "source": {
+        "name": {
+          "en": "GMT Eight",
+          "ar": "GMT Eight"
+        },
+        "url": "https://gmteight.com/flash/detail/1594611"
+      },
+      "publishedAt": "2026-12-09T00:00:00+03:00",
+      "image": "images/markets-chips.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261209-fxstreet-fed-2027-outlook",
+      "category": "gold",
+      "title": {
+        "en": "Fed preview: a 25bp hike to 4.00%–4.25% is expected tonight at 10:00 PM Riyadh; the 2027 dot plot and Warsh's tone decide gold's direction",
+        "ar": "قراءة مسبقة للفيدرالي: يُتوقع رفع بمقدار 25 نقطة أساس إلى 4.00%–4.25% الليلة الساعة 10:00 مساءً بتوقيت الرياض؛ ومخطط النقاط لعام 2027 ونبرة وارش يحددان اتجاه الذهب"
+      },
+      "summary": {
+        "en": "A 25bp Fed hike to 4.00%–4.25% is expected tonight at 10:00 PM Riyadh; the 2027 dot plot and Warsh's tone are set to decide gold's direction.",
+        "ar": "يُتوقع أن يرفع الفيدرالي الفائدة بمقدار 25 نقطة أساس إلى 4.00%–4.25% الليلة الساعة 10:00 مساءً بتوقيت الرياض، ومن المقرر أن يحدد مخطط النقاط لعام 2027 ونبرة وارش اتجاه الذهب."
+      },
+      "source": {
+        "name": {
+          "en": "FXStreet",
+          "ar": "FXStreet"
+        },
+        "url": "https://www.fxstreet.com/analysis/gold-rebound-at-risk-as-the-feds-2027-outlook-takes-center-stage-202612081216"
+      },
+      "publishedAt": "2026-12-08T00:00:00+03:00",
+      "image": "images/markets-chips.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261208-nano-banana-3",
+      "category": "tech",
+      "title": {
+        "en": "Google's Nano Banana 3 AI image generator can match your custom style",
+        "ar": "مولّد الصور بالذكاء الاصطناعي Nano Banana 3 من غوغل يمكنه مطابقة أسلوبك المخصص"
+      },
+      "summary": {
+        "en": "Google's Nano Banana 3 AI image generator can match a user's custom style.",
+        "ar": "يمكن لمولّد الصور بالذكاء الاصطناعي Nano Banana 3 من غوغل مطابقة الأسلوب المخصص للمستخدم."
       },
       "source": {
         "name": {
           "en": "The Verge",
           "ar": "ذا فيرج"
         },
-        "url": "https://www.theverge.com"
+        "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
       },
-      "publishedAt": "2026-12-09T09:00:00+03:00",
+      "publishedAt": "2026-12-08T00:00:00+03:00",
       "image": "images/markets-chips.jpg",
       "author": {
-        "en": "Claire Bennett",
-        "ar": "كلير بينيت"
+        "en": "",
+        "ar": ""
       },
       "isPopular": false,
       "trending": false,
-      "likes": 512,
-      "commentsCount": 61,
-      "views": 980,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
       "paragraphs": {
-        "en": [
-          {
-            "lead": "Consumer hardware teams",
-            "body": "from five major wearable ecosystems ratified an open local export format this week, giving owners direct control over daily sleep, step, and heart-rate summaries."
-          },
-          {
-            "lead": "Privacy by default",
-            "body": "drives the specification: users select exact fields — such as sleep hours alone — rather than granting blanket access to full medical histories."
-          }
-        ],
-        "ar": [
-          {
-            "lead": "فرق تطوير الأجهزة القابلة للارتداء",
-            "body": "في خمس منظومات كبرى اعتمدت هذا الأسبوع صيغة تصدير محلية مفتوحة تمنح المستخدم تحكماً مباشراً ببيانات النوم والخطوات ومعدل النبض."
-          },
-          {
-            "lead": "الخصوصية أولاً",
-            "body": "تشكّل جوهر المعيار الجديد؛ إذ يختار المستخدم الحقول الدقيقة التي يرغب بمشاركتها مثل ساعات النوم فقط دون كشف سجلاته الكاملة."
-          }
-        ]
+        "en": [],
+        "ar": []
       },
       "comments": []
     },
     {
-      "id": "n6",
-      "category": "politics",
+      "id": "s-20261208-vllm-0-35-0",
+      "category": "ai",
       "title": {
-        "en": "Nordic Port Authorities Pilot Quiet Shore-Power Corridors for Ferries",
-        "ar": "موانئ الشمال تختبر ممرات الشحن الكهربائي الصامت لعبارات الركاب"
+        "en": "vLLM v0.35.0: Kimi K3.1 Pro, Tencent HY4, Inkling 2 and Nemotron Shortcut support; Docker images move to Python 3.14 and CUDA 13.2",
+        "ar": "vLLM v0.35.0: دعم Kimi K3.1 Pro وTencent HY4 وInkling 2 وNemotron Shortcut؛ وصور Docker تنتقل إلى Python 3.14 وCUDA 13.2"
       },
       "summary": {
-        "en": "Automated high-voltage dock plugs cut harbor diesel emissions by 68% across four major Baltic passenger terminals.",
-        "ar": "مقابس الرصيف الآلية خفضت انبعاثات الديزل في الموانئ بنسبة 68% عبر أربع محطات بحرية رئيسية."
+        "en": "vLLM v0.35.0 adds support for Kimi K3.1 Pro, Tencent HY4, Inkling 2 and Nemotron Shortcut, and its Docker images move to Python 3.14 and CUDA 13.2.",
+        "ar": "يضيف vLLM v0.35.0 دعم Kimi K3.1 Pro وTencent HY4 وInkling 2 وNemotron Shortcut، وتنتقل صور Docker الخاصة به إلى Python 3.14 وCUDA 13.2."
       },
       "source": {
         "name": {
-          "en": "ESPN",
-          "ar": "إي إس بي إن"
+          "en": "GitHub · vllm-project/vllm",
+          "ar": "غيت هب · vllm-project/vllm"
         },
-        "url": "https://www.espn.com"
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
       },
-      "publishedAt": "2026-12-09T08:15:00+03:00",
-      "image": "images/city-energy.jpg",
+      "publishedAt": "2026-12-08T00:00:00+03:00",
+      "image": "images/markets-chips.jpg",
       "author": {
-        "en": "Jonas Weber",
-        "ar": "يوناس فيبر"
+        "en": "",
+        "ar": ""
       },
       "isPopular": false,
       "trending": false,
-      "likes": 390,
-      "commentsCount": 44,
-      "views": 740,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
       "paragraphs": {
-        "en": [
-          {
-            "lead": "Harbor air quality",
-            "body": "measurably improved over the first six months of the automated shore-power trial, as overnight passenger ferries switched off auxiliary generators while docked."
-          },
-          {
-            "lead": "Robotic charging arms",
-            "body": "align and lock within 45 seconds of mooring, allowing short-turnaround vessels to top up deck batteries between crossings."
-          }
-        ],
-        "ar": [
-          {
-            "lead": "جودة الهواء في الموانئ",
-            "body": "شهدت تحسناً ملموساً خلال الأشهر الستة الأولى من التجربة بعد إطفاء مولدات الديزل المساعدة للعبارات أثناء الرسو الليلي."
-          },
-          {
-            "lead": "أذرع الشحن الآلية",
-            "body": "تتصل بالرصيف خلال 45 ثانية من التثبيت، ما يتيح للسفن شحن بطارياتها بسرعة بين الرحلات القصيرة."
-          }
-        ]
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261207-ling-3-2-flash",
+      "category": "ai",
+      "title": {
+        "en": "Ling-3.2-flash weights released: 560B MIT-licensed multimodal MoE, 25B active, 1M context (maker's benchmark figures)",
+        "ar": "إصدار أوزان Ling-3.2-flash: نموذج مزيج خبراء متعدد الوسائط بترخيص MIT بحجم 560 مليار معلمة، منها 25 مليار نشطة، وسياق مليون رمز (أرقام قياس الشركة المصنّعة)"
+      },
+      "summary": {
+        "en": "The Ling-3.2-flash weights were released: a 560B-parameter multimodal mixture-of-experts model under the MIT license, with 25B active parameters and a 1M-token context. Benchmark figures are the maker's own.",
+        "ar": "صدرت أوزان Ling-3.2-flash: نموذج مزيج خبراء متعدد الوسائط بترخيص MIT بحجم 560 مليار معلمة، منها 25 مليار معلمة نشطة، وسياق بطول مليون رمز. أرقام القياس هي أرقام الشركة المصنّعة."
+      },
+      "source": {
+        "name": {
+          "en": "GPUJournal",
+          "ar": "GPUJournal"
+        },
+        "url": "https://gpujournal.ai/story/ling-3-2-flash-weights-dec-7"
+      },
+      "publishedAt": "2026-12-07T00:00:00+03:00",
+      "image": "images/markets-chips.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261206-forwife-love-changes",
+      "category": "forwife",
+      "title": {
+        "en": "Love even changes the things that annoy you! All the things my wife's brother does that annoy me, my wife does too, and I've never felt any annoyance",
+        "ar": "الحب يغير حتى الأشياء اللي تنرفزك! كل التصرفات اللي تنرفزني من أخو زوجتي تسويها زوجتي، وما عمري حسيت بأي نرفزة"
+      },
+      "summary": {
+        "en": "Love even changes the things that annoy you! All the behaviors that annoy me when my wife's brother does them, my wife does too, and I have never felt any annoyance.",
+        "ar": "الحب يغير حتى الأشياء اللي تنرفزك! كل التصرفات اللي تنرفزني من أخو زوجتي تسويها زوجتي، وما عمري حسيت بأي نرفزة."
+      },
+      "source": {
+        "name": {
+          "en": "X · @Ttrrt",
+          "ar": "إكس · @Ttrrt"
+        },
+        "url": "https://x.com/Ttrrt/status/2129543160703635541"
+      },
+      "publishedAt": "2026-12-06T14:47:09+03:00",
+      "image": "images/sports-stadium.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261205-forwife-companion-heart",
+      "category": "forwife",
+      "title": {
+        "en": "By God, she is not just the companion of my journey; by God, she is my heart",
+        "ar": "والله إنها مو بس رفيقة دربي، والله إنها قلبي"
+      },
+      "summary": {
+        "en": "By God, she is not just the companion of my journey; by God, she is my heart.",
+        "ar": "والله إنها مو بس رفيقة دربي، والله إنها قلبي."
+      },
+      "source": {
+        "name": {
+          "en": "X · @shh_24a",
+          "ar": "إكس · @shh_24a"
+        },
+        "url": "https://x.com/shh_24a/status/2129025599100563720"
+      },
+      "publishedAt": "2026-12-05T04:30:32+03:00",
+      "image": "images/sports-stadium.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261203-forwife-companion-soul",
+      "category": "forwife",
+      "title": {
+        "en": "Between the companion of this world and the companion of the soul, there is a difference..",
+        "ar": "بين رفيقة الدنيا ورفيقة الروح ثمة فرق.."
+      },
+      "summary": {
+        "en": "Between the companion of this world and the companion of the soul, there is a difference..",
+        "ar": "بين رفيقة الدنيا ورفيقة الروح ثمة فرق.."
+      },
+      "source": {
+        "name": {
+          "en": "X · @alabbadali_a",
+          "ar": "إكس · @alabbadali_a"
+        },
+        "url": "https://x.com/alabbadali_a/status/2128530611555938754"
+      },
+      "publishedAt": "2026-12-03T19:43:38+03:00",
+      "image": "images/sports-stadium.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261203-forwife-god-compensated",
+      "category": "forwife",
+      "title": {
+        "en": "God compensated me with you.. You are the joy that took away my sadness, and the serenity that takes away my anxiety",
+        "ar": "عوضني الله بك.. أنتِ الفرحة التي أذهبت حزني، والسكينة التي تذهب قلقي"
+      },
+      "summary": {
+        "en": "God compensated me with you.. You are the joy that took away my sadness, and the serenity that takes away my anxiety.",
+        "ar": "عوضني الله بك.. أنتِ الفرحة التي أذهبت حزني، والسكينة التي تذهب قلقي."
+      },
+      "source": {
+        "name": {
+          "en": "X · @AbdullahAehe",
+          "ar": "إكس · @AbdullahAehe"
+        },
+        "url": "https://x.com/AbdullahAehe/status/2128456391211819346"
+      },
+      "publishedAt": "2026-12-03T14:48:43+03:00",
+      "image": "images/sports-stadium.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
       },
       "comments": []
     }
