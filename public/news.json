@@ -1,0 +1,452 @@
+{
+  "lastUpdated": "2026-12-09T15:15:00+03:00",
+  "alerts": [
+    {
+      "id": "a1",
+      "title": {
+        "en": "Geneva Energy Summit reaches final 12-nation grid accord",
+        "ar": "قمة جنيف للطاقة تتوصل لاتفاق الربط الكهربائي بين 12 دولة"
+      },
+      "publishedAt": "2026-12-09T12:01:00Z"
+    },
+    {
+      "id": "a2",
+      "title": {
+        "en": "Q4 foundry bookings beat consensus by 4.2 points",
+        "ar": "حجوزات مصانع الرقائق تتجاوز التوقعات بـ 4.2 نقطة"
+      },
+      "publishedAt": "2026-12-09T11:15:00Z"
+    },
+    {
+      "id": "a3",
+      "title": {
+        "en": "Coastal express rail opens ahead of winter schedule",
+        "ar": "افتتاح القطار الساحلي السريع قبل موعده الشتوي"
+      },
+      "publishedAt": "2026-12-09T09:15:00Z"
+    }
+  ],
+  "stories": [
+    {
+      "id": "n1",
+      "category": "politics",
+      "title": {
+        "en": "European Leaders Sign Joint Grid Pact at Geneva Energy Summit",
+        "ar": "قادة أوروبا يوقعون ميثاق الشبكة الموحدة في قمة جنيف للطاقة"
+      },
+      "summary": {
+        "en": "Twelve European nations committed to cross-border subsea power interconnects aimed at cutting peak winter price spikes by 2029.",
+        "ar": "التزمت اثنتا عشرة دولة أوروبية بمشاريع ربط كهربائي بحري عابر للحدود لخفض تقلبات الأسعار الشتوية بحلول عام 2029."
+      },
+      "source": {
+        "name": {
+          "en": "BBC News",
+          "ar": "بي بي سي"
+        },
+        "url": "https://www.bbc.com/news"
+      },
+      "publishedAt": "2026-12-09T13:15:00+03:00",
+      "image": "images/world-summit.jpg",
+      "author": {
+        "en": "Daniel Carter",
+        "ar": "دانيال كارتر"
+      },
+      "isPopular": true,
+      "trending": true,
+      "likes": 825,
+      "commentsCount": 200,
+      "views": 900,
+      "paragraphs": {
+        "en": [
+          {
+            "lead": "Rapid coordination",
+            "body": "between twelve European energy ministries produced a binding interconnect agreement on Wednesday morning, setting shared capacity targets across the North Sea and Mediterranean corridors."
+          },
+          {
+            "lead": "Grid stability and reserves",
+            "body": "formed the centerpiece of the two-day Geneva talks. Ministers approved a joint reserve pool that lets neighboring operators balance wind and hydro surpluses within minutes rather than hours."
+          },
+          {
+            "lead": "Industrial buyers welcomed",
+            "body": "the predictable multi-year tariff framework, noting that manufacturing corridors in northern Italy, Belgium, and southern Germany have pushed for unified transmission rules since early 2024."
+          },
+          {
+            "lead": "Implementation timelines",
+            "body": "begin next quarter with three subsea cable tenders, backed by shared sovereign guarantees designed to keep borrowing costs near benchmark bond rates."
+          }
+        ],
+        "ar": [
+          {
+            "lead": "التنسيق السريع",
+            "body": "بين اثنتي عشرة وزارة طاقة أوروبية أثمر صباح الأربعاء اتفاقاً ملزماً للربط الكهربائي، يحدد أهداف سعة مشتركة عبر ممرات بحر الشمال والمتوسط."
+          },
+          {
+            "lead": "استقرار الشبكات والاحتياطي",
+            "body": "كان المحور الرئيسي لمحادثات جنيف على مدى يومين، حيث وافق الوزراء على صندوق احتياطي مشترك يتيح للمشغلين موازنة فائض الرياح والطاقة المائية خلال دقائق."
+          },
+          {
+            "lead": "القطاعات الصناعية رحّبت",
+            "body": "بإطار التعرفة المستقر متعدد السنوات، مشيرة إلى أن المجمعات الصناعية في شمال إيطاليا وبلجيكا وجنوب ألمانيا كانت تطالب بقواعد نقل موحدة منذ مطلع 2024."
+          },
+          {
+            "lead": "الجدول الزمني للتنفيذ",
+            "body": "ينطلق في الربع المقبل بثلاث مناقصات للكابلات البحرية، مدعومة بضمانات سيادية مشتركة للحفاظ على تكاليف تمويل منخفضة."
+          }
+        ]
+      },
+      "comments": [
+        {
+          "id": "c1",
+          "author": {
+            "en": "Maya Lin",
+            "ar": "مايا لين"
+          },
+          "time": {
+            "en": "42m ago",
+            "ar": "منذ 42 د"
+          },
+          "text": {
+            "en": "Cross-border balancing has been the missing link for years — glad to see firm tender dates.",
+            "ar": "الربط المتوازن عبر الحدود كان الحلقة المفقودة منذ سنوات — خطوة مبشرة."
+          }
+        },
+        {
+          "id": "c2",
+          "author": {
+            "en": "Henrik Solberg",
+            "ar": "هنريك سولبرغ"
+          },
+          "time": {
+            "en": "1h ago",
+            "ar": "منذ ساعة"
+          },
+          "text": {
+            "en": "North Sea interconnect capacity already proved its value last winter.",
+            "ar": "قدرات الربط في بحر الشمال أثبتت جدواها بالفعل خلال الشتاء الماضي."
+          }
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "category": "economy",
+      "title": {
+        "en": "Semiconductor Foundry Orders Climb 18% as Edge Inference Chips Scale",
+        "ar": "ارتفاع طلبات مصانع الرقائق 18% مع توسع معالجات الذكاء الطرفي"
+      },
+      "summary": {
+        "en": "Contract chipmakers posted their steepest Q4 booking jump in three years, driven by low-power laptop and wearable processors.",
+        "ar": "سجلت مصانع أشباه الموصلات أكبر قفزة في حجوزات الربع الرابع خلال ثلاث سنوات مدفوعة بمعالجات الأجهزة المحمولة والساعات."
+      },
+      "source": {
+        "name": {
+          "en": "Al Jazeera",
+          "ar": "الجزيرة"
+        },
+        "url": "https://www.aljazeera.com"
+      },
+      "publishedAt": "2026-12-09T12:05:00+03:00",
+      "image": "images/markets-chips.jpg",
+      "author": {
+        "en": "Nadia Al-Mansoor",
+        "ar": "نادية المنصور"
+      },
+      "isPopular": true,
+      "trending": true,
+      "likes": 1420,
+      "commentsCount": 164,
+      "views": 2100,
+      "paragraphs": {
+        "en": [
+          {
+            "lead": "Fresh quarterly bookings",
+            "body": "across leading Asian and European wafer fabs rose 18% year-over-year, led by compact 3-nanometer and 4-nanometer orders tailored for on-device AI inference."
+          },
+          {
+            "lead": "Hardware makers are shifting",
+            "body": "workloads away from expensive remote server clusters toward local silicon inside laptops, phones, and medical sensors, cutting latency while trimming cloud inference bills."
+          },
+          {
+            "lead": "Supply chain analysts point",
+            "body": "to steadier memory inventories and shorter equipment lead times as signs that this expansion is built on real unit demand rather than panic stockpiling."
+          }
+        ],
+        "ar": [
+          {
+            "lead": "الحجوزات الفصلية الجديدة",
+            "body": "لدى أبرز مصانع الرقائق في آسيا وأوروبا ارتفعت بنسبة 18% على أساس سنوي، بقيادة طلبات تقنيات 3 و4 نانومتر المخصصة للتشغيل المحلي."
+          },
+          {
+            "lead": "شركات الأجهزة تتجه",
+            "body": "نحو نقل المهام من الخوادم السحابية المكلفة إلى المعالجات المحلية داخل الحواسيب والهواتف والمستشعرات، مما يقلص زمن الاستجابة وتكاليف التشغيل."
+          },
+          {
+            "lead": "محللو سلاسل الإمداد أشاروا",
+            "body": "إلى استقرار مخزونات الذاكرة وتقلص مدد توريد المعدات كمؤشر على أن التوسع مدفوع بطلب فعلي مستدام."
+          }
+        ]
+      },
+      "comments": [
+        {
+          "id": "c3",
+          "author": {
+            "en": "Tomasz Kowalski",
+            "ar": "توماس كوفالسكي"
+          },
+          "time": {
+            "en": "55m ago",
+            "ar": "منذ 55 د"
+          },
+          "text": {
+            "en": "On-device efficiency is finally making battery life and speed move together.",
+            "ar": "كفاءة المعالجة المحلية جعلت عمر البطارية والأداء يتحسنان معاً أخيراً."
+          }
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "category": "saudi",
+      "title": {
+        "en": "Late Stoppage-Time Strike Sends Underdogs Into Champions Quarterfinals",
+        "ar": "هدف في الوقت بدل الضائع يقود المفاجأة إلى ربع نهائي الأبطال"
+      },
+      "summary": {
+        "en": "A 93rd-minute counterattack sealed a 2–1 upset in front of 64,000 supporters under pouring floodlights.",
+        "ar": "هجمة مرتدة في الدقيقة 93 حسمت الفوز بنتيجة 2–1 أمام 64 ألف متفرج تحت أضواء الملعب الكاشفة."
+      },
+      "source": {
+        "name": {
+          "en": "Reuters",
+          "ar": "رويترز"
+        },
+        "url": "https://www.reuters.com"
+      },
+      "publishedAt": "2026-12-09T11:10:00+03:00",
+      "image": "images/sports-stadium.jpg",
+      "author": {
+        "en": "Liam O’Connor",
+        "ar": "ليام أوكونور"
+      },
+      "isPopular": true,
+      "trending": false,
+      "likes": 2310,
+      "commentsCount": 412,
+      "views": 5400,
+      "paragraphs": {
+        "en": [
+          {
+            "lead": "Electric atmosphere",
+            "body": "swept across the stadium in the 93rd minute as a sweeping three-pass counterattack ended with a curling left-footed finish inside the far post."
+          },
+          {
+            "lead": "Tactical discipline",
+            "body": "defined the visitors’ second half. Sitting in a compact mid-block after the 60th minute, they absorbed sustained wing pressure before springing forward with fresh legs off the bench."
+          },
+          {
+            "lead": "Quarterfinal draws",
+            "body": "take place Friday morning in Nyon, marking the club’s first appearance in the last eight since 2008."
+          }
+        ],
+        "ar": [
+          {
+            "lead": "أجواء استثنائية",
+            "body": "اجتاحت المدرجات في الدقيقة الثالثة والتسعين بعد هجمة مرتدة سريعة من ثلاث تمريرات انتهت بتسديدة متقنة في الزاوية البعيدة."
+          },
+          {
+            "lead": "الانضباط التكتيكي",
+            "body": "ميّز أداء الضيوف في الشوط الثاني، حيث أغلقوا المساحات في وسط الملعب بعد الدقيقة الستين قبل استغلال التبديلات الهجومية السريعة."
+          },
+          {
+            "lead": "قرعة ربع النهائي",
+            "body": "تُجرى صباح الجمعة في نيون، ليسجل النادي أول حضور له ضمن الثمانية الكبار منذ عام 2008."
+          }
+        ]
+      },
+      "comments": [
+        {
+          "id": "c4",
+          "author": {
+            "en": "Samir Patel",
+            "ar": "سمير باتيل"
+          },
+          "time": {
+            "en": "2h ago",
+            "ar": "منذ ساعتين"
+          },
+          "text": {
+            "en": "That midfield switch at 70 minutes completely changed the match.",
+            "ar": "تبديل خط الوسط في الدقيقة 70 قلب مجريات اللقاء بالكامل."
+          }
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "category": "tech",
+      "title": {
+        "en": "Coastal High-Speed Rail Link Cuts Harbor Commute to 19 Minutes",
+        "ar": "القطار الساحلي فائق السرعة يختصر رحلة الميناء إلى 19 دقيقة"
+      },
+      "summary": {
+        "en": "Automated regenerative braking and a new cable-stayed bridge span bring zero-emission regional rail to 140,000 daily riders.",
+        "ar": "أنظمة الكبح المسترد للطاقة والجسر المعلق الجديد ينقلان 140 ألف راكب يومياً دون انبعاثات."
+      },
+      "source": {
+        "name": {
+          "en": "Bloomberg",
+          "ar": "بلومبرغ"
+        },
+        "url": "https://www.bloomberg.com"
+      },
+      "publishedAt": "2026-12-09T10:20:00+03:00",
+      "image": "images/city-energy.jpg",
+      "author": {
+        "en": "Elena Rostova",
+        "ar": "إيلينا روستوفا"
+      },
+      "isPopular": false,
+      "trending": true,
+      "likes": 640,
+      "commentsCount": 88,
+      "views": 1320,
+      "paragraphs": {
+        "en": [
+          {
+            "lead": "Morning commuters stepped",
+            "body": "onto the inaugural 7:00 AM electric express service across the newly opened coastal viaduct, trimming a 52-minute highway bottleneck down to 19 minutes."
+          },
+          {
+            "lead": "Regenerative power recovery",
+            "body": "captures braking energy on the bridge descent and feeds it directly into station battery banks, lowering peak grid draw by roughly 24% during rush hour."
+          },
+          {
+            "lead": "Regional transit planners",
+            "body": "confirmed two additional spur lines are already financed through 2028 after ridership projections exceeded early estimates."
+          }
+        ],
+        "ar": [
+          {
+            "lead": "ركاب الصباح استقلوا",
+            "body": "أول رحلة كهربائية سريعة عند السابعة صباحاً عبر الجسر الساحلي الجديد، ما اختصر ازدحاماً مرورياً كان يستغرق 52 دقيقة إلى 19 دقيقة فقط."
+          },
+          {
+            "lead": "استعادة طاقة الكبح",
+            "body": "تعيد توجيه الطاقة المتولدة أثناء النزول مباشرة إلى بطاريات المحطة، مما يخفض استهلاك الذروة بنحو 24% خلال ساعات الازدحام."
+          },
+          {
+            "lead": "مخططو النقل الإقليمي",
+            "body": "أكدوا تمويل مسارين فرعيين إضافيين حتى عام 2028 بعد تجاوز أعداد الركاب للتوقعات الأولية."
+          }
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "n5",
+      "category": "tech",
+      "title": {
+        "en": "Open Telemetry Standard Simplifies Wearable Battery & Sleep Exports",
+        "ar": "معيار قياس مفتوح يبسّط تصدير بيانات النوم والخطوات من الساعات الذكية"
+      },
+      "summary": {
+        "en": "A new cross-vendor JSON schema lets users export sleep duration and step counts cleanly without proprietary cloud lock-in.",
+        "ar": "مخطط بيانات موحد يتيح للمستخدمين تصدير ساعات النوم والخطوات محلياً دون قيود المنصات المغلقة."
+      },
+      "source": {
+        "name": {
+          "en": "The Verge",
+          "ar": "ذا فيرج"
+        },
+        "url": "https://www.theverge.com"
+      },
+      "publishedAt": "2026-12-09T09:00:00+03:00",
+      "image": "images/markets-chips.jpg",
+      "author": {
+        "en": "Claire Bennett",
+        "ar": "كلير بينيت"
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 512,
+      "commentsCount": 61,
+      "views": 980,
+      "paragraphs": {
+        "en": [
+          {
+            "lead": "Consumer hardware teams",
+            "body": "from five major wearable ecosystems ratified an open local export format this week, giving owners direct control over daily sleep, step, and heart-rate summaries."
+          },
+          {
+            "lead": "Privacy by default",
+            "body": "drives the specification: users select exact fields — such as sleep hours alone — rather than granting blanket access to full medical histories."
+          }
+        ],
+        "ar": [
+          {
+            "lead": "فرق تطوير الأجهزة القابلة للارتداء",
+            "body": "في خمس منظومات كبرى اعتمدت هذا الأسبوع صيغة تصدير محلية مفتوحة تمنح المستخدم تحكماً مباشراً ببيانات النوم والخطوات ومعدل النبض."
+          },
+          {
+            "lead": "الخصوصية أولاً",
+            "body": "تشكّل جوهر المعيار الجديد؛ إذ يختار المستخدم الحقول الدقيقة التي يرغب بمشاركتها مثل ساعات النوم فقط دون كشف سجلاته الكاملة."
+          }
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "n6",
+      "category": "politics",
+      "title": {
+        "en": "Nordic Port Authorities Pilot Quiet Shore-Power Corridors for Ferries",
+        "ar": "موانئ الشمال تختبر ممرات الشحن الكهربائي الصامت لعبارات الركاب"
+      },
+      "summary": {
+        "en": "Automated high-voltage dock plugs cut harbor diesel emissions by 68% across four major Baltic passenger terminals.",
+        "ar": "مقابس الرصيف الآلية خفضت انبعاثات الديزل في الموانئ بنسبة 68% عبر أربع محطات بحرية رئيسية."
+      },
+      "source": {
+        "name": {
+          "en": "ESPN",
+          "ar": "إي إس بي إن"
+        },
+        "url": "https://www.espn.com"
+      },
+      "publishedAt": "2026-12-09T08:15:00+03:00",
+      "image": "images/city-energy.jpg",
+      "author": {
+        "en": "Jonas Weber",
+        "ar": "يوناس فيبر"
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 390,
+      "commentsCount": 44,
+      "views": 740,
+      "paragraphs": {
+        "en": [
+          {
+            "lead": "Harbor air quality",
+            "body": "measurably improved over the first six months of the automated shore-power trial, as overnight passenger ferries switched off auxiliary generators while docked."
+          },
+          {
+            "lead": "Robotic charging arms",
+            "body": "align and lock within 45 seconds of mooring, allowing short-turnaround vessels to top up deck batteries between crossings."
+          }
+        ],
+        "ar": [
+          {
+            "lead": "جودة الهواء في الموانئ",
+            "body": "شهدت تحسناً ملموساً خلال الأشهر الستة الأولى من التجربة بعد إطفاء مولدات الديزل المساعدة للعبارات أثناء الرسو الليلي."
+          },
+          {
+            "lead": "أذرع الشحن الآلية",
+            "body": "تتصل بالرصيف خلال 45 ثانية من التثبيت، ما يتيح للسفن شحن بطارياتها بسرعة بين الرحلات القصيرة."
+          }
+        ]
+      },
+      "comments": []
+    }
+  ]
+}
