@@ -7,6 +7,7 @@ export const CATEGORIES = [
   { id: 'tech', label: { en: 'Tech', ar: 'تقنية' } },
   { id: 'ai', label: { en: 'AI', ar: 'الذكاء الاصطناعي' } },
   { id: 'forwife', label: { en: 'For My Wife', ar: 'لزوجتي' } },
+  { id: 'sports', label: { en: 'Sports', ar: 'رياضة' } },
 ];
 
 export const UI_COPY = {

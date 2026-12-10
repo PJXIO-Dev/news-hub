@@ -3,7 +3,7 @@ import { SOURCE_STYLES, tField } from '../data/newsData.js';
 const BASE = import.meta.env.BASE_URL;
 const TIME_ZONE = 'Asia/Riyadh';
 const MAX_AGE_MS = 72 * 60 * 60 * 1000;
-const TRENDING_CATEGORY_ORDER = ['saudi', 'economy', 'politics', 'gold', 'tech', 'ai', 'forwife'];
+const TRENDING_CATEGORY_ORDER = ['saudi', 'economy', 'politics', 'gold', 'tech', 'ai', 'forwife', 'sports'];
 const TRENDING_PER_CATEGORY = 2;
 
 // Resolve a path from news.json against the Vite base. Absolute URLs pass through.
