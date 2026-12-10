@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T15:08:00+03:00",
+  "lastUpdated": "2026-12-10T21:57:00+03:00",
   "alerts": [
     {
       "id": "a-20261209-kingdom-centre-strike",
@@ -19,6 +19,1465 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-20261210-2155-kitco-live",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,718.20 an ounce, down $113.50 (-2.96%)",
+        "ar": "Gold at $3,718.20 an ounce, down $113.50 (-2.96%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 10 2026 13:52 NY time (9:52 PM Riyadh): $3,718.20/oz, -113.50 (-2.96%); ask 3,720.20; $119.54/g (-3.65). Day's range 3,714.10–3,842.60. Converted at the 3.75 SAR peg: SAR 13,943.25/oz (-425.63) and SAR 448.28/g.",
+        "ar": "Kitco spot bid, Dec 10 2026 13:52 NY time (9:52 PM Riyadh): $3,718.20/oz, -113.50 (-2.96%); ask 3,720.20; $119.54/g (-3.65). Day's range 3,714.10–3,842.60. Converted at the 3.75 SAR peg: SAR 13,943.25/oz (-425.63) and SAR 448.28/g."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "Kitco"
+        },
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-10T21:55:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131099332296229105",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🚨🚨🚨 هدف!\n\nطرابزون يسجل اسيست محمد صلاح!🥶 https://t.co/7uu99Z4bjT",
+        "ar": "🚨🚨🚨🚨🚨🚨🚨 هدف!\n\nطرابزون يسجل اسيست محمد صلاح!🥶 https://t.co/7uu99Z4bjT"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🚨🚨🚨 هدف!\n\nطرابزون يسجل اسيست محمد صلاح!🥶 https://t.co/7uu99Z4bjT",
+        "ar": "🚨🚨🚨🚨🚨🚨🚨 هدف!\n\nطرابزون يسجل اسيست محمد صلاح!🥶 https://t.co/7uu99Z4bjT"
+      },
+      "source": {
+        "name": {
+          "en": "@1SMi_",
+          "ar": "@1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131099332296229105"
+      },
+      "publishedAt": "2026-12-10T18:50:49.000Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZMpe0UXIAIkZdg.jpg"
+    },
+    {
+      "id": "s-2131097994091000169",
+      "category": "tech",
+      "title": {
+        "en": "ستوديو تصوير سينمائي في جيبك  🎬📱\n\nهاتف هونر HONOR Magic9 Pro Max اللي كلنا ننتظره وصل أخيرًا.\n\nوش أول معلومة تبي تعرفها عن الجهاز؟\n\n#‌HONORMagic9ProMax⁩\n#‌ARRIinYourPocket⁩ https://t.co/peq1hByoOS https://t.co/45Hot4R6u2",
+        "ar": "ستوديو تصوير سينمائي في جيبك  🎬📱\n\nهاتف هونر HONOR Magic9 Pro Max اللي كلنا ننتظره وصل أخيرًا.\n\nوش أول معلومة تبي تعرفها عن الجهاز؟\n\n#‌HONORMagic9ProMax⁩\n#‌ARRIinYourPocket⁩ https://t.co/peq1hByoOS https://t.co/45Hot4R6u2"
+      },
+      "summary": {
+        "en": "ستوديو تصوير سينمائي في جيبك  🎬📱\n\nهاتف هونر HONOR Magic9 Pro Max اللي كلنا ننتظره وصل أخيرًا.\n\nوش أول معلومة تبي تعرفها عن الجهاز؟\n\n#‌HONORMagic9ProMax⁩\n#‌ARRIinYourPocket⁩ https://t.co/peq1hByoOS https://t.co/45Hot4R6u2",
+        "ar": "ستوديو تصوير سينمائي في جيبك  🎬📱\n\nهاتف هونر HONOR Magic9 Pro Max اللي كلنا ننتظره وصل أخيرًا.\n\nوش أول معلومة تبي تعرفها عن الجهاز؟\n\n#‌HONORMagic9ProMax⁩\n#‌ARRIinYourPocket⁩ https://t.co/peq1hByoOS https://t.co/45Hot4R6u2"
+      },
+      "source": {
+        "name": {
+          "en": "@SaudiAndroid",
+          "ar": "@SaudiAndroid"
+        },
+        "url": "https://x.com/SaudiAndroid/status/2131097994091000169"
+      },
+      "publishedAt": "2026-12-10T18:45:30.000Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZMuPvvX0AA3agH.jpg"
+    },
+    {
+      "id": "s-2131097381915500988",
+      "category": "saudi",
+      "title": {
+        "en": "غدًا الجمعة..\n\nخطباء الجوامع في المملكة يحذّرون من جريمة الرشوة والفساد المالي والإداري، والاعتداء على المال العام واستغلال الوظيفة لتحقيق المصالح الشخصية.\n\n- https://t.co/pgkSD0wVWr",
+        "ar": "غدًا الجمعة..\n\nخطباء الجوامع في المملكة يحذّرون من جريمة الرشوة والفساد المالي والإداري، والاعتداء على المال العام واستغلال الوظيفة لتحقيق المصالح الشخصية.\n\n- https://t.co/pgkSD0wVWr"
+      },
+      "summary": {
+        "en": "غدًا الجمعة..\n\nخطباء الجوامع في المملكة يحذّرون من جريمة الرشوة والفساد المالي والإداري، والاعتداء على المال العام واستغلال الوظيفة لتحقيق المصالح الشخصية.\n\n- https://t.co/pgkSD0wVWr",
+        "ar": "غدًا الجمعة..\n\nخطباء الجوامع في المملكة يحذّرون من جريمة الرشوة والفساد المالي والإداري، والاعتداء على المال العام واستغلال الوظيفة لتحقيق المصالح الشخصية.\n\n- https://t.co/pgkSD0wVWr"
+      },
+      "source": {
+        "name": {
+          "en": "@SaudiNews50",
+          "ar": "@SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131097381915500988"
+      },
+      "publishedAt": "2026-12-10T18:43:04.000Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZMtxGGXAAEbe7M.jpg"
+    },
+    {
+      "id": "s-2131094430463500337",
+      "category": "politics",
+      "title": {
+        "en": "أزمة الطاقة تتفاقم في إيران..\n\nتمديد إغلاق المدارس والجامعات في عدد من المحافظات الإيرانية حتى 21 ديسمبر، لترشيد استهلاك الطاقة.\n\n(فرانس برس)",
+        "ar": "أزمة الطاقة تتفاقم في إيران..\n\nتمديد إغلاق المدارس والجامعات في عدد من المحافظات الإيرانية حتى 21 ديسمبر، لترشيد استهلاك الطاقة.\n\n(فرانس برس)"
+      },
+      "summary": {
+        "en": "أزمة الطاقة تتفاقم في إيران..\n\nتمديد إغلاق المدارس والجامعات في عدد من المحافظات الإيرانية حتى 21 ديسمبر، لترشيد استهلاك الطاقة.\n\n(فرانس برس)",
+        "ar": "أزمة الطاقة تتفاقم في إيران..\n\nتمديد إغلاق المدارس والجامعات في عدد من المحافظات الإيرانية حتى 21 ديسمبر، لترشيد استهلاك الطاقة.\n\n(فرانس برس)"
+      },
+      "source": {
+        "name": {
+          "en": "@SaudiNews50",
+          "ar": "@SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131094430463500337"
+      },
+      "publishedAt": "2026-12-10T18:31:20.000Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-kitco-cpi",
+      "category": "gold",
+      "title": {
+        "en": "Gold price sees further selling pressure as U.S. inflation remains stubbornly elevated",
+        "ar": "Gold price sees further selling pressure as U.S. inflation remains stubbornly elevated"
+      },
+      "summary": {
+        "en": "The gold market is struggling to hold gains near $3,800 an ounce as inflation pressures remain elevated, although headline inflation shows no signs of accelerating.",
+        "ar": "The gold market is struggling to hold gains near $3,800 an ounce as inflation pressures remain elevated, although headline inflation shows no signs of accelerating."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco News",
+          "ar": "Kitco News"
+        },
+        "url": "https://www.kitco.com/news/article/2026-12-10/gold-price-sees-further-selling-pressure-us-inflation-remains-stubbornly"
+      },
+      "publishedAt": "2026-12-10T13:31:00-05:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://images.kitco.com/img/extract_0_33_650_365,width_1200,enlarge,format_jpeg/icms/99fee916-b6c6-40a1-b8ac-8afcc48f7b19.jpeg"
+    },
+    {
+      "id": "s-2131093266745450617",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🚨🚨🚨 هدف!\n\nداروين نونيز يسجل للدرعية اليوم امام الفيحاء!🥶🔥 https://t.co/nu0R2y0pn2",
+        "ar": "🚨🚨🚨🚨🚨🚨🚨 هدف!\n\nداروين نونيز يسجل للدرعية اليوم امام الفيحاء!🥶🔥 https://t.co/nu0R2y0pn2"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🚨🚨🚨 هدف!\n\nداروين نونيز يسجل للدرعية اليوم امام الفيحاء!🥶🔥 https://t.co/nu0R2y0pn2",
+        "ar": "🚨🚨🚨🚨🚨🚨🚨 هدف!\n\nداروين نونيز يسجل للدرعية اليوم امام الفيحاء!🥶🔥 https://t.co/nu0R2y0pn2"
+      },
+      "source": {
+        "name": {
+          "en": "@1SMi_",
+          "ar": "@1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131093266745450617"
+      },
+      "publishedAt": "2026-12-10T18:26:43.000Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131091062340915200/img/fA6lSDvedJuByOR9.jpg"
+    },
+    {
+      "id": "s-2131090194048893372",
+      "category": "ai",
+      "title": {
+        "en": "Soon enough, professional tools will need to start catering to agents because people won't have to use them directly anymore.\n\nThis is a new assistant that can do creative work inside Figma, Photoshop, After Effects, and Blender.\n\nBasically, you describe what you want, show it references, and the assistant uses the tools to deliver the results.",
+        "ar": "Soon enough, professional tools will need to start catering to agents because people won't have to use them directly anymore.\n\nThis is a new assistant that can do creative work inside Figma, Photoshop, After Effects, and Blender.\n\nBasically, you describe what you want, show it references, and the assistant uses the tools to deliver the results."
+      },
+      "summary": {
+        "en": "Soon enough, professional tools will need to start catering to agents because people won't have to use them directly anymore.\n\nThis is a new assistant that can do creative work inside Figma, Photoshop, After Effects, and Blender.\n\nBasically, you describe what you want, show it references, and the assistant uses the tools to deliver the results.",
+        "ar": "Soon enough, professional tools will need to start catering to agents because people won't have to use them directly anymore.\n\nThis is a new assistant that can do creative work inside Figma, Photoshop, After Effects, and Blender.\n\nBasically, you describe what you want, show it references, and the assistant uses the tools to deliver the results."
+      },
+      "source": {
+        "name": {
+          "en": "@svpino",
+          "ar": "@svpino"
+        },
+        "url": "https://x.com/svpino/status/2131090194048893372"
+      },
+      "publishedAt": "2026-12-10T18:14:30.000Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131089455956304045",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🚨🚨 عاجل — فابريزيو رومانو:\n\nريال مدريد يريد استمرار فينيسيوس جونيور حتى نهاية الموسم، ويؤكد أنه لا يزال ضمن خطط الفريق للنصف الثاني من الموسم.\n\nلا يُتوقع حدوث أي تحركات بشأن رحيل البرازيلي في يناير https://t.co/hKGDJDqYTh",
+        "ar": "🚨🚨🚨🚨🚨🚨 عاجل — فابريزيو رومانو:\n\nريال مدريد يريد استمرار فينيسيوس جونيور حتى نهاية الموسم، ويؤكد أنه لا يزال ضمن خطط الفريق للنصف الثاني من الموسم.\n\nلا يُتوقع حدوث أي تحركات بشأن رحيل البرازيلي في يناير https://t.co/hKGDJDqYTh"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🚨🚨 عاجل — فابريزيو رومانو:\n\nريال مدريد يريد استمرار فينيسيوس جونيور حتى نهاية الموسم، ويؤكد أنه لا يزال ضمن خطط الفريق للنصف الثاني من الموسم.\n\nلا يُتوقع حدوث أي تحركات بشأن رحيل البرازيلي في يناير https://t.co/hKGDJDqYTh",
+        "ar": "🚨🚨🚨🚨🚨🚨 عاجل — فابريزيو رومانو:\n\nريال مدريد يريد استمرار فينيسيوس جونيور حتى نهاية الموسم، ويؤكد أنه لا يزال ضمن خطط الفريق للنصف الثاني من الموسم.\n\nلا يُتوقع حدوث أي تحركات بشأن رحيل البرازيلي في يناير https://t.co/hKGDJDqYTh"
+      },
+      "source": {
+        "name": {
+          "en": "@1SMi_",
+          "ar": "@1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131089455956304045"
+      },
+      "publishedAt": "2026-12-10T18:11:34.000Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZMmj4vW0AA_E0c.jpg"
+    },
+    {
+      "id": "s-2131082432216445073",
+      "category": "saudi",
+      "title": {
+        "en": "لمواجهة قسوة الطقس ومعاناة النزوح..\n\nالسعودية تقدم مساعدات عاجلة للمتضررين من المنخفض الجوي في غزة.\n\n- https://t.co/hCv6L9BTAd",
+        "ar": "لمواجهة قسوة الطقس ومعاناة النزوح..\n\nالسعودية تقدم مساعدات عاجلة للمتضررين من المنخفض الجوي في غزة.\n\n- https://t.co/hCv6L9BTAd"
+      },
+      "summary": {
+        "en": "لمواجهة قسوة الطقس ومعاناة النزوح..\n\nالسعودية تقدم مساعدات عاجلة للمتضررين من المنخفض الجوي في غزة.\n\n- https://t.co/hCv6L9BTAd",
+        "ar": "لمواجهة قسوة الطقس ومعاناة النزوح..\n\nالسعودية تقدم مساعدات عاجلة للمتضررين من المنخفض الجوي في غزة.\n\n- https://t.co/hCv6L9BTAd"
+      },
+      "source": {
+        "name": {
+          "en": "@SaudiNews50",
+          "ar": "@SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131082432216445073"
+      },
+      "publishedAt": "2026-12-10T17:43:40.000Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZMgLHSXkAAPwb_.jpg"
+    },
+    {
+      "id": "s-2131081103381262632",
+      "category": "politics",
+      "title": {
+        "en": "عاجل:\n\nالطيران الحربي يقصف مواقع وعتاد تابع للحوثيين في السينة وصنمات بجبل صبر جنوبي تعز.",
+        "ar": "عاجل:\n\nالطيران الحربي يقصف مواقع وعتاد تابع للحوثيين في السينة وصنمات بجبل صبر جنوبي تعز."
+      },
+      "summary": {
+        "en": "عاجل:\n\nالطيران الحربي يقصف مواقع وعتاد تابع للحوثيين في السينة وصنمات بجبل صبر جنوبي تعز.",
+        "ar": "عاجل:\n\nالطيران الحربي يقصف مواقع وعتاد تابع للحوثيين في السينة وصنمات بجبل صبر جنوبي تعز."
+      },
+      "source": {
+        "name": {
+          "en": "@SaudiNews50",
+          "ar": "@SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131081103381262632"
+      },
+      "publishedAt": "2026-12-10T17:38:23.000Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131079414964523149",
+      "category": "ai",
+      "title": {
+        "en": "Banning open source LLMs would be a bad idea... https://t.co/fAHMbsfUjt",
+        "ar": "Banning open source LLMs would be a bad idea... https://t.co/fAHMbsfUjt"
+      },
+      "summary": {
+        "en": "Banning open source LLMs would be a bad idea... https://t.co/fAHMbsfUjt",
+        "ar": "Banning open source LLMs would be a bad idea... https://t.co/fAHMbsfUjt"
+      },
+      "source": {
+        "name": {
+          "en": "@__mharrison__",
+          "ar": "@__mharrison__"
+        },
+        "url": "https://x.com/__mharrison__/status/2131079414964523149"
+      },
+      "publishedAt": "2026-12-10T17:31:40.000Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZMdWxQbQAAznam.jpg"
+    },
+    {
+      "id": "s-2131077254927012342",
+      "category": "politics",
+      "title": {
+        "en": "اختراق يطال القيادة السيبرانية الأمريكية..\n\nقراصنة ينجحون في اختراق شبكتين تابعتين للقيادة، ويحاولون استهداف منصات يستخدمها البنتاغون.\n\n(NBC)",
+        "ar": "اختراق يطال القيادة السيبرانية الأمريكية..\n\nقراصنة ينجحون في اختراق شبكتين تابعتين للقيادة، ويحاولون استهداف منصات يستخدمها البنتاغون.\n\n(NBC)"
+      },
+      "summary": {
+        "en": "اختراق يطال القيادة السيبرانية الأمريكية..\n\nقراصنة ينجحون في اختراق شبكتين تابعتين للقيادة، ويحاولون استهداف منصات يستخدمها البنتاغون.\n\n(NBC)",
+        "ar": "اختراق يطال القيادة السيبرانية الأمريكية..\n\nقراصنة ينجحون في اختراق شبكتين تابعتين للقيادة، ويحاولون استهداف منصات يستخدمها البنتاغون.\n\n(NBC)"
+      },
+      "source": {
+        "name": {
+          "en": "@SaudiNews50",
+          "ar": "@SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131077254927012342"
+      },
+      "publishedAt": "2026-12-10T17:23:05.000Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131071582848389401",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨⚠️ عـاجـل ورسـمـيًـا ⚠️🚨🚨🚨\n\nباريس سان جيرمان يُكرّم قائده السابق تياغو سيلفا يوم السبت على ملعب حديقة الأمراء، قبل مواجهة باريس إف سي في ديربي العاصمة https://t.co/S3yv1JUjaz",
+        "ar": "🚨🚨🚨⚠️ عـاجـل ورسـمـيًـا ⚠️🚨🚨🚨\n\nباريس سان جيرمان يُكرّم قائده السابق تياغو سيلفا يوم السبت على ملعب حديقة الأمراء، قبل مواجهة باريس إف سي في ديربي العاصمة https://t.co/S3yv1JUjaz"
+      },
+      "summary": {
+        "en": "🚨🚨🚨⚠️ عـاجـل ورسـمـيًـا ⚠️🚨🚨🚨\n\nباريس سان جيرمان يُكرّم قائده السابق تياغو سيلفا يوم السبت على ملعب حديقة الأمراء، قبل مواجهة باريس إف سي في ديربي العاصمة https://t.co/S3yv1JUjaz",
+        "ar": "🚨🚨🚨⚠️ عـاجـل ورسـمـيًـا ⚠️🚨🚨🚨\n\nباريس سان جيرمان يُكرّم قائده السابق تياغو سيلفا يوم السبت على ملعب حديقة الأمراء، قبل مواجهة باريس إف سي في ديربي العاصمة https://t.co/S3yv1JUjaz"
+      },
+      "source": {
+        "name": {
+          "en": "@1SMi_",
+          "ar": "@1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131071582848389401"
+      },
+      "publishedAt": "2026-12-10T17:00:33.000Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZMWThiWkAAAkec.jpg"
+    },
+    {
+      "id": "s-2131070346157580729",
+      "category": "saudi",
+      "title": {
+        "en": "السعودية تواصل مساندة الأشقاء في اليمن..\n\nمنحة سعودية جديدة لليمن بقيمة 150 مليون دولار:\n\n• توفير الديزل والمازوت لتشغيل أكثر من 70 محطة كهرباء.\n\n• تعزيز استقرار خدمات الكهرباء ودعم القطاعات الحيوية.\n\n• رفع كفاءة المؤسسات والشركات الوطنية اليمنية.\n\n• تخفيف المعاناة الإنسانية للشعب اليمني.\n\n• تحفيز الحركة التجارية وخلق فرص العمل.\n\n• تعزيز التعافي الاقتصادي في اليمن.\n\n• ضمان وصول المشتقات النفطية إلى المستفيدين وفق منظومة رقابية.\n\n• ارتفاع إجمالي المنح النفطية السعودية لليمن منذ عام 2018 إلى نحو 1.18 مليار دولار عبر 6 منح.\n\n-",
+        "ar": "السعودية تواصل مساندة الأشقاء في اليمن..\n\nمنحة سعودية جديدة لليمن بقيمة 150 مليون دولار:\n\n• توفير الديزل والمازوت لتشغيل أكثر من 70 محطة كهرباء.\n\n• تعزيز استقرار خدمات الكهرباء ودعم القطاعات الحيوية.\n\n• رفع كفاءة المؤسسات والشركات الوطنية اليمنية.\n\n• تخفيف المعاناة الإنسانية للشعب اليمني.\n\n• تحفيز الحركة التجارية وخلق فرص العمل.\n\n• تعزيز التعافي الاقتصادي في اليمن.\n\n• ضمان وصول المشتقات النفطية إلى المستفيدين وفق منظومة رقابية.\n\n• ارتفاع إجمالي المنح النفطية السعودية لليمن منذ عام 2018 إلى نحو 1.18 مليار دولار عبر 6 منح.\n\n-"
+      },
+      "summary": {
+        "en": "السعودية تواصل مساندة الأشقاء في اليمن..\n\nمنحة سعودية جديدة لليمن بقيمة 150 مليون دولار:\n\n• توفير الديزل والمازوت لتشغيل أكثر من 70 محطة كهرباء.\n\n• تعزيز استقرار خدمات الكهرباء ودعم القطاعات الحيوية.\n\n• رفع كفاءة المؤسسات والشركات الوطنية اليمنية.\n\n• تخفيف المعاناة الإنسانية للشعب اليمني.\n\n• تحفيز الحركة التجارية وخلق فرص العمل.\n\n• تعزيز التعافي الاقتصادي في اليمن.\n\n• ضمان وصول المشتقات النفطية إلى المستفيدين وفق منظومة رقابية.\n\n• ارتفاع إجمالي المنح النفطية السعودية لليمن منذ عام 2018 إلى نحو 1.18 مليار دولار عبر 6 منح.\n\n-",
+        "ar": "السعودية تواصل مساندة الأشقاء في اليمن..\n\nمنحة سعودية جديدة لليمن بقيمة 150 مليون دولار:\n\n• توفير الديزل والمازوت لتشغيل أكثر من 70 محطة كهرباء.\n\n• تعزيز استقرار خدمات الكهرباء ودعم القطاعات الحيوية.\n\n• رفع كفاءة المؤسسات والشركات الوطنية اليمنية.\n\n• تخفيف المعاناة الإنسانية للشعب اليمني.\n\n• تحفيز الحركة التجارية وخلق فرص العمل.\n\n• تعزيز التعافي الاقتصادي في اليمن.\n\n• ضمان وصول المشتقات النفطية إلى المستفيدين وفق منظومة رقابية.\n\n• ارتفاع إجمالي المنح النفطية السعودية لليمن منذ عام 2018 إلى نحو 1.18 مليار دولار عبر 6 منح.\n\n-"
+      },
+      "source": {
+        "name": {
+          "en": "@SaudiNews50",
+          "ar": "@SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131070346157580729"
+      },
+      "publishedAt": "2026-12-10T16:55:38.000Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZMVLloWgAAnMI5.jpg"
+    },
+    {
+      "id": "s-2131068757107769672",
+      "category": "politics",
+      "title": {
+        "en": "الرئيس ترامب يوقع على أمر تنفيذي يهدف إلى تشديد العقوبات على الجرائم العنيفة، وبعد توقيعه يعلق :\n\n\"هل تعتقدون أن جو بايدن يمكنه فعل ذلك؟\". https://t.co/NgQ73YOj2j",
+        "ar": "الرئيس ترامب يوقع على أمر تنفيذي يهدف إلى تشديد العقوبات على الجرائم العنيفة، وبعد توقيعه يعلق :\n\n\"هل تعتقدون أن جو بايدن يمكنه فعل ذلك؟\". https://t.co/NgQ73YOj2j"
+      },
+      "summary": {
+        "en": "الرئيس ترامب يوقع على أمر تنفيذي يهدف إلى تشديد العقوبات على الجرائم العنيفة، وبعد توقيعه يعلق :\n\n\"هل تعتقدون أن جو بايدن يمكنه فعل ذلك؟\". https://t.co/NgQ73YOj2j",
+        "ar": "الرئيس ترامب يوقع على أمر تنفيذي يهدف إلى تشديد العقوبات على الجرائم العنيفة، وبعد توقيعه يعلق :\n\n\"هل تعتقدون أن جو بايدن يمكنه فعل ذلك؟\". https://t.co/NgQ73YOj2j"
+      },
+      "source": {
+        "name": {
+          "en": "@mfu46",
+          "ar": "@mfu46"
+        },
+        "url": "https://x.com/mfu46/status/2131068757107769672"
+      },
+      "publishedAt": "2026-12-10T16:49:19.000Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131059362365927424/img/y6Y12DhUAFi1vLhz.jpg"
+    },
+    {
+      "id": "s-2131064754990907901",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🚨🚨 عاجل — ESPN:\n\nتعثر مفاوضات تجديد عقد أليكسيس ماك أليستر مع ليفربول!🤯\n\nالعرض الذي قدمه النادي قبل أكثر من شهر لم يلبِّ تطلعات اللاعب، ورحيله وارد ما لم يقدم ليفربول عرضًا أفضل بكثير.\n\n😱😱😱😱😱😱😱😱😱😱❌❌❌❌❌ https://t.co/XOPcTmjpgb",
+        "ar": "🚨🚨🚨🚨🚨🚨 عاجل — ESPN:\n\nتعثر مفاوضات تجديد عقد أليكسيس ماك أليستر مع ليفربول!🤯\n\nالعرض الذي قدمه النادي قبل أكثر من شهر لم يلبِّ تطلعات اللاعب، ورحيله وارد ما لم يقدم ليفربول عرضًا أفضل بكثير.\n\n😱😱😱😱😱😱😱😱😱😱❌❌❌❌❌ https://t.co/XOPcTmjpgb"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🚨🚨 عاجل — ESPN:\n\nتعثر مفاوضات تجديد عقد أليكسيس ماك أليستر مع ليفربول!🤯\n\nالعرض الذي قدمه النادي قبل أكثر من شهر لم يلبِّ تطلعات اللاعب، ورحيله وارد ما لم يقدم ليفربول عرضًا أفضل بكثير.\n\n😱😱😱😱😱😱😱😱😱😱❌❌❌❌❌ https://t.co/XOPcTmjpgb",
+        "ar": "🚨🚨🚨🚨🚨🚨 عاجل — ESPN:\n\nتعثر مفاوضات تجديد عقد أليكسيس ماك أليستر مع ليفربول!🤯\n\nالعرض الذي قدمه النادي قبل أكثر من شهر لم يلبِّ تطلعات اللاعب، ورحيله وارد ما لم يقدم ليفربول عرضًا أفضل بكثير.\n\n😱😱😱😱😱😱😱😱😱😱❌❌❌❌❌ https://t.co/XOPcTmjpgb"
+      },
+      "source": {
+        "name": {
+          "en": "@1SMi_",
+          "ar": "@1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131064754990907901"
+      },
+      "publishedAt": "2026-12-10T16:33:25.000Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZMQGPOWcAAVzY7.jpg"
+    },
+    {
+      "id": "s-2131062286894952825",
+      "category": "saudi",
+      "title": {
+        "en": "التحالف: \n\nتدمير معسكر تدريبي وموقع لانطلاق العمليات العدائية للميليشيا الحوثية الإرهابية. https://t.co/C9mfjdom5e",
+        "ar": "التحالف: \n\nتدمير معسكر تدريبي وموقع لانطلاق العمليات العدائية للميليشيا الحوثية الإرهابية. https://t.co/C9mfjdom5e"
+      },
+      "summary": {
+        "en": "التحالف: \n\nتدمير معسكر تدريبي وموقع لانطلاق العمليات العدائية للميليشيا الحوثية الإرهابية. https://t.co/C9mfjdom5e",
+        "ar": "التحالف: \n\nتدمير معسكر تدريبي وموقع لانطلاق العمليات العدائية للميليشيا الحوثية الإرهابية. https://t.co/C9mfjdom5e"
+      },
+      "source": {
+        "name": {
+          "en": "@CJFCSpox",
+          "ar": "@CJFCSpox"
+        },
+        "url": "https://x.com/CJFCSpox/status/2131062286894952825"
+      },
+      "publishedAt": "2026-12-10T16:23:37.000Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131062242242084864/img/9myFmVM0oRIIs7Y0.jpg"
+    },
+    {
+      "id": "s-2131060148718239889",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nغياب محمد العويس وناصر الدوسري عن لقاء #الهلال والخلود!❌🔵 https://t.co/CIwne3JofX",
+        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nغياب محمد العويس وناصر الدوسري عن لقاء #الهلال والخلود!❌🔵 https://t.co/CIwne3JofX"
+      },
+      "summary": {
+        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nغياب محمد العويس وناصر الدوسري عن لقاء #الهلال والخلود!❌🔵 https://t.co/CIwne3JofX",
+        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nغياب محمد العويس وناصر الدوسري عن لقاء #الهلال والخلود!❌🔵 https://t.co/CIwne3JofX"
+      },
+      "source": {
+        "name": {
+          "en": "@1SMi_",
+          "ar": "@1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131060148718239889"
+      },
+      "publishedAt": "2026-12-10T16:15:07.000Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZML5vqWEAArEZQ.jpg"
+    },
+    {
+      "id": "s-2131057288782008701",
+      "category": "saudi",
+      "title": {
+        "en": "عاجل:\n\nولي العهد خلال تشريفه حفل زواج الأمير فيصل بن أحمد بن سلمان بن عبدالعزيز على كريمة صاحب الأمير بندر بن خالد بن فيصل بن عبدالعزيز.\n\n- https://t.co/s8li3SlesO",
+        "ar": "عاجل:\n\nولي العهد خلال تشريفه حفل زواج الأمير فيصل بن أحمد بن سلمان بن عبدالعزيز على كريمة صاحب الأمير بندر بن خالد بن فيصل بن عبدالعزيز.\n\n- https://t.co/s8li3SlesO"
+      },
+      "summary": {
+        "en": "عاجل:\n\nولي العهد خلال تشريفه حفل زواج الأمير فيصل بن أحمد بن سلمان بن عبدالعزيز على كريمة صاحب الأمير بندر بن خالد بن فيصل بن عبدالعزيز.\n\n- https://t.co/s8li3SlesO",
+        "ar": "عاجل:\n\nولي العهد خلال تشريفه حفل زواج الأمير فيصل بن أحمد بن سلمان بن عبدالعزيز على كريمة صاحب الأمير بندر بن خالد بن فيصل بن عبدالعزيز.\n\n- https://t.co/s8li3SlesO"
+      },
+      "source": {
+        "name": {
+          "en": "@SaudiNews50",
+          "ar": "@SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131057288782008701"
+      },
+      "publishedAt": "2026-12-10T16:03:45.000Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZMJRKGXoAAevqd.jpg"
+    },
+    {
+      "id": "s-20261210-1855-kitco-live",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,743.60 an ounce, down $88.10 (-2.30%)",
+        "ar": "Gold at $3,743.60 an ounce, down $88.10 (-2.30%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 10 2026 10:55 NY time (6:55 PM Riyadh): $3,743.60/oz, -88.10 (-2.30%); ask 3,745.60; $120.36/g (-2.83). Day's range 3,730.30–3,842.60. Converted at the 3.75 SAR peg: SAR 14,038.50/oz (-330.38) and SAR 451.35/g.",
+        "ar": "Kitco spot bid, Dec 10 2026 10:55 NY time (6:55 PM Riyadh): $3,743.60/oz, -88.10 (-2.30%); ask 3,745.60; $120.36/g (-2.83). Day's range 3,730.30–3,842.60. Converted at the 3.75 SAR peg: SAR 14,038.50/oz (-330.38) and SAR 451.35/g."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "Kitco"
+        },
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-10T19:02:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-axios-tiktok",
+      "category": "tech",
+      "title": {
+        "en": "Scoop: TikTok investors haven't yet paid $10 billion to the U.S. government",
+        "ar": "Scoop: TikTok investors haven't yet paid $10 billion to the U.S. government"
+      },
+      "summary": {
+        "en": "President Trump on Monday was asked about reports that the White House was using $300 million from TikTok's child privacy settlement to fund construction projects in Washington, D.C.",
+        "ar": "President Trump on Monday was asked about reports that the White House was using $300 million from TikTok's child privacy settlement to fund construction projects in Washington, D.C."
+      },
+      "source": {
+        "name": {
+          "en": "Axios",
+          "ar": "Axios"
+        },
+        "url": "https://www.axios.com/technology/2026/12/10"
+      },
+      "publishedAt": "2026-12-10T19:02:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131054661100793987",
+      "category": "politics",
+      "title": {
+        "en": "القوات المسلحة اليمنية تعلن تنفيذ 900 عملية استهداف ضد الحوثيين خلال الساعات الماضية.",
+        "ar": "القوات المسلحة اليمنية تعلن تنفيذ 900 عملية استهداف ضد الحوثيين خلال الساعات الماضية."
+      },
+      "summary": {
+        "en": "القوات المسلحة اليمنية تعلن تنفيذ 900 عملية استهداف ضد الحوثيين خلال الساعات الماضية.",
+        "ar": "القوات المسلحة اليمنية تعلن تنفيذ 900 عملية استهداف ضد الحوثيين خلال الساعات الماضية."
+      },
+      "source": {
+        "name": {
+          "en": "@SaudiNews50",
+          "ar": "@SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131054661100793987"
+      },
+      "publishedAt": "2026-12-10T15:53:18Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "sports-2131054552707186699",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🚨— TALK SPORT /\n\nبرشلونة يتواصل مع ممثلي إيرلينغ هالاند وإدارة مانشستر سيتي، خلال تواجده في إسبانيا لخوض مواجهة دوري أبطال أوروبا.\n\nحتى الآن، لا يوجد أي اتفاق بين هالاند وبرشلونة أو أي نادٍ آخر بشأن مستقبله في عام 2027م\n\n😱😱😱😱😱😱😱😱😱😱😱😱😱😱😱 https://t.co/GOAgCcOMUr",
+        "ar": "🚨🚨🚨🚨🚨— TALK SPORT /\n\nبرشلونة يتواصل مع ممثلي إيرلينغ هالاند وإدارة مانشستر سيتي، خلال تواجده في إسبانيا لخوض مواجهة دوري أبطال أوروبا.\n\nحتى الآن، لا يوجد أي اتفاق بين هالاند وبرشلونة أو أي نادٍ آخر بشأن مستقبله في عام 2027م\n\n😱😱😱😱😱😱😱😱😱😱😱😱😱😱😱 https://t.co/GOAgCcOMUr"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🚨— TALK SPORT /\n\nبرشلونة يتواصل مع ممثلي إيرلينغ هالاند وإدارة مانشستر سيتي، خلال تواجده في إسبانيا لخوض مواجهة دوري أبطال أوروبا.\n\nحتى الآن، لا يوجد أي اتفاق بين هالاند وبرشلونة أو أي نادٍ آخر بشأن مستقبله في عام 2027م\n\n😱😱😱😱😱😱😱😱😱😱😱😱😱😱😱 https://t.co/GOAgCcOMUr",
+        "ar": "🚨🚨🚨🚨🚨— TALK SPORT /\n\nبرشلونة يتواصل مع ممثلي إيرلينغ هالاند وإدارة مانشستر سيتي، خلال تواجده في إسبانيا لخوض مواجهة دوري أبطال أوروبا.\n\nحتى الآن، لا يوجد أي اتفاق بين هالاند وبرشلونة أو أي نادٍ آخر بشأن مستقبله في عام 2027م\n\n😱😱😱😱😱😱😱😱😱😱😱😱😱😱😱 https://t.co/GOAgCcOMUr"
+      },
+      "source": {
+        "name": {
+          "en": "@1SMi_",
+          "ar": "@1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131054552707186699"
+      },
+      "publishedAt": "2026-12-10T15:52:53Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZMG0OKWYAADJnX.jpg"
+    },
+    {
+      "id": "sports-2131053782259696083",
+      "category": "sports",
+      "title": {
+        "en": "شوط اول عنابي هدفين للفيصلي على الخليج\n\nعنابي سدير يضرب وبقـوة ويتقدم بـالهدفين!!!!\n\n😨😨😨😨😨🤎🤎🤎🤎🤎🤎🤎🤎 https://t.co/e4XV7FreWl",
+        "ar": "شوط اول عنابي هدفين للفيصلي على الخليج\n\nعنابي سدير يضرب وبقـوة ويتقدم بـالهدفين!!!!\n\n😨😨😨😨😨🤎🤎🤎🤎🤎🤎🤎🤎 https://t.co/e4XV7FreWl"
+      },
+      "summary": {
+        "en": "شوط اول عنابي هدفين للفيصلي على الخليج\n\nعنابي سدير يضرب وبقـوة ويتقدم بـالهدفين!!!!\n\n😨😨😨😨😨🤎🤎🤎🤎🤎🤎🤎🤎 https://t.co/e4XV7FreWl",
+        "ar": "شوط اول عنابي هدفين للفيصلي على الخليج\n\nعنابي سدير يضرب وبقـوة ويتقدم بـالهدفين!!!!\n\n😨😨😨😨😨🤎🤎🤎🤎🤎🤎🤎🤎 https://t.co/e4XV7FreWl"
+      },
+      "source": {
+        "name": {
+          "en": "@1SMi_",
+          "ar": "@1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131053782259696083"
+      },
+      "publishedAt": "2026-12-10T15:49:49Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131049774279254016/img/ENgI8QLOTAdUvGDi.jpg"
+    },
+    {
+      "id": "s-2131053602030465178",
+      "category": "saudi",
+      "title": {
+        "en": "سماء السعودية تتزيّن اليوم بهلال شهر رجب.\n\n(فلكية جدة)\n\n- https://t.co/soxeACErC3",
+        "ar": "سماء السعودية تتزيّن اليوم بهلال شهر رجب.\n\n(فلكية جدة)\n\n- https://t.co/soxeACErC3"
+      },
+      "summary": {
+        "en": "سماء السعودية تتزيّن اليوم بهلال شهر رجب.\n\n(فلكية جدة)\n\n- https://t.co/soxeACErC3",
+        "ar": "سماء السعودية تتزيّن اليوم بهلال شهر رجب.\n\n(فلكية جدة)\n\n- https://t.co/soxeACErC3"
+      },
+      "source": {
+        "name": {
+          "en": "@SaudiNews50",
+          "ar": "@SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131053602030465178"
+      },
+      "publishedAt": "2026-12-10T15:49:06Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZMF8uUXYAAOlnx.jpg"
+    },
+    {
+      "id": "s-2131051952892965264",
+      "category": "saudi",
+      "title": {
+        "en": "طيران الرياض يعلن تحديثات بشأن جدول الرحلات:\n\n• إلغاء وإعادة جدولة بعض الرحلات إلى عدد من الوجهات خلال الفترة المقبلة.\n\n• مواصلة العمل على إعادة بناء شبكة الوجهات.\n\n• تقديم خيارات مرنة لاسترداد قيمة التذاكر.\n\n• إتاحة إعادة الحجز دون أي رسوم إضافية.\n\n• إبلاغ المسافرين المتأثرين عبر البريد الإلكتروني أو الرسائل النصية أو جهات الحجز.\n\n• إتاحة متابعة المستجدات والخيارات عبر التطبيق والموقع الإلكتروني.\n\n-",
+        "ar": "طيران الرياض يعلن تحديثات بشأن جدول الرحلات:\n\n• إلغاء وإعادة جدولة بعض الرحلات إلى عدد من الوجهات خلال الفترة المقبلة.\n\n• مواصلة العمل على إعادة بناء شبكة الوجهات.\n\n• تقديم خيارات مرنة لاسترداد قيمة التذاكر.\n\n• إتاحة إعادة الحجز دون أي رسوم إضافية.\n\n• إبلاغ المسافرين المتأثرين عبر البريد الإلكتروني أو الرسائل النصية أو جهات الحجز.\n\n• إتاحة متابعة المستجدات والخيارات عبر التطبيق والموقع الإلكتروني.\n\n-"
+      },
+      "summary": {
+        "en": "طيران الرياض يعلن تحديثات بشأن جدول الرحلات:\n\n• إلغاء وإعادة جدولة بعض الرحلات إلى عدد من الوجهات خلال الفترة المقبلة.\n\n• مواصلة العمل على إعادة بناء شبكة الوجهات.\n\n• تقديم خيارات مرنة لاسترداد قيمة التذاكر.\n\n• إتاحة إعادة الحجز دون أي رسوم إضافية.\n\n• إبلاغ المسافرين المتأثرين عبر البريد الإلكتروني أو الرسائل النصية أو جهات الحجز.\n\n• إتاحة متابعة المستجدات والخيارات عبر التطبيق والموقع الإلكتروني.\n\n-",
+        "ar": "طيران الرياض يعلن تحديثات بشأن جدول الرحلات:\n\n• إلغاء وإعادة جدولة بعض الرحلات إلى عدد من الوجهات خلال الفترة المقبلة.\n\n• مواصلة العمل على إعادة بناء شبكة الوجهات.\n\n• تقديم خيارات مرنة لاسترداد قيمة التذاكر.\n\n• إتاحة إعادة الحجز دون أي رسوم إضافية.\n\n• إبلاغ المسافرين المتأثرين عبر البريد الإلكتروني أو الرسائل النصية أو جهات الحجز.\n\n• إتاحة متابعة المستجدات والخيارات عبر التطبيق والموقع الإلكتروني.\n\n-"
+      },
+      "source": {
+        "name": {
+          "en": "@SaudiNews50",
+          "ar": "@SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131051952892965264"
+      },
+      "publishedAt": "2026-12-10T15:42:33Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZMEa6dXoAEcDxC.jpg"
+    },
+    {
+      "id": "sports-2131046256147374530",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨— رسميًا :\n\nصفوان الجهني رجل مباراة ابها والرياض!✅ https://t.co/xnEtx2YYzH",
+        "ar": "🚨🚨🚨— رسميًا :\n\nصفوان الجهني رجل مباراة ابها والرياض!✅ https://t.co/xnEtx2YYzH"
+      },
+      "summary": {
+        "en": "🚨🚨🚨— رسميًا :\n\nصفوان الجهني رجل مباراة ابها والرياض!✅ https://t.co/xnEtx2YYzH",
+        "ar": "🚨🚨🚨— رسميًا :\n\nصفوان الجهني رجل مباراة ابها والرياض!✅ https://t.co/xnEtx2YYzH"
+      },
+      "source": {
+        "name": {
+          "en": "@1SMi_",
+          "ar": "@1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131046256147374530"
+      },
+      "publishedAt": "2026-12-10T15:19:55Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZL_RZSXEAAW1cX.jpg"
+    },
+    {
+      "id": "sports-2131043531280032087",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🚨🗣️ خوان سيباستيان فيرون عن نيكو باز:\n\nأرى فيه أشياء لم أرها سوى في ميسي ومارادونا.\n\nنيكو باز ساهم في 22 هدفًا هذا الموسم، بمعدل مساهمة تهديفية كل 75 دقيقة. https://t.co/PG2sXxh2fq",
+        "ar": "🚨🚨🚨🚨🚨🗣️ خوان سيباستيان فيرون عن نيكو باز:\n\nأرى فيه أشياء لم أرها سوى في ميسي ومارادونا.\n\nنيكو باز ساهم في 22 هدفًا هذا الموسم، بمعدل مساهمة تهديفية كل 75 دقيقة. https://t.co/PG2sXxh2fq"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🚨🗣️ خوان سيباستيان فيرون عن نيكو باز:\n\nأرى فيه أشياء لم أرها سوى في ميسي ومارادونا.\n\nنيكو باز ساهم في 22 هدفًا هذا الموسم، بمعدل مساهمة تهديفية كل 75 دقيقة. https://t.co/PG2sXxh2fq",
+        "ar": "🚨🚨🚨🚨🚨🗣️ خوان سيباستيان فيرون عن نيكو باز:\n\nأرى فيه أشياء لم أرها سوى في ميسي ومارادونا.\n\nنيكو باز ساهم في 22 هدفًا هذا الموسم، بمعدل مساهمة تهديفية كل 75 دقيقة. https://t.co/PG2sXxh2fq"
+      },
+      "source": {
+        "name": {
+          "en": "@1SMi_",
+          "ar": "@1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131043531280032087"
+      },
+      "publishedAt": "2026-12-10T15:09:05Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZL8yvwWwAAZNrb.jpg"
+    },
+    {
+      "id": "s-2131043038596075782",
+      "category": "tech",
+      "title": {
+        "en": "هواوي تطلق Pura X Max و Watch Air و سماعات و تابلت وراوتر جديد عالميًا .. المواصفات & المميزات & الأسعار ⬇️\nhttps://t.co/NFooObIVB9 https://t.co/Fax3zjugQf",
+        "ar": "هواوي تطلق Pura X Max و Watch Air و سماعات و تابلت وراوتر جديد عالميًا .. المواصفات & المميزات & الأسعار ⬇️\nhttps://t.co/NFooObIVB9 https://t.co/Fax3zjugQf"
+      },
+      "summary": {
+        "en": "هواوي تطلق Pura X Max و Watch Air و سماعات و تابلت وراوتر جديد عالميًا .. المواصفات & المميزات & الأسعار ⬇️\nhttps://t.co/NFooObIVB9 https://t.co/Fax3zjugQf",
+        "ar": "هواوي تطلق Pura X Max و Watch Air و سماعات و تابلت وراوتر جديد عالميًا .. المواصفات & المميزات & الأسعار ⬇️\nhttps://t.co/NFooObIVB9 https://t.co/Fax3zjugQf"
+      },
+      "source": {
+        "name": {
+          "en": "@SaudiAndroid",
+          "ar": "@SaudiAndroid"
+        },
+        "url": "https://x.com/SaudiAndroid/status/2131043038596075782"
+      },
+      "publishedAt": "2026-12-10T15:07:07Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZL8WBLWMAEPbX8.jpg"
+    },
+    {
+      "id": "s-2131040612317040755",
+      "category": "saudi",
+      "title": {
+        "en": "ابتداءً من 22 ديسمبر الجاري..\n\nطيران ناس يطلق رحلات مباشرة بين أبها والقاهرة بواقع 3 رحلات أسبوعياً.",
+        "ar": "ابتداءً من 22 ديسمبر الجاري..\n\nطيران ناس يطلق رحلات مباشرة بين أبها والقاهرة بواقع 3 رحلات أسبوعياً."
+      },
+      "summary": {
+        "en": "ابتداءً من 22 ديسمبر الجاري..\n\nطيران ناس يطلق رحلات مباشرة بين أبها والقاهرة بواقع 3 رحلات أسبوعياً.",
+        "ar": "ابتداءً من 22 ديسمبر الجاري..\n\nطيران ناس يطلق رحلات مباشرة بين أبها والقاهرة بواقع 3 رحلات أسبوعياً."
+      },
+      "source": {
+        "name": {
+          "en": "@SaudiNews50",
+          "ar": "@SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131040612317040755"
+      },
+      "publishedAt": "2026-12-10T14:57:29Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "forwife-2131039485987320202",
+      "category": "forwife",
+      "title": {
+        "en": "A blow from bubu 💕 https://t.co/Hb9zLp9KPM",
+        "ar": "A blow from bubu 💕 https://t.co/Hb9zLp9KPM"
+      },
+      "summary": {
+        "en": "A blow from bubu 💕 https://t.co/Hb9zLp9KPM",
+        "ar": "A blow from bubu 💕 https://t.co/Hb9zLp9KPM"
+      },
+      "source": {
+        "name": {
+          "en": "X · @BubuDuduCloud",
+          "ar": "X · @BubuDuduCloud"
+        },
+        "url": "https://x.com/BubuDuduCloud/status/2131039485987320202"
+      },
+      "publishedAt": "2026-12-10T14:53:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZL5AnFXsAA9LI_.jpg"
+    },
+    {
+      "id": "s-2131036161048969240",
+      "category": "politics",
+      "title": {
+        "en": "وزير الخارجية الأمريكي:\n\nإيران تقف وراء جميع المشكلات في الشرق الأوسط، ولو لم تستخدم عائدات النفط والغاز في تمويل الإرهاب، لكانت المنطقة في حال أفضل بكثير.",
+        "ar": "وزير الخارجية الأمريكي:\n\nإيران تقف وراء جميع المشكلات في الشرق الأوسط، ولو لم تستخدم عائدات النفط والغاز في تمويل الإرهاب، لكانت المنطقة في حال أفضل بكثير."
+      },
+      "summary": {
+        "en": "وزير الخارجية الأمريكي:\n\nإيران تقف وراء جميع المشكلات في الشرق الأوسط، ولو لم تستخدم عائدات النفط والغاز في تمويل الإرهاب، لكانت المنطقة في حال أفضل بكثير.",
+        "ar": "وزير الخارجية الأمريكي:\n\nإيران تقف وراء جميع المشكلات في الشرق الأوسط، ولو لم تستخدم عائدات النفط والغاز في تمويل الإرهاب، لكانت المنطقة في حال أفضل بكثير."
+      },
+      "source": {
+        "name": {
+          "en": "@SaudiNews50",
+          "ar": "@SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131036161048969240"
+      },
+      "publishedAt": "2026-12-10T14:39:48Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-1830-arabnews-tasi",
+      "category": "economy",
+      "title": {
+        "en": "Closing Bell: Saudi stocks rebound as TASI edges up 0.18% to 10,146",
+        "ar": "Closing Bell: Saudi stocks rebound as TASI edges up 0.18% to 10,146"
+      },
+      "summary": {
+        "en": "Saudi Arabia’s Tadawul All Share Index increased by 0.18%, closing at 10,145.93 points on Thursday.",
+        "ar": "Saudi Arabia’s Tadawul All Share Index increased by 0.18%, closing at 10,145.93 points on Thursday."
+      },
+      "source": {
+        "name": {
+          "en": "Arab News",
+          "ar": "Arab News"
+        },
+        "url": "https://www.arabnews.com/business/closing-bell-saudi-stocks-rebound-as-tasi-edges-up-018-to-10146-3015978"
+      },
+      "publishedAt": "2026-12-10T17:35:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/arabnews-import/2022/03/3096531-1228877596.jpg"
+    },
+    {
+      "id": "s-2131034742103462211",
+      "category": "politics",
+      "title": {
+        "en": "ترمب: \n\nأردنا إيصال الأسلحة إلى المتظاهرين الإيرانيين عبر الأكراد، لكنهم لم يفعلوا ذلك، وأنا غير راضٍ عنهم.",
+        "ar": "ترمب: \n\nأردنا إيصال الأسلحة إلى المتظاهرين الإيرانيين عبر الأكراد، لكنهم لم يفعلوا ذلك، وأنا غير راضٍ عنهم."
+      },
+      "summary": {
+        "en": "ترمب: \n\nأردنا إيصال الأسلحة إلى المتظاهرين الإيرانيين عبر الأكراد، لكنهم لم يفعلوا ذلك، وأنا غير راضٍ عنهم.",
+        "ar": "ترمب: \n\nأردنا إيصال الأسلحة إلى المتظاهرين الإيرانيين عبر الأكراد، لكنهم لم يفعلوا ذلك، وأنا غير راضٍ عنهم."
+      },
+      "source": {
+        "name": {
+          "en": "@SaudiNews50",
+          "ar": "@SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131034742103462211"
+      },
+      "publishedAt": "2026-12-10T14:34:09Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-1900-stockbiz-cpi",
+      "category": "economy",
+      "title": {
+        "en": "US inflation hits 3.7%, sending the dollar higher as gold and Bitcoin reverse course",
+        "ar": "US inflation hits 3.7%, sending the dollar higher as gold and Bitcoin reverse course"
+      },
+      "summary": {
+        "en": "US inflation remained at 3.7% in November 2026, matching the level recorded in September and marking the highest reading since May 2026. While headline inflation was unchanged, core inflation rose from 2.6% to 2.9%, indicating that price pressures remain persistent.",
+        "ar": "US inflation remained at 3.7% in November 2026, matching the level recorded in September and marking the highest reading since May 2026. While headline inflation was unchanged, core inflation rose from 2.6% to 2.9%, indicating that price pressures remain persistent."
+      },
+      "source": {
+        "name": {
+          "en": "Stockbiz",
+          "ar": "Stockbiz"
+        },
+        "url": "https://stockbiz.vn/en/news/us-inflation-hits-37-sending-the-dollar-higher-as-gold-and-bitcoin-reverse-course/43113539"
+      },
+      "publishedAt": "2026-12-10T21:03:00+07:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://static.fireant.vn/Upload/20261210/images/c111ad3729204ccf96dd380a7d9f000920261210210329.jpg?width=1200"
+    },
+    {
+      "id": "sports-2131019338622873677",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨 عاجـل — حالة جدلية :\n\nالحكم قرر في هذه اللقطة إشهار بطاقة صفراء ثانية على لاعب الرياض ليُطرد بعد هذا التدخل ضد لاعب أبها، رايكم 😨🔵؟؟ https://t.co/to2F02btv2",
+        "ar": "🚨🚨🚨 عاجـل — حالة جدلية :\n\nالحكم قرر في هذه اللقطة إشهار بطاقة صفراء ثانية على لاعب الرياض ليُطرد بعد هذا التدخل ضد لاعب أبها، رايكم 😨🔵؟؟ https://t.co/to2F02btv2"
+      },
+      "summary": {
+        "en": "🚨🚨🚨 عاجـل — حالة جدلية :\n\nالحكم قرر في هذه اللقطة إشهار بطاقة صفراء ثانية على لاعب الرياض ليُطرد بعد هذا التدخل ضد لاعب أبها، رايكم 😨🔵؟؟ https://t.co/to2F02btv2",
+        "ar": "🚨🚨🚨 عاجـل — حالة جدلية :\n\nالحكم قرر في هذه اللقطة إشهار بطاقة صفراء ثانية على لاعب الرياض ليُطرد بعد هذا التدخل ضد لاعب أبها، رايكم 😨🔵؟؟ https://t.co/to2F02btv2"
+      },
+      "source": {
+        "name": {
+          "en": "@1SMi_",
+          "ar": "@1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131019338622873677"
+      },
+      "publishedAt": "2026-12-10T13:32:57Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131016366039678976/img/CYcoYmSn9MyxVkoY.jpg"
+    },
+    {
+      "id": "sports-2131014982196412750",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nدونييل مالين يفوز بجائزة لاعب شهر نوفمبر في الدوري الإيطالي!🟠✅ https://t.co/9cxxP7czHC",
+        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nدونييل مالين يفوز بجائزة لاعب شهر نوفمبر في الدوري الإيطالي!🟠✅ https://t.co/9cxxP7czHC"
+      },
+      "summary": {
+        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nدونييل مالين يفوز بجائزة لاعب شهر نوفمبر في الدوري الإيطالي!🟠✅ https://t.co/9cxxP7czHC",
+        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nدونييل مالين يفوز بجائزة لاعب شهر نوفمبر في الدوري الإيطالي!🟠✅ https://t.co/9cxxP7czHC"
+      },
+      "source": {
+        "name": {
+          "en": "@1SMi_",
+          "ar": "@1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131014982196412750"
+      },
+      "publishedAt": "2026-12-10T13:15:38Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZLi09aXMAA3E49.jpg"
+    },
+    {
+      "id": "s-2131014843477987370",
+      "category": "ai",
+      "title": {
+        "en": "مجلة TIME تختار داريو أمودي، الرئيس التنفيذي والمؤسس المشارك لشركة أنثروبيك، كشخصية العام 2026، تقديرًا لدوره البارز في قيادة تطور الذكاء الاصطناعي. https://t.co/IvfOkzoNbu",
+        "ar": "مجلة TIME تختار داريو أمودي، الرئيس التنفيذي والمؤسس المشارك لشركة أنثروبيك، كشخصية العام 2026، تقديرًا لدوره البارز في قيادة تطور الذكاء الاصطناعي. https://t.co/IvfOkzoNbu"
+      },
+      "summary": {
+        "en": "مجلة TIME تختار داريو أمودي، الرئيس التنفيذي والمؤسس المشارك لشركة أنثروبيك، كشخصية العام 2026، تقديرًا لدوره البارز في قيادة تطور الذكاء الاصطناعي. https://t.co/IvfOkzoNbu",
+        "ar": "مجلة TIME تختار داريو أمودي، الرئيس التنفيذي والمؤسس المشارك لشركة أنثروبيك، كشخصية العام 2026، تقديرًا لدوره البارز في قيادة تطور الذكاء الاصطناعي. https://t.co/IvfOkzoNbu"
+      },
+      "source": {
+        "name": {
+          "en": "@mfu46",
+          "ar": "@mfu46"
+        },
+        "url": "https://x.com/mfu46/status/2131014843477987370"
+      },
+      "publishedAt": "2026-12-10T13:15:05Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZLisaIWAAEZzr4.jpg"
+    },
+    {
+      "id": "s-2131012571998122208",
+      "category": "saudi",
+      "title": {
+        "en": "وزارة الحج تعلن إتاحة حجز باقات العمرة مباشرة عبر تطبيق نسك، وتشمل الخدمات:\n\n• إصدار تأشيرة العمرة إلكترونيًا بالتكامل مع وزارة الخارجية.\n\n• حجز رحلات الطيران وتحديد مواعيد الذهاب والعودة.\n\n• حجز الفنادق في مكة المكرمة والمدينة المنورة.\n\n• توفير خدمات الإعاشة.\n\n• توفير خدمات النقل والتنقل بين المدن.\n\n• حجز زيارة الروضة الشريفة.\n\n• زيارة المواقع التراثية والإثرائية.\n\n• متابعة الحجوزات وحالة طلبات التأشيرة.\n\n• استكمال جميع إجراءات الحجز إلكترونيًا.\n\n• استمرار إتاحة الحجز عبر منصات السفر العالمية المعتمدة.\n\n-",
+        "ar": "وزارة الحج تعلن إتاحة حجز باقات العمرة مباشرة عبر تطبيق نسك، وتشمل الخدمات:\n\n• إصدار تأشيرة العمرة إلكترونيًا بالتكامل مع وزارة الخارجية.\n\n• حجز رحلات الطيران وتحديد مواعيد الذهاب والعودة.\n\n• حجز الفنادق في مكة المكرمة والمدينة المنورة.\n\n• توفير خدمات الإعاشة.\n\n• توفير خدمات النقل والتنقل بين المدن.\n\n• حجز زيارة الروضة الشريفة.\n\n• زيارة المواقع التراثية والإثرائية.\n\n• متابعة الحجوزات وحالة طلبات التأشيرة.\n\n• استكمال جميع إجراءات الحجز إلكترونيًا.\n\n• استمرار إتاحة الحجز عبر منصات السفر العالمية المعتمدة.\n\n-"
+      },
+      "summary": {
+        "en": "وزارة الحج تعلن إتاحة حجز باقات العمرة مباشرة عبر تطبيق نسك، وتشمل الخدمات:\n\n• إصدار تأشيرة العمرة إلكترونيًا بالتكامل مع وزارة الخارجية.\n\n• حجز رحلات الطيران وتحديد مواعيد الذهاب والعودة.\n\n• حجز الفنادق في مكة المكرمة والمدينة المنورة.\n\n• توفير خدمات الإعاشة.\n\n• توفير خدمات النقل والتنقل بين المدن.\n\n• حجز زيارة الروضة الشريفة.\n\n• زيارة المواقع التراثية والإثرائية.\n\n• متابعة الحجوزات وحالة طلبات التأشيرة.\n\n• استكمال جميع إجراءات الحجز إلكترونيًا.\n\n• استمرار إتاحة الحجز عبر منصات السفر العالمية المعتمدة.\n\n-",
+        "ar": "وزارة الحج تعلن إتاحة حجز باقات العمرة مباشرة عبر تطبيق نسك، وتشمل الخدمات:\n\n• إصدار تأشيرة العمرة إلكترونيًا بالتكامل مع وزارة الخارجية.\n\n• حجز رحلات الطيران وتحديد مواعيد الذهاب والعودة.\n\n• حجز الفنادق في مكة المكرمة والمدينة المنورة.\n\n• توفير خدمات الإعاشة.\n\n• توفير خدمات النقل والتنقل بين المدن.\n\n• حجز زيارة الروضة الشريفة.\n\n• زيارة المواقع التراثية والإثرائية.\n\n• متابعة الحجوزات وحالة طلبات التأشيرة.\n\n• استكمال جميع إجراءات الحجز إلكترونيًا.\n\n• استمرار إتاحة الحجز عبر منصات السفر العالمية المعتمدة.\n\n-"
+      },
+      "source": {
+        "name": {
+          "en": "@SaudiNews50",
+          "ar": "@SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131012571998122208"
+      },
+      "publishedAt": "2026-12-10T13:06:04Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZLgohDXAAAzmlV.jpg"
+    },
+    {
+      "id": "s-20261210-1544-alyaum-tasi",
+      "category": "economy",
+      "title": {
+        "en": "مؤشر سوق الأسهم السعودية يغلق مرتفعا 0.2% اليوم الخميس",
+        "ar": "مؤشر سوق الأسهم السعودية يغلق مرتفعا 0.2% اليوم الخميس"
+      },
+      "summary": {
+        "en": "أنهى مؤشر سوق الأسهم السعودية الرئيسي، تاسي، تعاملات اليوم الخميس، على ارتفاع بنسبة 0.2% عند 10145 نقطة، وبتداولات بلغت، 3 مليارات ريال.",
+        "ar": "أنهى مؤشر سوق الأسهم السعودية الرئيسي، تاسي، تعاملات اليوم الخميس، على ارتفاع بنسبة 0.2% عند 10145 نقطة، وبتداولات بلغت، 3 مليارات ريال."
+      },
+      "source": {
+        "name": {
+          "en": "اليوم",
+          "ar": "اليوم"
+        },
+        "url": "https://www.alyaum.com/articles/6693933/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%A3%D8%B3%D9%87%D9%85/%D9%85%D8%A4%D8%B4%D8%B1-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%8A%D8%BA%D9%84%D9%82-%D9%85%D8%B1%D8%AA%D9%81%D8%B9%D8%A7-02-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3"
+      },
+      "publishedAt": "2026-12-10T15:44:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://www.alyaum.com/uploads/images/2026/12/10/3217309.jpg"
+    },
+    {
+      "id": "s-2131001878099927079",
+      "category": "gold",
+      "title": {
+        "en": "قرار الفيدرالي أمس لم يكن عن 25 نقطة أساس.\nكان عن كلمة لم يقلها: «توقف».\nرفعٌ ثانٍ هذا العام إلى نطاق 4.00%–4.25%، وتوقعات برفعين آخرين في 2027، وتصويت 12 مقابل 0 دون معارض واحد. حين تتفق اللجنة كلها، تخسر السوق ما كانت تراهن عليه: أن يكون داخلها من يدفع نحو التوقف.\nبين سطور البيان ثلاث رسائل:\nالأولى: الفيدرالي لا يرى في الاقتصاد ما يقلقه. حين يصف النشاط بأنه «يتوسع بوتيرة قوية»، فهو لا يخشى أن يدفعه الرفع إلى الركود. الثانية: المستهلك الأمريكي ما زال ينفق، وهذا الإنفاق الصامد يغذي التضخم. الثالثة: «استقرار الأسعار» هو الأولوية، ولو دفعت الأسواق الثمن.\nثم جاءت المفارقة: الذهب.\nالمنطق يقول إن الفائدة الأعلى تضغط على معدن لا يدرّ عائداً. وهذا ما حدث في الدقائق الأولى، إذ تراجع نحو 1%. ثم انقلب الاتجاه وأغلق مرتفعاً نحو 2% قرب 3,830 دولاراً، وهو أعلى مستوى في ثلاثة أسابيع.\nلماذا؟\n1الرفع كان مسعّراً بالكامل، فلم يحمل القرار نفسه مفاجأة.\n2في المؤتمر الصحفي بدا Warsh أقل تشدداً مما توحي به التوقعات المكتوبة.\n3تراجعت عوائد السندات وانعكس اتجاه الدولار، فخفّ الضغط عن الذهب.\nالدرس: السوق لا تتفاعل مع ما يفعله الفيدرالي، بل مع الفرق بين ما فعله وما كانت تتوقعه.\nأين تقف بقية الأصول؟\nالدولار: الفائدة الأعلى تدعمه، لكن أي نبرة أقل تشدداً تكفي لتراجعه، كما رأينا أمس. الأسهم: الاقتصاد القوي يدعم الأرباح، وأسهم النمو مرتفعة التقييم هي الأكثر حساسية للفائدة. الأسواق الناشئة والشركات المثقلة بالديون: السيولة أغلى، والتمويل أصعب.\nالاختبار القادم بيانات التضخم الأمريكية اليوم. إن جاءت أعلى من المتوقع، فقد يتلاشى ارتفاع الذهب بالسرعة نفسها التي جاء بها.",
+        "ar": "قرار الفيدرالي أمس لم يكن عن 25 نقطة أساس.\nكان عن كلمة لم يقلها: «توقف».\nرفعٌ ثانٍ هذا العام إلى نطاق 4.00%–4.25%، وتوقعات برفعين آخرين في 2027، وتصويت 12 مقابل 0 دون معارض واحد. حين تتفق اللجنة كلها، تخسر السوق ما كانت تراهن عليه: أن يكون داخلها من يدفع نحو التوقف.\nبين سطور البيان ثلاث رسائل:\nالأولى: الفيدرالي لا يرى في الاقتصاد ما يقلقه. حين يصف النشاط بأنه «يتوسع بوتيرة قوية»، فهو لا يخشى أن يدفعه الرفع إلى الركود. الثانية: المستهلك الأمريكي ما زال ينفق، وهذا الإنفاق الصامد يغذي التضخم. الثالثة: «استقرار الأسعار» هو الأولوية، ولو دفعت الأسواق الثمن.\nثم جاءت المفارقة: الذهب.\nالمنطق يقول إن الفائدة الأعلى تضغط على معدن لا يدرّ عائداً. وهذا ما حدث في الدقائق الأولى، إذ تراجع نحو 1%. ثم انقلب الاتجاه وأغلق مرتفعاً نحو 2% قرب 3,830 دولاراً، وهو أعلى مستوى في ثلاثة أسابيع.\nلماذا؟\n1الرفع كان مسعّراً بالكامل، فلم يحمل القرار نفسه مفاجأة.\n2في المؤتمر الصحفي بدا Warsh أقل تشدداً مما توحي به التوقعات المكتوبة.\n3تراجعت عوائد السندات وانعكس اتجاه الدولار، فخفّ الضغط عن الذهب.\nالدرس: السوق لا تتفاعل مع ما يفعله الفيدرالي، بل مع الفرق بين ما فعله وما كانت تتوقعه.\nأين تقف بقية الأصول؟\nالدولار: الفائدة الأعلى تدعمه، لكن أي نبرة أقل تشدداً تكفي لتراجعه، كما رأينا أمس. الأسهم: الاقتصاد القوي يدعم الأرباح، وأسهم النمو مرتفعة التقييم هي الأكثر حساسية للفائدة. الأسواق الناشئة والشركات المثقلة بالديون: السيولة أغلى، والتمويل أصعب.\nالاختبار القادم بيانات التضخم الأمريكية اليوم. إن جاءت أعلى من المتوقع، فقد يتلاشى ارتفاع الذهب بالسرعة نفسها التي جاء بها."
+      },
+      "summary": {
+        "en": "قرار الفيدرالي أمس لم يكن عن 25 نقطة أساس.\nكان عن كلمة لم يقلها: «توقف».\nرفعٌ ثانٍ هذا العام إلى نطاق 4.00%–4.25%، وتوقعات برفعين آخرين في 2027، وتصويت 12 مقابل 0 دون معارض واحد. حين تتفق اللجنة كلها، تخسر السوق ما كانت تراهن عليه: أن يكون داخلها من يدفع نحو التوقف.\nبين سطور البيان ثلاث رسائل:\nالأولى: الفيدرالي لا يرى في الاقتصاد ما يقلقه. حين يصف النشاط بأنه «يتوسع بوتيرة قوية»، فهو لا يخشى أن يدفعه الرفع إلى الركود. الثانية: المستهلك الأمريكي ما زال ينفق، وهذا الإنفاق الصامد يغذي التضخم. الثالثة: «استقرار الأسعار» هو الأولوية، ولو دفعت الأسواق الثمن.\nثم جاءت المفارقة: الذهب.\nالمنطق يقول إن الفائدة الأعلى تضغط على معدن لا يدرّ عائداً. وهذا ما حدث في الدقائق الأولى، إذ تراجع نحو 1%. ثم انقلب الاتجاه وأغلق مرتفعاً نحو 2% قرب 3,830 دولاراً، وهو أعلى مستوى في ثلاثة أسابيع.\nلماذا؟\n1الرفع كان مسعّراً بالكامل، فلم يحمل القرار نفسه مفاجأة.\n2في المؤتمر الصحفي بدا Warsh أقل تشدداً مما توحي به التوقعات المكتوبة.\n3تراجعت عوائد السندات وانعكس اتجاه الدولار، فخفّ الضغط عن الذهب.\nالدرس: السوق لا تتفاعل مع ما يفعله الفيدرالي، بل مع الفرق بين ما فعله وما كانت تتوقعه.\nأين تقف بقية الأصول؟\nالدولار: الفائدة الأعلى تدعمه، لكن أي نبرة أقل تشدداً تكفي لتراجعه، كما رأينا أمس. الأسهم: الاقتصاد القوي يدعم الأرباح، وأسهم النمو مرتفعة التقييم هي الأكثر حساسية للفائدة. الأسواق الناشئة والشركات المثقلة بالديون: السيولة أغلى، والتمويل أصعب.\nالاختبار القادم بيانات التضخم الأمريكية اليوم. إن جاءت أعلى من المتوقع، فقد يتلاشى ارتفاع الذهب بالسرعة نفسها التي جاء بها.",
+        "ar": "قرار الفيدرالي أمس لم يكن عن 25 نقطة أساس.\nكان عن كلمة لم يقلها: «توقف».\nرفعٌ ثانٍ هذا العام إلى نطاق 4.00%–4.25%، وتوقعات برفعين آخرين في 2027، وتصويت 12 مقابل 0 دون معارض واحد. حين تتفق اللجنة كلها، تخسر السوق ما كانت تراهن عليه: أن يكون داخلها من يدفع نحو التوقف.\nبين سطور البيان ثلاث رسائل:\nالأولى: الفيدرالي لا يرى في الاقتصاد ما يقلقه. حين يصف النشاط بأنه «يتوسع بوتيرة قوية»، فهو لا يخشى أن يدفعه الرفع إلى الركود. الثانية: المستهلك الأمريكي ما زال ينفق، وهذا الإنفاق الصامد يغذي التضخم. الثالثة: «استقرار الأسعار» هو الأولوية، ولو دفعت الأسواق الثمن.\nثم جاءت المفارقة: الذهب.\nالمنطق يقول إن الفائدة الأعلى تضغط على معدن لا يدرّ عائداً. وهذا ما حدث في الدقائق الأولى، إذ تراجع نحو 1%. ثم انقلب الاتجاه وأغلق مرتفعاً نحو 2% قرب 3,830 دولاراً، وهو أعلى مستوى في ثلاثة أسابيع.\nلماذا؟\n1الرفع كان مسعّراً بالكامل، فلم يحمل القرار نفسه مفاجأة.\n2في المؤتمر الصحفي بدا Warsh أقل تشدداً مما توحي به التوقعات المكتوبة.\n3تراجعت عوائد السندات وانعكس اتجاه الدولار، فخفّ الضغط عن الذهب.\nالدرس: السوق لا تتفاعل مع ما يفعله الفيدرالي، بل مع الفرق بين ما فعله وما كانت تتوقعه.\nأين تقف بقية الأصول؟\nالدولار: الفائدة الأعلى تدعمه، لكن أي نبرة أقل تشدداً تكفي لتراجعه، كما رأينا أمس. الأسهم: الاقتصاد القوي يدعم الأرباح، وأسهم النمو مرتفعة التقييم هي الأكثر حساسية للفائدة. الأسواق الناشئة والشركات المثقلة بالديون: السيولة أغلى، والتمويل أصعب.\nالاختبار القادم بيانات التضخم الأمريكية اليوم. إن جاءت أعلى من المتوقع، فقد يتلاشى ارتفاع الذهب بالسرعة نفسها التي جاء بها."
+      },
+      "source": {
+        "name": {
+          "en": "@Dr_MokhlesNazer",
+          "ar": "@Dr_MokhlesNazer"
+        },
+        "url": "https://x.com/Dr_MokhlesNazer/status/2131001878099927079"
+      },
+      "publishedAt": "2026-12-10T12:23:34Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZLW6HJW0AEXt6z.jpg"
+    },
     {
       "id": "s-20261210-1500-gold-live-price",
       "category": "gold",
@@ -87,6 +1546,142 @@
       },
       "comments": [],
       "image": "https://pbs.twimg.com/media/HZKagg4WEAAHxO6.jpg"
+    },
+    {
+      "id": "s-20261210-gcaptain-hormuz",
+      "category": "economy",
+      "title": {
+        "en": "U.S. Presses for More Hormuz Transits But Offers No Additional Military Support, Sources Say",
+        "ar": "U.S. Presses for More Hormuz Transits But Offers No Additional Military Support, Sources Say"
+      },
+      "summary": {
+        "en": "U.S. Presses for More Hormuz Transits But Offers No Additional Military Support, Sources Say",
+        "ar": "U.S. Presses for More Hormuz Transits But Offers No Additional Military Support, Sources Say"
+      },
+      "source": {
+        "name": {
+          "en": "gCaptain (Reuters)",
+          "ar": "gCaptain (Reuters)"
+        },
+        "url": "https://gcaptain.com/u-s-presses-for-more-hormuz-transits-but-offers-no-additional-military-support-sources-say/"
+      },
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-reuters-airforce",
+      "category": "tech",
+      "title": {
+        "en": "Exclusive-US Air Force restricts software delivery platform after discovering Chinese code, sources say",
+        "ar": "Exclusive-US Air Force restricts software delivery platform after discovering Chinese code, sources say"
+      },
+      "summary": {
+        "en": "Exclusive-US Air Force restricts software delivery platform after discovering Chinese code, sources say",
+        "ar": "Exclusive-US Air Force restricts software delivery platform after discovering Chinese code, sources say"
+      },
+      "source": {
+        "name": {
+          "en": "Reuters via Investing.com",
+          "ar": "Reuters via Investing.com"
+        },
+        "url": "https://www.investing.com/news/world-news/exclusiveair-force-locks-down-software-delivery-platform-after-discovery-ofchinese-code-inside-sources-say-5080080"
+      },
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-deepseek-ipo",
+      "category": "ai",
+      "title": {
+        "en": "DeepSeek weighs US$250 billion IPO valuation, filing by early February, people say",
+        "ar": "DeepSeek weighs US$250 billion IPO valuation, filing by early February, people say"
+      },
+      "summary": {
+        "en": "DeepSeek weighs US$250 billion IPO valuation, filing by early February, people say",
+        "ar": "DeepSeek weighs US$250 billion IPO valuation, filing by early February, people say"
+      },
+      "source": {
+        "name": {
+          "en": "The Business Times",
+          "ar": "The Business Times"
+        },
+        "url": "https://www.businesstimes.com.sg/international/deepseek-weighs-us250-billion-ipo-valuation-filing-early-february-people-say"
+      },
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-vllm-zaya",
+      "category": "ai",
+      "title": {
+        "en": "ZAYA1.5-8B-Diffusion on vLLM: Drafting and Verifying in One Forward Pass",
+        "ar": "ZAYA1.5-8B-Diffusion on vLLM: Drafting and Verifying in One Forward Pass"
+      },
+      "summary": {
+        "en": "ZAYA1.5-8B-Diffusion on vLLM: Drafting and Verifying in One Forward Pass",
+        "ar": "ZAYA1.5-8B-Diffusion on vLLM: Drafting and Verifying in One Forward Pass"
+      },
+      "source": {
+        "name": {
+          "en": "vLLM Blog",
+          "ar": "vLLM Blog"
+        },
+        "url": "https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion"
+      },
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
     },
     {
       "id": "sports-2130991862584676677",
@@ -334,6 +1929,40 @@
       "image": "https://pbs.twimg.com/media/HZLFRniWcAA6OLQ.jpg"
     },
     {
+      "id": "s-20261210-kitco-fed",
+      "category": "gold",
+      "title": {
+        "en": "Gold falls below $3,800, silver tumbles as Fed signals more rate hikes - Kitco AM Report",
+        "ar": "Gold falls below $3,800, silver tumbles as Fed signals more rate hikes - Kitco AM Report"
+      },
+      "summary": {
+        "en": "Gold falls below $3,800, silver tumbles as Fed signals more rate hikes - Kitco AM Report",
+        "ar": "Gold falls below $3,800, silver tumbles as Fed signals more rate hikes - Kitco AM Report"
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "Kitco"
+        },
+        "url": "https://www.kitco.com/news/article/2026-12-10/gold-falls-below-3800-silver-tumbles-fed-signals-more-rate-hikes-kitco-am"
+      },
+      "publishedAt": "2026-12-10T10:58:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
       "id": "s-2130970465015300530",
       "category": "politics",
       "title": {
@@ -507,6 +2136,41 @@
       "image": "https://pbs.twimg.com/media/HZKxKBQWUAA7ZAw.jpg"
     },
     {
+      "id": "s-20261210-yuphora-tech",
+      "category": "tech",
+      "title": {
+        "en": "NemesIIS attacks spread, HCP Terraform breached, and more",
+        "ar": "NemesIIS attacks spread, HCP Terraform breached, and more"
+      },
+      "summary": {
+        "en": "Britain's competition watchdog takes on Meta over rival AI agents in WhatsApp, Nvidia's late filing lists its troubles, and Oura's ring patent loses a round.",
+        "ar": "Britain's competition watchdog takes on Meta over rival AI agents in WhatsApp, Nvidia's late filing lists its troubles, and Oura's ring patent loses a round."
+      },
+      "source": {
+        "name": {
+          "en": "Yuphora",
+          "ar": "Yuphora"
+        },
+        "url": "https://yuphora.com/news/tech-news-roundup-2026-12-10"
+      },
+      "publishedAt": "2026-12-10T09:38:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://yuphora.com/news/tech-news-roundup-2026-12-10/opengraph-image-5nvrt4/card?eb9a84feeed87339"
+    },
+    {
       "id": "s-2130954968840491389",
       "category": "politics",
       "title": {
@@ -560,6 +2224,75 @@
         "url": "https://x.com/SaudiNews50/status/2130952923484168396"
       },
       "publishedAt": "2026-12-10T09:09:02Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-hf-ling32",
+      "category": "ai",
+      "title": {
+        "en": "inclusionAI/Ling-3.2-flash",
+        "ar": "inclusionAI/Ling-3.2-flash"
+      },
+      "summary": {
+        "en": "We introduce Ling-3.2-flash, a native multimodal mixture-of-experts model with 560B total parameters and 25B active per token. It supports text, image, and video inputs in a 1M-token context window.",
+        "ar": "We introduce Ling-3.2-flash, a native multimodal mixture-of-experts model with 560B total parameters and 25B active per token. It supports text, image, and video inputs in a 1M-token context window."
+      },
+      "source": {
+        "name": {
+          "en": "Hugging Face",
+          "ar": "Hugging Face"
+        },
+        "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+      },
+      "publishedAt": "2026-12-10T12:00:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/Ling-3.2-flash.png"
+    },
+    {
+      "id": "s-20261210-twa-vllm035",
+      "category": "ai",
+      "title": {
+        "en": "vLLM 0.35's MXFP4 Cache Cuts Row Storage 73.4%",
+        "ar": "vLLM 0.35's MXFP4 Cache Cuts Row Storage 73.4%"
+      },
+      "summary": {
+        "en": "vLLM's ROCm MXFP4 cache stores a 512-value NoPE row in 272 bytes versus 1,024 for BF16. Qualify the backend and quality before using that capacity.",
+        "ar": "vLLM's ROCm MXFP4 cache stores a 512-value NoPE row in 272 bytes versus 1,024 for BF16. Qualify the backend and quality before using that capacity."
+      },
+      "source": {
+        "name": {
+          "en": "The Weighted Average",
+          "ar": "The Weighted Average"
+        },
+        "url": "https://theweightedaverage.com/posts/2026-12-10-vllm035-mxfp4-cache-row-budget/"
+      },
+      "publishedAt": "2026-12-10T12:00:00+03:00",
       "author": {
         "en": "",
         "ar": ""
@@ -1337,6 +3070,76 @@
       "comments": []
     },
     {
+      "id": "s-20261210-1900-cnbc-oil",
+      "category": "economy",
+      "title": {
+        "en": "Oil ticks higher as tanker attack worries offset supply pressure",
+        "ar": "Oil ticks higher as tanker attack worries offset supply pressure"
+      },
+      "summary": {
+        "en": "Oil prices rose slightly on Thursday as worries about attacks on tankers in the Middle East offset downward pressure from greater supplies.",
+        "ar": "Oil prices rose slightly on Thursday as worries about attacks on tankers in the Middle East offset downward pressure from greater supplies."
+      },
+      "source": {
+        "name": {
+          "en": "CNBC",
+          "ar": "CNBC"
+        },
+        "url": "https://www.cnbc.com/2026/12/10/oil-wti-brent-hormuz-dollar.html"
+      },
+      "publishedAt": "2026-12-10T08:21:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://image.cnbcfm.com/api/v1/image/108280048-1774614650012-108280048-1773886769851-gettyimages-995754110-132687243.jpeg?v=1796871999&w=1920&h=1080"
+    },
+    {
+      "id": "forwife-2130891532399993182",
+      "category": "forwife",
+      "title": {
+        "en": "my biggest wish for the new year..  https://t.co/nYp4H7ATDh",
+        "ar": "my biggest wish for the new year..  https://t.co/nYp4H7ATDh"
+      },
+      "summary": {
+        "en": "my biggest wish for the new year..  https://t.co/nYp4H7ATDh",
+        "ar": "my biggest wish for the new year..  https://t.co/nYp4H7ATDh"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2130891532399993182"
+      },
+      "publishedAt": "2026-12-10T05:05:06Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2048525120608911360/img/bUDjwQh3zgWaPKlq.jpg"
+    },
+    {
       "id": "s-20261210-1500-openai-engineering",
       "category": "ai",
       "title": {
@@ -1369,6 +3172,41 @@
         "ar": []
       },
       "comments": []
+    },
+    {
+      "id": "forwife-2130877963470069970",
+      "category": "forwife",
+      "title": {
+        "en": "the relationship that should be >>>> https://t.co/f6KAf915IE",
+        "ar": "the relationship that should be >>>> https://t.co/f6KAf915IE"
+      },
+      "summary": {
+        "en": "the relationship that should be >>>> https://t.co/f6KAf915IE",
+        "ar": "the relationship that should be >>>> https://t.co/f6KAf915IE"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2130877963470069970"
+      },
+      "publishedAt": "2026-12-10T04:11:10Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2108923884317667329/img/PTwAgJARchcrOSiL.jpg"
     },
     {
       "id": "s-20261210-0700-gold-live-price",
@@ -1645,6 +3483,41 @@
       "comments": []
     },
     {
+      "id": "forwife-2130810022506766398",
+      "category": "forwife",
+      "title": {
+        "en": "At 3:39 AM, Dudu's stomach started hurting. He slipped out of bed quietly so Bubu wouldn't wake up…\nBut she did. She boiled water, made his medicine, and fed him sip by sip until he fell asleep again.\n#bubududu #toonora #couplegoals #truelove #midnightcare https://t.co/HnK7Ql7hZ0",
+        "ar": "At 3:39 AM, Dudu's stomach started hurting. He slipped out of bed quietly so Bubu wouldn't wake up…\nBut she did. She boiled water, made his medicine, and fed him sip by sip until he fell asleep again.\n#bubududu #toonora #couplegoals #truelove #midnightcare https://t.co/HnK7Ql7hZ0"
+      },
+      "summary": {
+        "en": "At 3:39 AM, Dudu's stomach started hurting. He slipped out of bed quietly so Bubu wouldn't wake up…\nBut she did. She boiled water, made his medicine, and fed him sip by sip until he fell asleep again.\n#bubududu #toonora #couplegoals #truelove #midnightcare https://t.co/HnK7Ql7hZ0",
+        "ar": "At 3:39 AM, Dudu's stomach started hurting. He slipped out of bed quietly so Bubu wouldn't wake up…\nBut she did. She boiled water, made his medicine, and fed him sip by sip until he fell asleep again.\n#bubududu #toonora #couplegoals #truelove #midnightcare https://t.co/HnK7Ql7hZ0"
+      },
+      "source": {
+        "name": {
+          "en": "X · @bubududues",
+          "ar": "X · @bubududues"
+        },
+        "url": "https://x.com/bubududues/status/2130810022506766398"
+      },
+      "publishedAt": "2026-12-09T23:41:12Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130809926830399488/img/AWS6sdAie7_oS40L.jpg"
+    },
+    {
       "id": "s-20261210-chatgpt-violence-interventions",
       "category": "tech",
       "title": {
@@ -1678,6 +3551,41 @@
         "ar": []
       },
       "comments": []
+    },
+    {
+      "id": "forwife-2130798896179802147",
+      "category": "forwife",
+      "title": {
+        "en": "🍽️ “Dinner time with Bubu & Dudu! ❤️🐻 Every meal tastes better with a little love and happiness! 😋🥰” https://t.co/Y3BeUiomsR",
+        "ar": "🍽️ “Dinner time with Bubu & Dudu! ❤️🐻 Every meal tastes better with a little love and happiness! 😋🥰” https://t.co/Y3BeUiomsR"
+      },
+      "summary": {
+        "en": "🍽️ “Dinner time with Bubu & Dudu! ❤️🐻 Every meal tastes better with a little love and happiness! 😋🥰” https://t.co/Y3BeUiomsR",
+        "ar": "🍽️ “Dinner time with Bubu & Dudu! ❤️🐻 Every meal tastes better with a little love and happiness! 😋🥰” https://t.co/Y3BeUiomsR"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Bubududu27",
+          "ar": "X · @Bubududu27"
+        },
+        "url": "https://x.com/Bubududu27/status/2130798896179802147"
+      },
+      "publishedAt": "2026-12-09T22:56:59Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZIeTK3W4AAh_Sj.jpg"
     },
     {
       "id": "sports-2130796525009658291",
