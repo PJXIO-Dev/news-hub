@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T07:15:00+03:00",
+  "lastUpdated": "2026-12-10T10:58:00+03:00",
   "alerts": [
     {
       "id": "a-20261209-kingdom-centre-strike",
@@ -19,6 +19,487 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-20261210-sn50-food",
+      "category": "saudi",
+      "title": {
+        "en": "خلال الربع الثالث من عام 2026..\n\nالسعودية تحبط دخول 1,247 طنًا من الأغذية الملوثة إلى المملكة.",
+        "ar": "خلال الربع الثالث من عام 2026..\n\nالسعودية تحبط دخول 1,247 طنًا من الأغذية الملوثة إلى المملكة."
+      },
+      "summary": {
+        "en": "خلال الربع الثالث من عام 2026..\n\nالسعودية تحبط دخول 1,247 طنًا من الأغذية الملوثة إلى المملكة.",
+        "ar": "خلال الربع الثالث من عام 2026..\n\nالسعودية تحبط دخول 1,247 طنًا من الأغذية الملوثة إلى المملكة."
+      },
+      "source": {
+        "name": {
+          "en": "@SaudiNews50",
+          "ar": "@SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130933924696395895"
+      },
+      "publishedAt": "2026-12-10T10:53:33+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-1100-gold-live-price",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,772.10 an ounce, down $59.60 (-1.56%)",
+        "ar": "Gold at $3,772.10 an ounce, down $59.60 (-1.56%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 10 2026 2:52 NY time (10:52 AM Riyadh): $3,772.10/oz, -59.60 (-1.56%); $121.28/g. Day's range 3,753.80–3,842.60. Converted at the 3.75 SAR peg: SAR 14,145.38/oz (-223.50) and SAR 454.80/g.",
+        "ar": "Kitco spot bid, Dec 10 2026 2:52 NY time (10:52 AM Riyadh): $3,772.10/oz, -59.60 (-1.56%); $121.28/g. Day's range 3,753.80–3,842.60. Converted at the 3.75 SAR peg: SAR 14,145.38/oz (-223.50) and SAR 454.80/g."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "Kitco"
+        },
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-10T10:52:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-brent-1100",
+      "category": "economy",
+      "title": {
+        "en": "Brent Crude Oil Price | $90.01 per barrel (-0.88%) | Dec 10, 2026",
+        "ar": "Brent Crude Oil Price | $90.01 per barrel (-0.88%) | Dec 10, 2026"
+      },
+      "summary": {
+        "en": "The Brent Crude Oil price is currently $90.01 per barrel, down $0.80 (-0.88%) from the December 8, 2026 close, as of December 10, 2026.",
+        "ar": "The Brent Crude Oil price is currently $90.01 per barrel, down $0.80 (-0.88%) from the December 8, 2026 close, as of December 10, 2026."
+      },
+      "source": {
+        "name": {
+          "en": "exa.ai",
+          "ar": "exa.ai"
+        },
+        "url": "https://exa.ai/library/markets/commodity/oil?series=brent"
+      },
+      "publishedAt": "2026-12-10T10:52:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-sn50-cold10",
+      "category": "saudi",
+      "title": {
+        "en": "البرد يشتد والصفر يقترب..\n\n 10 مدن سعودية تسجل اليوم أقل من 10 درجات مئوية:\n\nطريف 1\n\nتبوك 1\n\nعرعر 2\n\nسكاكا 2\n\nالقريات 2\n\nرفحاء 3\n\nحائل 5\n\nبريدة 7\n\nالدوادمي 8\n\nالقيصومة 8\n\n- https://t.co/gCjYdxUMot",
+        "ar": "البرد يشتد والصفر يقترب..\n\n 10 مدن سعودية تسجل اليوم أقل من 10 درجات مئوية:\n\nطريف 1\n\nتبوك 1\n\nعرعر 2\n\nسكاكا 2\n\nالقريات 2\n\nرفحاء 3\n\nحائل 5\n\nبريدة 7\n\nالدوادمي 8\n\nالقيصومة 8\n\n- https://t.co/gCjYdxUMot"
+      },
+      "summary": {
+        "en": "البرد يشتد والصفر يقترب..\n\n 10 مدن سعودية تسجل اليوم أقل من 10 درجات مئوية:\n\nطريف 1\n\nتبوك 1\n\nعرعر 2\n\nسكاكا 2\n\nالقريات 2\n\nرفحاء 3\n\nحائل 5\n\nبريدة 7\n\nالدوادمي 8\n\nالقيصومة 8\n\n- https://t.co/gCjYdxUMot",
+        "ar": "البرد يشتد والصفر يقترب..\n\n 10 مدن سعودية تسجل اليوم أقل من 10 درجات مئوية:\n\nطريف 1\n\nتبوك 1\n\nعرعر 2\n\nسكاكا 2\n\nالقريات 2\n\nرفحاء 3\n\nحائل 5\n\nبريدة 7\n\nالدوادمي 8\n\nالقيصومة 8\n\n- https://t.co/gCjYdxUMot"
+      },
+      "source": {
+        "name": {
+          "en": "@SaudiNews50",
+          "ar": "@SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130931441227780364"
+      },
+      "publishedAt": "2026-12-10T10:43:41+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZKW2WrWoAAGrag.jpg"
+    },
+    {
+      "id": "s-20261210-sn50-egypt-fuel",
+      "category": "economy",
+      "title": {
+        "en": "مصر:\n\nزيادة أسعار الوقود بنحو 10%.",
+        "ar": "مصر:\n\nزيادة أسعار الوقود بنحو 10%."
+      },
+      "summary": {
+        "en": "مصر:\n\nزيادة أسعار الوقود بنحو 10%.",
+        "ar": "مصر:\n\nزيادة أسعار الوقود بنحو 10%."
+      },
+      "source": {
+        "name": {
+          "en": "@SaudiNews50",
+          "ar": "@SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130930466434023720"
+      },
+      "publishedAt": "2026-12-10T10:39:48+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-sn50-industrial",
+      "category": "economy",
+      "title": {
+        "en": "بدعم من قطاع النفط.. \n\nالإنتاج الصناعي السعودي يعاود النمو في أكتوبر، بعد 7 أشهر متتالية من التراجع.",
+        "ar": "بدعم من قطاع النفط.. \n\nالإنتاج الصناعي السعودي يعاود النمو في أكتوبر، بعد 7 أشهر متتالية من التراجع."
+      },
+      "summary": {
+        "en": "بدعم من قطاع النفط.. \n\nالإنتاج الصناعي السعودي يعاود النمو في أكتوبر، بعد 7 أشهر متتالية من التراجع.",
+        "ar": "بدعم من قطاع النفط.. \n\nالإنتاج الصناعي السعودي يعاود النمو في أكتوبر، بعد 7 أشهر متتالية من التراجع."
+      },
+      "source": {
+        "name": {
+          "en": "@SaudiNews50",
+          "ar": "@SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130930264201195560"
+      },
+      "publishedAt": "2026-12-10T10:39:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-taiz-army",
+      "category": "politics",
+      "title": {
+        "en": "الجيش اليمني يقصف مواقع للحوثيين في عدد من جبهات تعز.",
+        "ar": "الجيش اليمني يقصف مواقع للحوثيين في عدد من جبهات تعز."
+      },
+      "summary": {
+        "en": "الجيش اليمني يقصف مواقع للحوثيين في عدد من جبهات تعز.",
+        "ar": "الجيش اليمني يقصف مواقع للحوثيين في عدد من جبهات تعز."
+      },
+      "source": {
+        "name": {
+          "en": "@SaudiNews50",
+          "ar": "@SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130929929525313758"
+      },
+      "publishedAt": "2026-12-10T10:37:40+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-tasi-open",
+      "category": "economy",
+      "title": {
+        "en": "مؤشر سوق الأسهم السعودية يتراجع 0.1% في مستهل تداولات الخميس",
+        "ar": "مؤشر سوق الأسهم السعودية يتراجع 0.1% في مستهل تداولات الخميس"
+      },
+      "summary": {
+        "en": "مؤشر سوق الأسهم السعودية يتراجع 0.1% في مستهل تداولات الخميس",
+        "ar": "مؤشر سوق الأسهم السعودية يتراجع 0.1% في مستهل تداولات الخميس"
+      },
+      "source": {
+        "name": {
+          "en": "Al Yaum",
+          "ar": "Al Yaum"
+        },
+        "url": "https://www.alyaum.com/articles/6693894/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%A3%D8%B3%D9%87%D9%85/%D9%85%D8%A4%D8%B4%D8%B1-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-01-%D9%81%D9%8A-%D9%85%D8%B3%D8%AA%D9%87%D9%84-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3"
+      },
+      "publishedAt": "2026-12-10T10:30:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://www.alyaum.com/uploads/images/2026/12/10/3216908.jpg"
+    },
+    {
+      "id": "s-20261210-france24-live",
+      "category": "politics",
+      "title": {
+        "en": "مباشر: غارات للتحالف بقيادة السعودية على مناطق يمنية غداة هجوم حوثي استهدف الرياض - فرانس 24 / France 24",
+        "ar": "مباشر: غارات للتحالف بقيادة السعودية على مناطق يمنية غداة هجوم حوثي استهدف الرياض - فرانس 24 / France 24"
+      },
+      "summary": {
+        "en": "مباشر: غارات للتحالف بقيادة السعودية على مناطق يمنية غداة هجوم حوثي استهدف الرياض - فرانس 24 / France 24",
+        "ar": "مباشر: غارات للتحالف بقيادة السعودية على مناطق يمنية غداة هجوم حوثي استهدف الرياض - فرانس 24 / France 24"
+      },
+      "source": {
+        "name": {
+          "en": "France 24",
+          "ar": "France 24"
+        },
+        "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261210-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D8%AE%D8%B1-%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%BA%D8%B2%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A7%D9%84%D8%A7%D8%AD%D9%85%D8%B1"
+      },
+      "publishedAt": "2026-12-10T10:30:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://s.france24.com/media/display/c4c78450-f45c-11f1-b0ba-f7e012e49acf/w:1280/p:16x9/2026-12-09T093117Z-421343044-RC284PA15EQH-RTRMADP-3-IRAN-CRISIS-YEMEN-AFTERMATH.jpg"
+    },
+    {
+      "id": "s-20261210-sky-shahlai",
+      "category": "politics",
+      "title": {
+        "en": "بقيادة \"شهلائي\".. إيران طلبت من الحوثيين التصعيد ضد السعودية | سكاي نيوز عربية",
+        "ar": "بقيادة \"شهلائي\".. إيران طلبت من الحوثيين التصعيد ضد السعودية | سكاي نيوز عربية"
+      },
+      "summary": {
+        "en": "بقيادة \"شهلائي\".. إيران طلبت من الحوثيين التصعيد ضد السعودية | سكاي نيوز عربية",
+        "ar": "بقيادة \"شهلائي\".. إيران طلبت من الحوثيين التصعيد ضد السعودية | سكاي نيوز عربية"
+      },
+      "source": {
+        "name": {
+          "en": "Sky News Arabia",
+          "ar": "Sky News Arabia"
+        },
+        "url": "https://www.skynewsarabia.com/live-story/1855676/77553-%D8%A8%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%B4%D9%87%D9%84%D8%A7%D8%A6%D9%8A-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%B7%D9%84%D8%A8%D8%AA-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%B6%D8%AF-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9"
+      },
+      "publishedAt": "2026-12-10T10:30:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-gemini-agent",
+      "category": "tech",
+      "title": {
+        "en": "Google CEO Sundar Pichai announced the global launch of the Gemini agent for business, which executes multi-step work and is accessible via web, mobile, CLI, and Google Workspace apps, with multi-model governance.",
+        "ar": "Google CEO Sundar Pichai announced the global launch of the Gemini agent for business, which executes multi-step work and is accessible via web, mobile, CLI, and Google Workspace apps, with multi-model governance."
+      },
+      "summary": {
+        "en": "Google CEO Sundar Pichai announced the global launch of the Gemini agent for business, which executes multi-step work and is accessible via web, mobile, CLI, and Google Workspace apps, with multi-model governance.",
+        "ar": "Google CEO Sundar Pichai announced the global launch of the Gemini agent for business, which executes multi-step work and is accessible via web, mobile, CLI, and Google Workspace apps, with multi-model governance."
+      },
+      "source": {
+        "name": {
+          "en": "WorldAttention",
+          "ar": "WorldAttention"
+        },
+        "url": "https://worldattention.com/daily-briefing/2026-12-10"
+      },
+      "publishedAt": "2026-12-10T10:30:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-nex-n3",
+      "category": "ai",
+      "title": {
+        "en": "266B Parameters With 500B Training Tokens Attached — What Is Shanghai's Nex N3 Actually Open?",
+        "ar": "266B Parameters With 500B Training Tokens Attached — What Is Shanghai's Nex N3 Actually Open?"
+      },
+      "summary": {
+        "en": "266B Parameters With 500B Training Tokens Attached — What Is Shanghai's Nex N3 Actually Open?",
+        "ar": "266B Parameters With 500B Training Tokens Attached — What Is Shanghai's Nex N3 Actually Open?"
+      },
+      "source": {
+        "name": {
+          "en": "NeuroAI",
+          "ar": "NeuroAI"
+        },
+        "url": "https://neuroai.site/a/na-02-model-nex-n3"
+      },
+      "publishedAt": "2026-12-10T10:30:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-prelude-9b",
+      "category": "ai",
+      "title": {
+        "en": "OpenEuroLLM Releases Prelude 9B as Its First Open-Source Language Model » LCCI",
+        "ar": "OpenEuroLLM Releases Prelude 9B as Its First Open-Source Language Model » LCCI"
+      },
+      "summary": {
+        "en": "OpenEuroLLM Releases Prelude 9B as Its First Open-Source Language Model » LCCI",
+        "ar": "OpenEuroLLM Releases Prelude 9B as Its First Open-Source Language Model » LCCI"
+      },
+      "source": {
+        "name": {
+          "en": "LCCI",
+          "ar": "LCCI"
+        },
+        "url": "https://lcci.pk/openeurollm-releases-prelude-9b-as-its-first-open-source-language-model/"
+      },
+      "publishedAt": "2026-12-10T10:30:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://lcci.pk/core/uploads/2026/12/OpenEuroLLM-Releases-Prelude-9B-as-Its-First-Open-Source-Language-Model.webp"
+    },
+    {
+      "id": "s-20261210-blockchaino-fed",
+      "category": "economy",
+      "title": {
+        "en": "رفع الفيدرالي الامريكي (وتبعا له ساما) للفائدة أمس بمقدار ٠.٢٥٪ وكان ذلك مؤكدا قبل الاجتماع.. \n\nلكن المعلومة الأهم من الاجتماع هي أن هناك توقع برفع إضافي بنسبة ٠.٥٪ خلال ٢٠٢٧ عبر زيادتين كل واحدة ٠.٢٥٪ \n\nتعديل العوائد في البنوك السعودية لا يظهر مباشرة خصوصا مع ارتفاع السايبور بالأيام الماضية واتساع الفجوة بين العائد على الدولار والعائد على الريال\n\nأقصد ليس بالضرورة أن نرى ارتفاع بمقدار ٠.٢٥٪ في كل الفترات الزمنية بعد الزيادة\n\nبعض المتابعين يطلب مني تحديث أرقام العائد بشكل يومي، و من وجهة نظري، ليس الاهم متابعة الأرقام بشكل دقيق، فهي مضيعة للوقت والجهد \n\nالأهم من وجهة نظري \n١- بنك موثوق\n٢- اعتماد فوري وأقصد بدء فترة الوديعة مباشرة عند ربط الوديعة وليس اعتبار ربط الوديعة طلب يتم اعتماده لاحقا وبالتالي تكون النسبة المعروضة صورية وليست حقيقية\n٣- سهولة كسر الوديعة \n٤- وجود عائد ولو بسيط عند كسر الوديعة قدر الإمكان\n٥- إعفاء من الزكاة\n\nالخمس شروط السابقة من تجربتي أجدها في البلاد ثم الإنماء حتى لو كان هناك فروقات بسيطة بينهم من شهر لآخر",
+        "ar": "رفع الفيدرالي الامريكي (وتبعا له ساما) للفائدة أمس بمقدار ٠.٢٥٪ وكان ذلك مؤكدا قبل الاجتماع.. \n\nلكن المعلومة الأهم من الاجتماع هي أن هناك توقع برفع إضافي بنسبة ٠.٥٪ خلال ٢٠٢٧ عبر زيادتين كل واحدة ٠.٢٥٪ \n\nتعديل العوائد في البنوك السعودية لا يظهر مباشرة خصوصا مع ارتفاع السايبور بالأيام الماضية واتساع الفجوة بين العائد على الدولار والعائد على الريال\n\nأقصد ليس بالضرورة أن نرى ارتفاع بمقدار ٠.٢٥٪ في كل الفترات الزمنية بعد الزيادة\n\nبعض المتابعين يطلب مني تحديث أرقام العائد بشكل يومي، و من وجهة نظري، ليس الاهم متابعة الأرقام بشكل دقيق، فهي مضيعة للوقت والجهد \n\nالأهم من وجهة نظري \n١- بنك موثوق\n٢- اعتماد فوري وأقصد بدء فترة الوديعة مباشرة عند ربط الوديعة وليس اعتبار ربط الوديعة طلب يتم اعتماده لاحقا وبالتالي تكون النسبة المعروضة صورية وليست حقيقية\n٣- سهولة كسر الوديعة \n٤- وجود عائد ولو بسيط عند كسر الوديعة قدر الإمكان\n٥- إعفاء من الزكاة\n\nالخمس شروط السابقة من تجربتي أجدها في البلاد ثم الإنماء حتى لو كان هناك فروقات بسيطة بينهم من شهر لآخر"
+      },
+      "summary": {
+        "en": "رفع الفيدرالي الامريكي (وتبعا له ساما) للفائدة أمس بمقدار ٠.٢٥٪ وكان ذلك مؤكدا قبل الاجتماع.. \n\nلكن المعلومة الأهم من الاجتماع هي أن هناك توقع برفع إضافي بنسبة ٠.٥٪ خلال ٢٠٢٧ عبر زيادتين كل واحدة ٠.٢٥٪ \n\nتعديل العوائد في البنوك السعودية لا يظهر مباشرة خصوصا مع ارتفاع السايبور بالأيام الماضية واتساع الفجوة بين العائد على الدولار والعائد على الريال\n\nأقصد ليس بالضرورة أن نرى ارتفاع بمقدار ٠.٢٥٪ في كل الفترات الزمنية بعد الزيادة\n\nبعض المتابعين يطلب مني تحديث أرقام العائد بشكل يومي، و من وجهة نظري، ليس الاهم متابعة الأرقام بشكل دقيق، فهي مضيعة للوقت والجهد \n\nالأهم من وجهة نظري \n١- بنك موثوق\n٢- اعتماد فوري وأقصد بدء فترة الوديعة مباشرة عند ربط الوديعة وليس اعتبار ربط الوديعة طلب يتم اعتماده لاحقا وبالتالي تكون النسبة المعروضة صورية وليست حقيقية\n٣- سهولة كسر الوديعة \n٤- وجود عائد ولو بسيط عند كسر الوديعة قدر الإمكان\n٥- إعفاء من الزكاة\n\nالخمس شروط السابقة من تجربتي أجدها في البلاد ثم الإنماء حتى لو كان هناك فروقات بسيطة بينهم من شهر لآخر",
+        "ar": "رفع الفيدرالي الامريكي (وتبعا له ساما) للفائدة أمس بمقدار ٠.٢٥٪ وكان ذلك مؤكدا قبل الاجتماع.. \n\nلكن المعلومة الأهم من الاجتماع هي أن هناك توقع برفع إضافي بنسبة ٠.٥٪ خلال ٢٠٢٧ عبر زيادتين كل واحدة ٠.٢٥٪ \n\nتعديل العوائد في البنوك السعودية لا يظهر مباشرة خصوصا مع ارتفاع السايبور بالأيام الماضية واتساع الفجوة بين العائد على الدولار والعائد على الريال\n\nأقصد ليس بالضرورة أن نرى ارتفاع بمقدار ٠.٢٥٪ في كل الفترات الزمنية بعد الزيادة\n\nبعض المتابعين يطلب مني تحديث أرقام العائد بشكل يومي، و من وجهة نظري، ليس الاهم متابعة الأرقام بشكل دقيق، فهي مضيعة للوقت والجهد \n\nالأهم من وجهة نظري \n١- بنك موثوق\n٢- اعتماد فوري وأقصد بدء فترة الوديعة مباشرة عند ربط الوديعة وليس اعتبار ربط الوديعة طلب يتم اعتماده لاحقا وبالتالي تكون النسبة المعروضة صورية وليست حقيقية\n٣- سهولة كسر الوديعة \n٤- وجود عائد ولو بسيط عند كسر الوديعة قدر الإمكان\n٥- إعفاء من الزكاة\n\nالخمس شروط السابقة من تجربتي أجدها في البلاد ثم الإنماء حتى لو كان هناك فروقات بسيطة بينهم من شهر لآخر"
+      },
+      "source": {
+        "name": {
+          "en": "@blockchaino",
+          "ar": "@blockchaino"
+        },
+        "url": "https://x.com/blockchaino/status/2130913324527161783"
+      },
+      "publishedAt": "2026-12-10T09:31:41+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZKGX0JXAAAPVr0.jpg"
+    },
     {
       "id": "s-20261210-0700-gold-live-price",
       "category": "gold",
