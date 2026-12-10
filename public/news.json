@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T23:12:00+03:00",
+  "lastUpdated": "2026-12-10T07:15:00+03:00",
   "alerts": [
     {
       "id": "a-20261209-kingdom-centre-strike",
@@ -19,6 +19,524 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-20261210-0700-gold-live-price",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,780.10 an ounce, down $51.60 (-1.35%), off a three-week high",
+        "ar": "الذهب عند 3,780.10 دولارًا للأونصة، بتراجع 51.60 دولارًا (-1.35%) بعد قمة ثلاثة أسابيع"
+      },
+      "summary": {
+        "en": "Kitco spot bid at 11:00 PM New York (7:00 AM Riyadh): $3,780.10/oz, -51.60 (-1.35%); $121.53/g. Day's range 3,717.10–3,854.20. Converted at the 3.75 SAR peg: SAR 14,175.38/oz (-193.50) and SAR 455.74/g.",
+        "ar": "سعر العرض الفوري لدى كيتكو الساعة 11 مساءً بتوقيت نيويورك (7 صباحًا بتوقيت الرياض): 3,780.10 دولارًا للأونصة، -51.60 (-1.35%)؛ 121.53 دولارًا للغرام. نطاق اليوم 3,717.10–3,854.20. بالتحويل عند ربط 3.75 ريال: 14,175.38 ريالًا للأونصة (-193.50) و455.74 ريالًا للغرام."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "كيتكو"
+        },
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-10T06:59:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-oil-drifts-lower",
+      "category": "economy",
+      "title": {
+        "en": "Oil slips in early Thursday trade: Brent $89.55, WTI $81.74 as US stockpiles rise and the dollar strengthens",
+        "ar": "النفط يتراجع في التعاملات المبكرة الخميس: برنت 89.55 دولارًا وغرب تكساس 81.74 دولارًا مع ارتفاع المخزونات الأمريكية وقوة الدولار"
+      },
+      "summary": {
+        "en": "Brent fell 15 cents (0.17%) to $89.55 and WTI 27 cents to $81.74 in early trade. Brent settled Wednesday at $89.70, its lowest close in more than two weeks, after US crude inventories rose 2.4 million barrels to 424.6 million.",
+        "ar": "تراجع برنت 15 سنتًا (0.17%) إلى 89.55 دولارًا للبرميل وغرب تكساس 27 سنتًا إلى 81.74 دولارًا في التعاملات المبكرة. وأغلق برنت الأربعاء عند 89.70 دولارًا، وهو أدنى إغلاق في أكثر من أسبوعين، بعد ارتفاع مخزونات الخام الأمريكية 2.4 مليون برميل إلى 424.6 مليون برميل."
+      },
+      "source": {
+        "name": {
+          "en": "Times of India (Reuters data)",
+          "ar": "تايمز أوف إنديا (بيانات رويترز)"
+        },
+        "url": "https://timesofindia.indiatimes.com/business/international-business/oil-prices-today-crude-slips-as-us-stockpiles-rise-stronger-dollar-weighs/articleshow/136609874.cms"
+      },
+      "publishedAt": "2026-12-10T06:50:00+03:00",
+      "image": "https://static.toiimg.com/thumb/msid-136610218,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-dollar-firms-yen-low",
+      "category": "economy",
+      "title": {
+        "en": "Dollar firms near a 21-month peak after the Fed's hawkish hike; yen hits a four-month low",
+        "ar": "الدولار يتماسك قرب أعلى مستوى في 21 شهرًا بعد رفع الفيدرالي المتشدد للفائدة، والين عند أدنى مستوى في أربعة أشهر"
+      },
+      "summary": {
+        "en": "The dollar index was at 104.60 on Thursday after touching 105.24 on Wednesday. The Fed's dot plot shows at least another half point of hikes in 2027, and the yen's slide raises the risk of Japanese intervention.",
+        "ar": "سجل مؤشر الدولار 104.60 الخميس بعد أن لامس 105.24 الأربعاء. وتُظهر توقعات الفيدرالي رفعًا إضافيًا بنصف نقطة مئوية على الأقل في 2027، فيما يزيد تراجع الين من خطر تدخل السلطات اليابانية."
+      },
+      "source": {
+        "name": {
+          "en": "CNA (Reuters)",
+          "ar": "سي إن إيه (رويترز)"
+        },
+        "url": "https://www.channelnewsasia.com/business/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-6667511"
+      },
+      "publishedAt": "2026-12-10T06:01:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-asian-stocks-rise-fed",
+      "category": "economy",
+      "title": {
+        "en": "Asian stocks rise after the Fed hike as investors bet inflation can be tamed; Nvidia files its delayed report",
+        "ar": "الأسهم الآسيوية ترتفع بعد رفع الفيدرالي للفائدة مع رهان المستثمرين على كبح التضخم، وإنفيديا تقدّم تقريرها المتأخر"
+      },
+      "summary": {
+        "en": "Asian markets rose Thursday after the Fed lifted rates and signalled more to come. Sentiment was also helped by Nvidia filing its quarterly report. Investors await US inflation data later in the day.",
+        "ar": "ارتفعت الأسواق الآسيوية الخميس بعد أن رفع الفيدرالي الفائدة وأشار إلى مزيد من الرفع، كما دعمها تقديم إنفيديا تقريرها الفصلي. ويترقب المستثمرون بيانات التضخم الأمريكية في وقت لاحق اليوم."
+      },
+      "source": {
+        "name": {
+          "en": "Yahoo Finance (AFP)",
+          "ar": "ياهو فاينانس (فرانس برس)"
+        },
+        "url": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-lifted-fed-rate-023304729.html"
+      },
+      "publishedAt": "2026-12-10T05:33:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-gold-falls-three-week-high",
+      "category": "gold",
+      "title": {
+        "en": "Gold falls nearly 2% from a three-week high as markets weigh the Fed hike; US CPI due at 4:30 PM Riyadh",
+        "ar": "الذهب يتراجع نحو 2% من أعلى مستوى في ثلاثة أسابيع مع تقييم الأسواق لرفع الفيدرالي، وبيانات التضخم الأمريكية 4:30 عصرًا بتوقيت الرياض"
+      },
+      "summary": {
+        "en": "Spot gold was down 1.9% at $3,763.08 at 0155 GMT after hitting its highest since Nov 18 on Wednesday. US gold futures fell 0.4% to $3,786. Fed policymakers see two, if not three, more hikes next year; the CPI report is due at 1330 GMT.",
+        "ar": "تراجع الذهب الفوري 1.9% إلى 3,763.08 دولارًا للأونصة عند 01:55 بتوقيت غرينتش بعد أن بلغ الأربعاء أعلى مستوى منذ 18 نوفمبر، وانخفضت العقود الآجلة الأمريكية 0.4% إلى 3,786 دولارًا. ويتوقع صانعو السياسة في الفيدرالي رفعين أو ثلاثة أخرى العام المقبل، وتصدر بيانات التضخم 13:30 بتوقيت غرينتش."
+      },
+      "source": {
+        "name": {
+          "en": "The Edge Malaysia (Reuters)",
+          "ar": "ذا إيدج ماليزيا (رويترز)"
+        },
+        "url": "https://theedgemalaysia.com/node/829156"
+      },
+      "publishedAt": "2026-12-10T05:00:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-nvidia-10q-risk-factors",
+      "category": "tech",
+      "title": {
+        "en": "Nvidia files its delayed 10-Q with 11 risk-factor warnings, up from three last quarter",
+        "ar": "إنفيديا تقدّم تقريرها الفصلي المتأخر 10-Q مع 11 تحذيرًا من المخاطر مقابل ثلاثة في الربع السابق"
+      },
+      "summary": {
+        "en": "TechCrunch reports Nvidia filed its delayed quarterly report with the SEC, and several risks shifted from potential problems to acknowledged existing ones, including fallout from the scandals around CEO Jensen Huang.",
+        "ar": "أفادت تك كرانش بأن إنفيديا قدّمت تقريرها الفصلي المتأخر إلى هيئة الأوراق المالية، وتحوّل عدد من المخاطر من مشكلات محتملة إلى مشكلات قائمة معترف بها، بينها تداعيات الفضائح المتعلقة برئيسها التنفيذي جنسن هوانغ."
+      },
+      "source": {
+        "name": {
+          "en": "TechCrunch",
+          "ar": "تك كرانش"
+        },
+        "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+      },
+      "publishedAt": "2026-12-10T03:38:00+03:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-taiz-strikes-sanaa-blast",
+      "category": "politics",
+      "title": {
+        "ar": "غارات على تعزيزات حوثية عند المدخل الجنوبي لتعز، وسماع دوي انفجار في صنعاء",
+        "en": "Strikes hit Houthi reinforcements at Taiz's southern entrance; an explosion is heard in Sanaa"
+      },
+      "summary": {
+        "ar": "اليمن: غارات تستهدف تعزيزات حوثية عند المدخل الجنوبي لمدينة تعز المحاصرة، وبعدها بدقائق: عاجل، سماع دوي انفجار في صنعاء.",
+        "en": "Yemen: strikes targeted Houthi reinforcements at the southern entrance of the besieged city of Taiz; minutes later, an explosion was reported heard in Sanaa."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "إكس · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130815359829590044"
+      },
+      "publishedAt": "2026-12-10T03:02:25+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-hf-papers-opticslab",
+      "category": "ai",
+      "title": {
+        "en": "Today's Hugging Face papers: OpticsLab asks whether LLM agents can run lab experiments",
+        "ar": "أوراق هاغينغ فيس اليوم: OpticsLab يختبر قدرة وكلاء النماذج اللغوية على إجراء التجارب المخبرية"
+      },
+      "summary": {
+        "en": "Also on the Dec 10 Daily Papers list: TWMI-Bench for active visual agents across multiple images, and a statistical-manifold view of on-policy distillation.",
+        "ar": "وضمن قائمة الأوراق اليومية في 10 ديسمبر أيضًا: TWMI-Bench لتقييم الوكلاء البصريين عبر صور متعددة، وورقة عن التقطير أثناء التدريب (on-policy distillation) من منظور المتشعبات الإحصائية."
+      },
+      "source": {
+        "name": {
+          "en": "Hugging Face Papers",
+          "ar": "أوراق هاغينغ فيس"
+        },
+        "url": "https://huggingface.co/papers/2612.13082"
+      },
+      "publishedAt": "2026-12-10T03:00:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-chatgpt-violence-interventions",
+      "category": "tech",
+      "title": {
+        "en": "ChatGPT adds in-chat warnings and account pauses for users fixated on violence",
+        "ar": "ChatGPT يضيف تحذيرات داخل المحادثة وتعليقًا للحسابات للمستخدمين المهووسين بالعنف"
+      },
+      "summary": {
+        "en": "OpenAI detailed safeguards for conversations showing persistent interest in violence: automated warnings, ending conversations and pausing account access. It says accounts with the protections sent 43% fewer messages flagged as a potential risk of harm to others.",
+        "ar": "أعلنت OpenAI ضمانات للمحادثات التي تُظهر اهتمامًا مستمرًا بالعنف تشمل تحذيرات تلقائية وإنهاء المحادثات وتعليق الوصول إلى الحساب، وتقول إن الحسابات المفعّلة فيها الحماية أرسلت رسائل أقل بنسبة 43% مما يُعد خطرًا محتملًا على الآخرين."
+      },
+      "source": {
+        "name": {
+          "en": "The Verge",
+          "ar": "ذا فيرج"
+        },
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+      },
+      "publishedAt": "2026-12-10T02:19:00+03:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-trump-pickaxe-mountain",
+      "category": "politics",
+      "title": {
+        "ar": "ترمب يتوقع احتمال الحاجة إلى عملية عسكرية جديدة في جبل الفأس بإيران",
+        "en": "Trump says a new military operation at Iran's Pickaxe Mountain (Jabal al-Fa's) may be needed"
+      },
+      "summary": {
+        "ar": "جبل الفأس يعود إلى الواجهة.. ترمب يتوقع احتمال الحاجة إلى تنفيذ عملية عسكرية جديدة في جبل الفأس بإيران.",
+        "en": "Pickaxe Mountain is back in focus: Trump expects a possible need for a new military operation at the Pickaxe Mountain site in Iran."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "إكس · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130781797365498031"
+      },
+      "publishedAt": "2026-12-10T00:49:03+03:00",
+      "image": "https://pbs.twimg.com/media/HZIOv4XXsAIZRWz.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-sakaka-water-freezes",
+      "category": "saudi",
+      "title": {
+        "ar": "تحديث موجة البرد: تجمّد الماء في سكاكا بالجوف",
+        "en": "Cold wave update: water freezes in Sakaka, Al-Jouf"
+      },
+      "summary": {
+        "ar": "مقطع يُظهر تجمّد الماء في سكاكا بمنطقة الجوف مع موجة البرد.",
+        "en": "A video shows water frozen in Sakaka, Al-Jouf region, as the cold wave sets in."
+      },
+      "source": {
+        "name": {
+          "en": "X · @saudiweathergr",
+          "ar": "إكس · @saudiweathergr"
+        },
+        "url": "https://x.com/saudiweathergr/status/2130779588158480820"
+      },
+      "publishedAt": "2026-12-10T00:40:16+03:00",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130779539676569600/img/EWwZQ2Gz-6u0Wb8Y.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-jeddah-rabigh-wind-orange",
+      "category": "saudi",
+      "title": {
+        "ar": "إنذار برتقالي: رياح شديدة على جدة ورابغ من 8 صباحًا إلى 11 مساءً مع شبه انعدام في الرؤية وارتفاع الأمواج",
+        "en": "Orange alert: strong winds over Jeddah and Rabigh from 8 AM to 11 PM, with near-zero visibility and high waves"
+      },
+      "summary": {
+        "ar": "عاجل ‼️ رياح شديدة على جدة ورابغ من الساعة 8 صباحًا إلى الساعة 11 مساءً يصحبها شبه انعدام في الرؤية وارتفاع الأمواج. الإنذار البرتقالي من المركز الوطني للأرصاد.",
+        "en": "Urgent: strong winds over Jeddah and Rabigh from 8 AM to 11 PM, with near-zero visibility and rising waves. Orange alert from the National Center for Meteorology."
+      },
+      "source": {
+        "name": {
+          "en": "X · @jeddahnews_",
+          "ar": "إكس · @jeddahnews_"
+        },
+        "url": "https://x.com/jeddahnews_/status/2130777357707333868"
+      },
+      "publishedAt": "2026-12-10T00:31:24+03:00",
+      "image": "https://pbs.twimg.com/media/HZIKtDHXIAAK30Y.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-citizen-account-deposit",
+      "category": "saudi",
+      "title": {
+        "ar": "بدء إيداع حساب المواطن في حسابات المستفيدين",
+        "en": "Citizen Account payments start landing in beneficiaries' accounts"
+      },
+      "summary": {
+        "ar": "الآن.. بدء إيداع حساب المواطن في حسابات المستفيدين.",
+        "en": "Citizen Account support payments have started being deposited into beneficiaries' accounts."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "إكس · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130769668252250566"
+      },
+      "publishedAt": "2026-12-10T00:00:51+03:00",
+      "image": "https://pbs.twimg.com/media/HZH-lUrXkAEcZBT.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-claude-explore-artifacts",
+      "category": "tech",
+      "title": {
+        "en": "Anthropic launches Explore, a page to find and reuse Claude artifacts shared by coworkers",
+        "ar": "أنثروبيك تطلق Explore، صفحة للعثور على أعمال Claude التي يشاركها الزملاء وإعادة استخدامها"
+      },
+      "summary": {
+        "en": "Team and Enterprise companies get their own Explore page and anyone can browse a public one. It is in beta on web and desktop, off by default on Enterprise, and the public page isn't available in the EU or UK.",
+        "ar": "تحصل شركات خطط Team وEnterprise على صفحة Explore خاصة بها، ويمكن لأي شخص تصفح صفحة عامة. الميزة تجريبية على الويب وسطح المكتب، ومعطّلة افتراضيًا في Enterprise، والصفحة العامة غير متاحة في الاتحاد الأوروبي والمملكة المتحدة."
+      },
+      "source": {
+        "name": {
+          "en": "Claude by Anthropic",
+          "ar": "Claude من أنثروبيك"
+        },
+        "url": "https://claude.com/resources/articles/explore-artifacts"
+      },
+      "publishedAt": "2026-12-10T00:00:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261210-yemen-plc-meeting",
+      "category": "politics",
+      "title": {
+        "ar": "مجلس القيادة الرئاسي اليمني: المضي في عملية فجر اليمن، وتأييد حق السعودية في حماية أمنها",
+        "en": "Yemen's Presidential Leadership Council: Operation Dawn of Yemen continues, and it backs Saudi Arabia's right to protect its security"
+      },
+      "summary": {
+        "ar": "أبرز ما جاء في الاجتماع: المضي في عملية فجر اليمن حتى استعادة مؤسسات الدولة، وإدانة تصاعد الاعتداءات الحوثية على الأراضي السعودية، وتأييد حق المملكة في حماية أمنها وسيادتها، والإشادة بإنشاء شركة اتصالات بشراكة يمنية سعودية، وشكر الملك سلمان وولي العهد.",
+        "en": "Highlights: pressing on with Operation Dawn of Yemen until state institutions are restored, condemning escalating Houthi attacks on Saudi territory, backing the Kingdom's right to protect its security and sovereignty, welcoming a new Yemeni-Saudi telecom company, and thanking King Salman and the Crown Prince."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "إكس · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2130766701490737596"
+      },
+      "publishedAt": "2026-12-09T23:49:04+03:00",
+      "image": "https://pbs.twimg.com/media/HZIBBMJXMAAzO8s.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
     {
       "id": "s-20261209-uae-solidarity-riyadh",
       "category": "politics",
@@ -817,76 +1335,6 @@
       "comments": []
     },
     {
-      "id": "s-20261209-riyadh-deputy-governor-tower",
-      "category": "saudi",
-      "title": {
-        "en": "Breaking: Deputy Governor of Riyadh, after inspecting one of the towers following the Houthi attack: the attacks confirm the militia is targeting civilian objects",
-        "ar": "عاجل.. نائب أمير الرياض بعد تفقده أحد الأبراج بعد الاعتداء الحوثي: الاعتداءات تؤكد استهداف الميليشيا للأعيان المدنية"
-      },
-      "summary": {
-        "en": "After inspecting one of the towers following the Houthi attack, the Deputy Governor of Riyadh said the attacks confirm the militia is targeting civilian objects.",
-        "ar": "قال نائب أمير الرياض بعد تفقده أحد الأبراج بعد الاعتداء الحوثي إن الاعتداءات تؤكد استهداف الميليشيا للأعيان المدنية."
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiNews50",
-          "ar": "إكس · @SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130660154748334180"
-      },
-      "publishedAt": "2026-12-09T16:45:41+03:00",
-      "image": "https://pbs.twimg.com/media/HZGgHRgW4AERHoZ.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-tasi-close",
-      "category": "economy",
-      "title": {
-        "en": "Saudi stocks close down 54.68 points at 10,127.69, with trading value of SAR 2.4 billion (Nomu 21,330.62)",
-        "ar": "الأسهم السعودية تغلق على تراجع 54.68 نقطة عند 10127.69 نقطة بتداولات 2.4 مليار ريال (نمو 21330.62)"
-      },
-      "summary": {
-        "en": "Saudi stocks closed down 54.68 points at 10,127.69, with a trading value of SAR 2.4 billion; the Nomu parallel market index stood at 21,330.62.",
-        "ar": "أغلقت الأسهم السعودية على تراجع 54.68 نقطة عند 10127.69 نقطة، بتداولات بلغت 2.4 مليار ريال، وبلغ مؤشر السوق الموازية (نمو) 21330.62 نقطة."
-      },
-      "source": {
-        "name": {
-          "en": "Sabq",
-          "ar": "سبق"
-        },
-        "url": "https://sabq.org/article/0bw3aw4"
-      },
-      "publishedAt": "2026-12-09T16:34:00+03:00",
-      "image": "https://media.sabq.org/news/2026/11/14356899-1c97-466e-9ae9-550bd344e491/w640.webp",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
       "id": "s-20261209-forwife-dudu-needs-more",
       "category": "forwife",
       "title": {
@@ -922,421 +1370,6 @@
       "comments": []
     },
     {
-      "id": "s-20261209-gold-rebounds-3800",
-      "category": "gold",
-      "title": {
-        "en": "Gold rebounds toward $3,800 before the Fed: 25bp hike ~95% priced, China's central bank buys gold for a 25th straight month",
-        "ar": "الذهب يرتد نحو 3,800 دولار قبل الفيدرالي: رفع 25 نقطة أساس مسعّر بنحو 95%، والبنك المركزي الصيني يشتري الذهب للشهر الخامس والعشرين على التوالي"
-      },
-      "summary": {
-        "en": "Gold rebounded toward $3,800 ahead of the Fed rate announcement, with a 25bp hike about 95% priced in. The dollar index was near 104.7 and the 10-year yield near 5.00%, and China's central bank bought gold for a 25th straight month (~20 tonnes in November).",
-        "ar": "ارتد الذهب نحو 3,800 دولار قبيل إعلان الفيدرالي للفائدة، مع تسعير رفع بمقدار 25 نقطة أساس بنحو 95%. وكان مؤشر الدولار قرب 104.7 وعائد السندات لأجل 10 سنوات قرب 5.00%، واشترى البنك المركزي الصيني الذهب للشهر الخامس والعشرين على التوالي (نحو 20 طنًا في نوفمبر)."
-      },
-      "source": {
-        "name": {
-          "en": "Kitco News",
-          "ar": "كيتكو نيوز"
-        },
-        "url": "https://www.kitco.com/news/article/2026-12-09/gold-rebounds-toward-3800-silver-jumps-over-1-fed-rate-announcement-kitco"
-      },
-      "publishedAt": "2026-12-09T16:03:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-roshn-16-foreign-players",
-      "category": "saudi",
-      "title": {
-        "en": "Officially: number of foreign players in the Saudi Roshn League raised to 16",
-        "ar": "رسميًا: زيادة عدد اللاعبين الأجانب في دوري روشن السعودي إلى 16 لاعبًا"
-      },
-      "summary": {
-        "en": "The number of foreign players in the Saudi Roshn League has officially been raised to 16.",
-        "ar": "رسميًا: زيادة عدد اللاعبين الأجانب في دوري روشن السعودي إلى 16 لاعبًا."
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiNews50",
-          "ar": "إكس · @SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130644478717575477"
-      },
-      "publishedAt": "2026-12-09T15:43:23+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-aramco-stadium-complete",
-      "category": "saudi",
-      "title": {
-        "en": "Saudi Aramco announces completion of construction works on Aramco Stadium (about 47,000 spectators, home of Al-Qadsiah club, to host the 2027 Asian Cup and the 2034 World Cup)",
-        "ar": "أرامكو السعودية تعلن اكتمال الأعمال الإنشائية لملعب أرامكو (نحو 47 ألف متفرج، مقر نادي القادسية، يستضيف كأس آسيا 2027 وكأس العالم 2034)"
-      },
-      "summary": {
-        "en": "Saudi Aramco announced the completion of construction works on Aramco Stadium in the Eastern Province. The stadium holds about 47,000 spectators, is home to Al-Qadsiah club, and will host the 2027 Asian Cup and the 2034 World Cup.",
-        "ar": "أعلنت أرامكو السعودية اكتمال الأعمال الإنشائية لملعب أرامكو في المنطقة الشرقية. يتسع الملعب لنحو 47 ألف متفرج، وهو مقر نادي القادسية، وسيستضيف كأس آسيا 2027 وكأس العالم 2034."
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiNews50",
-          "ar": "إكس · @SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130643931423547840"
-      },
-      "publishedAt": "2026-12-09T15:41:13+03:00",
-      "image": "https://pbs.twimg.com/media/HZGRW24WwAAViHm.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-saudi-waicy-first",
-      "category": "ai",
-      "title": {
-        "en": "Saudi Arabia ranks first globally in the World Artificial Intelligence Competition for Youth (WAICY 2026) with 31 awards, for the fourth consecutive time",
-        "ar": "السعودية الأول على مستوى العالم في المسابقة العالمية للذكاء الاصطناعي للشباب (WAICY 2026) بعد تحقيقها 31 جائزة، للمرة الرابعة على التوالي"
-      },
-      "summary": {
-        "en": "Saudi Arabia ranked first globally in the World Artificial Intelligence Competition for Youth (WAICY 2026), winning 31 awards, for the fourth consecutive time.",
-        "ar": "حلّت السعودية في المركز الأول على مستوى العالم في المسابقة العالمية للذكاء الاصطناعي للشباب (WAICY 2026) بعد تحقيقها 31 جائزة، وذلك للمرة الرابعة على التوالي."
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiNews50",
-          "ar": "إكس · @SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130614611074576819"
-      },
-      "publishedAt": "2026-12-09T13:44:42+03:00",
-      "image": "https://pbs.twimg.com/media/HZF2sTxWQAACNyx.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-pageindex-0-8-9",
-      "category": "ai",
-      "title": {
-        "en": "PageIndex 0.8.9: lower cost, higher accuracy than vector RAG, with a Flash engine and a unified local/cloud SDK",
-        "ar": "PageIndex 0.8.9: تكلفة أقل ودقة أعلى من RAG المعتمد على المتجهات، مع محرك Flash وحزمة SDK موحّدة محليًا وسحابيًا"
-      },
-      "summary": {
-        "en": "The vectorless RAG SDK claims to be cheaper and faster than vector RAG; local mode needs no server, vector DB or PageIndex API key. Highlights: the Flash engine as local default, one client for local and cloud, and agent-tool helpers for OpenAI, Anthropic and Claude. These are the maintainers' own claims.",
-        "ar": "حزمة RAG بلا متجهات تزعم أنها أرخص وأسرع من RAG المعتمد على المتجهات؛ ولا يحتاج الوضع المحلي إلى خادم أو قاعدة متجهات أو مفتاح API. أبرز المزايا: محرك Flash افتراضيًا محليًا، وعميل واحد للوضعين المحلي والسحابي، وأدوات وكلاء لـ OpenAI وAnthropic وClaude. وهذه ادعاءات القائمين على المشروع."
-      },
-      "source": {
-        "name": {
-          "en": "GitHub · VectifyAI/PageIndex",
-          "ar": "جيت هب · VectifyAI/PageIndex"
-        },
-        "url": "https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.9"
-      },
-      "publishedAt": "2026-12-09T12:05:28+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-wall-street-falls-after-fed",
-      "category": "economy",
-      "title": {
-        "en": "US stocks fall after the Fed hikes and indicates more increases to come; S&P 500 down 1%",
-        "ar": "الأسهم الأمريكية تتراجع بعد رفع الفيدرالي للفائدة وإشارته إلى مزيد من الزيادات؛ وإس آند بي 500 يهبط 1%"
-      },
-      "summary": {
-        "en": "AP: US stocks fell Wednesday after the Fed raised its main rate and signaled more hikes. The S&P 500 was down 1% after flipping between modest gains and losses earlier in the day, turning decisively lower when officials pointed to two more hikes in 2027.",
-        "ar": "أسوشيتد برس: تراجعت الأسهم الأمريكية الأربعاء بعد أن رفع الفيدرالي سعر الفائدة الرئيسي وأشار إلى زيادات إضافية. وهبط مؤشر إس آند بي 500 بنسبة 1% بعد تقلبه بين مكاسب وخسائر طفيفة في وقت سابق من اليوم، وتحول إلى الهبوط بوضوح عندما أشار المسؤولون إلى رفعين إضافيين في 2027."
-      },
-      "source": {
-        "name": {
-          "en": "AP",
-          "ar": "أسوشيتد برس"
-        },
-        "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed"
-      },
-      "publishedAt": "2026-12-09T00:00:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-microsoft-ai-safety-plan",
-      "category": "tech",
-      "title": {
-        "en": "Microsoft's Brad Smith: new AI safety plan says bluntly 'AI is veering off course'",
-        "ar": "براد سميث من مايكروسوفت: خطة سلامة الذكاء الاصطناعي الجديدة تقول بصراحة \"الذكاء الاصطناعي ينحرف عن مساره\""
-      },
-      "summary": {
-        "en": "Microsoft's Brad Smith presented a new AI safety plan that says bluntly: \"AI is veering off course.\"",
-        "ar": "قدّم براد سميث من مايكروسوفت خطة جديدة لسلامة الذكاء الاصطناعي تقول بصراحة: \"الذكاء الاصطناعي ينحرف عن مساره\"."
-      },
-      "source": {
-        "name": {
-          "en": "Axios",
-          "ar": "أكسيوس"
-        },
-        "url": "https://www.axios.com/technology/2026/12/09"
-      },
-      "publishedAt": "2026-12-09T00:00:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-cjfc-two-drones-riyadh",
-      "category": "saudi",
-      "title": {
-        "en": "Coalition spokesperson: air defenses intercepted and destroyed two drones launched by the Houthi militia toward the Riyadh region",
-        "ar": "التحالف: الدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض"
-      },
-      "summary": {
-        "en": "The Coalition Forces spokesperson reported that air defenses intercepted and destroyed two drones launched by the terrorist Houthi militia toward the Riyadh region.",
-        "ar": "أعلن المتحدث الرسمي باسم قوات التحالف اعتراض وتدمير طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض."
-      },
-      "source": {
-        "name": {
-          "en": "X · @CJFCSpox",
-          "ar": "إكس · @CJFCSpox"
-        },
-        "url": "https://x.com/CJFCSpox/status/2130497964426547462"
-      },
-      "publishedAt": "2026-12-09T06:01:12+03:00",
-      "image": "https://pbs.twimg.com/media/HZEMmonWgAEQU5n.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-cjfc-cruise-west",
-      "category": "saudi",
-      "title": {
-        "en": "Coalition spokesperson: air defense intercepted and destroyed a cruise missile launched by the Houthi militia toward the west of the Kingdom",
-        "ar": "التحالف: الدفاع الجوي اعترض ودمر صاروخ طواف (كروز) أطلقته الميليشيا الحوثية الإرهابية باتجاه غرب المملكة"
-      },
-      "summary": {
-        "en": "The Coalition Forces spokesperson reported the interception and destruction of a cruise missile launched by the terrorist Houthi militia toward the west of the Kingdom.",
-        "ar": "أعلن المتحدث الرسمي باسم قوات التحالف اعتراض وتدمير صاروخ طواف (كروز) أطلقته الميليشيا الحوثية الإرهابية باتجاه غرب المملكة."
-      },
-      "source": {
-        "name": {
-          "en": "X · @CJFCSpox",
-          "ar": "إكس · @CJFCSpox"
-        },
-        "url": "https://x.com/CJFCSpox/status/2130497679721435324"
-      },
-      "publishedAt": "2026-12-09T06:00:04+03:00",
-      "image": "https://pbs.twimg.com/media/HZEMWGgX0AAMzEZ.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-cjfc-ballistic-riyadh-tower",
-      "category": "saudi",
-      "title": {
-        "en": "Coalition spokesperson: air defense intercepted and destroyed two ballistic missiles launched by the terrorist Houthi militia toward Riyadh; one tower sustained material damage",
-        "ar": "التحالف: الدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه الرياض، وتعرض أحد الأبراج لأضرار مادية وجارٍ حصرها من قبل جهات الاختصاص"
-      },
-      "summary": {
-        "en": "Official statement from the Coalition Forces spokesperson (@CJFCSpox): two ballistic missiles fired by the terrorist Houthi militia toward Riyadh were intercepted and destroyed. One of the towers suffered material damage, which the competent authorities are assessing. This is the official statement behind the Kingdom Centre strike covered earlier.",
-        "ar": "بيان رسمي من المتحدث الرسمي باسم قوات التحالف: اعتراض وتدمير صاروخين باليستيين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه الرياض، وتعرض أحد الأبراج لأضرار مادية وجارٍ حصرها من قبل جهات الاختصاص. وهذا هو البيان الرسمي المرتبط بحادثة برج المملكة التي نُشرت سابقًا."
-      },
-      "source": {
-        "name": {
-          "en": "X · @CJFCSpox",
-          "ar": "إكس · @CJFCSpox"
-        },
-        "url": "https://x.com/CJFCSpox/status/2130443218806329718"
-      },
-      "publishedAt": "2026-12-09T02:23:39+03:00",
-      "image": "https://pbs.twimg.com/media/HZDa0EgWYAE0ZDI.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-cjfc-drone-south",
-      "category": "saudi",
-      "title": {
-        "en": "Coalition spokesperson: air defenses intercepted and destroyed a drone launched by the Houthi militia toward the south of the Kingdom",
-        "ar": "التحالف: الدفاعات الجوية اعترضت ودمرت طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه جنوب المملكة"
-      },
-      "summary": {
-        "en": "The Coalition Forces spokesperson reported that air defenses intercepted and destroyed a drone launched by the terrorist Houthi militia toward the south of the Kingdom.",
-        "ar": "أعلن المتحدث الرسمي باسم قوات التحالف اعتراض وتدمير طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه جنوب المملكة."
-      },
-      "source": {
-        "name": {
-          "en": "X · @CJFCSpox",
-          "ar": "إكس · @CJFCSpox"
-        },
-        "url": "https://x.com/CJFCSpox/status/2130414408652460216"
-      },
-      "publishedAt": "2026-12-09T00:29:10+03:00",
-      "image": "https://pbs.twimg.com/media/HZDAm5YXUAAEZ8t.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-cjfc-two-cruise-riyadh",
-      "category": "saudi",
-      "title": {
-        "en": "Coalition spokesperson: air defenses intercepted and destroyed two cruise missiles launched by the Houthi militia toward the Riyadh region",
-        "ar": "التحالف: الدفاعات الجوية اعترضت ودمرت صاروخين طوافين (كروز) أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض"
-      },
-      "summary": {
-        "en": "The Coalition Forces spokesperson reported that air defenses intercepted and destroyed two cruise missiles launched by the terrorist Houthi militia toward the Riyadh region.",
-        "ar": "أعلن المتحدث الرسمي باسم قوات التحالف اعتراض وتدمير صاروخين طوافين (كروز) أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض."
-      },
-      "source": {
-        "name": {
-          "en": "X · @CJFCSpox",
-          "ar": "إكس · @CJFCSpox"
-        },
-        "url": "https://x.com/CJFCSpox/status/2130409134876996082"
-      },
-      "publishedAt": "2026-12-09T00:08:13+03:00",
-      "image": "https://pbs.twimg.com/media/HZC70EaXIAAaeau.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
       "id": "s-20261209-forwife-heart-full-of-love",
       "category": "forwife",
       "title": {
@@ -1356,40 +1389,6 @@
       },
       "publishedAt": "2026-12-08T00:30:00+03:00",
       "image": "https://pbs.twimg.com/amplify_video_thumb/2130026109567688705/img/uUaLt6PEl0yAxW-5.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261206-forwife-love-changes",
-      "category": "forwife",
-      "title": {
-        "en": "Love even changes the things that annoy you! All the things my wife's brother does that annoy me, my wife does too, and I've never felt any annoyance",
-        "ar": "الحب يغير حتى الأشياء اللي تنرفزك! كل التصرفات اللي تنرفزني من أخو زوجتي تسويها زوجتي، وما عمري حسيت بأي نرفزة"
-      },
-      "summary": {
-        "en": "Love even changes the things that annoy you! All the behaviors that annoy me when my wife's brother does them, my wife does too, and I have never felt any annoyance.",
-        "ar": "الحب يغير حتى الأشياء اللي تنرفزك! كل التصرفات اللي تنرفزني من أخو زوجتي تسويها زوجتي، وما عمري حسيت بأي نرفزة."
-      },
-      "source": {
-        "name": {
-          "en": "X · @Ttrrt",
-          "ar": "إكس · @Ttrrt"
-        },
-        "url": "https://x.com/Ttrrt/status/2129543160703635541"
-      },
-      "publishedAt": "2026-12-06T14:47:09+03:00",
       "author": {
         "en": "",
         "ar": ""
