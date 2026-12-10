@@ -119,3 +119,14 @@ export function formatDateTime(iso, lang, withTime = true) {
   const out = new Intl.DateTimeFormat(locale, opts).format(d);
   return lang === 'ar' ? out : out.replace(/\b(am|pm)\b/, (m) => m.toUpperCase());
 }
+
+export function getSourceStyle(source) {
+  const name = tField(source?.name, 'en').trim();
+  let hash = 0;
+  for (const ch of name) hash = (hash * 31 + ch.charCodeAt(0)) % 360;
+  const words = name.split(/\s+/).filter(Boolean);
+  const monogram = (words.length > 1 ? words.map((word) => word[0]).join('') : name.slice(0, 2))
+    .slice(0, 3)
+    .toUpperCase();
+  return { monogram: monogram || '?', bg: `hsl(${hash} 45% 38%)` };
+}

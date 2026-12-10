@@ -142,7 +142,7 @@ export default function App() {
             {status === 'loading' && <p className="state" role="status">{copy.loading}</p>}
             {status === 'error' && <div className="state" role="alert">{copy.loadError}<button onClick={() => setRetry(retry + 1)}>{copy.retry}</button></div>}
             {status === 'ready' && (listed.length ? <div className="story-list">{listed.map((article) =>
-              <NewsCard key={article.id} article={article} lang={lang} onOpen={openArticle}/>)}</div> :
+              <NewsCard key={article.id} article={article} lang={lang} isSaved={savedIds.includes(article.id)} onToggleSave={toggleSave} onOpen={openArticle}/>)}</div> :
               <div className="state">{dock === 'saved' ? copy.noSaved : dock === 'video' ? copy.noVideos : copy.noStories}</div>)}
           </section>
         </div>
