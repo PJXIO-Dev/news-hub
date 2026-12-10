@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Bell, ChevronLeft, Moon, MoreVertical, Search, Sun, X } from 'lucide-react';
 import { CATEGORIES, UI_COPY, tField } from './data/newsData.js';
-import { formatDateTime, formatRelative, loadNews, selectTrending } from './lib/news.js';
+import { cardPostText, formatDateTime, formatRelative, loadNews, selectTrending } from './lib/news.js';
 import PopularDeck from './components/PopularDeck.jsx';
 import NewsCard from './components/NewsCard.jsx';
 import ArticleSheet from './components/ArticleSheet.jsx';
@@ -498,6 +498,7 @@ export default function App() {
           <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
             {articles.map((article) => {
               const catObj = CATEGORIES.find((c) => c.id === article.category);
+              const post = cardPostText(article, lang);
               return (
                 <article
                   key={article.id}
@@ -510,12 +511,11 @@ export default function App() {
                       </span>
                       <span>{formatRelative(article.publishedAt, lang)}</span>
                     </div>
-                    <h3 className="mt-3 font-display text-lg font-bold leading-snug text-ink dark:text-[#f2f6f3]">
-                      {tField(article.title, lang)}
-                    </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-[#b4c0ba]">
-                      {tField(article.summary, lang)}
-                    </p>
+                    {post && (
+                      <p className="mt-3 whitespace-pre-line text-[15px] font-normal leading-[1.6] text-ink [overflow-wrap:anywhere] dark:text-[#eef3f0] sm:text-base">
+                        {post}
+                      </p>
+                    )}
                   </div>
                   <div className="mt-4 flex items-center justify-between border-t border-black/[0.06] dark:border-white/[0.08] pt-3">
                     <span className="text-xs text-muted dark:text-[#96a39d]">

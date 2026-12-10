@@ -1,8 +1,8 @@
 import React from 'react';
 import { Bookmark, Eye, Heart, MessageCircle, MoreVertical, Share2 } from 'lucide-react';
 import PublisherBadge from './PublisherBadge.jsx';
-import { tField } from '../data/newsData.js';
 import StoryImage from './StoryImage.jsx';
+import { cardPostText } from '../lib/news.js';
 
 export default function NewsCard({
   article,
@@ -16,7 +16,7 @@ export default function NewsCard({
   onOpen,
 }) {
   const displayLikes = article.likes + (isLiked ? 1 : 0);
-  const headline = tField(article.title, lang);
+  const post = cardPostText(article, lang);
 
   return (
     <article className="rounded-[24px] bg-white p-4 sm:p-5 shadow-card dark:bg-[#171d1b] dark:shadow-card-dark transition hover:-translate-y-0.5">
@@ -51,14 +51,16 @@ export default function NewsCard({
         onClick={() => onOpen(article.id)}
         className="mt-3 block w-full text-start group"
       >
-        <h3 className="font-display text-[17px] font-bold leading-snug text-ink group-hover:text-verified dark:text-[#f2f6f3] dark:group-hover:text-emerald-400 transition line-clamp-2">
-          {headline}
-          {article.trending && <span className="ms-1" aria-label="Trending">🔥</span>}
-        </h3>
+        {post && (
+          <p className="whitespace-pre-line text-[15px] font-normal leading-[1.6] text-ink [overflow-wrap:anywhere] dark:text-[#eef3f0] sm:text-base">
+            {post}
+            {article.trending && <span className="ms-1" aria-label="Trending">🔥</span>}
+          </p>
+        )}
 
         <StoryImage
           image={article.image}
-          alt={headline}
+          alt={post}
           frameClassName="mt-3 overflow-hidden rounded-[18px] aspect-[16/10]"
           className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
         />

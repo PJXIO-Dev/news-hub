@@ -11,8 +11,8 @@ import {
   Share2,
 } from 'lucide-react';
 import PublisherBadge from './PublisherBadge.jsx';
-import { tField } from '../data/newsData.js';
 import StoryImage from './StoryImage.jsx';
+import { cardPostText } from '../lib/news.js';
 
 const SWIPE_LOCK_PX = 10;
 const SWIPE_COMMIT_PX = 42;
@@ -156,7 +156,7 @@ export default function PopularDeck({
           const isLiked = likedIds.includes(article.id);
           const isSaved = savedIds.includes(article.id);
           const displayLikes = article.likes + (isLiked ? 1 : 0);
-          const headline = tField(article.title, lang);
+          const post = cardPostText(article, lang);
 
           const scale = offset === 0 ? 1 : offset === 1 ? 0.94 : 0.88;
           const translateY = offset === 0 ? 0 : offset === 1 ? -30 : -56;
@@ -234,14 +234,16 @@ export default function PopularDeck({
                 onClick={() => onOpenArticle(article.id)}
                 className="mt-3 block w-full text-start group"
               >
-                <h3 className="font-display text-[17px] sm:text-[18px] font-bold leading-snug text-ink group-hover:text-verified dark:text-[#f2f6f3] dark:group-hover:text-emerald-400 transition line-clamp-2">
-                  {headline}
-                  {article.trending && <span className="ms-1" aria-label="Trending">🔥</span>}
-                </h3>
+                {post && (
+                  <p className="whitespace-pre-line text-[15px] font-normal leading-[1.6] text-ink [overflow-wrap:anywhere] dark:text-[#eef3f0] sm:text-base">
+                    {post}
+                    {article.trending && <span className="ms-1" aria-label="Trending">🔥</span>}
+                  </p>
+                )}
 
                 <StoryImage
                   image={article.image}
-                  alt={headline}
+                  alt={post}
                   frameClassName="mt-3 overflow-hidden rounded-[18px] aspect-[16/10]"
                   className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                 />

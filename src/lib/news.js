@@ -43,6 +43,17 @@ function flagScore(story) {
   return (story.isPopular ? 1 : 0) + (story.trending ? 1 : 0);
 }
 
+// Full post text for a card. The summary is the post body. Show it once when it
+// already includes the title, and keep a distinct title only when it adds text.
+export function cardPostText(article, lang) {
+  const title = tField(article?.title, lang).trim();
+  const summary = tField(article?.summary, lang).trim();
+  if (!summary) return title;
+  if (!title || summary === title || summary.includes(title)) return summary;
+  if (title.includes(summary)) return title;
+  return `${title}\n\n${summary}`;
+}
+
 // At least two stories from each category in the feed (or every story if a category has fewer).
 // Flagged stories come first, then the newest. Categories are round-robin so they are not clumped.
 export function selectTrending(stories) {
