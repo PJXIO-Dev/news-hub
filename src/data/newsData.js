@@ -23,6 +23,8 @@ export const UI_COPY = {
     updated: 'Last updated', loading: 'Loading the latest stories…', loadError: 'Could not load the news.',
     retry: 'Try again', readAtSource: 'Read at source', share: 'Share', copied: 'Headline copied',
     shareError: 'Could not share this story.', dark: 'Dark theme', light: 'Light theme', by: 'By',
+    dockHome: 'Home', dockNews: 'News', dockVideo: 'Video', dockSaved: 'Saved',
+    save: 'Save', saved: 'Saved', noSaved: 'No saved stories yet.', noVideos: 'No video stories right now.',
   },
   ar: {
     newsHub: 'مركز الأخبار', pageTitle: 'مركز الأخبار — أخباري', desk: 'أخباري',
@@ -34,6 +36,8 @@ export const UI_COPY = {
     updated: 'آخر تحديث', loading: 'جارٍ تحميل أحدث الأخبار…', loadError: 'تعذّر تحميل الأخبار.',
     retry: 'إعادة المحاولة', readAtSource: 'قراءة الخبر من المصدر', share: 'مشاركة', copied: 'تم نسخ عنوان الخبر',
     shareError: 'تعذّرت مشاركة الخبر.', dark: 'الوضع الداكن', light: 'الوضع الفاتح', by: 'بقلم',
+    dockHome: 'الرئيسية', dockNews: 'الأخبار', dockVideo: 'فيديو', dockSaved: 'المحفوظات',
+    save: 'حفظ', saved: 'محفوظ', noSaved: 'لا توجد أخبار محفوظة بعد.', noVideos: 'لا توجد أخبار فيديو الآن.',
   },
 };
 

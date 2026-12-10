@@ -58,8 +58,18 @@ svg { flex-shrink: 0; stroke-width: 1.7; }
 .bell-button b { min-width: 20px; padding: 1px 5px; font-size: 12px; color: var(--accent); background: var(--tint); border-radius: 6px; }
 .short-bell-label { display: none; }
 button:hover:is(.icon-button,.bell-button,.lang-button,.topic-list button) { background-color: var(--hover); }
-.workspace { padding-bottom: 64px; }
-.desk-heading { padding-block: 34px 27px; }
+.workspace { padding-bottom: 108px; }
+
+/* Soft mint radial glow behind the active floating-dock icon. */
+.mint-active-glow {
+  background: radial-gradient(circle, rgba(74, 222, 128, 0.36) 0%, rgba(167, 243, 208, 0.14) 62%, transparent 100%);
+  box-shadow: 0 0 0 1px rgba(22, 163, 74, 0.14);
+}
+.dark .mint-active-glow {
+  background: radial-gradient(circle, rgba(74, 222, 128, 0.28) 0%, rgba(16, 185, 129, 0.12) 62%, transparent 100%);
+  box-shadow: 0 0 0 1px rgba(74, 222, 128, 0.28);
+}
+.desk-heading { padding-block: 16px 8px; }
 .edition-date { gap: 7px; color: var(--muted); text-transform: uppercase; font-size: 11px; letter-spacing: .09em; font-weight: 700; }
 .edition-date svg { color: var(--accent); }
 h1 { font-size: clamp(34px,4.2vw,53px); line-height: 1.22; letter-spacing: -.035em; font-weight: 750; margin-top: 4px; }
@@ -153,10 +163,10 @@ h1 { font-size: clamp(34px,4.2vw,53px); line-height: 1.22; letter-spacing: -.035
   .bell-button { min-width: 44px; padding: 0 8px; gap: 4px; border-color: transparent; }
   .bell-button .full-bell-label { display: none; }
   .short-bell-label { display: inline; }
-  .desk-heading { padding-block: 20px 12px; }
+  .desk-heading { padding-block: 12px 4px; }
   .edition-date { font-size: 10px; }
   .desk-layout { display: block; }
-  .workspace { padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
+  .workspace { padding-bottom: calc(116px + env(safe-area-inset-bottom)); }
   .mobile-topic { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 44px; margin-bottom: 14px; padding: 0 13px; background: var(--surface); border: 1px solid var(--line); border-radius: 11px; font-size: 14px; font-weight: 650; }
   .mobile-topic > svg { color: var(--accent); }
   .mobile-topic span { margin-inline-start: auto; color: var(--accent); }

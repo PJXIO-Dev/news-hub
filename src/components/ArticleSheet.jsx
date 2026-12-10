@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
-import { ArrowUpRight, Share2, X } from 'lucide-react';
+import { ArrowUpRight, Bookmark, Share2, X } from 'lucide-react';
 import { tField, topicFor } from '../data/newsData.js';
 import { formatDateTime } from '../lib/news.js';
 import Dialog from './Dialog.jsx';
 import StoryImage from './StoryImage.jsx';
 
-export default function ArticleSheet({ article, copy, lang, onClose }) {
+export default function ArticleSheet({ article, copy, lang, isSaved, onToggleSave, onClose }) {
   const [status, setStatus] = useState('');
   const title = tField(article.title, lang);
   const summary = tField(article.summary, lang);
@@ -35,7 +35,8 @@ export default function ArticleSheet({ article, copy, lang, onClose }) {
           {published && <time dateTime={article.publishedAt}>{published}</time>}
         </footer>
         <div className="reader-actions">{article.source?.url && <a href={article.source.url} target="_blank" rel="noopener noreferrer">{copy.readAtSource}<ArrowUpRight size={16}/></a>}
-          <button onClick={share}><Share2 size={16}/>{copy.share}</button></div>
+          <button onClick={share}><Share2 size={16}/>{copy.share}</button>
+          <button onClick={() => onToggleSave(article.id)}><Bookmark size={16} className={isSaved ? 'fill-current' : ''}/>{isSaved ? copy.saved : copy.save}</button></div>
         {status && <p role="status">{status}</p>}
       </div>
     </Dialog>
