@@ -1,4 +1,4 @@
-import { SOURCE_STYLES, tField } from '../data/newsData.js';
+import { tField } from '../data/newsData.js';
 
 const BASE = import.meta.env.BASE_URL;
 const TIME_ZONE = 'Asia/Riyadh';
@@ -17,13 +17,9 @@ export function resolveAsset(path) {
 export function normalizeStory(raw) {
   return {
     ...raw,
-    likes: raw.likes ?? 0,
-    commentsCount: raw.commentsCount ?? 0,
-    views: raw.views ?? 0,
     isPopular: Boolean(raw.isPopular),
     trending: Boolean(raw.trending),
     paragraphs: raw.paragraphs ?? null,
-    comments: Array.isArray(raw.comments) ? raw.comments : [],
   };
 }
 
@@ -43,8 +39,14 @@ function flagScore(story) {
   return (story.isPopular ? 1 : 0) + (story.trending ? 1 : 0);
 }
 
-// Full post text for a card. The summary is the post body. Show it once when it
-// already includes the title, and keep a distinct title only when it adds text.
+export function previewTitle(article, lang) {
+  const full = tField(article.title, lang) || tField(article.summary, lang);
+  return full.replace(/(?:https?:\/\/t\.co\/\S+\s*)+$/gu, '')
+    .replace(/^[\s🚨🗣️]+/u, '').trim() || full;
+}
+
+// Verbatim card text. The summary is the post body; show it once when it
+// already includes the title, and keep a distinct title only when it adds words.
 export function cardPostText(article, lang) {
   const title = tField(article?.title, lang).trim();
   const summary = tField(article?.summary, lang).trim();
@@ -116,17 +118,4 @@ export function formatDateTime(iso, lang, withTime = true) {
   if (withTime) Object.assign(opts, { hour: '2-digit', minute: '2-digit', hour12: true });
   const out = new Intl.DateTimeFormat(locale, opts).format(d);
   return lang === 'ar' ? out : out.replace(/\b(am|pm)\b/, (m) => m.toUpperCase());
-}
-
-export function getSourceStyle(source) {
-  const name = tField(source?.name, 'en').trim();
-  const known = SOURCE_STYLES[name.toLowerCase()];
-  if (known) return known;
-  let hash = 0;
-  for (const ch of name) hash = (hash * 31 + ch.charCodeAt(0)) % 360;
-  const words = name.split(/\s+/).filter(Boolean);
-  const monogram = (words.length > 1 ? words.map((w) => w[0]).join('') : name.slice(0, 2))
-    .slice(0, 3)
-    .toUpperCase();
-  return { monogram: monogram || '?', bg: `hsl(${hash} 45% 38%)` };
 }
