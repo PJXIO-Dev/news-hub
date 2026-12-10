@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Bell, ChevronLeft, Moon, MoreVertical, Search, Sun, X } from 'lucide-react';
 import { CATEGORIES, UI_COPY, tField } from './data/newsData.js';
-import { formatDateTime, formatRelative, loadNews } from './lib/news.js';
+import { formatDateTime, formatRelative, loadNews, selectTrending } from './lib/news.js';
 import PopularDeck from './components/PopularDeck.jsx';
 import NewsCard from './components/NewsCard.jsx';
 import ArticleSheet from './components/ArticleSheet.jsx';
@@ -145,9 +145,25 @@ export default function App() {
   }, [articles, categoryId, searchQuery]);
 
   const popularArticles = useMemo(() => {
-    const list = filteredArticles.filter((a) => a.isPopular);
-    return list.length >= 2 ? list : filteredArticles.slice(0, 3);
-  }, [filteredArticles]);
+    const q = searchQuery.trim().toLowerCase();
+    if (!q) return selectTrending(articles);
+    return selectTrending(
+      articles.filter((a) => {
+        const cat = CATEGORIES.find((c) => c.id === a.category);
+        const haystack = [
+          tField(a.title, 'en'),
+          tField(a.title, 'ar'),
+          tField(cat?.label, 'en'),
+          tField(cat?.label, 'ar'),
+          tField(a.source?.name, 'en'),
+          tField(a.source?.name, 'ar'),
+        ]
+          .join(' ')
+          .toLowerCase();
+        return haystack.includes(q);
+      })
+    );
+  }, [articles, searchQuery]);
 
   const savedArticles = useMemo(
     () => articles.filter((a) => savedIds.includes(a.id)),
@@ -417,22 +433,14 @@ export default function App() {
                 onToggleSave={toggleSave}
                 onShare={handleShare}
                 onOpenArticle={setOpenArticleId}
-                onSeeAll={() => setActiveTab('all')}
               />
             </div>
 
             <div className="lg:col-span-7">
-              <div className="mb-3 flex items-center justify-between">
+              <div className="mb-3">
                 <h2 className="font-display text-[18px] font-bold tracking-tight text-ink dark:text-[#f2f6f3]">
                   {copy.latestStories}
                 </h2>
-                <button
-                  type="button"
-                  onClick={() => setActiveTab('all')}
-                  className="text-xs font-medium text-muted hover:text-ink dark:text-[#96a39d] dark:hover:text-[#eef3f0] transition"
-                >
-                  {copy.viewAll} ({filteredArticles.length})
-                </button>
               </div>
 
               {filteredArticles.length === 0 ? (
@@ -445,7 +453,7 @@ export default function App() {
                 </div>
               ) : (
                 <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
-                  {filteredArticles.slice(0, 4).map((article) => (
+                  {filteredArticles.map((article) => (
                     <NewsCard
                       key={article.id}
                       article={article}

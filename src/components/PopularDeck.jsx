@@ -32,7 +32,6 @@ export default function PopularDeck({
   onToggleSave,
   onShare,
   onOpenArticle,
-  onSeeAll,
 }) {
   const [frontIdx, setFrontIdx] = useState(0);
   const [dragX, setDragX] = useState(0);
@@ -112,7 +111,7 @@ export default function PopularDeck({
 
   return (
     <section aria-label={copy.popularNews}>
-      <div className="mb-3 flex items-center justify-between">
+      <div className="mb-3 flex items-center">
         <div className="flex items-center gap-2">
           <h2 className="font-display text-[18px] font-bold tracking-tight text-ink dark:text-[#f2f6f3]">
             {copy.popularNews}
@@ -136,13 +135,6 @@ export default function PopularDeck({
             </button>
           </div>
         </div>
-        <button
-          type="button"
-          onClick={onSeeAll}
-          className="text-xs font-medium text-muted hover:text-ink dark:text-[#96a39d] dark:hover:text-[#eef3f0] transition"
-        >
-          {copy.seeAll}
-        </button>
       </div>
 
       <div
