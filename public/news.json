@@ -57,12 +57,12 @@
       "id": "s-20261210-oil-drifts-lower",
       "category": "economy",
       "title": {
-        "en": "Oil slips in early Thursday trade: Brent $89.55, WTI $81.74 as US stockpiles rise and the dollar strengthens",
-        "ar": "النفط يتراجع في التعاملات المبكرة الخميس: برنت 89.55 دولارًا وغرب تكساس 81.74 دولارًا مع ارتفاع المخزونات الأمريكية وقوة الدولار"
+        "en": "Oil prices today: Crude slips as US stockpiles rise, stronger dollar weighs",
+        "ar": "Oil prices today: Crude slips as US stockpiles rise, stronger dollar weighs"
       },
       "summary": {
-        "en": "Brent fell 15 cents (0.17%) to $89.55 and WTI 27 cents to $81.74 in early trade. Brent settled Wednesday at $89.70, its lowest close in more than two weeks, after US crude inventories rose 2.4 million barrels to 424.6 million.",
-        "ar": "تراجع برنت 15 سنتًا (0.17%) إلى 89.55 دولارًا للبرميل وغرب تكساس 27 سنتًا إلى 81.74 دولارًا في التعاملات المبكرة. وأغلق برنت الأربعاء عند 89.70 دولارًا، وهو أدنى إغلاق في أكثر من أسبوعين، بعد ارتفاع مخزونات الخام الأمريكية 2.4 مليون برميل إلى 424.6 مليون برميل."
+        "en": "Oil prices edged lower in early trade on Thursday, extending losses from the previous session as rising US crude and fuel inventories pointed to ample supplies. A stronger US dollar also weighed on prices after the Federal Reserve raised interest rates and signalled further hikes next year.",
+        "ar": "Oil prices edged lower in early trade on Thursday, extending losses from the previous session as rising US crude and fuel inventories pointed to ample supplies. A stronger US dollar also weighed on prices after the Federal Reserve raised interest rates and signalled further hikes next year."
       },
       "source": {
         "name": {
@@ -92,12 +92,12 @@
       "id": "s-20261210-dollar-firms-yen-low",
       "category": "economy",
       "title": {
-        "en": "Dollar firms near a 21-month peak after the Fed's hawkish hike; yen hits a four-month low",
-        "ar": "الدولار يتماسك قرب أعلى مستوى في 21 شهرًا بعد رفع الفيدرالي المتشدد للفائدة، والين عند أدنى مستوى في أربعة أشهر"
+        "en": "Dollar firms after Fed's hawkish hike; weak yen spurs trader caution",
+        "ar": "Dollar firms after Fed's hawkish hike; weak yen spurs trader caution"
       },
       "summary": {
-        "en": "The dollar index was at 104.60 on Thursday after touching 105.24 on Wednesday. The Fed's dot plot shows at least another half point of hikes in 2027, and the yen's slide raises the risk of Japanese intervention.",
-        "ar": "سجل مؤشر الدولار 104.60 الخميس بعد أن لامس 105.24 الأربعاء. وتُظهر توقعات الفيدرالي رفعًا إضافيًا بنصف نقطة مئوية على الأقل في 2027، فيما يزيد تراجع الين من خطر تدخل السلطات اليابانية."
+        "en": "HONG KONG, Dec 10 : The dollar firmed against major peers on Thursday, edging back towards a 21-month peak, after the US Federal Reserve hiked interest rates overnight and signalled further policy tightening next year. The greenback's strength pressured the yen, sending it to a four-month low and pushing it further into the zone that traders see as raising the risk of intervention by Japanese officials. The Fed raised rates by 25 basis points to a range of 4.00 per cent-4.25 per cent in a unanimous decision, while new dot plot projections showed the central bank is likely to increase rates by at least another half a percentage point in 2027. Inflation and growth were also revised higher for next year.",
+        "ar": "HONG KONG, Dec 10 : The dollar firmed against major peers on Thursday, edging back towards a 21-month peak, after the US Federal Reserve hiked interest rates overnight and signalled further policy tightening next year. The greenback's strength pressured the yen, sending it to a four-month low and pushing it further into the zone that traders see as raising the risk of intervention by Japanese officials. The Fed raised rates by 25 basis points to a range of 4.00 per cent-4.25 per cent in a unanimous decision, while new dot plot projections showed the central bank is likely to increase rates by at least another half a percentage point in 2027. Inflation and growth were also revised higher for next year."
       },
       "source": {
         "name": {
@@ -126,12 +126,12 @@
       "id": "s-20261210-asian-stocks-rise-fed",
       "category": "economy",
       "title": {
-        "en": "Asian stocks rise after the Fed hike as investors bet inflation can be tamed; Nvidia files its delayed report",
-        "ar": "الأسهم الآسيوية ترتفع بعد رفع الفيدرالي للفائدة مع رهان المستثمرين على كبح التضخم، وإنفيديا تقدّم تقريرها المتأخر"
+        "en": "Asian stocks lifted by Fed rate optimism after latest hike",
+        "ar": "Asian stocks lifted by Fed rate optimism after latest hike"
       },
       "summary": {
-        "en": "Asian markets rose Thursday after the Fed lifted rates and signalled more to come. Sentiment was also helped by Nvidia filing its quarterly report. Investors await US inflation data later in the day.",
-        "ar": "ارتفعت الأسواق الآسيوية الخميس بعد أن رفع الفيدرالي الفائدة وأشار إلى مزيد من الرفع، كما دعمها تقديم إنفيديا تقريرها الفصلي. ويترقب المستثمرون بيانات التضخم الأمريكية في وقت لاحق اليوم."
+        "en": "Asian markets rose Thursday after the Federal Reserve lifted interest rates and signalled more to come, which investors took as a sign the bank would be able to bring down stubborn inflation.",
+        "ar": "Asian markets rose Thursday after the Federal Reserve lifted interest rates and signalled more to come, which investors took as a sign the bank would be able to bring down stubborn inflation."
       },
       "source": {
         "name": {
@@ -160,12 +160,12 @@
       "id": "s-20261210-gold-falls-three-week-high",
       "category": "gold",
       "title": {
-        "en": "Gold falls nearly 2% from a three-week high as markets weigh the Fed hike; US CPI due at 4:30 PM Riyadh",
-        "ar": "الذهب يتراجع نحو 2% من أعلى مستوى في ثلاثة أسابيع مع تقييم الأسواق لرفع الفيدرالي، وبيانات التضخم الأمريكية 4:30 عصرًا بتوقيت الرياض"
+        "en": "Gold falls from three-week high as markets assess Fed decision",
+        "ar": "Gold falls from three-week high as markets assess Fed decision"
       },
       "summary": {
-        "en": "Spot gold was down 1.9% at $3,763.08 at 0155 GMT after hitting its highest since Nov 18 on Wednesday. US gold futures fell 0.4% to $3,786. Fed policymakers see two, if not three, more hikes next year; the CPI report is due at 1330 GMT.",
-        "ar": "تراجع الذهب الفوري 1.9% إلى 3,763.08 دولارًا للأونصة عند 01:55 بتوقيت غرينتش بعد أن بلغ الأربعاء أعلى مستوى منذ 18 نوفمبر، وانخفضت العقود الآجلة الأمريكية 0.4% إلى 3,786 دولارًا. ويتوقع صانعو السياسة في الفيدرالي رفعين أو ثلاثة أخرى العام المقبل، وتصدر بيانات التضخم 13:30 بتوقيت غرينتش."
+        "en": "BENGALURU (Dec 10): Gold prices fell nearly 2% on Thursday, retreating from a three-week high hit in the previous session, as investors assessed the US Federal Reserve's interest-rate hike and signals of further tightening.",
+        "ar": "BENGALURU (Dec 10): Gold prices fell nearly 2% on Thursday, retreating from a three-week high hit in the previous session, as investors assessed the US Federal Reserve's interest-rate hike and signals of further tightening."
       },
       "source": {
         "name": {
@@ -194,12 +194,12 @@
       "id": "s-20261210-nvidia-10q-risk-factors",
       "category": "tech",
       "title": {
-        "en": "Nvidia files its delayed 10-Q with 11 risk-factor warnings, up from three last quarter",
-        "ar": "إنفيديا تقدّم تقريرها الفصلي المتأخر 10-Q مع 11 تحذيرًا من المخاطر مقابل ثلاثة في الربع السابق"
+        "en": "Nvidia just issued a slew of new warnings about problems with its business",
+        "ar": "Nvidia just issued a slew of new warnings about problems with its business"
       },
       "summary": {
-        "en": "TechCrunch reports Nvidia filed its delayed quarterly report with the SEC, and several risks shifted from potential problems to acknowledged existing ones, including fallout from the scandals around CEO Jensen Huang.",
-        "ar": "أفادت تك كرانش بأن إنفيديا قدّمت تقريرها الفصلي المتأخر إلى هيئة الأوراق المالية، وتحوّل عدد من المخاطر من مشكلات محتملة إلى مشكلات قائمة معترف بها، بينها تداعيات الفضائح المتعلقة برئيسها التنفيذي جنسن هوانغ."
+        "en": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+        "ar": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
       },
       "source": {
         "name": {
@@ -229,12 +229,12 @@
       "id": "s-20261210-taiz-strikes-sanaa-blast",
       "category": "politics",
       "title": {
-        "ar": "غارات على تعزيزات حوثية عند المدخل الجنوبي لتعز، وسماع دوي انفجار في صنعاء",
-        "en": "Strikes hit Houthi reinforcements at Taiz's southern entrance; an explosion is heard in Sanaa"
+        "ar": "اليمن:\n\nغارات تستهدف تعزيزات حوثية عند المدخل الجنوبي لمدينة تعز المحاصرة.",
+        "en": "اليمن:\n\nغارات تستهدف تعزيزات حوثية عند المدخل الجنوبي لمدينة تعز المحاصرة."
       },
       "summary": {
-        "ar": "اليمن: غارات تستهدف تعزيزات حوثية عند المدخل الجنوبي لمدينة تعز المحاصرة، وبعدها بدقائق: عاجل، سماع دوي انفجار في صنعاء.",
-        "en": "Yemen: strikes targeted Houthi reinforcements at the southern entrance of the besieged city of Taiz; minutes later, an explosion was reported heard in Sanaa."
+        "ar": "اليمن:\n\nغارات تستهدف تعزيزات حوثية عند المدخل الجنوبي لمدينة تعز المحاصرة.",
+        "en": "اليمن:\n\nغارات تستهدف تعزيزات حوثية عند المدخل الجنوبي لمدينة تعز المحاصرة."
       },
       "source": {
         "name": {
@@ -263,12 +263,12 @@
       "id": "s-20261210-hf-papers-opticslab",
       "category": "ai",
       "title": {
-        "en": "Today's Hugging Face papers: OpticsLab asks whether LLM agents can run lab experiments",
-        "ar": "أوراق هاغينغ فيس اليوم: OpticsLab يختبر قدرة وكلاء النماذج اللغوية على إجراء التجارب المخبرية"
+        "en": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+        "ar": "OpticsLab: Can LLM Agents Run Laboratory Experiments?"
       },
       "summary": {
-        "en": "Also on the Dec 10 Daily Papers list: TWMI-Bench for active visual agents across multiple images, and a statistical-manifold view of on-policy distillation.",
-        "ar": "وضمن قائمة الأوراق اليومية في 10 ديسمبر أيضًا: TWMI-Bench لتقييم الوكلاء البصريين عبر صور متعددة، وورقة عن التقطير أثناء التدريب (on-policy distillation) من منظور المتشعبات الإحصائية."
+        "en": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis. Yet in experimental science a sound argument is not enough: answers must be won at the bench from noisy, imperfect instruments under a finite budget, and reported with an error bar that covers the truth. Moving evaluation from reasoning to hands-on experimentation, we introduce OpticsLab, an interactive benchmark testing whether LLM agents can run laboratory experiments.",
+        "ar": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis. Yet in experimental science a sound argument is not enough: answers must be won at the bench from noisy, imperfect instruments under a finite budget, and reported with an error bar that covers the truth. Moving evaluation from reasoning to hands-on experimentation, we introduce OpticsLab, an interactive benchmark testing whether LLM agents can run laboratory experiments."
       },
       "source": {
         "name": {
@@ -297,12 +297,12 @@
       "id": "s-20261210-chatgpt-violence-interventions",
       "category": "tech",
       "title": {
-        "en": "ChatGPT adds in-chat warnings and account pauses for users fixated on violence",
-        "ar": "ChatGPT يضيف تحذيرات داخل المحادثة وتعليقًا للحسابات للمستخدمين المهووسين بالعنف"
+        "en": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+        "ar": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others"
       },
       "summary": {
-        "en": "OpenAI detailed safeguards for conversations showing persistent interest in violence: automated warnings, ending conversations and pausing account access. It says accounts with the protections sent 43% fewer messages flagged as a potential risk of harm to others.",
-        "ar": "أعلنت OpenAI ضمانات للمحادثات التي تُظهر اهتمامًا مستمرًا بالعنف تشمل تحذيرات تلقائية وإنهاء المحادثات وتعليق الوصول إلى الحساب، وتقول إن الحسابات المفعّلة فيها الحماية أرسلت رسائل أقل بنسبة 43% مما يُعد خطرًا محتملًا على الآخرين."
+        "en": "OpenAI announced new safeguards in ChatGPT to end potentially violent conversations with in-chat warnings and 24-hour suspensions.",
+        "ar": "OpenAI announced new safeguards in ChatGPT to end potentially violent conversations with in-chat warnings and 24-hour suspensions."
       },
       "source": {
         "name": {
@@ -332,12 +332,12 @@
       "id": "s-20261210-trump-pickaxe-mountain",
       "category": "politics",
       "title": {
-        "ar": "ترمب يتوقع احتمال الحاجة إلى عملية عسكرية جديدة في جبل الفأس بإيران",
-        "en": "Trump says a new military operation at Iran's Pickaxe Mountain (Jabal al-Fa's) may be needed"
+        "ar": "جبل الفأس يعود إلى الواجهة..\n\nترمب يتوقع احتمال الحاجة إلى تنفيذ عملية عسكرية جديدة في جبل الفأس بإيران.\n\n-",
+        "en": "جبل الفأس يعود إلى الواجهة..\n\nترمب يتوقع احتمال الحاجة إلى تنفيذ عملية عسكرية جديدة في جبل الفأس بإيران.\n\n-"
       },
       "summary": {
-        "ar": "جبل الفأس يعود إلى الواجهة.. ترمب يتوقع احتمال الحاجة إلى تنفيذ عملية عسكرية جديدة في جبل الفأس بإيران.",
-        "en": "Pickaxe Mountain is back in focus: Trump expects a possible need for a new military operation at the Pickaxe Mountain site in Iran."
+        "ar": "جبل الفأس يعود إلى الواجهة..\n\nترمب يتوقع احتمال الحاجة إلى تنفيذ عملية عسكرية جديدة في جبل الفأس بإيران.\n\n-",
+        "en": "جبل الفأس يعود إلى الواجهة..\n\nترمب يتوقع احتمال الحاجة إلى تنفيذ عملية عسكرية جديدة في جبل الفأس بإيران.\n\n-"
       },
       "source": {
         "name": {
@@ -367,12 +367,12 @@
       "id": "s-20261210-sakaka-water-freezes",
       "category": "saudi",
       "title": {
-        "ar": "تحديث موجة البرد: تجمّد الماء في سكاكا بالجوف",
-        "en": "Cold wave update: water freezes in Sakaka, Al-Jouf"
+        "ar": "تجمد الماء في سكاكا #الجوف",
+        "en": "تجمد الماء في سكاكا #الجوف"
       },
       "summary": {
-        "ar": "مقطع يُظهر تجمّد الماء في سكاكا بمنطقة الجوف مع موجة البرد.",
-        "en": "A video shows water frozen in Sakaka, Al-Jouf region, as the cold wave sets in."
+        "ar": "تجمد الماء في سكاكا #الجوف",
+        "en": "تجمد الماء في سكاكا #الجوف"
       },
       "source": {
         "name": {
@@ -402,12 +402,12 @@
       "id": "s-20261210-jeddah-rabigh-wind-orange",
       "category": "saudi",
       "title": {
-        "ar": "إنذار برتقالي: رياح شديدة على جدة ورابغ من 8 صباحًا إلى 11 مساءً مع شبه انعدام في الرؤية وارتفاع الأمواج",
-        "en": "Orange alert: strong winds over Jeddah and Rabigh from 8 AM to 11 PM, with near-zero visibility and high waves"
+        "ar": "عاجل ‼️ \nرياح شديدة على #جدة و #رابغ \nمن الساعة 8 صباحاً الى الى الساعة 11 مساءً\nيصحبها شبه إنعدام في الرؤية وارتفاع الامواج .\n\nالإنذار البرتقالي 🟠 من المركز الوطني للأرصاد .",
+        "en": "عاجل ‼️ \nرياح شديدة على #جدة و #رابغ \nمن الساعة 8 صباحاً الى الى الساعة 11 مساءً\nيصحبها شبه إنعدام في الرؤية وارتفاع الامواج .\n\nالإنذار البرتقالي 🟠 من المركز الوطني للأرصاد ."
       },
       "summary": {
-        "ar": "عاجل ‼️ رياح شديدة على جدة ورابغ من الساعة 8 صباحًا إلى الساعة 11 مساءً يصحبها شبه انعدام في الرؤية وارتفاع الأمواج. الإنذار البرتقالي من المركز الوطني للأرصاد.",
-        "en": "Urgent: strong winds over Jeddah and Rabigh from 8 AM to 11 PM, with near-zero visibility and rising waves. Orange alert from the National Center for Meteorology."
+        "ar": "عاجل ‼️ \nرياح شديدة على #جدة و #رابغ \nمن الساعة 8 صباحاً الى الى الساعة 11 مساءً\nيصحبها شبه إنعدام في الرؤية وارتفاع الامواج .\n\nالإنذار البرتقالي 🟠 من المركز الوطني للأرصاد .",
+        "en": "عاجل ‼️ \nرياح شديدة على #جدة و #رابغ \nمن الساعة 8 صباحاً الى الى الساعة 11 مساءً\nيصحبها شبه إنعدام في الرؤية وارتفاع الامواج .\n\nالإنذار البرتقالي 🟠 من المركز الوطني للأرصاد ."
       },
       "source": {
         "name": {
@@ -437,12 +437,12 @@
       "id": "s-20261210-citizen-account-deposit",
       "category": "saudi",
       "title": {
-        "ar": "بدء إيداع حساب المواطن في حسابات المستفيدين",
-        "en": "Citizen Account payments start landing in beneficiaries' accounts"
+        "ar": "الآن.. \n\nبدء إيداع حساب المواطن في حسابات المستفيدين.\n\n-",
+        "en": "الآن.. \n\nبدء إيداع حساب المواطن في حسابات المستفيدين.\n\n-"
       },
       "summary": {
-        "ar": "الآن.. بدء إيداع حساب المواطن في حسابات المستفيدين.",
-        "en": "Citizen Account support payments have started being deposited into beneficiaries' accounts."
+        "ar": "الآن.. \n\nبدء إيداع حساب المواطن في حسابات المستفيدين.\n\n-",
+        "en": "الآن.. \n\nبدء إيداع حساب المواطن في حسابات المستفيدين.\n\n-"
       },
       "source": {
         "name": {
@@ -472,12 +472,12 @@
       "id": "s-20261210-claude-explore-artifacts",
       "category": "tech",
       "title": {
-        "en": "Anthropic launches Explore, a page to find and reuse Claude artifacts shared by coworkers",
-        "ar": "أنثروبيك تطلق Explore، صفحة للعثور على أعمال Claude التي يشاركها الزملاء وإعادة استخدامها"
+        "en": "Find and build on artifacts your coworkers share",
+        "ar": "Find and build on artifacts your coworkers share"
       },
       "summary": {
-        "en": "Team and Enterprise companies get their own Explore page and anyone can browse a public one. It is in beta on web and desktop, off by default on Enterprise, and the public page isn't available in the EU or UK.",
-        "ar": "تحصل شركات خطط Team وEnterprise على صفحة Explore خاصة بها، ويمكن لأي شخص تصفح صفحة عامة. الميزة تجريبية على الويب وسطح المكتب، ومعطّلة افتراضيًا في Enterprise، والصفحة العامة غير متاحة في الاتحاد الأوروبي والمملكة المتحدة."
+        "en": "A new Explore page helps your team find what coworkers share, plus a public page for ideas",
+        "ar": "A new Explore page helps your team find what coworkers share, plus a public page for ideas"
       },
       "source": {
         "name": {
@@ -506,12 +506,12 @@
       "id": "s-20261210-yemen-plc-meeting",
       "category": "politics",
       "title": {
-        "ar": "مجلس القيادة الرئاسي اليمني: المضي في عملية فجر اليمن، وتأييد حق السعودية في حماية أمنها",
-        "en": "Yemen's Presidential Leadership Council: Operation Dawn of Yemen continues, and it backs Saudi Arabia's right to protect its security"
+        "ar": "أبرز ما جاء في اجتماع مجلس القيادة الرئاسي اليمني:",
+        "en": "أبرز ما جاء في اجتماع مجلس القيادة الرئاسي اليمني:"
       },
       "summary": {
-        "ar": "أبرز ما جاء في الاجتماع: المضي في عملية فجر اليمن حتى استعادة مؤسسات الدولة، وإدانة تصاعد الاعتداءات الحوثية على الأراضي السعودية، وتأييد حق المملكة في حماية أمنها وسيادتها، والإشادة بإنشاء شركة اتصالات بشراكة يمنية سعودية، وشكر الملك سلمان وولي العهد.",
-        "en": "Highlights: pressing on with Operation Dawn of Yemen until state institutions are restored, condemning escalating Houthi attacks on Saudi territory, backing the Kingdom's right to protect its security and sovereignty, welcoming a new Yemeni-Saudi telecom company, and thanking King Salman and the Crown Prince."
+        "ar": "أبرز ما جاء في اجتماع مجلس القيادة الرئاسي اليمني:\n\n• المضي في عملية فجر اليمن حتى استعادة مؤسسات الدولة وإنهاء الانقلاب الحوثي.\n\n• بسط سيادة الدولة على كامل الأراضي اليمنية.\n\n• تكبيد المليشيات الحوثية خسائر فادحة في الأرواح والعتاد.\n\n• الإشادة بالتطور النوعي لعمليات الطيران الحربي والمسيّر وإضعاف القدرات العسكرية الحوثية.\n\n• إعادة تنظيم عدد من الوحدات والقيادات العسكرية بالتنسيق مع تحالف دعم الشرعية.\n\n• دحر الحوثيين من بعض المناطق الريفية في لحج وفك الحصار عن تعز في مقدمة أولويات الدولة.\n\n• إدانة تصاعد الاعتداءات الحوثية على الأراضي السعودية واستهداف الأعيان المدنية والمنشآت الحيوية.\n\n• التأكيد على تضامن اليمن الكامل مع السعودية قيادةً وحكومةً وشعبًا.\n\n• تأييد حق السعودية في حماية أمنها وسيادتها وسلامة مواطنيها والمقيمين على أراضيها.\n\n• التحذير من التداعيات الخطيرة للاعتداءات الحوثية العابرة للحدود وتهديد الملاحة الدولية.\n\n• مطالبة المجتمع الدولي بإنفاذ قرار مجلس الأمن 2216.\n\n• تسريع استكمال اللائحة التنفيذية لقانون تصنيف المليشيات الحوثية منظمة إرهابية.\n\n• تثمين العقوبات البريطانية المفروضة على كيانات مرتبطة بالحوثيين.\n\n• مضاعفة جهود الإغاثة وتسهيل وصول المساعدات الإنسانية.\n\n• العمل على انتظام صرف المرتبات وتحسين الخدمات الأساسية.\n\n• تسريع الإصلاحات الاقتصادية والمالية والإدارية ومكافحة التهريب وضبط المنافذ.\n\n• الإشادة بإنشاء شركة اتصالات بشراكة يمنية سعودية.\n\n• تجديد الشكر والتقدير للملك سلمان وولي العهد الأمير محمد بن سلمان على موقف المملكة الثابت إلى جانب الشعب اليمني، وإسناد قواته المسلحة ودعم اقتصاده ومؤسساته الوطنية.\n\n-",
+        "en": "أبرز ما جاء في اجتماع مجلس القيادة الرئاسي اليمني:\n\n• المضي في عملية فجر اليمن حتى استعادة مؤسسات الدولة وإنهاء الانقلاب الحوثي.\n\n• بسط سيادة الدولة على كامل الأراضي اليمنية.\n\n• تكبيد المليشيات الحوثية خسائر فادحة في الأرواح والعتاد.\n\n• الإشادة بالتطور النوعي لعمليات الطيران الحربي والمسيّر وإضعاف القدرات العسكرية الحوثية.\n\n• إعادة تنظيم عدد من الوحدات والقيادات العسكرية بالتنسيق مع تحالف دعم الشرعية.\n\n• دحر الحوثيين من بعض المناطق الريفية في لحج وفك الحصار عن تعز في مقدمة أولويات الدولة.\n\n• إدانة تصاعد الاعتداءات الحوثية على الأراضي السعودية واستهداف الأعيان المدنية والمنشآت الحيوية.\n\n• التأكيد على تضامن اليمن الكامل مع السعودية قيادةً وحكومةً وشعبًا.\n\n• تأييد حق السعودية في حماية أمنها وسيادتها وسلامة مواطنيها والمقيمين على أراضيها.\n\n• التحذير من التداعيات الخطيرة للاعتداءات الحوثية العابرة للحدود وتهديد الملاحة الدولية.\n\n• مطالبة المجتمع الدولي بإنفاذ قرار مجلس الأمن 2216.\n\n• تسريع استكمال اللائحة التنفيذية لقانون تصنيف المليشيات الحوثية منظمة إرهابية.\n\n• تثمين العقوبات البريطانية المفروضة على كيانات مرتبطة بالحوثيين.\n\n• مضاعفة جهود الإغاثة وتسهيل وصول المساعدات الإنسانية.\n\n• العمل على انتظام صرف المرتبات وتحسين الخدمات الأساسية.\n\n• تسريع الإصلاحات الاقتصادية والمالية والإدارية ومكافحة التهريب وضبط المنافذ.\n\n• الإشادة بإنشاء شركة اتصالات بشراكة يمنية سعودية.\n\n• تجديد الشكر والتقدير للملك سلمان وولي العهد الأمير محمد بن سلمان على موقف المملكة الثابت إلى جانب الشعب اليمني، وإسناد قواته المسلحة ودعم اقتصاده ومؤسساته الوطنية.\n\n-"
       },
       "source": {
         "name": {
@@ -541,12 +541,12 @@
       "id": "s-20261209-uae-solidarity-riyadh",
       "category": "politics",
       "title": {
-        "en": "UAE: the Houthi targeting of Riyadh is a flagrant violation of the Kingdom's sovereignty; full solidarity with Saudi Arabia",
-        "ar": "الإمارات: استهداف جماعة الحوثي الرياض يمثل انتهاكًا صارخًا لسيادة المملكة وتهديدًا لأمنها واستقرارها، ونؤكد تضامننا الكامل مع السعودية"
+        "en": "الإمارات:\n\n•استهداف جماعة الحوثي الرياض يمثل انتهاكًا صارخًا لسيادة المملكة وتهديدًا لأمنها واستقرارها.\n\n•نؤكد تضامننا الكامل مع السعودية، ودعمها في كل ما من شأنه حفظ أمنها واستقرارها.",
+        "ar": "الإمارات:\n\n•استهداف جماعة الحوثي الرياض يمثل انتهاكًا صارخًا لسيادة المملكة وتهديدًا لأمنها واستقرارها.\n\n•نؤكد تضامننا الكامل مع السعودية، ودعمها في كل ما من شأنه حفظ أمنها واستقرارها."
       },
       "summary": {
-        "en": "The UAE said the Houthi group's targeting of Riyadh is a flagrant violation of the Kingdom's sovereignty and a threat to its security and stability, affirming full solidarity with Saudi Arabia and support for everything that safeguards its security and stability.",
-        "ar": "الإمارات: استهداف جماعة الحوثي الرياض يمثل انتهاكًا صارخًا لسيادة المملكة وتهديدًا لأمنها واستقرارها. نؤكد تضامننا الكامل مع السعودية، ودعمها في كل ما من شأنه حفظ أمنها واستقرارها."
+        "en": "الإمارات:\n\n•استهداف جماعة الحوثي الرياض يمثل انتهاكًا صارخًا لسيادة المملكة وتهديدًا لأمنها واستقرارها.\n\n•نؤكد تضامننا الكامل مع السعودية، ودعمها في كل ما من شأنه حفظ أمنها واستقرارها.",
+        "ar": "الإمارات:\n\n•استهداف جماعة الحوثي الرياض يمثل انتهاكًا صارخًا لسيادة المملكة وتهديدًا لأمنها واستقرارها.\n\n•نؤكد تضامننا الكامل مع السعودية، ودعمها في كل ما من شأنه حفظ أمنها واستقرارها."
       },
       "source": {
         "name": {
@@ -609,12 +609,12 @@
       "id": "s-20261209-cold-wave-thursday",
       "category": "saudi",
       "title": {
-        "en": "National Center for Meteorology warns of a cold wave on Thursday with temperatures down to -3°C in the Northern Borders, Al-Jouf and Tabuk",
-        "ar": "صقيع وأجواء شديدة البرودة.. الأرصاد يحذّر من موجة باردة غدًا الخميس، تصل معها درجات الحرارة إلى 3 درجات تحت الصفر في الحدود الشمالية والجوف وتبوك"
+        "en": "صقيع وأجواء شديدة البرودة..\n\nالأرصاد يحذّر من موجة باردة غدًا الخميس، تصل معها درجات الحرارة إلى 3 درجات تحت الصفر، في المناطق التالية:\n\n• الحدود الشمالية.\n• الجوف.\n• تبوك.\n\n-",
+        "ar": "صقيع وأجواء شديدة البرودة..\n\nالأرصاد يحذّر من موجة باردة غدًا الخميس، تصل معها درجات الحرارة إلى 3 درجات تحت الصفر، في المناطق التالية:\n\n• الحدود الشمالية.\n• الجوف.\n• تبوك.\n\n-"
       },
       "summary": {
-        "en": "Saudi weather authorities warn of frost and very cold conditions tomorrow, Thursday, with temperatures reaching 3 degrees below zero in the Northern Borders, Al-Jouf and Tabuk regions.",
-        "ar": "صقيع وأجواء شديدة البرودة.. الأرصاد يحذّر من موجة باردة غدًا الخميس، تصل معها درجات الحرارة إلى 3 درجات تحت الصفر، في المناطق التالية: الحدود الشمالية، الجوف، تبوك."
+        "en": "صقيع وأجواء شديدة البرودة..\n\nالأرصاد يحذّر من موجة باردة غدًا الخميس، تصل معها درجات الحرارة إلى 3 درجات تحت الصفر، في المناطق التالية:\n\n• الحدود الشمالية.\n• الجوف.\n• تبوك.\n\n-",
+        "ar": "صقيع وأجواء شديدة البرودة..\n\nالأرصاد يحذّر من موجة باردة غدًا الخميس، تصل معها درجات الحرارة إلى 3 درجات تحت الصفر، في المناطق التالية:\n\n• الحدود الشمالية.\n• الجوف.\n• تبوك.\n\n-"
       },
       "source": {
         "name": {
@@ -644,12 +644,12 @@
       "id": "s-20261209-saudi-tents-gaza",
       "category": "politics",
       "title": {
-        "en": "Saudi Arabia sets up tents to shelter the neediest families in Gaza amid the cold wave",
-        "ar": "حين يشتد البرد يمتد العطاء السعودي.. السعودية تقيم الخيام لإيواء الأسر الأكثر احتياجًا في غزة، تزامنًا مع الموجة القطبية"
+        "en": "حين يشتد البرد يمتد العطاء السعودي..\n\nالسعودية تقيم الخيام لإيواء الأسر الأكثر احتياجًا في غزة، تزامنًا مع الموجة القطبية.\n\n-",
+        "ar": "حين يشتد البرد يمتد العطاء السعودي..\n\nالسعودية تقيم الخيام لإيواء الأسر الأكثر احتياجًا في غزة، تزامنًا مع الموجة القطبية.\n\n-"
       },
       "summary": {
-        "en": "As the cold intensifies, Saudi Arabia is erecting tents to shelter the most needy families in Gaza during the polar wave, per @SaudiNews50.",
-        "ar": "حين يشتد البرد يمتد العطاء السعودي.. السعودية تقيم الخيام لإيواء الأسر الأكثر احتياجًا في غزة، تزامنًا مع الموجة القطبية."
+        "en": "حين يشتد البرد يمتد العطاء السعودي..\n\nالسعودية تقيم الخيام لإيواء الأسر الأكثر احتياجًا في غزة، تزامنًا مع الموجة القطبية.\n\n-",
+        "ar": "حين يشتد البرد يمتد العطاء السعودي..\n\nالسعودية تقيم الخيام لإيواء الأسر الأكثر احتياجًا في غزة، تزامنًا مع الموجة القطبية.\n\n-"
       },
       "source": {
         "name": {
@@ -679,12 +679,12 @@
       "id": "s-20261209-armsx3-1-8",
       "category": "tech",
       "title": {
-        "en": "ARMSX3 PS3 emulator 1.8 brings important improvements for Android devices with non-Snapdragon processors",
-        "ar": "تحديث محاكي ARMSX3 يجلب تحسينات مهمة لتشغيل ألعاب PS3 على أجهزة أندرويد المزودة بمعالجات غير Snapdragon"
+        "en": "تحديث محاكي ARMSX3 يجلب تحسينات مهمة لتشغيل ألعاب PS3 على أجهزة أندرويد المزودة بمعالجات غير Snapdragon ⬇️\nhttps://t.co/ss5aZP2Yn5",
+        "ar": "تحديث محاكي ARMSX3 يجلب تحسينات مهمة لتشغيل ألعاب PS3 على أجهزة أندرويد المزودة بمعالجات غير Snapdragon ⬇️\nhttps://t.co/ss5aZP2Yn5"
       },
       "summary": {
-        "en": "The ARMSX3 emulator for running PlayStation 3 games on Android received version 1.8, adding support for the Vulkan-based MaliSX2 graphics driver, per Saudi Android.",
-        "ar": "تلقى محاكي ARMSX3 لتشغيل ألعاب PlayStation 3 على أندرويد تحديثًا جديدًا يحمل رقم الإصدار 1.8، يضيف دعم تعريف الرسوميات MaliSX2 المستند إلى واجهة Vulkan، بحسب سعودي أندرويد."
+        "en": "تحديث محاكي ARMSX3 يجلب تحسينات مهمة لتشغيل ألعاب PS3 على أجهزة أندرويد المزودة بمعالجات غير Snapdragon ⬇️\nhttps://t.co/ss5aZP2Yn5",
+        "ar": "تحديث محاكي ARMSX3 يجلب تحسينات مهمة لتشغيل ألعاب PS3 على أجهزة أندرويد المزودة بمعالجات غير Snapdragon ⬇️\nhttps://t.co/ss5aZP2Yn5"
       },
       "source": {
         "name": {
@@ -714,12 +714,12 @@
       "id": "s-20261209-xbox-new-features",
       "category": "tech",
       "title": {
-        "en": "Xbox: new features coming, including custom animated backgrounds, a redesigned \"What's New\" section and a new legendary achievement badge",
-        "ar": "عاجل ورسمي | تحديثات ومزايا جديدة قادمة إلى أجهزة Xbox: تصميم خلفيات متحركة خاصة، وواجهة جديدة كليًا لقسم \"What's New\"، وشارة إنجاز أسطورية جديدة"
+        "en": "🚨 عاجل ورسمي | تحديثات ومزايا جديدة قادمة إلى أجهزة Xbox: \n\n• إمكانية تصميم خلفياتك المتحركة الخاصة.\n\n• واجهة وتصميم جديد كلياً لقسم \"What's New\".\n\n• شارة إنجاز أسطورية جديدة.\n\n• تحديثات وتحسينات شاملة لمتتبع الإنجازات. 🔥",
+        "ar": "🚨 عاجل ورسمي | تحديثات ومزايا جديدة قادمة إلى أجهزة Xbox: \n\n• إمكانية تصميم خلفياتك المتحركة الخاصة.\n\n• واجهة وتصميم جديد كلياً لقسم \"What's New\".\n\n• شارة إنجاز أسطورية جديدة.\n\n• تحديثات وتحسينات شاملة لمتتبع الإنجازات. 🔥"
       },
       "summary": {
-        "en": "@XboxArabs reports official updates coming to Xbox: designing your own animated backgrounds, a completely new look for the \"What's New\" section, a new legendary achievement badge, and comprehensive improvements to the achievements tracker.",
-        "ar": "عاجل ورسمي | تحديثات ومزايا جديدة قادمة إلى أجهزة Xbox: إمكانية تصميم خلفياتك المتحركة الخاصة، وواجهة وتصميم جديد كليًا لقسم \"What's New\"، وشارة إنجاز أسطورية جديدة، وتحديثات وتحسينات شاملة لمتتبع الإنجازات."
+        "en": "🚨 عاجل ورسمي | تحديثات ومزايا جديدة قادمة إلى أجهزة Xbox: \n\n• إمكانية تصميم خلفياتك المتحركة الخاصة.\n\n• واجهة وتصميم جديد كلياً لقسم \"What's New\".\n\n• شارة إنجاز أسطورية جديدة.\n\n• تحديثات وتحسينات شاملة لمتتبع الإنجازات. 🔥",
+        "ar": "🚨 عاجل ورسمي | تحديثات ومزايا جديدة قادمة إلى أجهزة Xbox: \n\n• إمكانية تصميم خلفياتك المتحركة الخاصة.\n\n• واجهة وتصميم جديد كلياً لقسم \"What's New\".\n\n• شارة إنجاز أسطورية جديدة.\n\n• تحديثات وتحسينات شاملة لمتتبع الإنجازات. 🔥"
       },
       "source": {
         "name": {
@@ -749,12 +749,12 @@
       "id": "s-20261209-gold-worst-year-since-2013",
       "category": "gold",
       "title": {
-        "en": "Gold slides on the Fed hike and tightening outlook; bullion remains on course for its worst annual performance since 2013",
-        "ar": "الذهب يتراجع مع رفع الفيدرالي وتوقعات التشديد؛ والمعدن في طريقه لأسوأ أداء سنوي منذ 2013"
+        "en": "Gold slides as Fed rate hike and outlook for further tightening hit bullion",
+        "ar": "Gold slides as Fed rate hike and outlook for further tightening hit bullion"
       },
       "summary": {
-        "en": "Investing.com: spot gold fell 0.93% to $3,724.22 at 14:14 ET while US gold futures dropped 1.29% and the dollar index rose 0.35%. The Fed's dot plot shows a median 4.6% rate by end-2027 (4.1% in September). Bullion is on course for its worst year since 2013 as Iran-war energy prices fuel inflation.",
-        "ar": "إنفستنج: تراجع الذهب الفوري 0.93% إلى 3,724.22 دولارًا عند 14:14 بتوقيت نيويورك، وهبطت العقود الآجلة الأمريكية 1.29% وارتفع مؤشر الدولار 0.35%. وتُظهر توقعات الفيدرالي متوسط فائدة 4.6% بنهاية 2027 (مقابل 4.1% في سبتمبر). والمعدن في طريقه لأسوأ عام منذ 2013 مع تغذية أسعار الطاقة بسبب حرب إيران للتضخم."
+        "en": "Investing.com -- Gold prices fell nearly 1% on Wednesday, reversing earlier gains after the Federal Reserve raised interest rates by 25 basis points, with expectations of further monetary tightening adding to pressure on the non-yielding metal.",
+        "ar": "Investing.com -- Gold prices fell nearly 1% on Wednesday, reversing earlier gains after the Federal Reserve raised interest rates by 25 basis points, with expectations of further monetary tightening adding to pressure on the non-yielding metal."
       },
       "source": {
         "name": {
@@ -783,12 +783,12 @@
       "id": "s-20261209-sama-repo-hike",
       "category": "economy",
       "title": {
-        "en": "Saudi Central Bank raises repo rate 25bp to 4.75% and reverse repo 25bp to 4.25%, following the Fed",
+        "en": "المركزي السعودي يرفع أسعار الريبو العكسي والريبو بـ 25 نقطة أساس",
         "ar": "المركزي السعودي يرفع أسعار الريبو العكسي والريبو بـ 25 نقطة أساس"
       },
       "summary": {
-        "en": "SAMA raised its repo rate by 25 basis points from 4.50% to 4.75% and its reverse repo rate by 25 basis points from 4.00% to 4.25%, after the Fed's hike to 4.00%–4.25%. Argaam notes SAMA typically follows the Fed because the riyal is pegged to the dollar.",
-        "ar": "قرر البنك المركزي السعودي ساما رفع معدل اتفاقيات إعادة الشراء المعاكس (الريبو العكسي) بمقدار 25 نقطة أساس من 4.00% إلى 4.25%، ورفع معدل اتفاقيات إعادة الشراء (الريبو) بمقدار 25 نقطة أساس من 4.50% إلى 4.75%، بعد أن رفع الفيدرالي الفائدة إلى النطاق بين 4.00% و4.25%. ويحذو المركزي السعودي عادة حذو الفيدرالي نظرًا للربط بين الريال والدولار."
+        "en": "قرر البنك المركزي السعودي ساما، رفع معدل اتفاقيات إعادة الشراء المعاكس (الريبو العكسي) بمقدار 25 نقطة أساس من 400 نقطة أساس إلى 425 نقطة أساس، ورفع معدل اتفاقيات إعادة الشراء (الريبو) بمقدار 25 نقطة أساس أيضاً، من 450 نقطة أساس إلى 475 نقطة أساس.",
+        "ar": "قرر البنك المركزي السعودي ساما، رفع معدل اتفاقيات إعادة الشراء المعاكس (الريبو العكسي) بمقدار 25 نقطة أساس من 400 نقطة أساس إلى 425 نقطة أساس، ورفع معدل اتفاقيات إعادة الشراء (الريبو) بمقدار 25 نقطة أساس أيضاً، من 450 نقطة أساس إلى 475 نقطة أساس."
       },
       "source": {
         "name": {
@@ -817,12 +817,12 @@
       "id": "s-20261209-gold-selloff-fed",
       "category": "gold",
       "title": {
-        "en": "Gold prices hit with a wave of selling as the Fed raises rates and signals two more hikes in 2027",
-        "ar": "الذهب يتعرض لموجة بيع مع رفع الفيدرالي للفائدة وإشارته إلى رفعين إضافيين في 2027"
+        "en": "Gold prices hit with wave of selling as Fed raises rates signals two more hikes in 2027",
+        "ar": "Gold prices hit with wave of selling as Fed raises rates signals two more hikes in 2027"
       },
       "summary": {
-        "en": "Kitco News: gold gave up its pre-decision gains of above $3,760 after the Fed raised rates to 4.00%–4.25% and signaled further tightening in 2027. Spot last traded near $3,720, down roughly 1% on the day at that point.",
-        "ar": "كيتكو نيوز: تخلى الذهب عن مكاسبه قبل القرار فوق 3,760 دولارًا بعد أن رفع الفيدرالي الفائدة إلى 4.00%–4.25% وأشار إلى مزيد من التشديد في 2027. وكان الذهب الفوري يتداول آخر مرة قرب 3,720 دولارًا، بانخفاض نحو 1% في ذلك الوقت."
+        "en": "(Kitco News) - The gold market is seeing some solid selling pressure, falling close to session lows as the Federal Reserve raises interest rates and signals further tightening in 2027.",
+        "ar": "(Kitco News) - The gold market is seeing some solid selling pressure, falling close to session lows as the Federal Reserve raises interest rates and signals further tightening in 2027."
       },
       "source": {
         "name": {
@@ -852,12 +852,12 @@
       "id": "s-20261209-gulf-central-banks-hike",
       "category": "economy",
       "title": {
-        "en": "Gulf central banks raise interest rates after the Fed's hike",
+        "en": "بنوك مركزية خليجية ترفع أسعار الفائدة بعد قرار مماثل لـ\"الفيدرالي\"",
         "ar": "بنوك مركزية خليجية ترفع أسعار الفائدة بعد قرار مماثل لـ\"الفيدرالي\""
       },
       "summary": {
-        "en": "Gulf central banks raised rates on Wednesday after the Fed's move, including Saudi Arabia (repo to 4.75%), per Al Arabiya. Separate @SaudiNews50 posts report 25bp hikes by the UAE, Qatar and Bahrain central banks and a 50bp rise in Kuwait's discount rate.",
-        "ar": "رفعت بنوك مركزية خليجية اليوم الأربعاء أسعار الفائدة بعد قرار مماثل للفيدرالي الأميركي، ومنها السعودية (الريبو إلى 4.75%) وفق العربية. وتفيد منشورات منفصلة لحساب @SaudiNews50 برفع مصارف الإمارات وقطر والبحرين المركزية الفائدة 25 نقطة أساس، ورفع بنك الكويت المركزي معدل الخصم 50 نقطة أساس."
+        "en": "رفعت بنوك مركزية خليجية اليوم الأربعاء أسعار الفائدة بعد قرار مماثل للفيدرالي الأميركي.",
+        "ar": "رفعت بنوك مركزية خليجية اليوم الأربعاء أسعار الفائدة بعد قرار مماثل للفيدرالي الأميركي."
       },
       "source": {
         "name": {
@@ -886,12 +886,12 @@
       "id": "s-20261209-fed-hikes-25bp",
       "category": "economy",
       "title": {
-        "en": "Federal Reserve raises interest rates by a quarter point to 4%–4.25%, despite pressure from Trump for cuts",
-        "ar": "الاحتياطي الفيدرالي يرفع أسعار الفائدة ربع نقطة إلى 4%–4.25% رغم ضغوط ترامب لخفضها"
+        "en": "Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts",
+        "ar": "Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts"
       },
       "summary": {
-        "en": "The Fed raised its benchmark rate by 0.25 points to 4%–4.25%, the highest since October 2025, per CBS News. Reuters and CNBC report the vote was unanimous and that new projections show at least two more hikes in 2027; 8 of 18 officials see a third.",
-        "ar": "رفع الاحتياطي الفيدرالي سعر الفائدة القياسي 0.25 نقطة مئوية إلى نطاق 4%–4.25%، وهو الأعلى منذ أكتوبر 2025، وفق سي بي إس نيوز. وتفيد رويترز وسي إن بي سي بأن القرار كان بالإجماع وأن التوقعات الجديدة تُظهر رفعين إضافيين على الأقل في 2027، فيما يرى 8 من 18 مسؤولًا رفعًا ثالثًا."
+        "en": "Fed officials hiked interest rates for a second time this year despite White House pressure to lower borrowing costs.",
+        "ar": "Fed officials hiked interest rates for a second time this year despite White House pressure to lower borrowing costs."
       },
       "source": {
         "name": {
@@ -921,12 +921,12 @@
       "id": "s-20261209-fastpan2",
       "category": "ai",
       "title": {
-        "en": "IFM's PAN2 is a great video model. We now have FastPAN2, a distilled, ultra-fast version of the same model",
-        "ar": "نموذج PAN2 من IFM للفيديو ممتاز، والآن لدينا FastPAN2، نسخة مقطّرة فائقة السرعة من النموذج نفسه"
+        "en": "IFM's PAN2 is a great video model.\n\nWe now have FastPAN2, a distilled, ultra-fast version of the same model.\n\n• With PAN2, a 20-second simulation takes ~14 minutes on one GPU.\n• With FastPAN2, it only takes 41.5 seconds!",
+        "ar": "IFM's PAN2 is a great video model.\n\nWe now have FastPAN2, a distilled, ultra-fast version of the same model.\n\n• With PAN2, a 20-second simulation takes ~14 minutes on one GPU.\n• With FastPAN2, it only takes 41.5 seconds!"
       },
       "summary": {
-        "en": "@svpino: with PAN2 a 20-second simulation takes about 14 minutes on one GPU; with FastPAN2 it takes only 41.5 seconds.",
-        "ar": "@svpino: مع PAN2 تستغرق محاكاة مدتها 20 ثانية نحو 14 دقيقة على وحدة GPU واحدة، أما مع FastPAN2 فتستغرق 41.5 ثانية فقط."
+        "en": "IFM's PAN2 is a great video model.\n\nWe now have FastPAN2, a distilled, ultra-fast version of the same model.\n\n• With PAN2, a 20-second simulation takes ~14 minutes on one GPU.\n• With FastPAN2, it only takes 41.5 seconds!",
+        "ar": "IFM's PAN2 is a great video model.\n\nWe now have FastPAN2, a distilled, ultra-fast version of the same model.\n\n• With PAN2, a 20-second simulation takes ~14 minutes on one GPU.\n• With FastPAN2, it only takes 41.5 seconds!"
       },
       "source": {
         "name": {
@@ -956,12 +956,12 @@
       "id": "s-20261209-oil-brent-lowest-two-weeks",
       "category": "economy",
       "title": {
-        "en": "Update: Oil falls nearly $1 on a bigger-than-expected US crude build; Brent at $89.82, on track for its lowest close in over two weeks",
-        "ar": "تحديث: النفط يتراجع قرابة دولار بعد زيادة أكبر من المتوقع في مخزونات الخام الأمريكية؛ برنت عند 89.82 دولارًا وفي طريقه لأدنى إغلاق في أكثر من أسبوعين"
+        "en": "Oil settles $1 lower on hefty US crude stock build",
+        "ar": "Oil settles $1 lower on hefty US crude stock build"
       },
       "summary": {
-        "en": "Reuters (1:28 PM ET / 8:28 PM Riyadh): Brent futures were down 93 cents (1.02%) at $89.82 a barrel and WTI down 13 cents at $82.16. US crude stocks rose 2.4 million barrels, above the 1.3 million expected; Hormuz shipping attacks kept a floor under prices.",
-        "ar": "رويترز (1:28 مساءً بتوقيت نيويورك): هبطت العقود الآجلة لخام برنت 93 سنتًا (1.02%) إلى 89.82 دولارًا للبرميل، وخام غرب تكساس 13 سنتًا إلى 82.16 دولارًا. وارتفعت مخزونات الخام الأمريكية 2.4 مليون برميل مقابل 1.3 مليون متوقعة، فيما أبقت هجمات الشحن في مضيق هرمز على حد أدنى للأسعار."
+        "en": "NEW YORK, Dec 9 (Reuters) - Oil prices settled $1 lower on Wednesday following a larger-than-expected build in US crude and fuel inventories, though attacks on commercial shipping in the Strait of Hormuz helped keep a floor under prices.",
+        "ar": "NEW YORK, Dec 9 (Reuters) - Oil prices settled $1 lower on Wednesday following a larger-than-expected build in US crude and fuel inventories, though attacks on commercial shipping in the Strait of Hormuz helped keep a floor under prices."
       },
       "source": {
         "name": {
@@ -990,12 +990,12 @@
       "id": "s-20261209-forwife-ferris-wheel-kiss",
       "category": "forwife",
       "title": {
-        "en": "A couple's kiss in a ferris-wheel cabin at sunset (video)",
-        "ar": "قبلة بين زوجين في مقصورة عجلة دوّارة عند الغروب (فيديو)"
+        "en": "",
+        "ar": ""
       },
       "summary": {
-        "en": "A short romantic couple video posted by @Misskittennnn: a silhouetted kiss inside a ferris-wheel cabin against a dusk sky. The post has no caption.",
-        "ar": "مقطع رومانسي قصير نشره @Misskittennnn: قبلة بين زوجين على هيئة ظلّين داخل مقصورة عجلة دوّارة على خلفية سماء الغروب. المنشور بلا تعليق نصي."
+        "en": "",
+        "ar": ""
       },
       "source": {
         "name": {
@@ -1025,12 +1025,12 @@
       "id": "s-20261209-rajab-crescent",
       "category": "saudi",
       "title": {
-        "en": "Saudi Arabia: Sighting of the Rajab crescent confirmed; tomorrow, Thursday, is the first day of the month",
-        "ar": "السعودية: ثبوت رؤية هلال رجب، وغدًا الخميس أول أيام الشهر"
+        "en": "🚨 *هلال رجب*🌙\n\n* السعودية :  ثبوت رؤية هلال رجب وغد الخميس أول أيام الشهر الحرام",
+        "ar": "🚨 *هلال رجب*🌙\n\n* السعودية :  ثبوت رؤية هلال رجب وغد الخميس أول أيام الشهر الحرام"
       },
       "summary": {
-        "en": "The sighting of the Rajab crescent has been confirmed, and tomorrow, Thursday, is the first day of the month.",
-        "ar": "ثبوت رؤية هلال رجب، وغدًا الخميس أول أيام الشهر."
+        "en": "🚨 *هلال رجب*🌙\n\n* السعودية :  ثبوت رؤية هلال رجب وغد الخميس أول أيام الشهر الحرام",
+        "ar": "🚨 *هلال رجب*🌙\n\n* السعودية :  ثبوت رؤية هلال رجب وغد الخميس أول أيام الشهر الحرام"
       },
       "source": {
         "name": {
@@ -1060,12 +1060,12 @@
       "id": "s-20261209-embassy-lebanon-fraud-warning",
       "category": "saudi",
       "title": {
-        "en": "Official warning from the Saudi Embassy in Lebanon: unknown persons impersonate embassy staff and spoof the caller's number to seize money",
-        "ar": "تحذير رسمي من السفارة السعودية في لبنان: مجهولون ينتحلون صفة موظفي السفارة ويستخدمون تزييف رقم المتصل للاستيلاء على الأموال"
+        "en": "انتحال صفة دبلوماسية للاستيلاء على الأموال..",
+        "ar": "انتحال صفة دبلوماسية للاستيلاء على الأموال.."
       },
       "summary": {
-        "en": "The Saudi Embassy in Lebanon issued an official warning that unknown persons are impersonating embassy staff and using caller-ID spoofing to seize money.",
-        "ar": "أصدرت السفارة السعودية في لبنان تحذيرًا رسميًا من مجهولين ينتحلون صفة موظفي السفارة ويستخدمون تزييف رقم المتصل للاستيلاء على الأموال."
+        "en": "انتحال صفة دبلوماسية للاستيلاء على الأموال..\n\nتحذير هام ورسمي من السفارة السعودية في لبنان بشأن محاولات احتيال متكررة:\n\n• أشخاص مجهولون ينتحلون صفة موظفي السفارة.\n\n• استخدام تقنيات تزييف رقم المتصل لإظهار رقم السفارة على شاشة الهاتف.\n\n• مطالبة المواطنين والمقيمين بتحويل مبالغ مالية باسم السفارة وبحجج مختلفة.\n\n• ضرورة عدم الاستجابة لهذه الاتصالات أو تحويل أي أموال للمتصلين.\n\n• التحقق من الاتصالات والمراسلات المشبوهة عبر القنوات الرسمية للسفارة.\n\n• الإبلاغ عن أي محاولة احتيال قبل اتخاذ أي إجراء.\n\n-",
+        "ar": "انتحال صفة دبلوماسية للاستيلاء على الأموال..\n\nتحذير هام ورسمي من السفارة السعودية في لبنان بشأن محاولات احتيال متكررة:\n\n• أشخاص مجهولون ينتحلون صفة موظفي السفارة.\n\n• استخدام تقنيات تزييف رقم المتصل لإظهار رقم السفارة على شاشة الهاتف.\n\n• مطالبة المواطنين والمقيمين بتحويل مبالغ مالية باسم السفارة وبحجج مختلفة.\n\n• ضرورة عدم الاستجابة لهذه الاتصالات أو تحويل أي أموال للمتصلين.\n\n• التحقق من الاتصالات والمراسلات المشبوهة عبر القنوات الرسمية للسفارة.\n\n• الإبلاغ عن أي محاولة احتيال قبل اتخاذ أي إجراء.\n\n-"
       },
       "source": {
         "name": {
@@ -1095,12 +1095,12 @@
       "id": "s-20261209-turkey-condemns-houthi",
       "category": "politics",
       "title": {
-        "en": "Turkey: We condemn in the strongest terms the Houthi attacks on Saudi Arabia.. and your attacks must stop immediately",
-        "ar": "تركيا: ندين بأشد العبارات هجمات الحوثيين على السعودية.. ويجب وقف هجماتكم فورًا"
+        "en": "تركيا للحوثيين:\n\nيجب وقف هجماتكم على السعودية فورًا.\n\n-",
+        "ar": "تركيا للحوثيين:\n\nيجب وقف هجماتكم على السعودية فورًا.\n\n-"
       },
       "summary": {
-        "en": "Turkey condemned in the strongest terms the Houthi attacks on Saudi Arabia and said the attacks must stop immediately.",
-        "ar": "أدانت تركيا بأشد العبارات هجمات الحوثيين على السعودية وقالت إنه يجب وقف الهجمات فورًا."
+        "en": "تركيا للحوثيين:\n\nيجب وقف هجماتكم على السعودية فورًا.\n\n-",
+        "ar": "تركيا للحوثيين:\n\nيجب وقف هجماتكم على السعودية فورًا.\n\n-"
       },
       "source": {
         "name": {
@@ -1130,12 +1130,12 @@
       "id": "s-20261209-yafrus-houthi-sites",
       "category": "politics",
       "title": {
-        "en": "Breaking: Houthi sites bombed in the Yafrus area of Jabal Habashi district, west of Taiz",
-        "ar": "عاجل: قصف مواقع حوثية في منطقة يفرس بمديرية جبل حبشي غربي تعز"
+        "en": "عاجل:\n\nقصف مواقع حوثية في منطقة يفرس بمديرية جبل حبشي غربي تعز.",
+        "ar": "عاجل:\n\nقصف مواقع حوثية في منطقة يفرس بمديرية جبل حبشي غربي تعز."
       },
       "summary": {
-        "en": "Houthi sites were bombed in the Yafrus area of Jabal Habashi district, west of Taiz.",
-        "ar": "قصف مواقع حوثية في منطقة يفرس بمديرية جبل حبشي غربي تعز."
+        "en": "عاجل:\n\nقصف مواقع حوثية في منطقة يفرس بمديرية جبل حبشي غربي تعز.",
+        "ar": "عاجل:\n\nقصف مواقع حوثية في منطقة يفرس بمديرية جبل حبشي غربي تعز."
       },
       "source": {
         "name": {
@@ -1164,12 +1164,12 @@
       "id": "s-20261209-defense-minister-turkish-call",
       "category": "politics",
       "title": {
-        "en": "Minister of Defense discusses by phone with his Turkish counterpart strengthening military and defense cooperation and coordinating efforts to confront regional challenges",
-        "ar": "وزير الدفاع يبحث هاتفيًا مع نظيره التركي تعزيز التعاون العسكري والدفاعي وتنسيق الجهود لمواجهة التحديات الإقليمية"
+        "en": "وزير الدفاع يبحث هاتفيًا مع نظيره التركي:\n\n• تعزيز التعاون العسكري والدفاعي بين البلدين.\n\n• تنسيق الجهود لمواجهة التحديات الإقليمية المشتركة.\n\n• تحقيق أمن المنطقة واستقرارها.\n\n-",
+        "ar": "وزير الدفاع يبحث هاتفيًا مع نظيره التركي:\n\n• تعزيز التعاون العسكري والدفاعي بين البلدين.\n\n• تنسيق الجهود لمواجهة التحديات الإقليمية المشتركة.\n\n• تحقيق أمن المنطقة واستقرارها.\n\n-"
       },
       "summary": {
-        "en": "The Minister of Defense held a phone call with his Turkish counterpart to discuss strengthening military and defense cooperation and coordinating efforts to confront regional challenges.",
-        "ar": "بحث وزير الدفاع هاتفيًا مع نظيره التركي تعزيز التعاون العسكري والدفاعي وتنسيق الجهود لمواجهة التحديات الإقليمية."
+        "en": "وزير الدفاع يبحث هاتفيًا مع نظيره التركي:\n\n• تعزيز التعاون العسكري والدفاعي بين البلدين.\n\n• تنسيق الجهود لمواجهة التحديات الإقليمية المشتركة.\n\n• تحقيق أمن المنطقة واستقرارها.\n\n-",
+        "ar": "وزير الدفاع يبحث هاتفيًا مع نظيره التركي:\n\n• تعزيز التعاون العسكري والدفاعي بين البلدين.\n\n• تنسيق الجهود لمواجهة التحديات الإقليمية المشتركة.\n\n• تحقيق أمن المنطقة واستقرارها.\n\n-"
       },
       "source": {
         "name": {
@@ -1199,12 +1199,12 @@
       "id": "s-20261209-mauritania-houthi",
       "category": "politics",
       "title": {
-        "en": "Mauritania: The international community must act urgently to stop the Houthi attacks on Saudi Arabia",
-        "ar": "موريتانيا: على المجتمع الدولي التحرك العاجل لوقف الاعتداءات الحوثية على السعودية"
+        "en": "موريتانيا:\n\nعلى المجتمع الدولي تحمّل مسؤولياته والتحرك العاجل لوقف الاعتدءات الحوثية على السعودية، والتصدي لامتلاك الجماعة الإرهابية قدراتٍ صاروخيةً متطورةً تهدد أمن المنطقة واستقرارها.\n\n-",
+        "ar": "موريتانيا:\n\nعلى المجتمع الدولي تحمّل مسؤولياته والتحرك العاجل لوقف الاعتدءات الحوثية على السعودية، والتصدي لامتلاك الجماعة الإرهابية قدراتٍ صاروخيةً متطورةً تهدد أمن المنطقة واستقرارها.\n\n-"
       },
       "summary": {
-        "en": "Mauritania said the international community must act urgently to stop the Houthi attacks on Saudi Arabia.",
-        "ar": "قالت موريتانيا إن على المجتمع الدولي التحرك العاجل لوقف الاعتداءات الحوثية على السعودية."
+        "en": "موريتانيا:\n\nعلى المجتمع الدولي تحمّل مسؤولياته والتحرك العاجل لوقف الاعتدءات الحوثية على السعودية، والتصدي لامتلاك الجماعة الإرهابية قدراتٍ صاروخيةً متطورةً تهدد أمن المنطقة واستقرارها.\n\n-",
+        "ar": "موريتانيا:\n\nعلى المجتمع الدولي تحمّل مسؤولياته والتحرك العاجل لوقف الاعتدءات الحوثية على السعودية، والتصدي لامتلاك الجماعة الإرهابية قدراتٍ صاروخيةً متطورةً تهدد أمن المنطقة واستقرارها.\n\n-"
       },
       "source": {
         "name": {
@@ -1234,12 +1234,12 @@
       "id": "s-20261209-germany-solidarity",
       "category": "politics",
       "title": {
-        "en": "Germany: We stand in solidarity with Saudi Arabia following the brutal Houthi attack that hit one of Riyadh's towers",
-        "ar": "ألمانيا: نتضامن مع السعودية إثر الهجوم الحوثي الوحشي الذي طال أحد أبراج الرياض"
+        "en": "ألمانيا:\n\nنتضامن مع السعودية إثر الهجوم الحوثي الوحشي الذي طال أحد أبراج الرياض.\n\n-",
+        "ar": "ألمانيا:\n\nنتضامن مع السعودية إثر الهجوم الحوثي الوحشي الذي طال أحد أبراج الرياض.\n\n-"
       },
       "summary": {
-        "en": "Germany expressed solidarity with Saudi Arabia following the brutal Houthi attack that hit one of Riyadh's towers.",
-        "ar": "أعربت ألمانيا عن تضامنها مع السعودية إثر الهجوم الحوثي الوحشي الذي طال أحد أبراج الرياض."
+        "en": "ألمانيا:\n\nنتضامن مع السعودية إثر الهجوم الحوثي الوحشي الذي طال أحد أبراج الرياض.\n\n-",
+        "ar": "ألمانيا:\n\nنتضامن مع السعودية إثر الهجوم الحوثي الوحشي الذي طال أحد أبراج الرياض.\n\n-"
       },
       "source": {
         "name": {
@@ -1269,12 +1269,12 @@
       "id": "s-20261209-samsung-one-ui-9-5",
       "category": "tech",
       "title": {
-        "en": "Samsung's One UI 9.5 interface is preparing a Dynamic Island feature (leaked video)",
-        "ar": "واجهة One UI 9.5 من سامسونج تستعد لميزة الجزيرة الديناميكية (فيديو مسرّب)"
+        "en": "واجهة One UI 9.5 من سامسونج تستعد لاستقبال ميزة الجزيرة الديناميكية .. إليكم فيديو مسرّب يكشف طريقة عملها ⬇️\nhttps://t.co/Kt2ZvqeQJL",
+        "ar": "واجهة One UI 9.5 من سامسونج تستعد لاستقبال ميزة الجزيرة الديناميكية .. إليكم فيديو مسرّب يكشف طريقة عملها ⬇️\nhttps://t.co/Kt2ZvqeQJL"
       },
       "summary": {
-        "en": "Samsung's One UI 9.5 interface is preparing a Dynamic Island feature, according to a leaked video.",
-        "ar": "تستعد واجهة One UI 9.5 من سامسونج لميزة الجزيرة الديناميكية، وفق فيديو مسرّب."
+        "en": "واجهة One UI 9.5 من سامسونج تستعد لاستقبال ميزة الجزيرة الديناميكية .. إليكم فيديو مسرّب يكشف طريقة عملها ⬇️\nhttps://t.co/Kt2ZvqeQJL",
+        "ar": "واجهة One UI 9.5 من سامسونج تستعد لاستقبال ميزة الجزيرة الديناميكية .. إليكم فيديو مسرّب يكشف طريقة عملها ⬇️\nhttps://t.co/Kt2ZvqeQJL"
       },
       "source": {
         "name": {
@@ -1304,12 +1304,12 @@
       "id": "s-20261209-lightrag-1-5-9rc2",
       "category": "ai",
       "title": {
-        "en": "LightRAG v1.5.9rc2: adds an MCP adapter (lightrag-mcp) and a tool to migrate a workspace from JSON files to PostgreSQL without re-indexing",
-        "ar": "LightRAG v1.5.9rc2: إضافة محوّل MCP (‏lightrag-mcp) وأداة لنقل مساحة العمل من ملفات JSON إلى PostgreSQL دون إعادة الفهرسة"
+        "en": "v1.5.9rc2",
+        "ar": "v1.5.9rc2"
       },
       "summary": {
-        "en": "The release candidate adds lightrag-mcp, a local stdio MCP server with ten read-only tools (write tools are off by default), an offline tool to move a workspace's document data from JSON storage to PostgreSQL, and query, WebUI, chunking and evaluation fixes including a RAGAS run-comparison tool for CI. Test on a copy of your data first.",
-        "ar": "تضيف نسخة الإصدار المرشح lightrag-mcp، وهو خادم MCP محلي عبر stdio يوفر عشر أدوات للقراءة فقط (أدوات الكتابة معطلة افتراضيًا)، وأداة غير متصلة لنقل بيانات مستندات مساحة العمل من تخزين JSON إلى PostgreSQL، إضافة إلى إصلاحات في الاستعلام وواجهة الويب والتقطيع والتقييم، ومنها أداة لمقارنة نتائج RAGAS ضمن CI. يُنصح بالاختبار أولًا على نسخة من بياناتك."
+        "en": "v1.5.9rc2 is a release candidate. Please test it on a copy of your data before upgrading production.",
+        "ar": "v1.5.9rc2 is a release candidate. Please test it on a copy of your data before upgrading production."
       },
       "source": {
         "name": {
@@ -1339,11 +1339,11 @@
       "category": "forwife",
       "title": {
         "en": "Dudu needs more 💕",
-        "ar": "دودو يحتاج المزيد من الحب 💕"
+        "ar": "Dudu needs more 💕"
       },
       "summary": {
-        "en": "Bubu & Dudu fan account @BubuDuduCloud: a set of four cute pink-heart illustrations of Bubu showering Dudu with hearts.",
-        "ar": "حساب المعجبين @BubuDuduCloud: أربع رسومات لطيفة بقلوب وردية يظهر فيها بوبو وهو يغمر دودو بالقلوب."
+        "en": "Dudu needs more 💕",
+        "ar": "Dudu needs more 💕"
       },
       "source": {
         "name": {
@@ -1374,11 +1374,11 @@
       "category": "forwife",
       "title": {
         "en": "A heart full of love ❤️",
-        "ar": "قلب مليء بالحب ❤️"
+        "ar": "A heart full of love ❤️"
       },
       "summary": {
-        "en": "Bubu & Dudu fan account @BubuDuduCloud: a short animation of a red truck loaded with heart balloons, with Dudu at the wheel and Bubu standing beside it.",
-        "ar": "حساب المعجبين @BubuDuduCloud: رسم متحرك قصير لشاحنة حمراء محمّلة ببالونات القلوب، ودودو خلف المقود وبوبو واقف بجانبها."
+        "en": "A heart full of love ❤️",
+        "ar": "A heart full of love ❤️"
       },
       "source": {
         "name": {
