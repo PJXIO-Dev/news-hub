@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { tField } from '../data/newsData.js';
 import { formatRelative, getSourceStyle } from '../lib/news.js';
 
@@ -14,11 +14,61 @@ function VerifiedCheck() {
   );
 }
 
+// Publisher site host, without a leading www. Empty when the URL is unusable.
+function hostOf(url) {
+  try {
+    return new URL(url).hostname.replace(/^www\./, '');
+  } catch {
+    return '';
+  }
+}
+
+// Brand icon of the publisher's site (X logo, Kitco, CNBC…).
+function brandIcon(host) {
+  return host ? `https://www.google.com/s2/favicons?domain=${encodeURIComponent(host)}&sz=64` : '';
+}
+
+// Icons that vanish on the dark cards: dark glyphs on transparency, or near-black discs.
+// Measured against the dark card colour; add a host here if its icon reads badly.
+const PLATED_HOSTS = new Set([
+  'aiexplorershub.com',
+  'alyaum.com',
+  'arabnews.com',
+  'neuroai.site',
+  'theedgemalaysia.com',
+  'toolhalla.ai',
+]);
+
+// Hosts the favicon service has no icon for: the letter circle reads better than its generic globe.
+const NO_ICON_HOSTS = new Set([
+  'agibytes.net',
+  'news.bloomberglaw.com',
+]);
+
 export default function PublisherBadge({ source, publishedAt, lang = 'en' }) {
   const style = getSourceStyle(source);
+  const host = hostOf(source?.url);
+  const icon = NO_ICON_HOSTS.has(host) ? '' : brandIcon(host);
+  const [failed, setFailed] = useState('');
+  const showIcon = Boolean(icon) && failed !== icon;
+
   return (
     <div className="publisher">
-      <span className="publisher-mark" style={{ backgroundColor: style.bg }}>{style.monogram}</span>
+      <span
+        className={`publisher-mark${showIcon ? ' has-icon' : ''}${showIcon && PLATED_HOSTS.has(host) ? ' needs-plate' : ''}`}
+        style={showIcon ? undefined : { backgroundColor: style.bg }}
+      >
+        {showIcon ? (
+          <img
+            className="publisher-icon"
+            src={icon}
+            alt=""
+            loading="lazy"
+            decoding="async"
+            onError={() => setFailed(icon)}
+          />
+        ) : style.monogram}
+      </span>
       <span className="publisher-copy">
         <span className="publisher-name"><bdi>{tField(source?.name, lang)}</bdi><VerifiedCheck /></span>
         <time dateTime={publishedAt}>{formatRelative(publishedAt, lang)}</time>

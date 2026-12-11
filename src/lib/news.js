@@ -3,8 +3,6 @@ import { tField } from '../data/newsData.js';
 const BASE = import.meta.env.BASE_URL;
 const TIME_ZONE = 'Asia/Riyadh';
 const MAX_AGE_MS = 72 * 60 * 60 * 1000;
-const TRENDING_CATEGORY_ORDER = ['saudi', 'economy', 'politics', 'gold', 'tech', 'ai', 'forwife', 'sports'];
-const TRENDING_PER_CATEGORY = 2;
 
 // Resolve a path from news.json against the Vite base. Absolute URLs pass through.
 export function resolveAsset(path) {
@@ -23,20 +21,24 @@ export function normalizeStory(raw) {
   };
 }
 
+const VIDEO_IMAGE = /amplify_video|video_thumb|\.mp4|youtu\.?be/i;
+
+// True when the story's picture is a video poster, so the Video tab can list it.
+export function isVideoStory(article) {
+  return VIDEO_IMAGE.test(article?.image || '');
+}
+
+// X post id from a status URL, for the official embed player. Empty when the URL is not a status link.
+export function xPostId(url) {
+  const match = /(?:x|twitter)\.com\/[^/]+\/status(?:es)?\/(\d+)/i.exec(url || '');
+  return match ? match[1] : '';
+}
+
 // True when publishedAt is more than 72 hours before now. Missing or invalid dates stay visible.
 export function isExpired(iso, now = Date.now()) {
   const t = new Date(iso).getTime();
   if (!iso || Number.isNaN(t)) return false;
   return now - t > MAX_AGE_MS;
-}
-
-function publishedTime(story) {
-  const t = new Date(story.publishedAt).getTime();
-  return Number.isNaN(t) ? 0 : t;
-}
-
-function flagScore(story) {
-  return (story.isPopular ? 1 : 0) + (story.trending ? 1 : 0);
 }
 
 export function previewTitle(article, lang) {
@@ -54,33 +56,6 @@ export function cardPostText(article, lang) {
   if (!title || summary === title || summary.includes(title)) return summary;
   if (title.includes(summary)) return title;
   return `${title}\n\n${summary}`;
-}
-
-// At least two stories from each category in the feed (or every story if a category has fewer).
-// Flagged stories come first, then the newest. Categories are round-robin so they are not clumped.
-export function selectTrending(stories) {
-  const groups = new Map();
-  for (const story of stories) {
-    const cat = story.category || '';
-    if (!groups.has(cat)) groups.set(cat, []);
-    groups.get(cat).push(story);
-  }
-  for (const list of groups.values()) {
-    list.sort((a, b) => flagScore(b) - flagScore(a) || publishedTime(b) - publishedTime(a));
-  }
-  const order = [
-    ...TRENDING_CATEGORY_ORDER.filter((id) => groups.has(id)),
-    ...[...groups.keys()].filter((id) => !TRENDING_CATEGORY_ORDER.includes(id)),
-  ];
-  const columns = order.map((id) => groups.get(id).slice(0, Math.min(TRENDING_PER_CATEGORY, groups.get(id).length)));
-  const rows = columns.reduce((max, col) => Math.max(max, col.length), 0);
-  const selected = [];
-  for (let row = 0; row < rows; row += 1) {
-    for (const col of columns) {
-      if (col[row]) selected.push(col[row]);
-    }
-  }
-  return selected;
 }
 
 export async function loadNews(signal) {

@@ -1,8 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Bell, CalendarDays, CheckCheck, ChevronDown, Clock3, LayoutGrid, Moon, Newspaper, Sun, X } from 'lucide-react';
 import { CATEGORIES, UI_COPY, tField, topicFor } from './data/newsData.js';
-import { formatDateTime, formatRelative, loadNews, selectTrending } from './lib/news.js';
-import PopularDeck from './components/PopularDeck.jsx';
+import { formatDateTime, formatRelative, isVideoStory, loadNews } from './lib/news.js';
 import NewsCard from './components/NewsCard.jsx';
 import ArticleSheet from './components/ArticleSheet.jsx';
 import BottomDock from './components/BottomDock.jsx';
@@ -40,7 +39,6 @@ export default function App() {
   const [read, setRead] = useState(() => storedIds('read-alerts'));
   const [cleared, setCleared] = useState(() => storedIds('cleared-alerts'));
   const [dock, setDock] = useState('home');
-  const [savedIds, setSavedIds] = useState([]);
   const copy = UI_COPY[lang];
   const { stories, alerts, lastUpdated } = data;
 
@@ -75,17 +73,14 @@ export default function App() {
     persist('read-alerts', JSON.stringify(ids));
   }, [panel, visibleAlerts, read, unread, status]);
 
-  const popular = useMemo(() => selectTrending(stories), [stories]);
   const byNewest = (a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt);
   const filtered = useMemo(() => stories
     .filter((article) => category === 'all' || article.category === category)
     .sort(byNewest), [stories, category]);
   const listed = useMemo(() => {
-    if (dock === 'saved') return stories.filter((article) => savedIds.includes(article.id)).sort(byNewest);
-    if (dock === 'video') return stories.filter((article) => /amplify_video|video_thumb|\.mp4|youtu\.?be/i.test(article.image || '')).sort(byNewest);
-    if (dock === 'news') return [...stories].sort(byNewest);
+    if (dock === 'video') return stories.filter(isVideoStory).sort(byNewest);
     return filtered;
-  }, [dock, stories, savedIds, filtered]);
+  }, [dock, stories, filtered]);
 
   const pickTopic = (id) => {
     setDock('home');
@@ -96,11 +91,8 @@ export default function App() {
   const changeDock = (id) => {
     setDock(id);
     setPanel('');
-    if (id === 'home' || id === 'news') setCategory('all');
+    if (id === 'home') setCategory('all');
     window.scrollTo(0, 0);
-  };
-  const toggleSave = (id) => {
-    setSavedIds((prev) => (prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id]));
   };
   const topicList = <Topics articles={stories} selected={category} lang={lang} onSelect={pickTopic}/>;
   const selectedLabel = tField(topicFor(category)?.label, lang);
@@ -132,18 +124,16 @@ export default function App() {
       <div className="desk-layout">
         <div className="feed-column">
           <button className="mobile-topic" onClick={() => setPanel('topics')}><LayoutGrid size={17}/>{copy.topics}<span>{selectedLabel}</span><ChevronDown size={16}/></button>
-          {status === 'ready' && dock === 'home' && category === 'all' &&
-            <PopularDeck articles={popular} lang={lang} copy={copy} onOpen={openArticle}/>}
           <section className="feed-section">
             <div className="section-heading"><span className="section-icon"><Newspaper/></span>
-              <h2>{dock === 'saved' ? copy.dockSaved : dock === 'video' ? copy.dockVideo : dock === 'news' ? copy.dockNews : category !== 'all' ? selectedLabel : copy.latestStories}</h2>
+              <h2>{dock === 'video' ? copy.dockVideo : category !== 'all' ? selectedLabel : copy.latestStories}</h2>
               {status === 'ready' && <span className="section-count">{listed.length.toLocaleString(lang)}</span>}
             </div>
             {status === 'loading' && <p className="state" role="status">{copy.loading}</p>}
             {status === 'error' && <div className="state" role="alert">{copy.loadError}<button onClick={() => setRetry(retry + 1)}>{copy.retry}</button></div>}
             {status === 'ready' && (listed.length ? <div className="story-list">{listed.map((article) =>
-              <NewsCard key={article.id} article={article} lang={lang} isSaved={savedIds.includes(article.id)} onToggleSave={toggleSave} onOpen={openArticle}/>)}</div> :
-              <div className="state">{dock === 'saved' ? copy.noSaved : dock === 'video' ? copy.noVideos : copy.noStories}</div>)}
+              <NewsCard key={article.id} article={article} lang={lang} onOpen={openArticle}/>)}</div> :
+              <div className="state">{dock === 'video' ? copy.noVideos : copy.noStories}</div>)}
           </section>
         </div>
         <aside className="sidebar">
@@ -153,7 +143,7 @@ export default function App() {
         </aside>
       </div>
     </main>
-    <BottomDock activeTab={dock} savedCount={savedIds.length} copy={copy} onChangeTab={changeDock}/>
+    <BottomDock activeTab={dock} copy={copy} onChangeTab={changeDock}/>
     {panel && <Dialog label={panel === 'topics' ? copy.myTopics : copy.notifications} onClose={() => setPanel('')}>
       <div className="panel-head"><h2>{panel === 'topics' ? copy.myTopics : copy.notifications}</h2><button autoFocus className="icon-button" aria-label={copy.close} onClick={() => setPanel('')}><X/></button></div>
       {panel === 'topics' ? topicList : <div className="alerts-content">
@@ -166,6 +156,6 @@ export default function App() {
         </> : <p className="empty-alerts"><CheckCheck/>{copy.noAlerts}</p>}
       </div>}
     </Dialog>}
-    {story && <ArticleSheet article={story} copy={copy} lang={lang} isSaved={savedIds.includes(story.id)} onToggleSave={toggleSave} onClose={() => setStory(null)}/>}
+    {story && <ArticleSheet article={story} copy={copy} lang={lang} dark={theme === 'dark'} onClose={() => setStory(null)}/>}
   </>;
 }
