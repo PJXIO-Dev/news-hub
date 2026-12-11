@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T19:05:00+03:00",
+  "lastUpdated": "2026-12-11T21:58:39+03:00",
   "alerts": [
     {
       "id": "a-2131385396005339289",
@@ -43,6 +43,456 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-20261211-2200-kitco-live",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,723.60 an ounce, up $41.40 (+1.12%)",
+        "ar": "Gold at $3,723.60 an ounce, up $41.40 (+1.12%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 11 2026 13:57 NY time (9:57 PM Riyadh): $3,723.60/oz, +41.40 (+1.12%); ask 3,725.60; $119.72/g (+1.33). Day's range 3,640.90–3,741.10. Converted at the 3.75 SAR peg: SAR 13,963.50/oz and SAR 448.95/g.",
+        "ar": "Kitco spot bid, Dec 11 2026 13:57 NY time (9:57 PM Riyadh): $3,723.60/oz, +41.40 (+1.12%); ask 3,725.60; $119.72/g (+1.33). Day's range 3,640.90–3,741.10. Converted at the 3.75 SAR peg: SAR 13,963.50/oz and SAR 448.95/g."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "Kitco"
+        },
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-11T21:58:39+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131457917115359369",
+      "category": "saudi",
+      "title": {
+        "en": "المربعانية ترفع وتيرة البرد..\n\nموجة قطبية جديدة تؤثر على معظم مناطق السعودية منتصف ونهاية الأسبوع المقبل.\n\n(مركز وسم)\n\n- https://t.co/SfIgWcpqSn",
+        "ar": "المربعانية ترفع وتيرة البرد..\n\nموجة قطبية جديدة تؤثر على معظم مناطق السعودية منتصف ونهاية الأسبوع المقبل.\n\n(مركز وسم)\n\n- https://t.co/SfIgWcpqSn"
+      },
+      "summary": {
+        "en": "المربعانية ترفع وتيرة البرد..\n\nموجة قطبية جديدة تؤثر على معظم مناطق السعودية منتصف ونهاية الأسبوع المقبل.\n\n(مركز وسم)\n\n- https://t.co/SfIgWcpqSn",
+        "ar": "المربعانية ترفع وتيرة البرد..\n\nموجة قطبية جديدة تؤثر على معظم مناطق السعودية منتصف ونهاية الأسبوع المقبل.\n\n(مركز وسم)\n\n- https://t.co/SfIgWcpqSn"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131457917115359369"
+      },
+      "publishedAt": "2026-12-11T21:35:42+03:00",
+      "image": "https://pbs.twimg.com/media/HZR1rOdXAAEe_We.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131444149589332122",
+      "category": "economy",
+      "title": {
+        "en": "عبر البحر الأحمر بدلًا من مضيق هرمز..\n\nالسعودية تتجه إلى تدشين مسار جديد لتصدير الألمنيوم إلى الأسواق العالمية.\n\n- https://t.co/TdQf9TinIn",
+        "ar": "عبر البحر الأحمر بدلًا من مضيق هرمز..\n\nالسعودية تتجه إلى تدشين مسار جديد لتصدير الألمنيوم إلى الأسواق العالمية.\n\n- https://t.co/TdQf9TinIn"
+      },
+      "summary": {
+        "en": "عبر البحر الأحمر بدلًا من مضيق هرمز..\n\nالسعودية تتجه إلى تدشين مسار جديد لتصدير الألمنيوم إلى الأسواق العالمية.\n\n- https://t.co/TdQf9TinIn",
+        "ar": "عبر البحر الأحمر بدلًا من مضيق هرمز..\n\nالسعودية تتجه إلى تدشين مسار جديد لتصدير الألمنيوم إلى الأسواق العالمية.\n\n- https://t.co/TdQf9TinIn"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131444149589332122"
+      },
+      "publishedAt": "2026-12-11T20:41:00+03:00",
+      "image": "https://pbs.twimg.com/media/HZRpJrvXUAEi3fK.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131437675429482838",
+      "category": "politics",
+      "title": {
+        "en": "ترامب عن انتهاء حكم نتنياهو لاسرائيل :\n\n\"لقد حان الوقت، هذا تحول كبير للحكومة في إسرائيل، أعتقد أن الرجل الجديد سيكون أفضل بكثير بالتعامل مع العالم الخارجي، سنرى\". https://t.co/3mvmbcCH2d",
+        "ar": "ترامب عن انتهاء حكم نتنياهو لاسرائيل :\n\n\"لقد حان الوقت، هذا تحول كبير للحكومة في إسرائيل، أعتقد أن الرجل الجديد سيكون أفضل بكثير بالتعامل مع العالم الخارجي، سنرى\". https://t.co/3mvmbcCH2d"
+      },
+      "summary": {
+        "en": "ترامب عن انتهاء حكم نتنياهو لاسرائيل :\n\n\"لقد حان الوقت، هذا تحول كبير للحكومة في إسرائيل، أعتقد أن الرجل الجديد سيكون أفضل بكثير بالتعامل مع العالم الخارجي، سنرى\". https://t.co/3mvmbcCH2d",
+        "ar": "ترامب عن انتهاء حكم نتنياهو لاسرائيل :\n\n\"لقد حان الوقت، هذا تحول كبير للحكومة في إسرائيل، أعتقد أن الرجل الجديد سيكون أفضل بكثير بالتعامل مع العالم الخارجي، سنرى\". https://t.co/3mvmbcCH2d"
+      },
+      "source": {
+        "name": {
+          "en": "X · @mfu46",
+          "ar": "X · @mfu46"
+        },
+        "url": "https://x.com/mfu46/status/2131437675429482838"
+      },
+      "publishedAt": "2026-12-11T20:15:16+03:00",
+      "image": "https://pbs.twimg.com/media/HZRjQoWbEAArw9-.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131436456765698367",
+      "category": "politics",
+      "title": {
+        "en": "ترامب : أجريت محادثة مثمرة للغاية مع الرئيس الروسي بوتين، وافق خلالها على هدنة بمناسبة الأعياد، تبدأ الأولى من 31 ديسمبر وحتى 2 يناير، وتليها ثانية من 6 يناير وحتى 8 يناير، على أن تبدأ كل هدنةٍ في الدقيقة الأولى بعد منتصف الليل. آمل أن يتمكن شعبا روسيا وأوكرانيا من استقبال العام الجديد والاحتفال بعيد الميلاد الأرثوذكسي في ظل السلام. كما طلبنا شمول أيام 24 و25 و26 ديسمبر في هذه الهدنة، وهو أمرٌ قيد النظر من قِبل الطرفين.\n\nوقد وضعنا اللمسات الأخيرة على اتفاق تبادل الأسرى الذي تم التوصل إليه خلال مفاوضاتنا في أبوظبي.\n\nآمل أن نتمكن من البناء على هذا الزخم في العام الجديد، وأن نستهلَّ حقبةً جديدةً من السلام والاستقرار والازدهار لروسيا وأوكرانيا وأوروبا والعالم بأسره.",
+        "ar": "ترامب : أجريت محادثة مثمرة للغاية مع الرئيس الروسي بوتين، وافق خلالها على هدنة بمناسبة الأعياد، تبدأ الأولى من 31 ديسمبر وحتى 2 يناير، وتليها ثانية من 6 يناير وحتى 8 يناير، على أن تبدأ كل هدنةٍ في الدقيقة الأولى بعد منتصف الليل. آمل أن يتمكن شعبا روسيا وأوكرانيا من استقبال العام الجديد والاحتفال بعيد الميلاد الأرثوذكسي في ظل السلام. كما طلبنا شمول أيام 24 و25 و26 ديسمبر في هذه الهدنة، وهو أمرٌ قيد النظر من قِبل الطرفين.\n\nوقد وضعنا اللمسات الأخيرة على اتفاق تبادل الأسرى الذي تم التوصل إليه خلال مفاوضاتنا في أبوظبي.\n\nآمل أن نتمكن من البناء على هذا الزخم في العام الجديد، وأن نستهلَّ حقبةً جديدةً من السلام والاستقرار والازدهار لروسيا وأوكرانيا وأوروبا والعالم بأسره."
+      },
+      "summary": {
+        "en": "ترامب : أجريت محادثة مثمرة للغاية مع الرئيس الروسي بوتين، وافق خلالها على هدنة بمناسبة الأعياد، تبدأ الأولى من 31 ديسمبر وحتى 2 يناير، وتليها ثانية من 6 يناير وحتى 8 يناير، على أن تبدأ كل هدنةٍ في الدقيقة الأولى بعد منتصف الليل. آمل أن يتمكن شعبا روسيا وأوكرانيا من استقبال العام الجديد والاحتفال بعيد الميلاد الأرثوذكسي في ظل السلام. كما طلبنا شمول أيام 24 و25 و26 ديسمبر في هذه الهدنة، وهو أمرٌ قيد النظر من قِبل الطرفين.\n\nوقد وضعنا اللمسات الأخيرة على اتفاق تبادل الأسرى الذي تم التوصل إليه خلال مفاوضاتنا في أبوظبي.\n\nآمل أن نتمكن من البناء على هذا الزخم في العام الجديد، وأن نستهلَّ حقبةً جديدةً من السلام والاستقرار والازدهار لروسيا وأوكرانيا وأوروبا والعالم بأسره.",
+        "ar": "ترامب : أجريت محادثة مثمرة للغاية مع الرئيس الروسي بوتين، وافق خلالها على هدنة بمناسبة الأعياد، تبدأ الأولى من 31 ديسمبر وحتى 2 يناير، وتليها ثانية من 6 يناير وحتى 8 يناير، على أن تبدأ كل هدنةٍ في الدقيقة الأولى بعد منتصف الليل. آمل أن يتمكن شعبا روسيا وأوكرانيا من استقبال العام الجديد والاحتفال بعيد الميلاد الأرثوذكسي في ظل السلام. كما طلبنا شمول أيام 24 و25 و26 ديسمبر في هذه الهدنة، وهو أمرٌ قيد النظر من قِبل الطرفين.\n\nوقد وضعنا اللمسات الأخيرة على اتفاق تبادل الأسرى الذي تم التوصل إليه خلال مفاوضاتنا في أبوظبي.\n\nآمل أن نتمكن من البناء على هذا الزخم في العام الجديد، وأن نستهلَّ حقبةً جديدةً من السلام والاستقرار والازدهار لروسيا وأوكرانيا وأوروبا والعالم بأسره."
+      },
+      "source": {
+        "name": {
+          "en": "X · @mfu46",
+          "ar": "X · @mfu46"
+        },
+        "url": "https://x.com/mfu46/status/2131436456765698367"
+      },
+      "publishedAt": "2026-12-11T20:10:26+03:00",
+      "image": "https://pbs.twimg.com/media/HZRiKGOWwAAi2lA.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131447853201674642",
+      "category": "politics",
+      "title": {
+        "en": "عاجل:\n\nقصف تعزيزات حوثية في المسراخ جنوبي تعز.",
+        "ar": "عاجل:\n\nقصف تعزيزات حوثية في المسراخ جنوبي تعز."
+      },
+      "summary": {
+        "en": "عاجل:\n\nقصف تعزيزات حوثية في المسراخ جنوبي تعز.",
+        "ar": "عاجل:\n\nقصف تعزيزات حوثية في المسراخ جنوبي تعز."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131447853201674642"
+      },
+      "publishedAt": "2026-12-11T20:55:43+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131462883490066759",
+      "category": "ai",
+      "title": {
+        "en": "If you haven't tried Kimi K3.1, I assure you it's the best open model I've used. Period.\n\nIt's a 2.8-trillion-parameter monster, with 104 billion active parameters per token.\n\nIt's hosted in several places, but I've been using it from Nebius Token Factory. https://t.co/JkClDD0eGg",
+        "ar": "If you haven't tried Kimi K3.1, I assure you it's the best open model I've used. Period.\n\nIt's a 2.8-trillion-parameter monster, with 104 billion active parameters per token.\n\nIt's hosted in several places, but I've been using it from Nebius Token Factory. https://t.co/JkClDD0eGg"
+      },
+      "summary": {
+        "en": "If you haven't tried Kimi K3.1, I assure you it's the best open model I've used. Period.\n\nIt's a 2.8-trillion-parameter monster, with 104 billion active parameters per token.\n\nIt's hosted in several places, but I've been using it from Nebius Token Factory. https://t.co/JkClDD0eGg",
+        "ar": "If you haven't tried Kimi K3.1, I assure you it's the best open model I've used. Period.\n\nIt's a 2.8-trillion-parameter monster, with 104 billion active parameters per token.\n\nIt's hosted in several places, but I've been using it from Nebius Token Factory. https://t.co/JkClDD0eGg"
+      },
+      "source": {
+        "name": {
+          "en": "X · @svpino",
+          "ar": "X · @svpino"
+        },
+        "url": "https://x.com/svpino/status/2131462883490066759"
+      },
+      "publishedAt": "2026-12-11T21:55:26+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131440989021815254",
+      "category": "ai",
+      "title": {
+        "en": "A strong reason we need open-weight models, and every conversation about banning them is just crazy:\n\nThis is a security tool for developers that uses open-weight models to probe your infrastructure and implement fixes.\n\nWithout open models, this wouldn't be possible because proprietary models are all nerfed and they refuse to do any of this.",
+        "ar": "A strong reason we need open-weight models, and every conversation about banning them is just crazy:\n\nThis is a security tool for developers that uses open-weight models to probe your infrastructure and implement fixes.\n\nWithout open models, this wouldn't be possible because proprietary models are all nerfed and they refuse to do any of this."
+      },
+      "summary": {
+        "en": "A strong reason we need open-weight models, and every conversation about banning them is just crazy:\n\nThis is a security tool for developers that uses open-weight models to probe your infrastructure and implement fixes.\n\nWithout open models, this wouldn't be possible because proprietary models are all nerfed and they refuse to do any of this.",
+        "ar": "A strong reason we need open-weight models, and every conversation about banning them is just crazy:\n\nThis is a security tool for developers that uses open-weight models to probe your infrastructure and implement fixes.\n\nWithout open models, this wouldn't be possible because proprietary models are all nerfed and they refuse to do any of this."
+      },
+      "source": {
+        "name": {
+          "en": "X · @svpino",
+          "ar": "X · @svpino"
+        },
+        "url": "https://x.com/svpino/status/2131440989021815254"
+      },
+      "publishedAt": "2026-12-11T20:28:26+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131420745234546823",
+      "category": "tech",
+      "title": {
+        "en": "قوقل تطلق نماذج Gemini جديدة لتحويل الصوت إلى نص .. تدعم 93 لغة وتسجيلات تصل إلى 8 ساعات ⬇️\nhttps://t.co/sUIHlyYHDd https://t.co/Uv7fENKyNN",
+        "ar": "قوقل تطلق نماذج Gemini جديدة لتحويل الصوت إلى نص .. تدعم 93 لغة وتسجيلات تصل إلى 8 ساعات ⬇️\nhttps://t.co/sUIHlyYHDd https://t.co/Uv7fENKyNN"
+      },
+      "summary": {
+        "en": "قوقل تطلق نماذج Gemini جديدة لتحويل الصوت إلى نص .. تدعم 93 لغة وتسجيلات تصل إلى 8 ساعات ⬇️\nhttps://t.co/sUIHlyYHDd https://t.co/Uv7fENKyNN",
+        "ar": "قوقل تطلق نماذج Gemini جديدة لتحويل الصوت إلى نص .. تدعم 93 لغة وتسجيلات تصل إلى 8 ساعات ⬇️\nhttps://t.co/sUIHlyYHDd https://t.co/Uv7fENKyNN"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiAndroid",
+          "ar": "X · @SaudiAndroid"
+        },
+        "url": "https://x.com/SaudiAndroid/status/2131420745234546823"
+      },
+      "publishedAt": "2026-12-11T19:08:00+03:00",
+      "image": "https://pbs.twimg.com/media/HZQ4npEWMAE8nOn.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131461356310135030",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nهوغو لوريس يعلن اعتزاله كرة القدم بعمر 39 عامًا ❌ https://t.co/XdyUMDXkJc",
+        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nهوغو لوريس يعلن اعتزاله كرة القدم بعمر 39 عامًا ❌ https://t.co/XdyUMDXkJc"
+      },
+      "summary": {
+        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nهوغو لوريس يعلن اعتزاله كرة القدم بعمر 39 عامًا ❌ https://t.co/XdyUMDXkJc",
+        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nهوغو لوريس يعلن اعتزاله كرة القدم بعمر 39 عامًا ❌ https://t.co/XdyUMDXkJc"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131461356310135030"
+      },
+      "publishedAt": "2026-12-11T21:49:22+03:00",
+      "image": "https://pbs.twimg.com/media/HZR4zZQWAAANMux.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131458617232748754",
+      "category": "sports",
+      "title": {
+        "en": "🚨 — بداية الشوط الثاني:\n\nالاهلي 1-0 الاتحاد",
+        "ar": "🚨 — بداية الشوط الثاني:\n\nالاهلي 1-0 الاتحاد"
+      },
+      "summary": {
+        "en": "🚨 — بداية الشوط الثاني:\n\nالاهلي 1-0 الاتحاد",
+        "ar": "🚨 — بداية الشوط الثاني:\n\nالاهلي 1-0 الاتحاد"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131458617232748754"
+      },
+      "publishedAt": "2026-12-11T21:38:29+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131446158862033147",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨 معلومـة!!!!!\n\nايفان توني وصل للهدف رقم 19 في الدوري في الجولة 15 فقط!!!\n\nيحتاج إلى 16 هدف لمعادلة رقم كريستيانو رونالدو التاريخي\n\n [ أكثر من سجل في موسم واحد في تاريخ دوري المحترفين السعودي 35 هدف ]\n\n— هل يستطيع كسر الرقم 😳😳😳🟢؟؟ https://t.co/c5IHyCwrFQ",
+        "ar": "🚨🚨🚨🚨 معلومـة!!!!!\n\nايفان توني وصل للهدف رقم 19 في الدوري في الجولة 15 فقط!!!\n\nيحتاج إلى 16 هدف لمعادلة رقم كريستيانو رونالدو التاريخي\n\n [ أكثر من سجل في موسم واحد في تاريخ دوري المحترفين السعودي 35 هدف ]\n\n— هل يستطيع كسر الرقم 😳😳😳🟢؟؟ https://t.co/c5IHyCwrFQ"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨 معلومـة!!!!!\n\nايفان توني وصل للهدف رقم 19 في الدوري في الجولة 15 فقط!!!\n\nيحتاج إلى 16 هدف لمعادلة رقم كريستيانو رونالدو التاريخي\n\n [ أكثر من سجل في موسم واحد في تاريخ دوري المحترفين السعودي 35 هدف ]\n\n— هل يستطيع كسر الرقم 😳😳😳🟢؟؟ https://t.co/c5IHyCwrFQ",
+        "ar": "🚨🚨🚨🚨 معلومـة!!!!!\n\nايفان توني وصل للهدف رقم 19 في الدوري في الجولة 15 فقط!!!\n\nيحتاج إلى 16 هدف لمعادلة رقم كريستيانو رونالدو التاريخي\n\n [ أكثر من سجل في موسم واحد في تاريخ دوري المحترفين السعودي 35 هدف ]\n\n— هل يستطيع كسر الرقم 😳😳😳🟢؟؟ https://t.co/c5IHyCwrFQ"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131446158862033147"
+      },
+      "publishedAt": "2026-12-11T20:48:59+03:00",
+      "image": "https://pbs.twimg.com/media/HZRqhVNWEAAKAxM.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131453877480538214",
+      "category": "sports",
+      "title": {
+        "en": "جنوووووووووووووون!!!! حماس ديميرال 🤯🔥 https://t.co/7ImxspCRPB",
+        "ar": "جنوووووووووووووون!!!! حماس ديميرال 🤯🔥 https://t.co/7ImxspCRPB"
+      },
+      "summary": {
+        "en": "جنوووووووووووووون!!!! حماس ديميرال 🤯🔥 https://t.co/7ImxspCRPB",
+        "ar": "جنوووووووووووووون!!!! حماس ديميرال 🤯🔥 https://t.co/7ImxspCRPB"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131453877480538214"
+      },
+      "publishedAt": "2026-12-11T21:19:39+03:00",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131453679362330625/img/Yxut_vLYJgrjv6a4.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
     {
       "id": "s-20261211-1900-kitco-live",
       "category": "gold",
