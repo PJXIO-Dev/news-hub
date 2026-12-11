@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-10T21:57:00+03:00",
+  "lastUpdated": "2026-12-11T07:08:00+03:00",
   "alerts": [
+    {
+      "id": "a-20261211-riyadh-intercept",
+      "title": {
+        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وجنوب المملكة.",
+        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وجنوب المملكة."
+      },
+      "publishedAt": "2026-12-11T03:03:29Z"
+    },
     {
       "id": "a-20261209-kingdom-centre-strike",
       "title": {
@@ -19,6 +27,773 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-20261211-et-oil",
+      "category": "economy",
+      "title": {
+        "en": "Oil Price Today (December 11): Brent crude falls below $89 despite attack threats. What’s behind the dip? - The Economic Times",
+        "ar": "Oil Price Today (December 11): Brent crude falls below $89 despite attack threats. What’s behind the dip? - The Economic Times"
+      },
+      "summary": {
+        "en": "Oil prices declined in early trading due to easing geopolitical concerns over the Iran war and Israel's leadership changes. The US House passed a resolution aimed at limiting involvement in the Iran conflict, reflecting public sentiment. Former Israeli Prime Minister Benjamin Netanyahu was replaced by Gadi Eisenkot, who may pursue a more cautious approach. Despite decreased tensions, concerns over ongoing Houthi attacks in Saudi Arabia persist.",
+        "ar": "Oil prices declined in early trading due to easing geopolitical concerns over the Iran war and Israel's leadership changes. The US House passed a resolution aimed at limiting involvement in the Iran conflict, reflecting public sentiment. Former Israeli Prime Minister Benjamin Netanyahu was replaced by Gadi Eisenkot, who may pursue a more cautious approach. Despite decreased tensions, concerns over ongoing Houthi attacks in Saudi Arabia persist."
+      },
+      "source": {
+        "name": {
+          "en": "The Economic Times",
+          "ar": "The Economic Times"
+        },
+        "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-december-11-brent-crude-falls-below-89-despite-attack-threats-whats-behind-the-dip/articleshow/136640815.cms"
+      },
+      "publishedAt": "2026-12-11T04:00:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-108040,resizemode-75,msid-136640815/markets/commodities/news/oil-price-today-december-11-brent-crude-falls-below-89-despite-attack-threats-whats-behind-the-dip.jpg"
+    },
+    {
+      "id": "s-20261211-cnbc-oil",
+      "category": "economy",
+      "title": {
+        "en": "Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster",
+        "ar": "Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster"
+      },
+      "summary": {
+        "en": "Oil fell in early trade Friday after a House vote to curb the Iran war and Netanyahu's ouster as Israel's PM eroded some of the geopolitical risk premium underpinning markets.",
+        "ar": "Oil fell in early trade Friday after a House vote to curb the Iran war and Netanyahu's ouster as Israel's PM eroded some of the geopolitical risk premium underpinning markets."
+      },
+      "source": {
+        "name": {
+          "en": "CNBC",
+          "ar": "CNBC"
+        },
+        "url": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html"
+      },
+      "publishedAt": "2026-12-11T04:00:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://image.cnbcfm.com/api/v1/image/108072306-1733449394834-2024-12-05T232436Z_406429185_RC2CJBA33F4I_RTRMADP_3_CANADA-ALBERTA-ORPHAN-WELLS.JPG?v=1796954798&w=1920&h=1080"
+    },
+    {
+      "id": "s-20261211-et-gold",
+      "category": "gold",
+      "title": {
+        "en": "Gold heads for weekly drop as Fed signals more rate hikes - The Economic Times",
+        "ar": "Gold heads for weekly drop as Fed signals more rate hikes - The Economic Times"
+      },
+      "summary": {
+        "en": "Gold prices have witnessed a downturn for the second day in a row, pointing towards a possible weekly loss. Spot gold prices dropped by 0.8% to $3,650.79 per ounce, the lowest recorded since early December. Following the Federal Reserve's recent rate hike of a quarter percentage point, there are expectations of further increases aimed at controlling inflation.",
+        "ar": "Gold prices have witnessed a downturn for the second day in a row, pointing towards a possible weekly loss. Spot gold prices dropped by 0.8% to $3,650.79 per ounce, the lowest recorded since early December. Following the Federal Reserve's recent rate hike of a quarter percentage point, there are expectations of further increases aimed at controlling inflation."
+      },
+      "source": {
+        "name": {
+          "en": "The Economic Times",
+          "ar": "The Economic Times"
+        },
+        "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-weekly-drop-as-fed-signals-more-rate-hikes/articleshow/136640780.cms"
+      },
+      "publishedAt": "2026-12-11T04:00:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-124450,resizemode-75,msid-136640780/markets/commodities/news/gold-heads-for-weekly-drop-as-fed-signals-more-rate-hikes.jpg"
+    },
+    {
+      "id": "s-20261211-0701-kitco-live",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,647.10 an ounce, down $35.10 (-0.95%)",
+        "ar": "Gold at $3,647.10 an ounce, down $35.10 (-0.95%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 10 2026 23:00 NY time (7:00 AM Riyadh, Dec 11): $3,647.10/oz, -35.10 (-0.95%); ask 3,649.10; $117.26/g (-1.13). Day's range 3,642.00–3,842.60. Converted at the 3.75 SAR peg: SAR 13,676.63/oz (-131.63) and SAR 439.73/g.",
+        "ar": "Kitco spot bid, Dec 10 2026 23:00 NY time (7:00 AM Riyadh, Dec 11): $3,647.10/oz, -35.10 (-0.95%); ask 3,649.10; $117.26/g (-1.13). Day's range 3,642.00–3,842.60. Converted at the 3.75 SAR peg: SAR 13,676.63/oz (-131.63) and SAR 439.73/g."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "Kitco"
+        },
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-11T07:00:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131223318384836890",
+      "category": "saudi",
+      "title": {
+        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وجنوب المملكة. https://t.co/ZUDxysCljF",
+        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وجنوب المملكة. https://t.co/ZUDxysCljF"
+      },
+      "summary": {
+        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وجنوب المملكة. https://t.co/ZUDxysCljF",
+        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وجنوب المملكة. https://t.co/ZUDxysCljF"
+      },
+      "source": {
+        "name": {
+          "en": "@CJFCSpox",
+          "ar": "@CJFCSpox"
+        },
+        "url": "https://x.com/CJFCSpox/status/2131223318384836890"
+      },
+      "publishedAt": "2026-12-11T03:03:29Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZOgTztW8AAC8sg.jpg"
+    },
+    {
+      "id": "s-20261211-anthropic",
+      "category": "tech",
+      "title": {
+        "en": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders",
+        "ar": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders"
+      },
+      "summary": {
+        "en": "Dec 10 (Reuters) - Anthropic ⁠raised its assessment of catastrophic risks from automated AI research on Thursday, while its CEO criticized tech leaders, including Mark ⁠Zuckerberg and Jensen Huang, for failing to understand the complexity and unpredictability of AI systems.",
+        "ar": "Dec 10 (Reuters) - Anthropic ⁠raised its assessment of catastrophic risks from automated AI research on Thursday, while its CEO criticized tech leaders, including Mark ⁠Zuckerberg and Jensen Huang, for failing to understand the complexity and unpredictability of AI systems."
+      },
+      "source": {
+        "name": {
+          "en": "The Star (Reuters)",
+          "ar": "The Star (Reuters)"
+        },
+        "url": "https://www.thestar.com.my/tech/tech-news/2026/12/11/anthropic-says-catastrophic-risk-from-automated-ai-research-now-039uncertain039"
+      },
+      "publishedAt": "2026-12-11T03:00:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/11/4257724.jpg"
+    },
+    {
+      "id": "s-2131170603356856613",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nترتيب دوري الموتمرات بعد نهاية الجولة الخامسة!✅ https://t.co/eSevXZGwOa",
+        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nترتيب دوري الموتمرات بعد نهاية الجولة الخامسة!✅ https://t.co/eSevXZGwOa"
+      },
+      "summary": {
+        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nترتيب دوري الموتمرات بعد نهاية الجولة الخامسة!✅ https://t.co/eSevXZGwOa",
+        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nترتيب دوري الموتمرات بعد نهاية الجولة الخامسة!✅ https://t.co/eSevXZGwOa"
+      },
+      "source": {
+        "name": {
+          "en": "@1SMi_",
+          "ar": "@1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131170603356856613"
+      },
+      "publishedAt": "2026-12-10T23:34:01Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZNwXXxXIAApSzr.jpg"
+    },
+    {
+      "id": "s-2131160623765446744",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🗣️ اعتراف خيمينيز بعد مغادرة أتلتيكو مدريد :\n\n”ريال مدريد هو أعظم نادٍ في كرة القدم العالمية“ https://t.co/rItIDwZ7U6",
+        "ar": "🚨🚨🚨🚨🗣️ اعتراف خيمينيز بعد مغادرة أتلتيكو مدريد :\n\n”ريال مدريد هو أعظم نادٍ في كرة القدم العالمية“ https://t.co/rItIDwZ7U6"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🗣️ اعتراف خيمينيز بعد مغادرة أتلتيكو مدريد :\n\n”ريال مدريد هو أعظم نادٍ في كرة القدم العالمية“ https://t.co/rItIDwZ7U6",
+        "ar": "🚨🚨🚨🚨🗣️ اعتراف خيمينيز بعد مغادرة أتلتيكو مدريد :\n\n”ريال مدريد هو أعظم نادٍ في كرة القدم العالمية“ https://t.co/rItIDwZ7U6"
+      },
+      "source": {
+        "name": {
+          "en": "@1SMi_",
+          "ar": "@1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131160623765446744"
+      },
+      "publishedAt": "2026-12-10T22:54:22Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131150279601266688/img/Zkzd38kzixY7soIW.jpg"
+    },
+    {
+      "id": "s-2131152728617296315",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨 عـااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااجل / \n\nبحسب مصادر \"نادينا\"..\n\nملعب أرامكو المرشح الأول لاستضافة الأدوار النهائية بدوري أبطال آسيا للنخبة\n\n- تم طرح 15 ألف تذكرة لمباراة القادسية والفتح ونفدت بالكامل\n\n- سيكون ملعب أرامكو مقرا للمنتخب السعودي في مارس",
+        "ar": "🚨🚨 عـااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااجل / \n\nبحسب مصادر \"نادينا\"..\n\nملعب أرامكو المرشح الأول لاستضافة الأدوار النهائية بدوري أبطال آسيا للنخبة\n\n- تم طرح 15 ألف تذكرة لمباراة القادسية والفتح ونفدت بالكامل\n\n- سيكون ملعب أرامكو مقرا للمنتخب السعودي في مارس"
+      },
+      "summary": {
+        "en": "🚨🚨 عـااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااجل / \n\nبحسب مصادر \"نادينا\"..\n\nملعب أرامكو المرشح الأول لاستضافة الأدوار النهائية بدوري أبطال آسيا للنخبة\n\n- تم طرح 15 ألف تذكرة لمباراة القادسية والفتح ونفدت بالكامل\n\n- سيكون ملعب أرامكو مقرا للمنتخب السعودي في مارس",
+        "ar": "🚨🚨 عـااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااجل / \n\nبحسب مصادر \"نادينا\"..\n\nملعب أرامكو المرشح الأول لاستضافة الأدوار النهائية بدوري أبطال آسيا للنخبة\n\n- تم طرح 15 ألف تذكرة لمباراة القادسية والفتح ونفدت بالكامل\n\n- سيكون ملعب أرامكو مقرا للمنتخب السعودي في مارس"
+      },
+      "source": {
+        "name": {
+          "en": "@1SMi_",
+          "ar": "@1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131152728617296315"
+      },
+      "publishedAt": "2026-12-10T22:23:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZNgG6-WgAEHRV0.jpg"
+    },
+    {
+      "id": "s-2131152069364953553",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nيوفينتوس في صدارة الدوري الاوروبي وحيدًا بـالقمّة!👑🖤 https://t.co/UZge9pw2U8",
+        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nيوفينتوس في صدارة الدوري الاوروبي وحيدًا بـالقمّة!👑🖤 https://t.co/UZge9pw2U8"
+      },
+      "summary": {
+        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nيوفينتوس في صدارة الدوري الاوروبي وحيدًا بـالقمّة!👑🖤 https://t.co/UZge9pw2U8",
+        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nيوفينتوس في صدارة الدوري الاوروبي وحيدًا بـالقمّة!👑🖤 https://t.co/UZge9pw2U8"
+      },
+      "source": {
+        "name": {
+          "en": "@1SMi_",
+          "ar": "@1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131152069364953553"
+      },
+      "publishedAt": "2026-12-10T22:20:22Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZNfgZYWYAAPbRr.jpg"
+    },
+    {
+      "id": "s-2131149317322793398",
+      "category": "sports",
+      "title": {
+        "en": "🚨— نهاية المباراة :\n\n• باير ليفركوزن 4-0 بيشكتـاش!😨♥️🖤 https://t.co/4AFvfyuYK2",
+        "ar": "🚨— نهاية المباراة :\n\n• باير ليفركوزن 4-0 بيشكتـاش!😨♥️🖤 https://t.co/4AFvfyuYK2"
+      },
+      "summary": {
+        "en": "🚨— نهاية المباراة :\n\n• باير ليفركوزن 4-0 بيشكتـاش!😨♥️🖤 https://t.co/4AFvfyuYK2",
+        "ar": "🚨— نهاية المباراة :\n\n• باير ليفركوزن 4-0 بيشكتـاش!😨♥️🖤 https://t.co/4AFvfyuYK2"
+      },
+      "source": {
+        "name": {
+          "en": "@1SMi_",
+          "ar": "@1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131149317322793398"
+      },
+      "publishedAt": "2026-12-10T22:09:26Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZNdATQWAAEaVyK.jpg"
+    },
+    {
+      "id": "s-2131147462203019704",
+      "category": "sports",
+      "title": {
+        "en": "🚨— نهاية المباراة: \n\nميلان 3-0 سندرلاند!♥️🖤 https://t.co/a2ARAIwTtG",
+        "ar": "🚨— نهاية المباراة: \n\nميلان 3-0 سندرلاند!♥️🖤 https://t.co/a2ARAIwTtG"
+      },
+      "summary": {
+        "en": "🚨— نهاية المباراة: \n\nميلان 3-0 سندرلاند!♥️🖤 https://t.co/a2ARAIwTtG",
+        "ar": "🚨— نهاية المباراة: \n\nميلان 3-0 سندرلاند!♥️🖤 https://t.co/a2ARAIwTtG"
+      },
+      "source": {
+        "name": {
+          "en": "@1SMi_",
+          "ar": "@1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131147462203019704"
+      },
+      "publishedAt": "2026-12-10T22:02:04Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZNbUNyW4AAoEjJ.jpg"
+    },
+    {
+      "id": "s-2131144602258120914",
+      "category": "saudi",
+      "title": {
+        "en": "عاجل..\n\n أبرز ما جاء في بيان التحالف وتحذيراته للحوثيين:\n\n• مزاعم الحوثيين بشأن استهداف مرافق تعليمية بجامعة صنعاء عارية عن الصحة.\n\n• لم يستهدف التحالف الجامعة أو أيًا من مرافقها التعليمية.\n\n• ترويج الحوثيين لهذه المزاعم محاولة لتبرير استهداف الأعيان المدنية.\n\n• أي محاولة لتنفيذ عمل عدائي ضد منشأة مدنية بالمملكة سيكون لها تداعيات ستتحمل نتائجها الميليشيا الحوثية.\n\n• التحالف يعلن عن استهدافاته وينفذها وفق القانون الدولي الإنساني وقواعده العرفية.\n\n-",
+        "ar": "عاجل..\n\n أبرز ما جاء في بيان التحالف وتحذيراته للحوثيين:\n\n• مزاعم الحوثيين بشأن استهداف مرافق تعليمية بجامعة صنعاء عارية عن الصحة.\n\n• لم يستهدف التحالف الجامعة أو أيًا من مرافقها التعليمية.\n\n• ترويج الحوثيين لهذه المزاعم محاولة لتبرير استهداف الأعيان المدنية.\n\n• أي محاولة لتنفيذ عمل عدائي ضد منشأة مدنية بالمملكة سيكون لها تداعيات ستتحمل نتائجها الميليشيا الحوثية.\n\n• التحالف يعلن عن استهدافاته وينفذها وفق القانون الدولي الإنساني وقواعده العرفية.\n\n-"
+      },
+      "summary": {
+        "en": "عاجل..\n\n أبرز ما جاء في بيان التحالف وتحذيراته للحوثيين:\n\n• مزاعم الحوثيين بشأن استهداف مرافق تعليمية بجامعة صنعاء عارية عن الصحة.\n\n• لم يستهدف التحالف الجامعة أو أيًا من مرافقها التعليمية.\n\n• ترويج الحوثيين لهذه المزاعم محاولة لتبرير استهداف الأعيان المدنية.\n\n• أي محاولة لتنفيذ عمل عدائي ضد منشأة مدنية بالمملكة سيكون لها تداعيات ستتحمل نتائجها الميليشيا الحوثية.\n\n• التحالف يعلن عن استهدافاته وينفذها وفق القانون الدولي الإنساني وقواعده العرفية.\n\n-",
+        "ar": "عاجل..\n\n أبرز ما جاء في بيان التحالف وتحذيراته للحوثيين:\n\n• مزاعم الحوثيين بشأن استهداف مرافق تعليمية بجامعة صنعاء عارية عن الصحة.\n\n• لم يستهدف التحالف الجامعة أو أيًا من مرافقها التعليمية.\n\n• ترويج الحوثيين لهذه المزاعم محاولة لتبرير استهداف الأعيان المدنية.\n\n• أي محاولة لتنفيذ عمل عدائي ضد منشأة مدنية بالمملكة سيكون لها تداعيات ستتحمل نتائجها الميليشيا الحوثية.\n\n• التحالف يعلن عن استهدافاته وينفذها وفق القانون الدولي الإنساني وقواعده العرفية.\n\n-"
+      },
+      "source": {
+        "name": {
+          "en": "X",
+          "ar": "X"
+        },
+        "url": "https://x.com/i/status/2131144602258120914"
+      },
+      "publishedAt": "2026-12-10T21:50:42Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZNYt22XcAEakby.jpg"
+    },
+    {
+      "id": "s-2131141163843498095",
+      "category": "saudi",
+      "title": {
+        "en": "شتاء هذا العام سيكون باردًا.\n\n(الأرصاد)",
+        "ar": "شتاء هذا العام سيكون باردًا.\n\n(الأرصاد)"
+      },
+      "summary": {
+        "en": "شتاء هذا العام سيكون باردًا.\n\n(الأرصاد)",
+        "ar": "شتاء هذا العام سيكون باردًا.\n\n(الأرصاد)"
+      },
+      "source": {
+        "name": {
+          "en": "X",
+          "ar": "X"
+        },
+        "url": "https://x.com/i/status/2131141163843498095"
+      },
+      "publishedAt": "2026-12-10T21:37:02Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131136843211260351",
+      "category": "saudi",
+      "title": {
+        "en": "عطاء سعودي جديد ينير اليمن.\n\n- https://t.co/EYCKxHZ8vg",
+        "ar": "عطاء سعودي جديد ينير اليمن.\n\n- https://t.co/EYCKxHZ8vg"
+      },
+      "summary": {
+        "en": "عطاء سعودي جديد ينير اليمن.\n\n- https://t.co/EYCKxHZ8vg",
+        "ar": "عطاء سعودي جديد ينير اليمن.\n\n- https://t.co/EYCKxHZ8vg"
+      },
+      "source": {
+        "name": {
+          "en": "X",
+          "ar": "X"
+        },
+        "url": "https://x.com/i/status/2131136843211260351"
+      },
+      "publishedAt": "2026-12-10T21:19:52Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZNRolfXgAEdwuX.jpg"
+    },
+    {
+      "id": "s-2131130043288195100",
+      "category": "politics",
+      "title": {
+        "en": "عاجل:\n\nقصف مواقع حوثية في محافظة عمران.",
+        "ar": "عاجل:\n\nقصف مواقع حوثية في محافظة عمران."
+      },
+      "summary": {
+        "en": "عاجل:\n\nقصف مواقع حوثية في محافظة عمران.",
+        "ar": "عاجل:\n\nقصف مواقع حوثية في محافظة عمران."
+      },
+      "source": {
+        "name": {
+          "en": "X",
+          "ar": "X"
+        },
+        "url": "https://x.com/i/status/2131130043288195100"
+      },
+      "publishedAt": "2026-12-10T20:52:51Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131121193122210079",
+      "category": "politics",
+      "title": {
+        "en": "رسمياً غادي آيزنكوت يصبح رئيساً جديداً للوزراء الاسرائيلي، خلفاً لنتنياهو. https://t.co/cA1qK93v8m",
+        "ar": "رسمياً غادي آيزنكوت يصبح رئيساً جديداً للوزراء الاسرائيلي، خلفاً لنتنياهو. https://t.co/cA1qK93v8m"
+      },
+      "summary": {
+        "en": "رسمياً غادي آيزنكوت يصبح رئيساً جديداً للوزراء الاسرائيلي، خلفاً لنتنياهو. https://t.co/cA1qK93v8m",
+        "ar": "رسمياً غادي آيزنكوت يصبح رئيساً جديداً للوزراء الاسرائيلي، خلفاً لنتنياهو. https://t.co/cA1qK93v8m"
+      },
+      "source": {
+        "name": {
+          "en": "X",
+          "ar": "X"
+        },
+        "url": "https://x.com/i/status/2131121193122210079"
+      },
+      "publishedAt": "2026-12-10T20:17:41Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZNDbYrWwAAQ42s.jpg"
+    },
+    {
+      "id": "s-2131120371575271849",
+      "category": "saudi",
+      "title": {
+        "en": "العلا تستضيف «عَبيّة» لأول مرة. وتحت رعاية العربية للعود، تجمع البطولة الدولية لجمال الخيل العربية الأصيلة نحو ٣٠٠ جواد في ميدانها.\n\nمن مهرجان العربية للعود للجياد العربية في العلا.\n\n@ArabianOud @alUbayyah\n#مهرجان_العربية_للعود_للجياد_العربية https://t.co/SHBexpvmSl",
+        "ar": "العلا تستضيف «عَبيّة» لأول مرة. وتحت رعاية العربية للعود، تجمع البطولة الدولية لجمال الخيل العربية الأصيلة نحو ٣٠٠ جواد في ميدانها.\n\nمن مهرجان العربية للعود للجياد العربية في العلا.\n\n@ArabianOud @alUbayyah\n#مهرجان_العربية_للعود_للجياد_العربية https://t.co/SHBexpvmSl"
+      },
+      "summary": {
+        "en": "العلا تستضيف «عَبيّة» لأول مرة. وتحت رعاية العربية للعود، تجمع البطولة الدولية لجمال الخيل العربية الأصيلة نحو ٣٠٠ جواد في ميدانها.\n\nمن مهرجان العربية للعود للجياد العربية في العلا.\n\n@ArabianOud @alUbayyah\n#مهرجان_العربية_للعود_للجياد_العربية https://t.co/SHBexpvmSl",
+        "ar": "العلا تستضيف «عَبيّة» لأول مرة. وتحت رعاية العربية للعود، تجمع البطولة الدولية لجمال الخيل العربية الأصيلة نحو ٣٠٠ جواد في ميدانها.\n\nمن مهرجان العربية للعود للجياد العربية في العلا.\n\n@ArabianOud @alUbayyah\n#مهرجان_العربية_للعود_للجياد_العربية https://t.co/SHBexpvmSl"
+      },
+      "source": {
+        "name": {
+          "en": "X",
+          "ar": "X"
+        },
+        "url": "https://x.com/i/status/2131120371575271849"
+      },
+      "publishedAt": "2026-12-10T20:14:25Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZNCrgmXkAAojFb.jpg"
+    },
+    {
+      "id": "s-2131115271897379302",
+      "category": "saudi",
+      "title": {
+        "en": "لحمايتهم من قسوة البرد..\n\nالسعودية توزّع قسائم شرائية على الأسر في غزة، تُمكّنها من شراء الكسوة الشتوية وتلبية احتياجاتها من الملابس الدافئة.\n\n- https://t.co/utzOyheuQE",
+        "ar": "لحمايتهم من قسوة البرد..\n\nالسعودية توزّع قسائم شرائية على الأسر في غزة، تُمكّنها من شراء الكسوة الشتوية وتلبية احتياجاتها من الملابس الدافئة.\n\n- https://t.co/utzOyheuQE"
+      },
+      "summary": {
+        "en": "لحمايتهم من قسوة البرد..\n\nالسعودية توزّع قسائم شرائية على الأسر في غزة، تُمكّنها من شراء الكسوة الشتوية وتلبية احتياجاتها من الملابس الدافئة.\n\n- https://t.co/utzOyheuQE",
+        "ar": "لحمايتهم من قسوة البرد..\n\nالسعودية توزّع قسائم شرائية على الأسر في غزة، تُمكّنها من شراء الكسوة الشتوية وتلبية احتياجاتها من الملابس الدافئة.\n\n- https://t.co/utzOyheuQE"
+      },
+      "source": {
+        "name": {
+          "en": "X",
+          "ar": "X"
+        },
+        "url": "https://x.com/i/status/2131115271897379302"
+      },
+      "publishedAt": "2026-12-10T19:54:09Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZM-ChOX0AAfpdc.jpg"
+    },
+    {
+      "id": "s-20261211-kitco-article",
+      "category": "gold",
+      "title": {
+        "en": "Gold still looks resilient as some fear the Fed’s hyperfocus on inflation is a mistake",
+        "ar": "Gold still looks resilient as some fear the Fed’s hyperfocus on inflation is a mistake"
+      },
+      "summary": {
+        "en": "(Kitco News) - Although renewed selling pressure has pushed gold prices back down to support near $3,700 an ounce, some analysts note that the precious metal has been fairly resilient as the Federal…",
+        "ar": "(Kitco News) - Although renewed selling pressure has pushed gold prices back down to support near $3,700 an ounce, some analysts note that the precious metal has been fairly resilient as the Federal…"
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "Kitco"
+        },
+        "url": "https://www.kitco.com/news/article/2026-12-10/gold-still-looks-resilient-some-fear-feds-hyperfocus-inflation-mistake"
+      },
+      "publishedAt": "2026-12-10T19:30:56Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://images.kitco.com/img/extract_0_0_1000_562,width_1200,enlarge,format_jpeg/icms/c7d9c239-badf-4dcd-afe5-845bde97534a.jpeg"
+    },
+    {
+      "id": "s-2131109201313427592",
+      "category": "ai",
+      "title": {
+        "en": "Local AI is for everyone, so start building with it now.\n\nYou don't need access to a cloud server or a dedicated GPU to do this. You can already run very capable models on your laptop:\n\n• Run a model locally\n• Have your computer do the processing\n• Your data stays on your machine\n• You don't have to pay anything for those tokens\n\nHere is how to start building applications with local AI using QVAC, a free, open-source platform.\n\nYou can use this to add text generation, transcription, translation, image understanding, and document search to your application.\n\nYou get all of these capabilities through a single API!\n\n1. Install the SDK\n2. Choose a model (something that fits your device)\n3. QVAC handles downloading and loading the model\n\nYou can combine multiple capabilities without integrating a separate inference engine for each task.\n\nIt works with JavaScript, TypeScript, and Python.\n\nStart with their examples on GitHub (link below). For example, you can build an application that:\n\n• Organizes files based on their contents\n• Generates subtitles from audio or video\n• Turns plain-English questions into SQL\n\nAll of this is free and open-source.\n\nGitHub link to the platform:  https://t.co/RYMopdkFTP\n\nFollow @qvac for more.\n\nThanks to the team for partnering with me on this post.",
+        "ar": "Local AI is for everyone, so start building with it now.\n\nYou don't need access to a cloud server or a dedicated GPU to do this. You can already run very capable models on your laptop:\n\n• Run a model locally\n• Have your computer do the processing\n• Your data stays on your machine\n• You don't have to pay anything for those tokens\n\nHere is how to start building applications with local AI using QVAC, a free, open-source platform.\n\nYou can use this to add text generation, transcription, translation, image understanding, and document search to your application.\n\nYou get all of these capabilities through a single API!\n\n1. Install the SDK\n2. Choose a model (something that fits your device)\n3. QVAC handles downloading and loading the model\n\nYou can combine multiple capabilities without integrating a separate inference engine for each task.\n\nIt works with JavaScript, TypeScript, and Python.\n\nStart with their examples on GitHub (link below). For example, you can build an application that:\n\n• Organizes files based on their contents\n• Generates subtitles from audio or video\n• Turns plain-English questions into SQL\n\nAll of this is free and open-source.\n\nGitHub link to the platform:  https://t.co/RYMopdkFTP\n\nFollow @qvac for more.\n\nThanks to the team for partnering with me on this post."
+      },
+      "summary": {
+        "en": "Local AI is for everyone, so start building with it now.\n\nYou don't need access to a cloud server or a dedicated GPU to do this. You can already run very capable models on your laptop:\n\n• Run a model locally\n• Have your computer do the processing\n• Your data stays on your machine\n• You don't have to pay anything for those tokens\n\nHere is how to start building applications with local AI using QVAC, a free, open-source platform.\n\nYou can use this to add text generation, transcription, translation, image understanding, and document search to your application.\n\nYou get all of these capabilities through a single API!\n\n1. Install the SDK\n2. Choose a model (something that fits your device)\n3. QVAC handles downloading and loading the model\n\nYou can combine multiple capabilities without integrating a separate inference engine for each task.\n\nIt works with JavaScript, TypeScript, and Python.\n\nStart with their examples on GitHub (link below). For example, you can build an application that:\n\n• Organizes files based on their contents\n• Generates subtitles from audio or video\n• Turns plain-English questions into SQL\n\nAll of this is free and open-source.\n\nGitHub link to the platform:  https://t.co/RYMopdkFTP\n\nFollow @qvac for more.\n\nThanks to the team for partnering with me on this post.",
+        "ar": "Local AI is for everyone, so start building with it now.\n\nYou don't need access to a cloud server or a dedicated GPU to do this. You can already run very capable models on your laptop:\n\n• Run a model locally\n• Have your computer do the processing\n• Your data stays on your machine\n• You don't have to pay anything for those tokens\n\nHere is how to start building applications with local AI using QVAC, a free, open-source platform.\n\nYou can use this to add text generation, transcription, translation, image understanding, and document search to your application.\n\nYou get all of these capabilities through a single API!\n\n1. Install the SDK\n2. Choose a model (something that fits your device)\n3. QVAC handles downloading and loading the model\n\nYou can combine multiple capabilities without integrating a separate inference engine for each task.\n\nIt works with JavaScript, TypeScript, and Python.\n\nStart with their examples on GitHub (link below). For example, you can build an application that:\n\n• Organizes files based on their contents\n• Generates subtitles from audio or video\n• Turns plain-English questions into SQL\n\nAll of this is free and open-source.\n\nGitHub link to the platform:  https://t.co/RYMopdkFTP\n\nFollow @qvac for more.\n\nThanks to the team for partnering with me on this post."
+      },
+      "source": {
+        "name": {
+          "en": "X",
+          "ar": "X"
+        },
+        "url": "https://x.com/i/status/2131109201313427592"
+      },
+      "publishedAt": "2026-12-10T19:30:02Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZM4hkhaoAAvvS_.jpg"
+    },
+    {
+      "id": "s-2131105691658326251",
+      "category": "politics",
+      "title": {
+        "en": "وزير النفط اليمني:\n\n• المنحة السعودية الجديدة للمشتقات النفطية بقيمة 150 مليون دولار جاءت في وقت حرج لتلبية احتياجات اليمن.\n\n• المنحة تسهم في تشغيل أكثر من 70 محطة لتوليد الكهرباء في المناطق المحررة.\n\n- https://t.co/nvV8vK0pxf",
+        "ar": "وزير النفط اليمني:\n\n• المنحة السعودية الجديدة للمشتقات النفطية بقيمة 150 مليون دولار جاءت في وقت حرج لتلبية احتياجات اليمن.\n\n• المنحة تسهم في تشغيل أكثر من 70 محطة لتوليد الكهرباء في المناطق المحررة.\n\n- https://t.co/nvV8vK0pxf"
+      },
+      "summary": {
+        "en": "وزير النفط اليمني:\n\n• المنحة السعودية الجديدة للمشتقات النفطية بقيمة 150 مليون دولار جاءت في وقت حرج لتلبية احتياجات اليمن.\n\n• المنحة تسهم في تشغيل أكثر من 70 محطة لتوليد الكهرباء في المناطق المحررة.\n\n- https://t.co/nvV8vK0pxf",
+        "ar": "وزير النفط اليمني:\n\n• المنحة السعودية الجديدة للمشتقات النفطية بقيمة 150 مليون دولار جاءت في وقت حرج لتلبية احتياجات اليمن.\n\n• المنحة تسهم في تشغيل أكثر من 70 محطة لتوليد الكهرباء في المناطق المحررة.\n\n- https://t.co/nvV8vK0pxf"
+      },
+      "source": {
+        "name": {
+          "en": "X",
+          "ar": "X"
+        },
+        "url": "https://x.com/i/status/2131105691658326251"
+      },
+      "publishedAt": "2026-12-10T19:16:05Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZM1U_0WoAA4rd-.jpg"
+    },
     {
       "id": "s-20261210-2155-kitco-live",
       "category": "gold",
@@ -4683,41 +5458,6 @@
       },
       "publishedAt": "2026-12-09T16:04:23+03:00",
       "image": "https://pbs.twimg.com/media/HZGWjZ4WAAAjKs1.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261209-forwife-heart-full-of-love",
-      "category": "forwife",
-      "title": {
-        "en": "A heart full of love ❤️",
-        "ar": "A heart full of love ❤️"
-      },
-      "summary": {
-        "en": "A heart full of love ❤️",
-        "ar": "A heart full of love ❤️"
-      },
-      "source": {
-        "name": {
-          "en": "X · @BubuDuduCloud",
-          "ar": "إكس · @BubuDuduCloud"
-        },
-        "url": "https://x.com/BubuDuduCloud/status/2130052228191031773"
-      },
-      "publishedAt": "2026-12-08T00:30:00+03:00",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2130026109567688705/img/uUaLt6PEl0yAxW-5.jpg",
       "author": {
         "en": "",
         "ar": ""
