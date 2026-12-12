@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-11T21:58:39+03:00",
+  "lastUpdated": "2026-12-12T07:20:00+03:00",
   "alerts": [
+    {
+      "id": "a-2131584845050704117",
+      "title": {
+        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وغرب المملكة.",
+        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وغرب المملكة."
+      },
+      "publishedAt": "2026-12-12T03:00:04Z"
+    },
+    {
+      "id": "a-2131494706949627936",
+      "title": {
+        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه الرياض.",
+        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه الرياض."
+      },
+      "publishedAt": "2026-12-11T21:01:54Z"
+    },
     {
       "id": "a-2131385396005339289",
       "title": {
@@ -26,23 +42,542 @@
       "publishedAt": "2026-12-11T03:03:29Z"
     },
     {
-      "id": "a-20261209-kingdom-centre-strike",
-      "title": {
-        "en": "Houthi projectile hits Riyadh's Kingdom Centre tower; 13 injured, Saudi Civil Defense says",
-        "ar": "مقذوف حوثي يصيب برج المملكة في الرياض؛ 13 مصابًا وفق الدفاع المدني السعودي"
-      },
-      "publishedAt": "2026-12-09T06:24:00Z"
-    },
-    {
       "id": "a-20261209-fed-decision",
       "title": {
         "en": "Fed raises rates 25bp to 4.00%–4.25% and signals more hikes in 2027; Saudi Central Bank raises repo to 4.75%",
         "ar": "الفيدرالي يرفع الفائدة 25 نقطة أساس إلى 4.00%–4.25% ويشير إلى مزيد من الرفع في 2027؛ والمركزي السعودي يرفع الريبو إلى 4.75%"
       },
       "publishedAt": "2026-12-09T19:11:00Z"
+    },
+    {
+      "id": "a-20261209-kingdom-centre-strike",
+      "title": {
+        "en": "Houthi projectile hits Riyadh's Kingdom Centre tower; 13 injured, Saudi Civil Defense says",
+        "ar": "مقذوف حوثي يصيب برج المملكة في الرياض؛ 13 مصابًا وفق الدفاع المدني السعودي"
+      },
+      "publishedAt": "2026-12-09T06:24:00Z"
     }
   ],
   "stories": [
+    {
+      "id": "s-20261212-0700-kitco-live",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,729.80 an ounce, up $47.60 (+1.29%)",
+        "ar": "Gold at $3,729.80 an ounce, up $47.60 (+1.29%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 11 2026 23:00 NY time (updated 10:58 p.m. EST = 6:58 AM Riyadh, Dec 12): $3,729.80/oz, +47.60 (+1.29%); ask 3,731.80; $119.92/g (+1.53). Day's range 3,640.90–3,741.10. Converted at the 3.75 SAR peg: SAR 13,986.75/oz and SAR 449.70/g.",
+        "ar": "Kitco spot bid, Dec 11 2026 23:00 NY time (updated 10:58 p.m. EST = 6:58 AM Riyadh, Dec 12): $3,729.80/oz, +47.60 (+1.29%); ask 3,731.80; $119.92/g (+1.53). Day's range 3,640.90–3,741.10. Converted at the 3.75 SAR peg: SAR 13,986.75/oz and SAR 449.70/g."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "Kitco"
+        },
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-12T03:58:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261212-arabnews-intercept",
+      "category": "saudi",
+      "title": {
+        "en": "Coalition intercepts Houthi drones, missiles fired toward Riyadh and western Saudi Arabia",
+        "ar": "Coalition intercepts Houthi drones, missiles fired toward Riyadh and western Saudi Arabia"
+      },
+      "summary": {
+        "en": "Forces from the Coalition to Restore Legitimacy in Yemen have been intercepting Houthi missiles and drones targeting the Kingdom.",
+        "ar": "Forces from the Coalition to Restore Legitimacy in Yemen have been intercepting Houthi missiles and drones targeting the Kingdom."
+      },
+      "source": {
+        "name": {
+          "en": "Arab News",
+          "ar": "Arab News"
+        },
+        "url": "https://www.arabnews.com/saudi-arabia/coalition-intercepts-houthi-drones-missiles-fired-toward-riyadh-and-western-saudi-arabia-3016175"
+      },
+      "publishedAt": "2026-12-12T03:23:00Z",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1795858966796-5585d11c4496d2d0.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131588934018941174",
+      "category": "politics",
+      "title": {
+        "en": "مجلس الشيوخ الأمريكي يتجنب الإغلاق الحكومي، ويوافق بأغلبية من الحزبين على مشروع قرار يمول الحكومة الفيدرالية حتى 19 مارس 2027.",
+        "ar": "مجلس الشيوخ الأمريكي يتجنب الإغلاق الحكومي، ويوافق بأغلبية من الحزبين على مشروع قرار يمول الحكومة الفيدرالية حتى 19 مارس 2027."
+      },
+      "summary": {
+        "en": "مجلس الشيوخ الأمريكي يتجنب الإغلاق الحكومي، ويوافق بأغلبية من الحزبين على مشروع قرار يمول الحكومة الفيدرالية حتى 19 مارس 2027.",
+        "ar": "مجلس الشيوخ الأمريكي يتجنب الإغلاق الحكومي، ويوافق بأغلبية من الحزبين على مشروع قرار يمول الحكومة الفيدرالية حتى 19 مارس 2027."
+      },
+      "source": {
+        "name": {
+          "en": "X · @mfu46",
+          "ar": "X · @mfu46"
+        },
+        "url": "https://x.com/mfu46/status/2131588934018941174"
+      },
+      "publishedAt": "2026-12-12T03:16:19Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131584845050704117",
+      "category": "saudi",
+      "title": {
+        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وغرب المملكة. https://t.co/ZF5XXuumUi",
+        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وغرب المملكة. https://t.co/ZF5XXuumUi"
+      },
+      "summary": {
+        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وغرب المملكة. https://t.co/ZF5XXuumUi",
+        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وغرب المملكة. https://t.co/ZF5XXuumUi"
+      },
+      "source": {
+        "name": {
+          "en": "X · @CJFCSpox",
+          "ar": "X · @CJFCSpox"
+        },
+        "url": "https://x.com/CJFCSpox/status/2131584845050704117"
+      },
+      "publishedAt": "2026-12-12T03:00:04Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131562830608347459",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨— فابريزو رومانو:\n\nباريس يستبعد التعاقد مع ماركوس راشفورد في يناير! 🔵❌ https://t.co/xhigdkxkbL",
+        "ar": "🚨🚨🚨🚨— فابريزو رومانو:\n\nباريس يستبعد التعاقد مع ماركوس راشفورد في يناير! 🔵❌ https://t.co/xhigdkxkbL"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨— فابريزو رومانو:\n\nباريس يستبعد التعاقد مع ماركوس راشفورد في يناير! 🔵❌ https://t.co/xhigdkxkbL",
+        "ar": "🚨🚨🚨🚨— فابريزو رومانو:\n\nباريس يستبعد التعاقد مع ماركوس راشفورد في يناير! 🔵❌ https://t.co/xhigdkxkbL"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131562830608347459"
+      },
+      "publishedAt": "2026-12-12T01:32:35Z",
+      "image": "https://pbs.twimg.com/media/HZTVGHbWQAAMyuh.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261212-bs-oil",
+      "category": "economy",
+      "title": {
+        "en": "Oil falls to lowest level since August amid US economy slowdown concerns",
+        "ar": "Oil falls to lowest level since August amid US economy slowdown concerns"
+      },
+      "summary": {
+        "en": "Brent crude futures settled at $84.77 a barrel, down $5.41, or 6%. US West Texas Intermediate crude futures finished at $77.20 a barrel, down $4.71, or 5.75%",
+        "ar": "Brent crude futures settled at $84.77 a barrel, down $5.41, or 6%. US West Texas Intermediate crude futures finished at $77.20 a barrel, down $4.71, or 5.75%"
+      },
+      "source": {
+        "name": {
+          "en": "Business Standard",
+          "ar": "Business Standard"
+        },
+        "url": "https://www.business-standard.com/world-news/oil-falls-to-lowest-level-since-august-amid-us-economy-slowdown-concerns-126121200050_1.html"
+      },
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/06/thumb/fitandfill/1200X628/1796575643-8693.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131538237017804972",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🚨🚨— فابريزو رومانو:\n\nمستقبل نيكو باز بين ريال مدريد وأحد أندية البريمرليغ!🏴󠁧󠁢󠁥󠁮󠁧󠁿✅ https://t.co/cBgpu11wTO",
+        "ar": "🚨🚨🚨🚨🚨🚨— فابريزو رومانو:\n\nمستقبل نيكو باز بين ريال مدريد وأحد أندية البريمرليغ!🏴󠁧󠁢󠁥󠁮󠁧󠁿✅ https://t.co/cBgpu11wTO"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🚨🚨— فابريزو رومانو:\n\nمستقبل نيكو باز بين ريال مدريد وأحد أندية البريمرليغ!🏴󠁧󠁢󠁥󠁮󠁧󠁿✅ https://t.co/cBgpu11wTO",
+        "ar": "🚨🚨🚨🚨🚨🚨— فابريزو رومانو:\n\nمستقبل نيكو باز بين ريال مدريد وأحد أندية البريمرليغ!🏴󠁧󠁢󠁥󠁮󠁧󠁿✅ https://t.co/cBgpu11wTO"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131538237017804972"
+      },
+      "publishedAt": "2026-12-11T23:54:52Z",
+      "image": "https://pbs.twimg.com/media/HZS-uQuXIAAAqzY.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131536007690596571",
+      "category": "politics",
+      "title": {
+        "en": "NBC : تحديد هوية مطلق النار على المركز الإسلامي في ميلووكي على انه كايدن فيتيرير، وهو متطرف نازي يبلغ من العمر 19 عام، ولايزال على قيد الحياة بحالة حرجة بالمستشفى  https://t.co/OzQRwu1UWf",
+        "ar": "NBC : تحديد هوية مطلق النار على المركز الإسلامي في ميلووكي على انه كايدن فيتيرير، وهو متطرف نازي يبلغ من العمر 19 عام، ولايزال على قيد الحياة بحالة حرجة بالمستشفى  https://t.co/OzQRwu1UWf"
+      },
+      "summary": {
+        "en": "NBC : تحديد هوية مطلق النار على المركز الإسلامي في ميلووكي على انه كايدن فيتيرير، وهو متطرف نازي يبلغ من العمر 19 عام، ولايزال على قيد الحياة بحالة حرجة بالمستشفى  https://t.co/OzQRwu1UWf",
+        "ar": "NBC : تحديد هوية مطلق النار على المركز الإسلامي في ميلووكي على انه كايدن فيتيرير، وهو متطرف نازي يبلغ من العمر 19 عام، ولايزال على قيد الحياة بحالة حرجة بالمستشفى  https://t.co/OzQRwu1UWf"
+      },
+      "source": {
+        "name": {
+          "en": "X · @mfu46",
+          "ar": "X · @mfu46"
+        },
+        "url": "https://x.com/mfu46/status/2131536007690596571"
+      },
+      "publishedAt": "2026-12-11T23:46:00Z",
+      "image": "https://pbs.twimg.com/media/HZS2olaXQAA-0wD.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131530693385838602",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🚨🚨— حسب Opta :\n\nنادي برشلونة المرشح الاول لـتحقيق دوري ابطال اوروبا \n\nهذا العام 2026 — بـنسبة وصلت 18.55%!!!!🤯♥️💙 https://t.co/wpWbjlLVrx",
+        "ar": "🚨🚨🚨🚨🚨🚨— حسب Opta :\n\nنادي برشلونة المرشح الاول لـتحقيق دوري ابطال اوروبا \n\nهذا العام 2026 — بـنسبة وصلت 18.55%!!!!🤯♥️💙 https://t.co/wpWbjlLVrx"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🚨🚨— حسب Opta :\n\nنادي برشلونة المرشح الاول لـتحقيق دوري ابطال اوروبا \n\nهذا العام 2026 — بـنسبة وصلت 18.55%!!!!🤯♥️💙 https://t.co/wpWbjlLVrx",
+        "ar": "🚨🚨🚨🚨🚨🚨— حسب Opta :\n\nنادي برشلونة المرشح الاول لـتحقيق دوري ابطال اوروبا \n\nهذا العام 2026 — بـنسبة وصلت 18.55%!!!!🤯♥️💙 https://t.co/wpWbjlLVrx"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131530693385838602"
+      },
+      "publishedAt": "2026-12-11T23:24:53Z",
+      "image": "https://pbs.twimg.com/media/HZS33WCX0AAgg9U.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131527937811739108",
+      "category": "sports",
+      "title": {
+        "en": "🚨 خيمينيز يرد على الإنتقادات بعد الإشادة بريال مدريد :\n\nصباح الخير يا جماعة، من هنا من لا كورونيا، في يوم جميل وممطر. \n\nكرة القدم هي من أهم الأشياء في حياتي بلا شك نعم ولكنها ليست الشيء الأهم على الإطلاق\n\nلا أريد أي جدل أو سوء فهم معي. تحياتي للجميع https://t.co/GnZng0GxAd https://t.co/0kXGwQ4his",
+        "ar": "🚨 خيمينيز يرد على الإنتقادات بعد الإشادة بريال مدريد :\n\nصباح الخير يا جماعة، من هنا من لا كورونيا، في يوم جميل وممطر. \n\nكرة القدم هي من أهم الأشياء في حياتي بلا شك نعم ولكنها ليست الشيء الأهم على الإطلاق\n\nلا أريد أي جدل أو سوء فهم معي. تحياتي للجميع https://t.co/GnZng0GxAd https://t.co/0kXGwQ4his"
+      },
+      "summary": {
+        "en": "🚨 خيمينيز يرد على الإنتقادات بعد الإشادة بريال مدريد :\n\nصباح الخير يا جماعة، من هنا من لا كورونيا، في يوم جميل وممطر. \n\nكرة القدم هي من أهم الأشياء في حياتي بلا شك نعم ولكنها ليست الشيء الأهم على الإطلاق\n\nلا أريد أي جدل أو سوء فهم معي. تحياتي للجميع https://t.co/GnZng0GxAd https://t.co/0kXGwQ4his",
+        "ar": "🚨 خيمينيز يرد على الإنتقادات بعد الإشادة بريال مدريد :\n\nصباح الخير يا جماعة، من هنا من لا كورونيا، في يوم جميل وممطر. \n\nكرة القدم هي من أهم الأشياء في حياتي بلا شك نعم ولكنها ليست الشيء الأهم على الإطلاق\n\nلا أريد أي جدل أو سوء فهم معي. تحياتي للجميع https://t.co/GnZng0GxAd https://t.co/0kXGwQ4his"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131527937811739108"
+      },
+      "publishedAt": "2026-12-11T23:13:56Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131356071193460736/img/6d6jTmNx-tXkAUwe.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131520177367834923",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨— فيليبي غوشا: \n\nنادي #الهلال في موقف قوي وجيد للتفاوض بشأن كايو سيزار\n\nلرغبة العديد من الأندية سواء في أوروبا أو أميركا اللاتينية لضمه خلال الفترة الشتوية\n\n(في المرمى) https://t.co/G6M0NgvcWj",
+        "ar": "🚨🚨🚨🚨— فيليبي غوشا: \n\nنادي #الهلال في موقف قوي وجيد للتفاوض بشأن كايو سيزار\n\nلرغبة العديد من الأندية سواء في أوروبا أو أميركا اللاتينية لضمه خلال الفترة الشتوية\n\n(في المرمى) https://t.co/G6M0NgvcWj"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨— فيليبي غوشا: \n\nنادي #الهلال في موقف قوي وجيد للتفاوض بشأن كايو سيزار\n\nلرغبة العديد من الأندية سواء في أوروبا أو أميركا اللاتينية لضمه خلال الفترة الشتوية\n\n(في المرمى) https://t.co/G6M0NgvcWj",
+        "ar": "🚨🚨🚨🚨— فيليبي غوشا: \n\nنادي #الهلال في موقف قوي وجيد للتفاوض بشأن كايو سيزار\n\nلرغبة العديد من الأندية سواء في أوروبا أو أميركا اللاتينية لضمه خلال الفترة الشتوية\n\n(في المرمى) https://t.co/G6M0NgvcWj"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131520177367834923"
+      },
+      "publishedAt": "2026-12-11T22:43:06Z",
+      "image": "https://pbs.twimg.com/media/HZSuTBPWEAETYml.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131494706949627936",
+      "category": "saudi",
+      "title": {
+        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه الرياض. https://t.co/J7ldIxj3Je",
+        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه الرياض. https://t.co/J7ldIxj3Je"
+      },
+      "summary": {
+        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه الرياض. https://t.co/J7ldIxj3Je",
+        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه الرياض. https://t.co/J7ldIxj3Je"
+      },
+      "source": {
+        "name": {
+          "en": "X · @CJFCSpox",
+          "ar": "X · @CJFCSpox"
+        },
+        "url": "https://x.com/CJFCSpox/status/2131494706949627936"
+      },
+      "publishedAt": "2026-12-11T21:01:54Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131486368966783145",
+      "category": "saudi",
+      "title": {
+        "en": "عاجل:\n\nالآن إطلاق الإنذار المبكر في الرياض لتهديد جوي معادي .",
+        "ar": "عاجل:\n\nالآن إطلاق الإنذار المبكر في الرياض لتهديد جوي معادي ."
+      },
+      "summary": {
+        "en": "عاجل:\n\nالآن إطلاق الإنذار المبكر في الرياض لتهديد جوي معادي .",
+        "ar": "عاجل:\n\nالآن إطلاق الإنذار المبكر في الرياض لتهديد جوي معادي ."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131486368966783145"
+      },
+      "publishedAt": "2026-12-11T20:28:46Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131475757973250547",
+      "category": "sports",
+      "title": {
+        "en": "بناءً على طلب الناديين..\n\nتقديم موعد مواجهة النصر والشباب غدًا السبت، ضمن الجولة الـ15، لتقام عند الساعة 7:00 مساءً بدلًا من 8:30 مساءً.",
+        "ar": "بناءً على طلب الناديين..\n\nتقديم موعد مواجهة النصر والشباب غدًا السبت، ضمن الجولة الـ15، لتقام عند الساعة 7:00 مساءً بدلًا من 8:30 مساءً."
+      },
+      "summary": {
+        "en": "بناءً على طلب الناديين..\n\nتقديم موعد مواجهة النصر والشباب غدًا السبت، ضمن الجولة الـ15، لتقام عند الساعة 7:00 مساءً بدلًا من 8:30 مساءً.",
+        "ar": "بناءً على طلب الناديين..\n\nتقديم موعد مواجهة النصر والشباب غدًا السبت، ضمن الجولة الـ15، لتقام عند الساعة 7:00 مساءً بدلًا من 8:30 مساءً."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131475757973250547"
+      },
+      "publishedAt": "2026-12-11T19:46:36Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131472637683482964",
+      "category": "saudi",
+      "title": {
+        "en": "السعودية تنفذ حملة ميدانية للتطعيم ضد شلل الأطفال في دير الزور بسوريا، عبر مركز الملك سلمان للإغاثة.\n\n- https://t.co/glW9PJAfU6",
+        "ar": "السعودية تنفذ حملة ميدانية للتطعيم ضد شلل الأطفال في دير الزور بسوريا، عبر مركز الملك سلمان للإغاثة.\n\n- https://t.co/glW9PJAfU6"
+      },
+      "summary": {
+        "en": "السعودية تنفذ حملة ميدانية للتطعيم ضد شلل الأطفال في دير الزور بسوريا، عبر مركز الملك سلمان للإغاثة.\n\n- https://t.co/glW9PJAfU6",
+        "ar": "السعودية تنفذ حملة ميدانية للتطعيم ضد شلل الأطفال في دير الزور بسوريا، عبر مركز الملك سلمان للإغاثة.\n\n- https://t.co/glW9PJAfU6"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131472637683482964"
+      },
+      "publishedAt": "2026-12-11T19:34:12Z",
+      "image": "https://pbs.twimg.com/media/HZSDEDsXAAEhWJ3.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
     {
       "id": "s-20261211-2200-kitco-live",
       "category": "gold",
@@ -62,6 +597,109 @@
         "url": "https://www.kitco.com/charts/gold"
       },
       "publishedAt": "2026-12-11T21:58:39+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131462883490066759",
+      "category": "ai",
+      "title": {
+        "en": "If you haven't tried Kimi K3.1, I assure you it's the best open model I've used. Period.\n\nIt's a 2.8-trillion-parameter monster, with 104 billion active parameters per token.\n\nIt's hosted in several places, but I've been using it from Nebius Token Factory. https://t.co/JkClDD0eGg",
+        "ar": "If you haven't tried Kimi K3.1, I assure you it's the best open model I've used. Period.\n\nIt's a 2.8-trillion-parameter monster, with 104 billion active parameters per token.\n\nIt's hosted in several places, but I've been using it from Nebius Token Factory. https://t.co/JkClDD0eGg"
+      },
+      "summary": {
+        "en": "If you haven't tried Kimi K3.1, I assure you it's the best open model I've used. Period.\n\nIt's a 2.8-trillion-parameter monster, with 104 billion active parameters per token.\n\nIt's hosted in several places, but I've been using it from Nebius Token Factory. https://t.co/JkClDD0eGg",
+        "ar": "If you haven't tried Kimi K3.1, I assure you it's the best open model I've used. Period.\n\nIt's a 2.8-trillion-parameter monster, with 104 billion active parameters per token.\n\nIt's hosted in several places, but I've been using it from Nebius Token Factory. https://t.co/JkClDD0eGg"
+      },
+      "source": {
+        "name": {
+          "en": "X · @svpino",
+          "ar": "X · @svpino"
+        },
+        "url": "https://x.com/svpino/status/2131462883490066759"
+      },
+      "publishedAt": "2026-12-11T21:55:26+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131461356310135030",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nهوغو لوريس يعلن اعتزاله كرة القدم بعمر 39 عامًا ❌ https://t.co/XdyUMDXkJc",
+        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nهوغو لوريس يعلن اعتزاله كرة القدم بعمر 39 عامًا ❌ https://t.co/XdyUMDXkJc"
+      },
+      "summary": {
+        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nهوغو لوريس يعلن اعتزاله كرة القدم بعمر 39 عامًا ❌ https://t.co/XdyUMDXkJc",
+        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nهوغو لوريس يعلن اعتزاله كرة القدم بعمر 39 عامًا ❌ https://t.co/XdyUMDXkJc"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131461356310135030"
+      },
+      "publishedAt": "2026-12-11T21:49:22+03:00",
+      "image": "https://pbs.twimg.com/media/HZR4zZQWAAANMux.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131458617232748754",
+      "category": "sports",
+      "title": {
+        "en": "🚨 — بداية الشوط الثاني:\n\nالاهلي 1-0 الاتحاد",
+        "ar": "🚨 — بداية الشوط الثاني:\n\nالاهلي 1-0 الاتحاد"
+      },
+      "summary": {
+        "en": "🚨 — بداية الشوط الثاني:\n\nالاهلي 1-0 الاتحاد",
+        "ar": "🚨 — بداية الشوط الثاني:\n\nالاهلي 1-0 الاتحاد"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131458617232748754"
+      },
+      "publishedAt": "2026-12-11T21:38:29+03:00",
       "author": {
         "en": "",
         "ar": ""
@@ -113,6 +751,145 @@
       "comments": []
     },
     {
+      "id": "s-2131453877480538214",
+      "category": "sports",
+      "title": {
+        "en": "جنوووووووووووووون!!!! حماس ديميرال 🤯🔥 https://t.co/7ImxspCRPB",
+        "ar": "جنوووووووووووووون!!!! حماس ديميرال 🤯🔥 https://t.co/7ImxspCRPB"
+      },
+      "summary": {
+        "en": "جنوووووووووووووون!!!! حماس ديميرال 🤯🔥 https://t.co/7ImxspCRPB",
+        "ar": "جنوووووووووووووون!!!! حماس ديميرال 🤯🔥 https://t.co/7ImxspCRPB"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131453877480538214"
+      },
+      "publishedAt": "2026-12-11T21:19:39+03:00",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131453679362330625/img/Yxut_vLYJgrjv6a4.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131450730183860314",
+      "category": "sports",
+      "title": {
+        "en": "- نتفلكس تفوز بحقوق نقل بطولة كأس العالم 2030 و 2034 بالولايات المتحدة الأمريكية. https://t.co/dqKHNKpaOc",
+        "ar": "- نتفلكس تفوز بحقوق نقل بطولة كأس العالم 2030 و 2034 بالولايات المتحدة الأمريكية. https://t.co/dqKHNKpaOc"
+      },
+      "summary": {
+        "en": "- نتفلكس تفوز بحقوق نقل بطولة كأس العالم 2030 و 2034 بالولايات المتحدة الأمريكية. https://t.co/dqKHNKpaOc",
+        "ar": "- نتفلكس تفوز بحقوق نقل بطولة كأس العالم 2030 و 2034 بالولايات المتحدة الأمريكية. https://t.co/dqKHNKpaOc"
+      },
+      "source": {
+        "name": {
+          "en": "X · @mfu46",
+          "ar": "X · @mfu46"
+        },
+        "url": "https://x.com/mfu46/status/2131450730183860314"
+      },
+      "publishedAt": "2026-12-11T18:07:09Z",
+      "image": "https://pbs.twimg.com/media/HZRvJBwXAAEqvDe.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131447853201674642",
+      "category": "politics",
+      "title": {
+        "en": "عاجل:\n\nقصف تعزيزات حوثية في المسراخ جنوبي تعز.",
+        "ar": "عاجل:\n\nقصف تعزيزات حوثية في المسراخ جنوبي تعز."
+      },
+      "summary": {
+        "en": "عاجل:\n\nقصف تعزيزات حوثية في المسراخ جنوبي تعز.",
+        "ar": "عاجل:\n\nقصف تعزيزات حوثية في المسراخ جنوبي تعز."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131447853201674642"
+      },
+      "publishedAt": "2026-12-11T20:55:43+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131446158862033147",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨 معلومـة!!!!!\n\nايفان توني وصل للهدف رقم 19 في الدوري في الجولة 15 فقط!!!\n\nيحتاج إلى 16 هدف لمعادلة رقم كريستيانو رونالدو التاريخي\n\n [ أكثر من سجل في موسم واحد في تاريخ دوري المحترفين السعودي 35 هدف ]\n\n— هل يستطيع كسر الرقم 😳😳😳🟢؟؟ https://t.co/c5IHyCwrFQ",
+        "ar": "🚨🚨🚨🚨 معلومـة!!!!!\n\nايفان توني وصل للهدف رقم 19 في الدوري في الجولة 15 فقط!!!\n\nيحتاج إلى 16 هدف لمعادلة رقم كريستيانو رونالدو التاريخي\n\n [ أكثر من سجل في موسم واحد في تاريخ دوري المحترفين السعودي 35 هدف ]\n\n— هل يستطيع كسر الرقم 😳😳😳🟢؟؟ https://t.co/c5IHyCwrFQ"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨 معلومـة!!!!!\n\nايفان توني وصل للهدف رقم 19 في الدوري في الجولة 15 فقط!!!\n\nيحتاج إلى 16 هدف لمعادلة رقم كريستيانو رونالدو التاريخي\n\n [ أكثر من سجل في موسم واحد في تاريخ دوري المحترفين السعودي 35 هدف ]\n\n— هل يستطيع كسر الرقم 😳😳😳🟢؟؟ https://t.co/c5IHyCwrFQ",
+        "ar": "🚨🚨🚨🚨 معلومـة!!!!!\n\nايفان توني وصل للهدف رقم 19 في الدوري في الجولة 15 فقط!!!\n\nيحتاج إلى 16 هدف لمعادلة رقم كريستيانو رونالدو التاريخي\n\n [ أكثر من سجل في موسم واحد في تاريخ دوري المحترفين السعودي 35 هدف ]\n\n— هل يستطيع كسر الرقم 😳😳😳🟢؟؟ https://t.co/c5IHyCwrFQ"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131446158862033147"
+      },
+      "publishedAt": "2026-12-11T20:48:59+03:00",
+      "image": "https://pbs.twimg.com/media/HZRqhVNWEAAKAxM.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
       "id": "s-2131444149589332122",
       "category": "economy",
       "title": {
@@ -132,6 +909,74 @@
       },
       "publishedAt": "2026-12-11T20:41:00+03:00",
       "image": "https://pbs.twimg.com/media/HZRpJrvXUAEi3fK.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131440989021815254",
+      "category": "ai",
+      "title": {
+        "en": "A strong reason we need open-weight models, and every conversation about banning them is just crazy:\n\nThis is a security tool for developers that uses open-weight models to probe your infrastructure and implement fixes.\n\nWithout open models, this wouldn't be possible because proprietary models are all nerfed and they refuse to do any of this.",
+        "ar": "A strong reason we need open-weight models, and every conversation about banning them is just crazy:\n\nThis is a security tool for developers that uses open-weight models to probe your infrastructure and implement fixes.\n\nWithout open models, this wouldn't be possible because proprietary models are all nerfed and they refuse to do any of this."
+      },
+      "summary": {
+        "en": "A strong reason we need open-weight models, and every conversation about banning them is just crazy:\n\nThis is a security tool for developers that uses open-weight models to probe your infrastructure and implement fixes.\n\nWithout open models, this wouldn't be possible because proprietary models are all nerfed and they refuse to do any of this.",
+        "ar": "A strong reason we need open-weight models, and every conversation about banning them is just crazy:\n\nThis is a security tool for developers that uses open-weight models to probe your infrastructure and implement fixes.\n\nWithout open models, this wouldn't be possible because proprietary models are all nerfed and they refuse to do any of this."
+      },
+      "source": {
+        "name": {
+          "en": "X · @svpino",
+          "ar": "X · @svpino"
+        },
+        "url": "https://x.com/svpino/status/2131440989021815254"
+      },
+      "publishedAt": "2026-12-11T20:28:26+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131440311008182758",
+      "category": "saudi",
+      "title": {
+        "en": "طيران ناس يعلن إطلاق مسارين جديدين، بواقع رحلة مباشرة أسبوعياً على كل مسار..\n\n16 ديسمبر:\nتيرانا وجدة \n\n20 ديسمبر:\nتيرانا والمدينة المنورة .",
+        "ar": "طيران ناس يعلن إطلاق مسارين جديدين، بواقع رحلة مباشرة أسبوعياً على كل مسار..\n\n16 ديسمبر:\nتيرانا وجدة \n\n20 ديسمبر:\nتيرانا والمدينة المنورة ."
+      },
+      "summary": {
+        "en": "طيران ناس يعلن إطلاق مسارين جديدين، بواقع رحلة مباشرة أسبوعياً على كل مسار..\n\n16 ديسمبر:\nتيرانا وجدة \n\n20 ديسمبر:\nتيرانا والمدينة المنورة .",
+        "ar": "طيران ناس يعلن إطلاق مسارين جديدين، بواقع رحلة مباشرة أسبوعياً على كل مسار..\n\n16 ديسمبر:\nتيرانا وجدة \n\n20 ديسمبر:\nتيرانا والمدينة المنورة ."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131440311008182758"
+      },
+      "publishedAt": "2026-12-11T17:25:45Z",
       "author": {
         "en": "",
         "ar": ""
@@ -218,92 +1063,24 @@
       "comments": []
     },
     {
-      "id": "s-2131447853201674642",
-      "category": "politics",
+      "id": "s-2131435222059147300",
+      "category": "saudi",
       "title": {
-        "en": "عاجل:\n\nقصف تعزيزات حوثية في المسراخ جنوبي تعز.",
-        "ar": "عاجل:\n\nقصف تعزيزات حوثية في المسراخ جنوبي تعز."
+        "en": "عقوبات مخالفات مرافق الضيافة السياحية في مكة والمدينة خلال الحج:\n\n• 50 ألف ريال وإلغاء الترخيص للعقود غير الموثقة.\n\n• 30 ألف ريال كحد أقصى لمخالفات الرصد السياحي.\n\n• 20 ألف ريال والإغلاق المؤقت لمخالفات توفير الكهرباء.\n\n• 20 ألف ريال كحد أقصى لعرقلة مهام المفتش.\n\n• 10 آلاف ريال كحد أقصى لكل مخالفة تتعلق بالنظافة أو الصيانة.\n\n• مضاعفة الغرامات عند تكرار المخالفة.\n\n• الإغلاق أو إلغاء الترخيص عند تكرار بعض المخالفات.\n\n(أم القرى)",
+        "ar": "عقوبات مخالفات مرافق الضيافة السياحية في مكة والمدينة خلال الحج:\n\n• 50 ألف ريال وإلغاء الترخيص للعقود غير الموثقة.\n\n• 30 ألف ريال كحد أقصى لمخالفات الرصد السياحي.\n\n• 20 ألف ريال والإغلاق المؤقت لمخالفات توفير الكهرباء.\n\n• 20 ألف ريال كحد أقصى لعرقلة مهام المفتش.\n\n• 10 آلاف ريال كحد أقصى لكل مخالفة تتعلق بالنظافة أو الصيانة.\n\n• مضاعفة الغرامات عند تكرار المخالفة.\n\n• الإغلاق أو إلغاء الترخيص عند تكرار بعض المخالفات.\n\n(أم القرى)"
       },
       "summary": {
-        "en": "عاجل:\n\nقصف تعزيزات حوثية في المسراخ جنوبي تعز.",
-        "ar": "عاجل:\n\nقصف تعزيزات حوثية في المسراخ جنوبي تعز."
+        "en": "عقوبات مخالفات مرافق الضيافة السياحية في مكة والمدينة خلال الحج:\n\n• 50 ألف ريال وإلغاء الترخيص للعقود غير الموثقة.\n\n• 30 ألف ريال كحد أقصى لمخالفات الرصد السياحي.\n\n• 20 ألف ريال والإغلاق المؤقت لمخالفات توفير الكهرباء.\n\n• 20 ألف ريال كحد أقصى لعرقلة مهام المفتش.\n\n• 10 آلاف ريال كحد أقصى لكل مخالفة تتعلق بالنظافة أو الصيانة.\n\n• مضاعفة الغرامات عند تكرار المخالفة.\n\n• الإغلاق أو إلغاء الترخيص عند تكرار بعض المخالفات.\n\n(أم القرى)",
+        "ar": "عقوبات مخالفات مرافق الضيافة السياحية في مكة والمدينة خلال الحج:\n\n• 50 ألف ريال وإلغاء الترخيص للعقود غير الموثقة.\n\n• 30 ألف ريال كحد أقصى لمخالفات الرصد السياحي.\n\n• 20 ألف ريال والإغلاق المؤقت لمخالفات توفير الكهرباء.\n\n• 20 ألف ريال كحد أقصى لعرقلة مهام المفتش.\n\n• 10 آلاف ريال كحد أقصى لكل مخالفة تتعلق بالنظافة أو الصيانة.\n\n• مضاعفة الغرامات عند تكرار المخالفة.\n\n• الإغلاق أو إلغاء الترخيص عند تكرار بعض المخالفات.\n\n(أم القرى)"
       },
       "source": {
         "name": {
           "en": "X · @SaudiNews50",
           "ar": "X · @SaudiNews50"
         },
-        "url": "https://x.com/SaudiNews50/status/2131447853201674642"
+        "url": "https://x.com/SaudiNews50/status/2131435222059147300"
       },
-      "publishedAt": "2026-12-11T20:55:43+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131462883490066759",
-      "category": "ai",
-      "title": {
-        "en": "If you haven't tried Kimi K3.1, I assure you it's the best open model I've used. Period.\n\nIt's a 2.8-trillion-parameter monster, with 104 billion active parameters per token.\n\nIt's hosted in several places, but I've been using it from Nebius Token Factory. https://t.co/JkClDD0eGg",
-        "ar": "If you haven't tried Kimi K3.1, I assure you it's the best open model I've used. Period.\n\nIt's a 2.8-trillion-parameter monster, with 104 billion active parameters per token.\n\nIt's hosted in several places, but I've been using it from Nebius Token Factory. https://t.co/JkClDD0eGg"
-      },
-      "summary": {
-        "en": "If you haven't tried Kimi K3.1, I assure you it's the best open model I've used. Period.\n\nIt's a 2.8-trillion-parameter monster, with 104 billion active parameters per token.\n\nIt's hosted in several places, but I've been using it from Nebius Token Factory. https://t.co/JkClDD0eGg",
-        "ar": "If you haven't tried Kimi K3.1, I assure you it's the best open model I've used. Period.\n\nIt's a 2.8-trillion-parameter monster, with 104 billion active parameters per token.\n\nIt's hosted in several places, but I've been using it from Nebius Token Factory. https://t.co/JkClDD0eGg"
-      },
-      "source": {
-        "name": {
-          "en": "X · @svpino",
-          "ar": "X · @svpino"
-        },
-        "url": "https://x.com/svpino/status/2131462883490066759"
-      },
-      "publishedAt": "2026-12-11T21:55:26+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131440989021815254",
-      "category": "ai",
-      "title": {
-        "en": "A strong reason we need open-weight models, and every conversation about banning them is just crazy:\n\nThis is a security tool for developers that uses open-weight models to probe your infrastructure and implement fixes.\n\nWithout open models, this wouldn't be possible because proprietary models are all nerfed and they refuse to do any of this.",
-        "ar": "A strong reason we need open-weight models, and every conversation about banning them is just crazy:\n\nThis is a security tool for developers that uses open-weight models to probe your infrastructure and implement fixes.\n\nWithout open models, this wouldn't be possible because proprietary models are all nerfed and they refuse to do any of this."
-      },
-      "summary": {
-        "en": "A strong reason we need open-weight models, and every conversation about banning them is just crazy:\n\nThis is a security tool for developers that uses open-weight models to probe your infrastructure and implement fixes.\n\nWithout open models, this wouldn't be possible because proprietary models are all nerfed and they refuse to do any of this.",
-        "ar": "A strong reason we need open-weight models, and every conversation about banning them is just crazy:\n\nThis is a security tool for developers that uses open-weight models to probe your infrastructure and implement fixes.\n\nWithout open models, this wouldn't be possible because proprietary models are all nerfed and they refuse to do any of this."
-      },
-      "source": {
-        "name": {
-          "en": "X · @svpino",
-          "ar": "X · @svpino"
-        },
-        "url": "https://x.com/svpino/status/2131440989021815254"
-      },
-      "publishedAt": "2026-12-11T20:28:26+03:00",
+      "publishedAt": "2026-12-11T17:05:31Z",
       "author": {
         "en": "",
         "ar": ""
@@ -339,145 +1116,6 @@
       },
       "publishedAt": "2026-12-11T19:08:00+03:00",
       "image": "https://pbs.twimg.com/media/HZQ4npEWMAE8nOn.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131461356310135030",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nهوغو لوريس يعلن اعتزاله كرة القدم بعمر 39 عامًا ❌ https://t.co/XdyUMDXkJc",
-        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nهوغو لوريس يعلن اعتزاله كرة القدم بعمر 39 عامًا ❌ https://t.co/XdyUMDXkJc"
-      },
-      "summary": {
-        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nهوغو لوريس يعلن اعتزاله كرة القدم بعمر 39 عامًا ❌ https://t.co/XdyUMDXkJc",
-        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nهوغو لوريس يعلن اعتزاله كرة القدم بعمر 39 عامًا ❌ https://t.co/XdyUMDXkJc"
-      },
-      "source": {
-        "name": {
-          "en": "X · @1SMi_",
-          "ar": "X · @1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131461356310135030"
-      },
-      "publishedAt": "2026-12-11T21:49:22+03:00",
-      "image": "https://pbs.twimg.com/media/HZR4zZQWAAANMux.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131458617232748754",
-      "category": "sports",
-      "title": {
-        "en": "🚨 — بداية الشوط الثاني:\n\nالاهلي 1-0 الاتحاد",
-        "ar": "🚨 — بداية الشوط الثاني:\n\nالاهلي 1-0 الاتحاد"
-      },
-      "summary": {
-        "en": "🚨 — بداية الشوط الثاني:\n\nالاهلي 1-0 الاتحاد",
-        "ar": "🚨 — بداية الشوط الثاني:\n\nالاهلي 1-0 الاتحاد"
-      },
-      "source": {
-        "name": {
-          "en": "X · @1SMi_",
-          "ar": "X · @1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131458617232748754"
-      },
-      "publishedAt": "2026-12-11T21:38:29+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131446158862033147",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨🚨 معلومـة!!!!!\n\nايفان توني وصل للهدف رقم 19 في الدوري في الجولة 15 فقط!!!\n\nيحتاج إلى 16 هدف لمعادلة رقم كريستيانو رونالدو التاريخي\n\n [ أكثر من سجل في موسم واحد في تاريخ دوري المحترفين السعودي 35 هدف ]\n\n— هل يستطيع كسر الرقم 😳😳😳🟢؟؟ https://t.co/c5IHyCwrFQ",
-        "ar": "🚨🚨🚨🚨 معلومـة!!!!!\n\nايفان توني وصل للهدف رقم 19 في الدوري في الجولة 15 فقط!!!\n\nيحتاج إلى 16 هدف لمعادلة رقم كريستيانو رونالدو التاريخي\n\n [ أكثر من سجل في موسم واحد في تاريخ دوري المحترفين السعودي 35 هدف ]\n\n— هل يستطيع كسر الرقم 😳😳😳🟢؟؟ https://t.co/c5IHyCwrFQ"
-      },
-      "summary": {
-        "en": "🚨🚨🚨🚨 معلومـة!!!!!\n\nايفان توني وصل للهدف رقم 19 في الدوري في الجولة 15 فقط!!!\n\nيحتاج إلى 16 هدف لمعادلة رقم كريستيانو رونالدو التاريخي\n\n [ أكثر من سجل في موسم واحد في تاريخ دوري المحترفين السعودي 35 هدف ]\n\n— هل يستطيع كسر الرقم 😳😳😳🟢؟؟ https://t.co/c5IHyCwrFQ",
-        "ar": "🚨🚨🚨🚨 معلومـة!!!!!\n\nايفان توني وصل للهدف رقم 19 في الدوري في الجولة 15 فقط!!!\n\nيحتاج إلى 16 هدف لمعادلة رقم كريستيانو رونالدو التاريخي\n\n [ أكثر من سجل في موسم واحد في تاريخ دوري المحترفين السعودي 35 هدف ]\n\n— هل يستطيع كسر الرقم 😳😳😳🟢؟؟ https://t.co/c5IHyCwrFQ"
-      },
-      "source": {
-        "name": {
-          "en": "X · @1SMi_",
-          "ar": "X · @1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131446158862033147"
-      },
-      "publishedAt": "2026-12-11T20:48:59+03:00",
-      "image": "https://pbs.twimg.com/media/HZRqhVNWEAAKAxM.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131453877480538214",
-      "category": "sports",
-      "title": {
-        "en": "جنوووووووووووووون!!!! حماس ديميرال 🤯🔥 https://t.co/7ImxspCRPB",
-        "ar": "جنوووووووووووووون!!!! حماس ديميرال 🤯🔥 https://t.co/7ImxspCRPB"
-      },
-      "summary": {
-        "en": "جنوووووووووووووون!!!! حماس ديميرال 🤯🔥 https://t.co/7ImxspCRPB",
-        "ar": "جنوووووووووووووون!!!! حماس ديميرال 🤯🔥 https://t.co/7ImxspCRPB"
-      },
-      "source": {
-        "name": {
-          "en": "X · @1SMi_",
-          "ar": "X · @1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131453877480538214"
-      },
-      "publishedAt": "2026-12-11T21:19:39+03:00",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2131453679362330625/img/Yxut_vLYJgrjv6a4.jpg",
       "author": {
         "en": "",
         "ar": ""
@@ -1152,6 +1790,40 @@
       "comments": []
     },
     {
+      "id": "s-20261212-fxstreet-gold-weekly",
+      "category": "gold",
+      "title": {
+        "en": "Gold Weekly Forecast: Hawkish Fed outlook caps precious metal’s upside",
+        "ar": "Gold Weekly Forecast: Hawkish Fed outlook caps precious metal’s upside"
+      },
+      "summary": {
+        "en": "Gold climbed to a new three-week high above $3,800.",
+        "ar": "Gold climbed to a new three-week high above $3,800."
+      },
+      "source": {
+        "name": {
+          "en": "FXStreet",
+          "ar": "FXStreet"
+        },
+        "url": "https://www.fxstreet.com/analysis/gold-weekly-forecast-hawkish-fed-outlook-caps-precious-metals-upside-202612111505"
+      },
+      "publishedAt": "2026-12-11T12:05:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
       "id": "s-20261211-aa-bilge",
       "category": "ai",
       "title": {
@@ -1206,214 +1878,6 @@
       },
       "publishedAt": "2026-12-11T15:00:00+03:00",
       "image": "https://aiexplorershub.com/og/2026-12-11-kakao-open-sources-kanana-2-o-1-3b-a-small-on-device-model-that-understands-text.png",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261211-pageindex-0811",
-      "category": "ai",
-      "title": {
-        "en": "PageIndex 0.8.11 — Lower Cost, Higher Accuracy than Vector RAG",
-        "ar": "PageIndex 0.8.11 — Lower Cost, Higher Accuracy than Vector RAG"
-      },
-      "summary": {
-        "en": "Cheaper than vector RAG: for both index and query.",
-        "ar": "Cheaper than vector RAG: for both index and query."
-      },
-      "source": {
-        "name": {
-          "en": "GitHub · VectifyAI/PageIndex",
-          "ar": "GitHub · VectifyAI/PageIndex"
-        },
-        "url": "https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.11"
-      },
-      "publishedAt": "2026-12-11T03:34:35+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "forwife-2131144809721020602",
-      "category": "forwife",
-      "title": {
-        "en": "一起爬山ദ്ദി˶ｰ̀֊ｰ́ )✧ https://t.co/9oW6zEgu4W",
-        "ar": "一起爬山ദ്ദി˶ｰ̀֊ｰ́ )✧ https://t.co/9oW6zEgu4W"
-      },
-      "summary": {
-        "en": "一起爬山ദ്ദി˶ｰ̀֊ｰ́ )✧ https://t.co/9oW6zEgu4W",
-        "ar": "一起爬山ദ്ദി˶ｰ̀֊ｰ́ )✧ https://t.co/9oW6zEgu4W"
-      },
-      "source": {
-        "name": {
-          "en": "X · @zzpsr",
-          "ar": "X · @zzpsr"
-        },
-        "url": "https://x.com/zzpsr/status/2131144809721020602"
-      },
-      "publishedAt": "2026-12-11T00:51:32+03:00",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2131144275068940289/img/Ek_cOr2VZfWxwr-5.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "forwife-2131138102139773344",
-      "category": "forwife",
-      "title": {
-        "en": "A gentleman is always a few steps ahead…  https://t.co/8HGOOt0p7O",
-        "ar": "A gentleman is always a few steps ahead…  https://t.co/8HGOOt0p7O"
-      },
-      "summary": {
-        "en": "A gentleman is always a few steps ahead…  https://t.co/8HGOOt0p7O",
-        "ar": "A gentleman is always a few steps ahead…  https://t.co/8HGOOt0p7O"
-      },
-      "source": {
-        "name": {
-          "en": "X · @aureevielle",
-          "ar": "X · @aureevielle"
-        },
-        "url": "https://x.com/aureevielle/status/2131138102139773344"
-      },
-      "publishedAt": "2026-12-11T00:24:52+03:00",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2130598422478536704/img/LJ3QukW-kEJ0sYcr.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "forwife-2131090963426869546",
-      "category": "forwife",
-      "title": {
-        "en": "一二布布给小鸡搭个窝 https://t.co/OoPzXOw9yh",
-        "ar": "一二布布给小鸡搭个窝 https://t.co/OoPzXOw9yh"
-      },
-      "summary": {
-        "en": "一二布布给小鸡搭个窝 https://t.co/OoPzXOw9yh",
-        "ar": "一二布布给小鸡搭个窝 https://t.co/OoPzXOw9yh"
-      },
-      "source": {
-        "name": {
-          "en": "X · @zzpsr",
-          "ar": "X · @zzpsr"
-        },
-        "url": "https://x.com/zzpsr/status/2131090963426869546"
-      },
-      "publishedAt": "2026-12-10T21:17:34+03:00",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2131090848532340737/img/Iro5bKOiaGMLjqLS.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-argaam-tasi-10146",
-      "category": "economy",
-      "title": {
-        "en": "TASI rises 0.2% to 10,146 pts, total turnover at SAR 3B",
-        "ar": "TASI rises 0.2% to 10,146 pts, total turnover at SAR 3B"
-      },
-      "summary": {
-        "en": "Saudi Arabia’s benchmark Tadawul All Share Index (TASI) rose 0.2%, or 18 points, to 10,146 points today, Dec. 10.",
-        "ar": "Saudi Arabia’s benchmark Tadawul All Share Index (TASI) rose 0.2%, or 18 points, to 10,146 points today, Dec. 10."
-      },
-      "source": {
-        "name": {
-          "en": "Argaam",
-          "ar": "Argaam"
-        },
-        "url": "https://www.argaam.com/en/market-daily-report/3/63764"
-      },
-      "publishedAt": "2026-12-10T15:30:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "forwife-2130689586233999651",
-      "category": "forwife",
-      "title": {
-        "en": "Love it🤩🥰😍🤩😘 https://t.co/pVjgWYi1Xy",
-        "ar": "Love it🤩🥰😍🤩😘 https://t.co/pVjgWYi1Xy"
-      },
-      "summary": {
-        "en": "Love it🤩🥰😍🤩😘 https://t.co/pVjgWYi1Xy",
-        "ar": "Love it🤩🥰😍🤩😘 https://t.co/pVjgWYi1Xy"
-      },
-      "source": {
-        "name": {
-          "en": "X · @Bubududu27",
-          "ar": "X · @Bubududu27"
-        },
-        "url": "https://x.com/Bubududu27/status/2130689586233999651"
-      },
-      "publishedAt": "2026-12-09T18:42:38+03:00",
-      "image": "https://pbs.twimg.com/media/HZG6301WAAAmIAz.jpg",
       "author": {
         "en": "",
         "ar": ""
@@ -2747,6 +3211,40 @@
       "image": "https://www.rte.ie/images/00257f32-1600.jpg"
     },
     {
+      "id": "s-20261211-pageindex-0811",
+      "category": "ai",
+      "title": {
+        "en": "PageIndex 0.8.11 — Lower Cost, Higher Accuracy than Vector RAG",
+        "ar": "PageIndex 0.8.11 — Lower Cost, Higher Accuracy than Vector RAG"
+      },
+      "summary": {
+        "en": "Cheaper than vector RAG: for both index and query.",
+        "ar": "Cheaper than vector RAG: for both index and query."
+      },
+      "source": {
+        "name": {
+          "en": "GitHub · VectifyAI/PageIndex",
+          "ar": "GitHub · VectifyAI/PageIndex"
+        },
+        "url": "https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.11"
+      },
+      "publishedAt": "2026-12-11T03:34:35+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
       "id": "s-2131170603356856613",
       "category": "sports",
       "title": {
@@ -2957,6 +3455,41 @@
       "image": "https://pbs.twimg.com/media/HZNbUNyW4AAoEjJ.jpg"
     },
     {
+      "id": "forwife-2131144809721020602",
+      "category": "forwife",
+      "title": {
+        "en": "一起爬山ദ്ദി˶ｰ̀֊ｰ́ )✧ https://t.co/9oW6zEgu4W",
+        "ar": "一起爬山ദ്ദി˶ｰ̀֊ｰ́ )✧ https://t.co/9oW6zEgu4W"
+      },
+      "summary": {
+        "en": "一起爬山ദ്ദി˶ｰ̀֊ｰ́ )✧ https://t.co/9oW6zEgu4W",
+        "ar": "一起爬山ദ്ദി˶ｰ̀֊ｰ́ )✧ https://t.co/9oW6zEgu4W"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2131144809721020602"
+      },
+      "publishedAt": "2026-12-11T00:51:32+03:00",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131144275068940289/img/Ek_cOr2VZfWxwr-5.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
       "id": "s-2131144602258120914",
       "category": "saudi",
       "title": {
@@ -3010,6 +3543,41 @@
         "url": "https://x.com/i/status/2131141163843498095"
       },
       "publishedAt": "2026-12-10T21:37:02Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "forwife-2131138102139773344",
+      "category": "forwife",
+      "title": {
+        "en": "A gentleman is always a few steps ahead…  https://t.co/8HGOOt0p7O",
+        "ar": "A gentleman is always a few steps ahead…  https://t.co/8HGOOt0p7O"
+      },
+      "summary": {
+        "en": "A gentleman is always a few steps ahead…  https://t.co/8HGOOt0p7O",
+        "ar": "A gentleman is always a few steps ahead…  https://t.co/8HGOOt0p7O"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2131138102139773344"
+      },
+      "publishedAt": "2026-12-11T00:24:52+03:00",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130598422478536704/img/LJ3QukW-kEJ0sYcr.jpg",
       "author": {
         "en": "",
         "ar": ""
@@ -3546,6 +4114,41 @@
       },
       "comments": [],
       "image": "https://pbs.twimg.com/amplify_video_thumb/2131091062340915200/img/fA6lSDvedJuByOR9.jpg"
+    },
+    {
+      "id": "forwife-2131090963426869546",
+      "category": "forwife",
+      "title": {
+        "en": "一二布布给小鸡搭个窝 https://t.co/OoPzXOw9yh",
+        "ar": "一二布布给小鸡搭个窝 https://t.co/OoPzXOw9yh"
+      },
+      "summary": {
+        "en": "一二布布给小鸡搭个窝 https://t.co/OoPzXOw9yh",
+        "ar": "一二布布给小鸡搭个窝 https://t.co/OoPzXOw9yh"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2131090963426869546"
+      },
+      "publishedAt": "2026-12-10T21:17:34+03:00",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131090848532340737/img/Iro5bKOiaGMLjqLS.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
     },
     {
       "id": "s-2131090194048893372",
@@ -4727,6 +5330,40 @@
       },
       "comments": [],
       "image": "https://www.alyaum.com/uploads/images/2026/12/10/3217309.jpg"
+    },
+    {
+      "id": "s-20261210-argaam-tasi-10146",
+      "category": "economy",
+      "title": {
+        "en": "TASI rises 0.2% to 10,146 pts, total turnover at SAR 3B",
+        "ar": "TASI rises 0.2% to 10,146 pts, total turnover at SAR 3B"
+      },
+      "summary": {
+        "en": "Saudi Arabia’s benchmark Tadawul All Share Index (TASI) rose 0.2%, or 18 points, to 10,146 points today, Dec. 10.",
+        "ar": "Saudi Arabia’s benchmark Tadawul All Share Index (TASI) rose 0.2%, or 18 points, to 10,146 points today, Dec. 10."
+      },
+      "source": {
+        "name": {
+          "en": "Argaam",
+          "ar": "Argaam"
+        },
+        "url": "https://www.argaam.com/en/market-daily-report/3/63764"
+      },
+      "publishedAt": "2026-12-10T15:30:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
     },
     {
       "id": "s-2131001878099927079",
@@ -7725,6 +8362,41 @@
       },
       "publishedAt": "2026-12-09T18:55:36+03:00",
       "image": "https://pbs.twimg.com/media/HZGtgk5WcAEKcFy.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "forwife-2130689586233999651",
+      "category": "forwife",
+      "title": {
+        "en": "Love it🤩🥰😍🤩😘 https://t.co/pVjgWYi1Xy",
+        "ar": "Love it🤩🥰😍🤩😘 https://t.co/pVjgWYi1Xy"
+      },
+      "summary": {
+        "en": "Love it🤩🥰😍🤩😘 https://t.co/pVjgWYi1Xy",
+        "ar": "Love it🤩🥰😍🤩😘 https://t.co/pVjgWYi1Xy"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Bubududu27",
+          "ar": "X · @Bubududu27"
+        },
+        "url": "https://x.com/Bubududu27/status/2130689586233999651"
+      },
+      "publishedAt": "2026-12-09T18:42:38+03:00",
+      "image": "https://pbs.twimg.com/media/HZG6301WAAAmIAz.jpg",
       "author": {
         "en": "",
         "ar": ""
