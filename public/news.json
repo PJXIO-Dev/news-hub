@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T07:20:00+03:00",
+  "lastUpdated": "2026-12-12T10:59:00+03:00",
   "alerts": [
     {
       "id": "a-2131584845050704117",
@@ -48,17 +48,218 @@
         "ar": "الفيدرالي يرفع الفائدة 25 نقطة أساس إلى 4.00%–4.25% ويشير إلى مزيد من الرفع في 2027؛ والمركزي السعودي يرفع الريبو إلى 4.75%"
       },
       "publishedAt": "2026-12-09T19:11:00Z"
-    },
-    {
-      "id": "a-20261209-kingdom-centre-strike",
-      "title": {
-        "en": "Houthi projectile hits Riyadh's Kingdom Centre tower; 13 injured, Saudi Civil Defense says",
-        "ar": "مقذوف حوثي يصيب برج المملكة في الرياض؛ 13 مصابًا وفق الدفاع المدني السعودي"
-      },
-      "publishedAt": "2026-12-09T06:24:00Z"
     }
   ],
   "stories": [
+    {
+      "id": "s-20261212-1100-kitco-live",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,729.80 an ounce, up $47.60 (+1.29%)",
+        "ar": "Gold at $3,729.80 an ounce, up $47.60 (+1.29%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 12 2026 2:58 NY time (updated 2:57 a.m. EST = 10:57 AM Riyadh): $3,729.80/oz, +47.60 (+1.29%); ask 3,731.80; $119.92/g (+1.53). Day's range 3,640.90–3,741.10. Converted at the 3.75 SAR peg: SAR 13,986.75/oz and SAR 449.70/g.",
+        "ar": "Kitco spot bid, Dec 12 2026 2:58 NY time (updated 2:57 a.m. EST = 10:57 AM Riyadh): $3,729.80/oz, +47.60 (+1.29%); ask 3,731.80; $119.92/g (+1.53). Day's range 3,640.90–3,741.10. Converted at the 3.75 SAR peg: SAR 13,986.75/oz and SAR 449.70/g."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "Kitco"
+        },
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-12T07:57:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131642937218138145",
+      "category": "politics",
+      "title": {
+        "en": "مخاوف من مقتل عديد الأشخاص بعد سلسلة من انفجارات في مصنع للمواد المتفجرة بالقرب من العاصمة الصربية، بلغراد. https://t.co/v65iuCwYLi",
+        "ar": "مخاوف من مقتل عديد الأشخاص بعد سلسلة من انفجارات في مصنع للمواد المتفجرة بالقرب من العاصمة الصربية، بلغراد. https://t.co/v65iuCwYLi"
+      },
+      "summary": {
+        "en": "مخاوف من مقتل عديد الأشخاص بعد سلسلة من انفجارات في مصنع للمواد المتفجرة بالقرب من العاصمة الصربية، بلغراد. https://t.co/v65iuCwYLi",
+        "ar": "مخاوف من مقتل عديد الأشخاص بعد سلسلة من انفجارات في مصنع للمواد المتفجرة بالقرب من العاصمة الصربية، بلغراد. https://t.co/v65iuCwYLi"
+      },
+      "source": {
+        "name": {
+          "en": "X · @mfu46",
+          "ar": "X · @mfu46"
+        },
+        "url": "https://x.com/mfu46/status/2131642937218138145"
+      },
+      "publishedAt": "2026-12-12T06:50:54Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131626334845648896/img/HvKnb7csZfmoopO7.jpg"
+    },
+    {
+      "id": "s-20261211-axios-iran-aid",
+      "category": "politics",
+      "title": {
+        "en": "Scoop: Iran rejects U.S. offer of humanitarian aid amid health crisis",
+        "ar": "Scoop: Iran rejects U.S. offer of humanitarian aid amid health crisis"
+      },
+      "summary": {
+        "en": "The Trump administration in recent days made a surprise offer to Iran: It would facilitate the delivery of hundreds of millions of dollars' worth of medicine — funded by Gulf countries — to help alleviate a critical shortage amid a flu outbreak.",
+        "ar": "The Trump administration in recent days made a surprise offer to Iran: It would facilitate the delivery of hundreds of millions of dollars' worth of medicine — funded by Gulf countries — to help alleviate a critical shortage amid a flu outbreak."
+      },
+      "source": {
+        "name": {
+          "en": "Axios",
+          "ar": "Axios"
+        },
+        "url": "https://www.axios.com/2026/12/11/iran-rejects-us-humanitarian-aid"
+      },
+      "publishedAt": "2026-12-11T18:00:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://images.axios.com/zN1ICfzfjEMy9fpxWhXFheZ1us8=/0x0:8256x4644/1366x768/2026/12/11/1797017157051.jpeg"
+    },
+    {
+      "id": "s-20261212-aljazeera-live",
+      "category": "politics",
+      "title": {
+        "en": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
+        "ar": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates"
+      },
+      "summary": {
+        "en": "Two Houthi ballistic missiles aimed at the Saudi capital Riyadh are intercepted as fighting in Yemen escalates and pressure on besieged Taiz tightens.",
+        "ar": "Two Houthi ballistic missiles aimed at the Saudi capital Riyadh are intercepted as fighting in Yemen escalates and pressure on besieged Taiz tightens."
+      },
+      "source": {
+        "name": {
+          "en": "Al Jazeera",
+          "ar": "Al Jazeera"
+        },
+        "url": "https://www.aljazeera.com/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates"
+      },
+      "publishedAt": "2026-12-12T07:00:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T091652Z_984486472_RC264PACWLOF_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-1797026434.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": "s-20261211-openai-gpt63-astra",
+      "category": "ai",
+      "title": {
+        "en": "Introducing GPT‑6.3 Astra",
+        "ar": "Introducing GPT‑6.3 Astra"
+      },
+      "summary": {
+        "en": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator.",
+        "ar": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator."
+      },
+      "source": {
+        "name": {
+          "en": "OpenAI",
+          "ar": "OpenAI"
+        },
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+      },
+      "publishedAt": "2026-12-11T18:00:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg"
+    },
+    {
+      "id": "s-20261211-ms-artex",
+      "category": "tech",
+      "title": {
+        "en": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+        "ar": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX"
+      },
+      "summary": {
+        "en": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs).",
+        "ar": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs)."
+      },
+      "source": {
+        "name": {
+          "en": "Microsoft Security Blog",
+          "ar": "Microsoft Security Blog"
+        },
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
+      },
+      "publishedAt": "2026-12-11T12:00:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/MS_Actional-Insights_Vulnerabilities-exploitation.jpg"
+    },
     {
       "id": "s-20261212-0700-kitco-live",
       "category": "gold",
