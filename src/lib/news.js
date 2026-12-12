@@ -23,9 +23,17 @@ export function normalizeStory(raw) {
 
 const VIDEO_IMAGE = /amplify_video|video_thumb|\.mp4|youtu\.?be/i;
 
-// True when the story's picture is a video poster, so the Video tab can list it.
+// Direct video file for a story, when the feed supplies one. Accepts a plain
+// URL string, { url } or { src }.
+export function videoSource(article) {
+  const raw = article?.video ?? article?.videoUrl;
+  const url = typeof raw === 'string' ? raw : raw?.url || raw?.src || '';
+  return url ? resolveAsset(String(url).trim()) : '';
+}
+
+// True when the story is a video: it has a direct file, or its picture is a video poster.
 export function isVideoStory(article) {
-  return VIDEO_IMAGE.test(article?.image || '');
+  return Boolean(videoSource(article)) || VIDEO_IMAGE.test(article?.image || '');
 }
 
 // X post id from a status URL, for the official embed player. Empty when the URL is not a status link.
@@ -56,6 +64,37 @@ export function cardPostText(article, lang) {
   if (!title || summary === title || summary.includes(title)) return summary;
   if (title.includes(summary)) return title;
   return `${title}\n\n${summary}`;
+}
+
+// The story's own source link, never this site's address.
+export function sourceLink(article) {
+  return article?.source?.url || '';
+}
+
+// Copy text to the clipboard. Falls back to a hidden field when the async
+// clipboard is blocked (older or embedded browsers). Resolves to true on success.
+export async function copyText(text) {
+  try {
+    if (navigator.clipboard?.writeText) {
+      await navigator.clipboard.writeText(text);
+      return true;
+    }
+  } catch {
+    // Fall through to the legacy path.
+  }
+  try {
+    const field = document.createElement('textarea');
+    field.value = text;
+    field.setAttribute('readonly', '');
+    field.style.cssText = 'position:fixed;top:0;opacity:0';
+    document.body.appendChild(field);
+    field.select();
+    const copied = document.execCommand('copy');
+    field.remove();
+    return copied;
+  } catch {
+    return false;
+  }
 }
 
 export async function loadNews(signal) {

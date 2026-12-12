@@ -1,11 +1,12 @@
-import React, { useState } from 'react';
-import { MoreVertical } from 'lucide-react';
+import React, { useEffect, useRef, useState } from 'react';
+import { Check, Share2 } from 'lucide-react';
 import { UI_COPY, tField, topicFor } from '../data/newsData.js';
-import { cardPostText } from '../lib/news.js';
+import { cardPostText, copyText, sourceLink } from '../lib/news.js';
 import PublisherBadge from './PublisherBadge.jsx';
 import StoryImage from './StoryImage.jsx';
 
 const PREVIEW_LIMIT = 330;
+const STATUS_MS = 2000;
 
 // Shorten a long post at a word boundary. Returns null when the post already fits.
 function previewOf(text) {
@@ -19,20 +20,44 @@ function previewOf(text) {
 
 export default function NewsCard({ article, lang, onOpen }) {
   const [expanded, setExpanded] = useState(false);
+  const [status, setStatus] = useState('');
+  const timer = useRef(null);
   const topic = topicFor(article.category);
   const post = cardPostText(article, lang);
   const preview = previewOf(post);
   const copy = UI_COPY[lang];
   const open = () => onOpen(article.id);
+  const link = sourceLink(article);
+
+  useEffect(() => () => clearTimeout(timer.current), []);
+
+  // One tap copies the story's own source link, never this site's address.
+  async function share() {
+    const copied = link ? await copyText(link) : false;
+    setStatus(copied ? 'copied' : 'error');
+    clearTimeout(timer.current);
+    timer.current = setTimeout(() => setStatus(''), STATUS_MS);
+  }
 
   return (
     <article className="story-card">
       <div className="card-top">
         <PublisherBadge source={article.source} publishedAt={article.publishedAt} lang={lang} />
         <div className="card-tools">
-          <button type="button" aria-label={copy.readStory} className="card-tool" onClick={open}>
-            <MoreVertical size={18} />
+          <button
+            type="button"
+            aria-label={copy.copyLink}
+            title={copy.copyLink}
+            className={`card-tool${status === 'copied' ? ' is-copied' : ''}`}
+            onClick={share}
+          >
+            {status === 'copied' ? <Check size={18} /> : <Share2 size={18} />}
           </button>
+          {status && (
+            <span className="card-toast" role="status">
+              {status === 'copied' ? copy.copied : copy.shareError}
+            </span>
+          )}
         </div>
       </div>
       {topic && (

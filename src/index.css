@@ -76,7 +76,7 @@ h1 { font-size: clamp(34px,4.2vw,53px); line-height: 1.22; letter-spacing: -.035
 .sidebar, .state { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; }
 .story-list { display: grid; gap: 14px; padding: 0; background: transparent; border: 0; }
 .story-card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 16px 16px 18px; box-shadow: 0 12px 28px -20px #221c1533; }
-.card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.card-top { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .publisher { display: flex; align-items: center; gap: 10px; min-width: 0; }
 .publisher-mark { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; flex-shrink: 0; overflow: hidden; color: #fff; font-size: 11px; font-weight: 700; letter-spacing: 0; }
 .publisher-icon { display: block; width: 100%; height: 100%; object-fit: cover; }
@@ -88,14 +88,17 @@ h1 { font-size: clamp(34px,4.2vw,53px); line-height: 1.22; letter-spacing: -.035
 .publisher time { display: block; margin-top: 1px; font-size: 11.5px; color: var(--muted); }
 .verified-tick { width: 14px; height: 14px; flex-shrink: 0; color: #2563eb; }
 .card-tools { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
-.card-tool { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; color: var(--muted); }
+.card-tool { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; color: var(--muted); }
+.card-tool:hover { background: var(--hover); }
+.card-tool.is-copied { color: var(--accent); }
+.card-toast { position: absolute; inset-inline-end: 0; top: calc(100% + 4px); z-index: 3; padding: 5px 11px; border-radius: 999px; background: var(--ink); color: var(--surface); font-size: 12px; font-weight: 650; white-space: nowrap; pointer-events: none; box-shadow: 0 10px 22px -12px rgba(0,0,0,.55); }
 .story-card > .topic-tag { margin-top: 10px; }
 .card-text { display: block; width: 100%; margin-top: 10px; padding: 0; text-align: start; background: transparent; }
 .card-more { display: inline-flex; align-items: center; min-height: 40px; margin-top: 2px; color: var(--accent); font-size: 13.5px; font-weight: 650; }
 .card-photo-hit { display: block; cursor: pointer; }
 .card-photo { display: block; margin-top: 12px; }
-/* Card media is a small preview: capped height, never upscaled, whole image visible. Tap opens the article. */
-.card-photo img { display: block; width: auto; height: auto; max-width: 100%; max-height: 170px; margin-inline: auto; border-radius: 12px; }
+/* Card media fills the card width like X: tall pictures are cropped, never shrunk. Tap opens the article. */
+.card-photo img { display: block; width: 100%; height: auto; max-height: 440px; object-fit: cover; object-position: center; border-radius: 12px; }
 .story-text { min-width: 0; flex: 1; display: block; }
 .story-meta { gap: 10px; margin-bottom: 7px; }
 .story-meta time,.source-line,.reader-meta { font-size: 12px; color: var(--muted); }
@@ -138,9 +141,11 @@ h1 { font-size: clamp(34px,4.2vw,53px); line-height: 1.22; letter-spacing: -.035
 .reader-body { padding: 20px clamp(18px,4vw,35px) 28px; overflow-wrap: anywhere; }
 .reader-meta { display: flex; flex-wrap: wrap; gap: 5px 14px; }
 .reader-body p { font-size: 17px; line-height: 1.8; margin-block: 14px; white-space: pre-line; }
+.reader-player { width: fit-content; max-width: 100%; margin: 0 auto 18px; border-radius: 12px; overflow: hidden; background: #0c0a09; }
+.reader-player-video { display: block; width: auto; height: auto; max-width: 100%; max-height: 70dvh; margin-inline: auto; background: #0c0a09; }
 .reader-video { display: block; width: 100%; max-width: 550px; min-height: 420px; margin: 0 auto 18px; border: 0; border-radius: 12px; background: #0c0a09; }
 .reader-photo { display: block; margin-block: 18px; }
-.reader-photo img { display: block; max-height: 54dvh; max-width: 100%; border-radius: 10px; margin-inline: auto; }
+.reader-photo img { display: block; width: 100%; height: auto; max-height: 70dvh; object-fit: cover; object-position: center; border-radius: 10px; }
 .reader-actions { gap: 10px; flex-wrap: wrap; border-top: 1px solid var(--line); margin-top: 24px; padding-top: 14px; }
 .reader-actions :is(a,button) { display: flex; align-items: center; gap: 8px; min-height: 44px; color: var(--accent); background: var(--tint); border-radius: 9px; padding-inline: 14px; font-size: 14px; font-weight: 650; }
 @media(max-width: 760px) {
@@ -159,7 +164,7 @@ h1 { font-size: clamp(34px,4.2vw,53px); line-height: 1.22; letter-spacing: -.035
   .mobile-topic { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 44px; margin-bottom: 14px; padding: 0 13px; background: var(--surface); border: 1px solid var(--line); border-radius: 11px; font-size: 14px; font-weight: 650; }
   .mobile-topic > svg { color: var(--accent); }
   .mobile-topic span { margin-inline-start: auto; color: var(--accent); }
-  .card-photo img { max-height: 150px; }
+  .card-photo img { max-height: 380px; }
   .section-heading { gap: 8px; margin-bottom: 10px; }
   .section-heading h2 { font-size: 21px; }
   .mobile-nav { display: flex; justify-content: space-evenly; position: fixed; z-index: 3; inset-inline: 0; bottom: 0; padding: 5px var(--gutter) calc(5px + env(safe-area-inset-bottom)); background: var(--surface); border-top: 1px solid var(--line); }

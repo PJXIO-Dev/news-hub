@@ -1,14 +1,16 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { ArrowUpRight, Share2, X } from 'lucide-react';
 import { tField, topicFor } from '../data/newsData.js';
-import { formatDateTime, isVideoStory, xPostId } from '../lib/news.js';
+import { copyText, formatDateTime, isVideoStory, sourceLink, videoSource, xPostId } from '../lib/news.js';
 import Dialog from './Dialog.jsx';
 import StoryImage from './StoryImage.jsx';
+import VideoPlayer from './VideoPlayer.jsx';
 
 const EMBED_ORIGIN = 'https://platform.twitter.com';
 
 export default function ArticleSheet({ article, copy, lang, dark, onClose }) {
   const [status, setStatus] = useState('');
+  const [videoFailed, setVideoFailed] = useState(false);
   const frame = useRef(null);
   const title = tField(article.title, lang);
   const summary = tField(article.summary, lang);
@@ -18,9 +20,11 @@ export default function ArticleSheet({ article, copy, lang, dark, onClose }) {
   const paragraphs = article.paragraphs?.[lang] || article.paragraphs?.en || [];
   const postText = summary || title;
   const topic = topicFor(article.category);
-  const link = article.source?.url || '';
-  // Video posts carry only a poster picture, so play them through X's own embed.
-  const postId = isVideoStory(article) ? xPostId(link) : '';
+  const link = sourceLink(article);
+  // Play the feed's own video file when there is one; otherwise fall back to X's embed.
+  const videoUrl = videoSource(article);
+  const ownPlayer = Boolean(videoUrl) && !videoFailed;
+  const postId = !ownPlayer && isVideoStory(article) ? xPostId(link) : '';
 
   // The embed reports its content height; without this the frame keeps its starting height.
   useEffect(() => {
@@ -37,28 +41,12 @@ export default function ArticleSheet({ article, copy, lang, dark, onClose }) {
     return () => window.removeEventListener('message', onMessage);
   }, [postId]);
 
-  // Copy the link when the async clipboard is blocked (older or embedded browsers).
-  function legacyCopy(text) {
-    try {
-      const field = document.createElement('textarea');
-      field.value = text;
-      field.setAttribute('readonly', '');
-      field.style.cssText = 'position:fixed;top:0;opacity:0';
-      document.body.appendChild(field);
-      field.select();
-      const copied = document.execCommand('copy');
-      field.remove();
-      return copied;
-    } catch { return false; }
-  }
-
   // Share only the source link, never the post text.
   async function share() {
     if (!link) { setStatus(copy.shareError); return; }
     try {
       if (navigator.share) { await navigator.share({ url: link }); return; }
-      try { await navigator.clipboard.writeText(link); setStatus(copy.copied); }
-      catch { setStatus(legacyCopy(link) ? copy.copied : copy.shareError); }
+      setStatus((await copyText(link)) ? copy.copied : copy.shareError);
     } catch (error) { if (error.name !== 'AbortError') setStatus(copy.shareError); }
   }
 
@@ -67,7 +55,9 @@ export default function ArticleSheet({ article, copy, lang, dark, onClose }) {
       <div className="panel-head"><span className="topic-tag">{tField(topic?.label, lang)}</span>
         <button autoFocus className="icon-button" aria-label={copy.close} onClick={onClose}><X/></button></div>
       <div className="reader-body">
-        {postId ? (
+        {ownPlayer ? (
+          <VideoPlayer src={videoUrl} poster={article.image} title={copy.dockVideo} onFail={() => setVideoFailed(true)} />
+        ) : postId ? (
           <iframe
             ref={frame}
             className="reader-video"
