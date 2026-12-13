@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-13T10:58:51+03:00",
+  "lastUpdated": "2026-12-13T14:59:04+03:00",
   "alerts": [
+    {
+      "id": "a-2132051110219178080",
+      "title": {
+        "en": "عاجل:\n\nإطلاق الإنذار المبكر في نجران.\n\n(الدفاع المدني)",
+        "ar": "عاجل:\n\nإطلاق الإنذار المبكر في نجران.\n\n(الدفاع المدني)"
+      },
+      "publishedAt": "2026-12-13T09:52:50Z"
+    },
     {
       "id": "a-2131973361899315584",
       "title": {
@@ -91,6 +99,878 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-2132082491234177526",
+      "category": "tech",
+      "title": {
+        "en": "بيل غيتس: الهجمات السيبرانية ستكون بشكل أسبوعي العام المقبل.. براد سميث: أنظمة الذكاء الاصطناعي منحت القراصنة قدرات كانت حكرا على الدول قبل عامين\n\n#العربية https://t.co/pod4z3gRgj",
+        "ar": "بيل غيتس: الهجمات السيبرانية ستكون بشكل أسبوعي العام المقبل.. براد سميث: أنظمة الذكاء الاصطناعي منحت القراصنة قدرات كانت حكرا على الدول قبل عامين\n\n#العربية https://t.co/pod4z3gRgj"
+      },
+      "summary": {
+        "en": "بيل غيتس: الهجمات السيبرانية ستكون بشكل أسبوعي العام المقبل.. براد سميث: أنظمة الذكاء الاصطناعي منحت القراصنة قدرات كانت حكرا على الدول قبل عامين\n\n#العربية https://t.co/pod4z3gRgj",
+        "ar": "بيل غيتس: الهجمات السيبرانية ستكون بشكل أسبوعي العام المقبل.. براد سميث: أنظمة الذكاء الاصطناعي منحت القراصنة قدرات كانت حكرا على الدول قبل عامين\n\n#العربية https://t.co/pod4z3gRgj"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya",
+          "ar": "X · @AlArabiya"
+        },
+        "url": "https://x.com/AlArabiya/status/2132082491234177526"
+      },
+      "publishedAt": "2026-12-13T11:57:32Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132082419586973696/img/O3vPPPapWu-SWpik.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132082419586973696/vid/avc1/720x1280/6N7hpeNQ0zcJL51g.mp4?tag=16"
+    },
+    {
+      "id": "s-2132081160729583685",
+      "category": "politics",
+      "title": {
+        "en": "وزير الخارجية الإسرائيلي: لن تقوم دولة فلسطينيية خلال سنوات مقبلة ولن نبيع الأوهام للعالم\n\n#العربية https://t.co/60ZU3IbSy6",
+        "ar": "وزير الخارجية الإسرائيلي: لن تقوم دولة فلسطينيية خلال سنوات مقبلة ولن نبيع الأوهام للعالم\n\n#العربية https://t.co/60ZU3IbSy6"
+      },
+      "summary": {
+        "en": "وزير الخارجية الإسرائيلي: لن تقوم دولة فلسطينيية خلال سنوات مقبلة ولن نبيع الأوهام للعالم\n\n#العربية https://t.co/60ZU3IbSy6",
+        "ar": "وزير الخارجية الإسرائيلي: لن تقوم دولة فلسطينيية خلال سنوات مقبلة ولن نبيع الأوهام للعالم\n\n#العربية https://t.co/60ZU3IbSy6"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya",
+          "ar": "X · @AlArabiya"
+        },
+        "url": "https://x.com/AlArabiya/status/2132081160729583685"
+      },
+      "publishedAt": "2026-12-13T11:52:15Z",
+      "image": "https://pbs.twimg.com/media/HZashGVWcAAJvg2.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132080418656567426",
+      "category": "politics",
+      "title": {
+        "en": "وزراء في حكومة نتنياهو يرفضون المشاركة في مراسم تسليم وتسلم الحقائب الوزارية ويشككون في شرعية الحكومة الجديدة برئاسة غادي آيزنكوت\n\n#العربية https://t.co/f2llOwD6sU",
+        "ar": "وزراء في حكومة نتنياهو يرفضون المشاركة في مراسم تسليم وتسلم الحقائب الوزارية ويشككون في شرعية الحكومة الجديدة برئاسة غادي آيزنكوت\n\n#العربية https://t.co/f2llOwD6sU"
+      },
+      "summary": {
+        "en": "وزراء في حكومة نتنياهو يرفضون المشاركة في مراسم تسليم وتسلم الحقائب الوزارية ويشككون في شرعية الحكومة الجديدة برئاسة غادي آيزنكوت\n\n#العربية https://t.co/f2llOwD6sU",
+        "ar": "وزراء في حكومة نتنياهو يرفضون المشاركة في مراسم تسليم وتسلم الحقائب الوزارية ويشككون في شرعية الحكومة الجديدة برئاسة غادي آيزنكوت\n\n#العربية https://t.co/f2llOwD6sU"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya",
+          "ar": "X · @AlArabiya"
+        },
+        "url": "https://x.com/AlArabiya/status/2132080418656567426"
+      },
+      "publishedAt": "2026-12-13T11:49:18Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132080363820228608/img/CjrmjIduFpsAo2HN.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132080363820228608/vid/avc1/720x1280/YjvSxJRIEfj7O7Mc.mp4?tag=16"
+    },
+    {
+      "id": "s-2132079115750556119",
+      "category": "politics",
+      "title": {
+        "en": "🔴 مصدر سياسي لبناني لـ \"الحدث\" عن المبادرة الأميركية:\n\n⭕ واشنطن ستلزم أي دولة تنضم لمجموعة دعم لبنان بتصنيف الجناح العسكري لحزب الله إرهابياً \n\n⭕ اتفاق دولي جامع على دعم الجيش اللبناني\n\n⭕ توقيت لافت مع اتخاذ الدولة خطوات لحصر السلاح \n\n#الحدث https://t.co/Vwn0Watqpq",
+        "ar": "🔴 مصدر سياسي لبناني لـ \"الحدث\" عن المبادرة الأميركية:\n\n⭕ واشنطن ستلزم أي دولة تنضم لمجموعة دعم لبنان بتصنيف الجناح العسكري لحزب الله إرهابياً \n\n⭕ اتفاق دولي جامع على دعم الجيش اللبناني\n\n⭕ توقيت لافت مع اتخاذ الدولة خطوات لحصر السلاح \n\n#الحدث https://t.co/Vwn0Watqpq"
+      },
+      "summary": {
+        "en": "🔴 مصدر سياسي لبناني لـ \"الحدث\" عن المبادرة الأميركية:\n\n⭕ واشنطن ستلزم أي دولة تنضم لمجموعة دعم لبنان بتصنيف الجناح العسكري لحزب الله إرهابياً \n\n⭕ اتفاق دولي جامع على دعم الجيش اللبناني\n\n⭕ توقيت لافت مع اتخاذ الدولة خطوات لحصر السلاح \n\n#الحدث https://t.co/Vwn0Watqpq",
+        "ar": "🔴 مصدر سياسي لبناني لـ \"الحدث\" عن المبادرة الأميركية:\n\n⭕ واشنطن ستلزم أي دولة تنضم لمجموعة دعم لبنان بتصنيف الجناح العسكري لحزب الله إرهابياً \n\n⭕ اتفاق دولي جامع على دعم الجيش اللبناني\n\n⭕ توقيت لافت مع اتخاذ الدولة خطوات لحصر السلاح \n\n#الحدث https://t.co/Vwn0Watqpq"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlHadath",
+          "ar": "X · @AlHadath"
+        },
+        "url": "https://x.com/AlHadath/status/2132079115750556119"
+      },
+      "publishedAt": "2026-12-13T11:44:07Z",
+      "image": "https://pbs.twimg.com/media/HZaqpzeWgAA4PRK.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132077121514398116",
+      "category": "tech",
+      "title": {
+        "en": "Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math (@bzcohen / Wall Street Journal)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math (@bzcohen / Wall Street Journal)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math (@bzcohen / Wall Street Journal)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math (@bzcohen / Wall Street Journal)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132077121514398116"
+      },
+      "publishedAt": "2026-12-13T11:36:12Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132073772446310541",
+      "category": "economy",
+      "title": {
+        "en": "🔴 اتفاقيات متعددة بين السعودية وسوريا في مجال الطاقة \n\n=======\n\n🔹الشركة السورية للبترول \"SPC\" توقع مع شركة \"هانت إنترناشيونال ميدل إيست\" السعودية، اتفاقية المبادئ الأساسية لاستكشاف وتطوير وإنتاج النفط والغاز للمناطق 4 و5.\n\n🔹توقيع اتفاقية الخدمات الأساسية بين شركة \"هانت https://t.co/bEgrfCksEG",
+        "ar": "🔴 اتفاقيات متعددة بين السعودية وسوريا في مجال الطاقة \n\n=======\n\n🔹الشركة السورية للبترول \"SPC\" توقع مع شركة \"هانت إنترناشيونال ميدل إيست\" السعودية، اتفاقية المبادئ الأساسية لاستكشاف وتطوير وإنتاج النفط والغاز للمناطق 4 و5.\n\n🔹توقيع اتفاقية الخدمات الأساسية بين شركة \"هانت https://t.co/bEgrfCksEG"
+      },
+      "summary": {
+        "en": "🔴 اتفاقيات متعددة بين السعودية وسوريا في مجال الطاقة \n\n=======\n\n🔹الشركة السورية للبترول \"SPC\" توقع مع شركة \"هانت إنترناشيونال ميدل إيست\" السعودية، اتفاقية المبادئ الأساسية لاستكشاف وتطوير وإنتاج النفط والغاز للمناطق 4 و5.\n\n🔹توقيع اتفاقية الخدمات الأساسية بين شركة \"هانت https://t.co/bEgrfCksEG",
+        "ar": "🔴 اتفاقيات متعددة بين السعودية وسوريا في مجال الطاقة \n\n=======\n\n🔹الشركة السورية للبترول \"SPC\" توقع مع شركة \"هانت إنترناشيونال ميدل إيست\" السعودية، اتفاقية المبادئ الأساسية لاستكشاف وتطوير وإنتاج النفط والغاز للمناطق 4 و5.\n\n🔹توقيع اتفاقية الخدمات الأساسية بين شركة \"هانت https://t.co/bEgrfCksEG"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya_KSA",
+          "ar": "X · @AlArabiya_KSA"
+        },
+        "url": "https://x.com/AlArabiya_KSA/status/2132073772446310541"
+      },
+      "publishedAt": "2026-12-13T11:22:54Z",
+      "image": "https://pbs.twimg.com/media/HZaly3NWUAAsm4b.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132071560806645933",
+      "category": "politics",
+      "title": {
+        "en": "صدور بيان خليجي يدعو لمحاسبة مرتكبي الاعتداءات بحق المدنيين في تعز:\n\n• ندين بأشد العبارات استمرار التصعيد العدواني للميليشيات الحوثية في تعز.\n\n• استهداف المدنيين وإغلاق منافذ المدينة وحرمان سكانها من مقومات الحياة الأساسية يشكل جريمة إنسانية.\n\n• الممارسات الحوثية تجسد عدم اكتراث الميليشيات بحياة أبناء الشعب اليمني.\n\n• الاعتداءات الحوثية تمثل انتهاكًا صارخًا للقانون الدولي الإنساني.\n\n• التصعيد الحوثي يقوّض الجهود الإقليمية والدولية لتحقيق السلام في اليمن.\n\n• نطالب المجتمع الدولي باتخاذ إجراءات حازمة لوقف الاعتداءات ومحاسبة مرتكبيها.\n\n• ضرورة إلزام الميليشيات الحوثية برفع الحصار عن تعز.\n\n• ضمان وصول المساعدات الإنسانية دون عوائق.\n\n• نؤكد مواقف مجلس التعاون الثابتة والداعمة للشرعية اليمنية.\n\n• ندعم كافة الجهود لتحقيق الأمن والاستقرار في اليمن، والحفاظ على وحدته وسيادته وسلامة أراضيه، وإنهاء معاناة شعبه.\n\n-",
+        "ar": "صدور بيان خليجي يدعو لمحاسبة مرتكبي الاعتداءات بحق المدنيين في تعز:\n\n• ندين بأشد العبارات استمرار التصعيد العدواني للميليشيات الحوثية في تعز.\n\n• استهداف المدنيين وإغلاق منافذ المدينة وحرمان سكانها من مقومات الحياة الأساسية يشكل جريمة إنسانية.\n\n• الممارسات الحوثية تجسد عدم اكتراث الميليشيات بحياة أبناء الشعب اليمني.\n\n• الاعتداءات الحوثية تمثل انتهاكًا صارخًا للقانون الدولي الإنساني.\n\n• التصعيد الحوثي يقوّض الجهود الإقليمية والدولية لتحقيق السلام في اليمن.\n\n• نطالب المجتمع الدولي باتخاذ إجراءات حازمة لوقف الاعتداءات ومحاسبة مرتكبيها.\n\n• ضرورة إلزام الميليشيات الحوثية برفع الحصار عن تعز.\n\n• ضمان وصول المساعدات الإنسانية دون عوائق.\n\n• نؤكد مواقف مجلس التعاون الثابتة والداعمة للشرعية اليمنية.\n\n• ندعم كافة الجهود لتحقيق الأمن والاستقرار في اليمن، والحفاظ على وحدته وسيادته وسلامة أراضيه، وإنهاء معاناة شعبه.\n\n-"
+      },
+      "summary": {
+        "en": "صدور بيان خليجي يدعو لمحاسبة مرتكبي الاعتداءات بحق المدنيين في تعز:\n\n• ندين بأشد العبارات استمرار التصعيد العدواني للميليشيات الحوثية في تعز.\n\n• استهداف المدنيين وإغلاق منافذ المدينة وحرمان سكانها من مقومات الحياة الأساسية يشكل جريمة إنسانية.\n\n• الممارسات الحوثية تجسد عدم اكتراث الميليشيات بحياة أبناء الشعب اليمني.\n\n• الاعتداءات الحوثية تمثل انتهاكًا صارخًا للقانون الدولي الإنساني.\n\n• التصعيد الحوثي يقوّض الجهود الإقليمية والدولية لتحقيق السلام في اليمن.\n\n• نطالب المجتمع الدولي باتخاذ إجراءات حازمة لوقف الاعتداءات ومحاسبة مرتكبيها.\n\n• ضرورة إلزام الميليشيات الحوثية برفع الحصار عن تعز.\n\n• ضمان وصول المساعدات الإنسانية دون عوائق.\n\n• نؤكد مواقف مجلس التعاون الثابتة والداعمة للشرعية اليمنية.\n\n• ندعم كافة الجهود لتحقيق الأمن والاستقرار في اليمن، والحفاظ على وحدته وسيادته وسلامة أراضيه، وإنهاء معاناة شعبه.\n\n-",
+        "ar": "صدور بيان خليجي يدعو لمحاسبة مرتكبي الاعتداءات بحق المدنيين في تعز:\n\n• ندين بأشد العبارات استمرار التصعيد العدواني للميليشيات الحوثية في تعز.\n\n• استهداف المدنيين وإغلاق منافذ المدينة وحرمان سكانها من مقومات الحياة الأساسية يشكل جريمة إنسانية.\n\n• الممارسات الحوثية تجسد عدم اكتراث الميليشيات بحياة أبناء الشعب اليمني.\n\n• الاعتداءات الحوثية تمثل انتهاكًا صارخًا للقانون الدولي الإنساني.\n\n• التصعيد الحوثي يقوّض الجهود الإقليمية والدولية لتحقيق السلام في اليمن.\n\n• نطالب المجتمع الدولي باتخاذ إجراءات حازمة لوقف الاعتداءات ومحاسبة مرتكبيها.\n\n• ضرورة إلزام الميليشيات الحوثية برفع الحصار عن تعز.\n\n• ضمان وصول المساعدات الإنسانية دون عوائق.\n\n• نؤكد مواقف مجلس التعاون الثابتة والداعمة للشرعية اليمنية.\n\n• ندعم كافة الجهود لتحقيق الأمن والاستقرار في اليمن، والحفاظ على وحدته وسيادته وسلامة أراضيه، وإنهاء معاناة شعبه.\n\n-"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132071560806645933"
+      },
+      "publishedAt": "2026-12-13T11:14:06Z",
+      "image": "https://pbs.twimg.com/media/HZajx_oW0AAu9GY.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132068034286129199",
+      "category": "ai",
+      "title": {
+        "en": "New MiniMax paper finds no frontier AI agent scores even 40 out of 100 on real finance work once senior-review dealbreaker errors count.\n\nAgents do well on finance QA and clean spreadsheet tasks, but real desk work starts from a terse brief and a messy data room. A single fatal https://t.co/RnBZLTNUw7",
+        "ar": "New MiniMax paper finds no frontier AI agent scores even 40 out of 100 on real finance work once senior-review dealbreaker errors count.\n\nAgents do well on finance QA and clean spreadsheet tasks, but real desk work starts from a terse brief and a messy data room. A single fatal https://t.co/RnBZLTNUw7"
+      },
+      "summary": {
+        "en": "New MiniMax paper finds no frontier AI agent scores even 40 out of 100 on real finance work once senior-review dealbreaker errors count.\n\nAgents do well on finance QA and clean spreadsheet tasks, but real desk work starts from a terse brief and a messy data room. A single fatal https://t.co/RnBZLTNUw7",
+        "ar": "New MiniMax paper finds no frontier AI agent scores even 40 out of 100 on real finance work once senior-review dealbreaker errors count.\n\nAgents do well on finance QA and clean spreadsheet tasks, but real desk work starts from a terse brief and a messy data room. A single fatal https://t.co/RnBZLTNUw7"
+      },
+      "source": {
+        "name": {
+          "en": "X · @rohanpaul_ai",
+          "ar": "X · @rohanpaul_ai"
+        },
+        "url": "https://x.com/rohanpaul_ai/status/2132068034286129199"
+      },
+      "publishedAt": "2026-12-13T11:00:05Z",
+      "image": "https://pbs.twimg.com/media/HZZKkFNbIAA7AiD.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132062402908680668",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🚨🚨 عاجل — فابريزيو رومانو:\n\nفينيسيوس سعيد بالبقاء في ريال مدريد ومستعد للقتال من أجل مكانه.\n\nالبرازيلي يرى أن النصف الثاني من الموسم سيكون حاسمًا في سباق الألقاب، ويثق بقدرته على صناعة الفارق https://t.co/izydETfpHV",
+        "ar": "🚨🚨🚨🚨🚨🚨 عاجل — فابريزيو رومانو:\n\nفينيسيوس سعيد بالبقاء في ريال مدريد ومستعد للقتال من أجل مكانه.\n\nالبرازيلي يرى أن النصف الثاني من الموسم سيكون حاسمًا في سباق الألقاب، ويثق بقدرته على صناعة الفارق https://t.co/izydETfpHV"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🚨🚨 عاجل — فابريزيو رومانو:\n\nفينيسيوس سعيد بالبقاء في ريال مدريد ومستعد للقتال من أجل مكانه.\n\nالبرازيلي يرى أن النصف الثاني من الموسم سيكون حاسمًا في سباق الألقاب، ويثق بقدرته على صناعة الفارق https://t.co/izydETfpHV",
+        "ar": "🚨🚨🚨🚨🚨🚨 عاجل — فابريزيو رومانو:\n\nفينيسيوس سعيد بالبقاء في ريال مدريد ومستعد للقتال من أجل مكانه.\n\nالبرازيلي يرى أن النصف الثاني من الموسم سيكون حاسمًا في سباق الألقاب، ويثق بقدرته على صناعة الفارق https://t.co/izydETfpHV"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2132062402908680668"
+      },
+      "publishedAt": "2026-12-13T10:37:43Z",
+      "image": "https://pbs.twimg.com/media/HZabckbW4AANZUG.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132061731492937877",
+      "category": "politics",
+      "title": {
+        "en": "The nuclear-capable Sarmat ICBM is officially part of Russia's arsenal, having been placed on “combat duty” following successful testing, said President Vladimir Putin https://t.co/K2fDxYstkU",
+        "ar": "The nuclear-capable Sarmat ICBM is officially part of Russia's arsenal, having been placed on “combat duty” following successful testing, said President Vladimir Putin https://t.co/K2fDxYstkU"
+      },
+      "summary": {
+        "en": "The nuclear-capable Sarmat ICBM is officially part of Russia's arsenal, having been placed on “combat duty” following successful testing, said President Vladimir Putin https://t.co/K2fDxYstkU",
+        "ar": "The nuclear-capable Sarmat ICBM is officially part of Russia's arsenal, having been placed on “combat duty” following successful testing, said President Vladimir Putin https://t.co/K2fDxYstkU"
+      },
+      "source": {
+        "name": {
+          "en": "X · @business",
+          "ar": "X · @business"
+        },
+        "url": "https://x.com/business/status/2132061731492937877"
+      },
+      "publishedAt": "2026-12-13T10:35:03Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132056118641787288",
+      "category": "saudi",
+      "title": {
+        "en": "الأرصاد يكشف مناطق المملكة المتوقع أن تشهد أمطارًا فوق المعدل الطبيعي:\n\n•أبرز المؤشرات للفترة من ديسمبر 2026م إلى فبراير 2027م.\n\n• ميل عام نحو هطول أمطار أعلى من المعدل الطبيعي، مع تباين التوقعات بين مناطق المملكة.\n\n• احتمالية هطول أمطار أقل قليلًا من المعدل الطبيعي خلال ديسمبر على أجزاء من شمال المملكة وشمال غربها، وزيادة محدودة عن المعدل في بعض المناطق الوسطى والغربية والشرقية.\n\n• اتساع نطاق توقعات الأمطار الأعلى من المعدل خلال يناير، خصوصًا في المناطق الشمالية والوسطى والغربية والشرقية.\n\n• احتمالية هطول أمطار قريبة من المعدل الطبيعي خلال يناير على أجزاء من جنوب المملكة وجنوب شرقها.\n\n• تزايد وضوح توقعات الأمطار الأعلى من المعدل الطبيعي خلال فبراير في معظم أنحاء المملكة، خصوصًا المناطق الوسطى والشرقية والشمالية الشرقية.\n\n-",
+        "ar": "الأرصاد يكشف مناطق المملكة المتوقع أن تشهد أمطارًا فوق المعدل الطبيعي:\n\n•أبرز المؤشرات للفترة من ديسمبر 2026م إلى فبراير 2027م.\n\n• ميل عام نحو هطول أمطار أعلى من المعدل الطبيعي، مع تباين التوقعات بين مناطق المملكة.\n\n• احتمالية هطول أمطار أقل قليلًا من المعدل الطبيعي خلال ديسمبر على أجزاء من شمال المملكة وشمال غربها، وزيادة محدودة عن المعدل في بعض المناطق الوسطى والغربية والشرقية.\n\n• اتساع نطاق توقعات الأمطار الأعلى من المعدل خلال يناير، خصوصًا في المناطق الشمالية والوسطى والغربية والشرقية.\n\n• احتمالية هطول أمطار قريبة من المعدل الطبيعي خلال يناير على أجزاء من جنوب المملكة وجنوب شرقها.\n\n• تزايد وضوح توقعات الأمطار الأعلى من المعدل الطبيعي خلال فبراير في معظم أنحاء المملكة، خصوصًا المناطق الوسطى والشرقية والشمالية الشرقية.\n\n-"
+      },
+      "summary": {
+        "en": "الأرصاد يكشف مناطق المملكة المتوقع أن تشهد أمطارًا فوق المعدل الطبيعي:\n\n•أبرز المؤشرات للفترة من ديسمبر 2026م إلى فبراير 2027م.\n\n• ميل عام نحو هطول أمطار أعلى من المعدل الطبيعي، مع تباين التوقعات بين مناطق المملكة.\n\n• احتمالية هطول أمطار أقل قليلًا من المعدل الطبيعي خلال ديسمبر على أجزاء من شمال المملكة وشمال غربها، وزيادة محدودة عن المعدل في بعض المناطق الوسطى والغربية والشرقية.\n\n• اتساع نطاق توقعات الأمطار الأعلى من المعدل خلال يناير، خصوصًا في المناطق الشمالية والوسطى والغربية والشرقية.\n\n• احتمالية هطول أمطار قريبة من المعدل الطبيعي خلال يناير على أجزاء من جنوب المملكة وجنوب شرقها.\n\n• تزايد وضوح توقعات الأمطار الأعلى من المعدل الطبيعي خلال فبراير في معظم أنحاء المملكة، خصوصًا المناطق الوسطى والشرقية والشمالية الشرقية.\n\n-",
+        "ar": "الأرصاد يكشف مناطق المملكة المتوقع أن تشهد أمطارًا فوق المعدل الطبيعي:\n\n•أبرز المؤشرات للفترة من ديسمبر 2026م إلى فبراير 2027م.\n\n• ميل عام نحو هطول أمطار أعلى من المعدل الطبيعي، مع تباين التوقعات بين مناطق المملكة.\n\n• احتمالية هطول أمطار أقل قليلًا من المعدل الطبيعي خلال ديسمبر على أجزاء من شمال المملكة وشمال غربها، وزيادة محدودة عن المعدل في بعض المناطق الوسطى والغربية والشرقية.\n\n• اتساع نطاق توقعات الأمطار الأعلى من المعدل خلال يناير، خصوصًا في المناطق الشمالية والوسطى والغربية والشرقية.\n\n• احتمالية هطول أمطار قريبة من المعدل الطبيعي خلال يناير على أجزاء من جنوب المملكة وجنوب شرقها.\n\n• تزايد وضوح توقعات الأمطار الأعلى من المعدل الطبيعي خلال فبراير في معظم أنحاء المملكة، خصوصًا المناطق الوسطى والشرقية والشمالية الشرقية.\n\n-"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132056118641787288"
+      },
+      "publishedAt": "2026-12-13T10:12:45Z",
+      "image": "https://pbs.twimg.com/media/HZaVvIoWkAASA4x.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132054703173239082",
+      "category": "saudi",
+      "title": {
+        "en": "أصدر خادم الحرمين الشريفين الملك سلمان بن عبدالعزيز آل سعود -حفظه الله- أمرًا ملكيًا بترقية 22 قاضيًا بديوان المظالم بمختلف درجات السلك القضائي.\n\nالأمر الملكي تضمَّن ترقية قاضيين إلى درجة (وكيل محكمة استئناف)، وقاضٍ واحد إلى درجة (رئيس محكمة/أ)، وأحد عشر قاضيًا إلى درجة (رئيس محكمة/ب)، وثمانية قضاة إلى درجة (قاضي/أ).\n\n-",
+        "ar": "أصدر خادم الحرمين الشريفين الملك سلمان بن عبدالعزيز آل سعود -حفظه الله- أمرًا ملكيًا بترقية 22 قاضيًا بديوان المظالم بمختلف درجات السلك القضائي.\n\nالأمر الملكي تضمَّن ترقية قاضيين إلى درجة (وكيل محكمة استئناف)، وقاضٍ واحد إلى درجة (رئيس محكمة/أ)، وأحد عشر قاضيًا إلى درجة (رئيس محكمة/ب)، وثمانية قضاة إلى درجة (قاضي/أ).\n\n-"
+      },
+      "summary": {
+        "en": "أصدر خادم الحرمين الشريفين الملك سلمان بن عبدالعزيز آل سعود -حفظه الله- أمرًا ملكيًا بترقية 22 قاضيًا بديوان المظالم بمختلف درجات السلك القضائي.\n\nالأمر الملكي تضمَّن ترقية قاضيين إلى درجة (وكيل محكمة استئناف)، وقاضٍ واحد إلى درجة (رئيس محكمة/أ)، وأحد عشر قاضيًا إلى درجة (رئيس محكمة/ب)، وثمانية قضاة إلى درجة (قاضي/أ).\n\n-",
+        "ar": "أصدر خادم الحرمين الشريفين الملك سلمان بن عبدالعزيز آل سعود -حفظه الله- أمرًا ملكيًا بترقية 22 قاضيًا بديوان المظالم بمختلف درجات السلك القضائي.\n\nالأمر الملكي تضمَّن ترقية قاضيين إلى درجة (وكيل محكمة استئناف)، وقاضٍ واحد إلى درجة (رئيس محكمة/أ)، وأحد عشر قاضيًا إلى درجة (رئيس محكمة/ب)، وثمانية قضاة إلى درجة (قاضي/أ).\n\n-"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132054703173239082"
+      },
+      "publishedAt": "2026-12-13T10:07:07Z",
+      "image": "https://pbs.twimg.com/media/HZaUcXmWQAAnKxR.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132053916095242627",
+      "category": "economy",
+      "title": {
+        "en": "أسمنت أم القرى تسجل أول خسائر فصلية لها منذ ما يقارب من 3 سنوات\n\nhttps://t.co/Efc2ZyxdsX\n\n#تقارير_أرقام #أسمنت_أم_القرى https://t.co/4NjL3bvTZ4",
+        "ar": "أسمنت أم القرى تسجل أول خسائر فصلية لها منذ ما يقارب من 3 سنوات\n\nhttps://t.co/Efc2ZyxdsX\n\n#تقارير_أرقام #أسمنت_أم_القرى https://t.co/4NjL3bvTZ4"
+      },
+      "summary": {
+        "en": "أسمنت أم القرى تسجل أول خسائر فصلية لها منذ ما يقارب من 3 سنوات\n\nhttps://t.co/Efc2ZyxdsX\n\n#تقارير_أرقام #أسمنت_أم_القرى https://t.co/4NjL3bvTZ4",
+        "ar": "أسمنت أم القرى تسجل أول خسائر فصلية لها منذ ما يقارب من 3 سنوات\n\nhttps://t.co/Efc2ZyxdsX\n\n#تقارير_أرقام #أسمنت_أم_القرى https://t.co/4NjL3bvTZ4"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Argaam",
+          "ar": "X · @Argaam"
+        },
+        "url": "https://x.com/Argaam/status/2132053916095242627"
+      },
+      "publishedAt": "2026-12-13T10:03:59Z",
+      "image": "https://pbs.twimg.com/media/HZaTvSDXoAAiOfT.png",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132053227361489228",
+      "category": "forwife",
+      "title": {
+        "en": "this >>>  https://t.co/E09iFhSkmK",
+        "ar": "this >>>  https://t.co/E09iFhSkmK"
+      },
+      "summary": {
+        "en": "this >>>  https://t.co/E09iFhSkmK",
+        "ar": "this >>>  https://t.co/E09iFhSkmK"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2132053227361489228"
+      },
+      "publishedAt": "2026-12-13T10:01:15Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2007043346385055744/img/fwjlPMkGHupVNYKh.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2007043346385055744/vid/avc1/720x1280/TAk97UkXSj9tBKwi.mp4"
+    },
+    {
+      "id": "s-2132052913451139098",
+      "category": "ai",
+      "title": {
+        "en": "This paper finds that open language models do not silently reason through physics thought experiments, and bigger models lean harder on memorized classic answers.\n\nResearchers can now read some of a model's hidden steps with tools called lenses. It is unclear whether models work https://t.co/DqZpTXJ3Vu",
+        "ar": "This paper finds that open language models do not silently reason through physics thought experiments, and bigger models lean harder on memorized classic answers.\n\nResearchers can now read some of a model's hidden steps with tools called lenses. It is unclear whether models work https://t.co/DqZpTXJ3Vu"
+      },
+      "summary": {
+        "en": "This paper finds that open language models do not silently reason through physics thought experiments, and bigger models lean harder on memorized classic answers.\n\nResearchers can now read some of a model's hidden steps with tools called lenses. It is unclear whether models work https://t.co/DqZpTXJ3Vu",
+        "ar": "This paper finds that open language models do not silently reason through physics thought experiments, and bigger models lean harder on memorized classic answers.\n\nResearchers can now read some of a model's hidden steps with tools called lenses. It is unclear whether models work https://t.co/DqZpTXJ3Vu"
+      },
+      "source": {
+        "name": {
+          "en": "X · @rohanpaul_ai",
+          "ar": "X · @rohanpaul_ai"
+        },
+        "url": "https://x.com/rohanpaul_ai/status/2132052913451139098"
+      },
+      "publishedAt": "2026-12-13T10:00:00Z",
+      "image": "https://pbs.twimg.com/media/HZZKMIhbgAALiaC.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132052695896707574",
+      "category": "tech",
+      "title": {
+        "en": "تراجعت شحنات الهواتف المحمولة ذات العلامات التجارية الأجنبية في الصين، بما فيها هواتف \"أبل\"، بنسبة 32.2% على أساس سنوي خلال نوفمبر، إلى 4.7 مليون جهاز، في مؤشر على استمرار الضغوط التي تواجه سوق الهواتف في ثاني أكبر اقتصاد في العالم، وفقا لـ \"رويترز\" https://t.co/UYeDYbD9QJ",
+        "ar": "تراجعت شحنات الهواتف المحمولة ذات العلامات التجارية الأجنبية في الصين، بما فيها هواتف \"أبل\"، بنسبة 32.2% على أساس سنوي خلال نوفمبر، إلى 4.7 مليون جهاز، في مؤشر على استمرار الضغوط التي تواجه سوق الهواتف في ثاني أكبر اقتصاد في العالم، وفقا لـ \"رويترز\" https://t.co/UYeDYbD9QJ"
+      },
+      "summary": {
+        "en": "تراجعت شحنات الهواتف المحمولة ذات العلامات التجارية الأجنبية في الصين، بما فيها هواتف \"أبل\"، بنسبة 32.2% على أساس سنوي خلال نوفمبر، إلى 4.7 مليون جهاز، في مؤشر على استمرار الضغوط التي تواجه سوق الهواتف في ثاني أكبر اقتصاد في العالم، وفقا لـ \"رويترز\" https://t.co/UYeDYbD9QJ",
+        "ar": "تراجعت شحنات الهواتف المحمولة ذات العلامات التجارية الأجنبية في الصين، بما فيها هواتف \"أبل\"، بنسبة 32.2% على أساس سنوي خلال نوفمبر، إلى 4.7 مليون جهاز، في مؤشر على استمرار الضغوط التي تواجه سوق الهواتف في ثاني أكبر اقتصاد في العالم، وفقا لـ \"رويترز\" https://t.co/UYeDYbD9QJ"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aleqtisadiah",
+          "ar": "X · @aleqtisadiah"
+        },
+        "url": "https://x.com/aleqtisadiah/status/2132052695896707574"
+      },
+      "publishedAt": "2026-12-13T09:59:08Z",
+      "image": "https://pbs.twimg.com/media/HZaSn6LWQAELTTw.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132052527608942680",
+      "category": "forwife",
+      "title": {
+        "en": "https://t.co/tZXLVkotpa",
+        "ar": "https://t.co/tZXLVkotpa"
+      },
+      "summary": {
+        "en": "https://t.co/tZXLVkotpa",
+        "ar": "https://t.co/tZXLVkotpa"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2132052527608942680"
+      },
+      "publishedAt": "2026-12-13T09:58:28Z",
+      "image": "https://pbs.twimg.com/media/HZaSeB4WUAAjipB.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132051923482402912",
+      "category": "saudi",
+      "title": {
+        "en": "عاجل:\n\nزوال الخطر عن نجران. https://t.co/gUTykIuqXy",
+        "ar": "عاجل:\n\nزوال الخطر عن نجران. https://t.co/gUTykIuqXy"
+      },
+      "summary": {
+        "en": "عاجل:\n\nزوال الخطر عن نجران. https://t.co/gUTykIuqXy",
+        "ar": "عاجل:\n\nزوال الخطر عن نجران. https://t.co/gUTykIuqXy"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132051923482402912"
+      },
+      "publishedAt": "2026-12-13T09:56:04Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132051110219178080",
+      "category": "saudi",
+      "title": {
+        "en": "عاجل:\n\nإطلاق الإنذار المبكر في نجران.\n\n(الدفاع المدني)",
+        "ar": "عاجل:\n\nإطلاق الإنذار المبكر في نجران.\n\n(الدفاع المدني)"
+      },
+      "summary": {
+        "en": "عاجل:\n\nإطلاق الإنذار المبكر في نجران.\n\n(الدفاع المدني)",
+        "ar": "عاجل:\n\nإطلاق الإنذار المبكر في نجران.\n\n(الدفاع المدني)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132051110219178080"
+      },
+      "publishedAt": "2026-12-13T09:52:50Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132048367941304444",
+      "category": "economy",
+      "title": {
+        "en": "بورصة السعودية تتحرك في نطاق ضيق وسط ضغط ارتفاع الفائدة وهبوط النفط https://t.co/v5aSYbOiHl",
+        "ar": "بورصة السعودية تتحرك في نطاق ضيق وسط ضغط ارتفاع الفائدة وهبوط النفط https://t.co/v5aSYbOiHl"
+      },
+      "summary": {
+        "en": "بورصة السعودية تتحرك في نطاق ضيق وسط ضغط ارتفاع الفائدة وهبوط النفط https://t.co/v5aSYbOiHl",
+        "ar": "بورصة السعودية تتحرك في نطاق ضيق وسط ضغط ارتفاع الفائدة وهبوط النفط https://t.co/v5aSYbOiHl"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2132048367941304444"
+      },
+      "publishedAt": "2026-12-13T09:41:57Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132046958231753024",
+      "category": "tech",
+      "title": {
+        "en": "A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132046958231753024"
+      },
+      "publishedAt": "2026-12-13T09:36:21Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132037823381344509",
+      "category": "ai",
+      "title": {
+        "en": "Paid token prices fell 84%, from $0.88 to $0.14 per 1M, and list price cuts on existing models contributed nothing, because caching, the shift to open-weight models and input-heavy traffic drove almost the entire drop.\n\nper OpenRouter https://t.co/61lUy8kK8P",
+        "ar": "Paid token prices fell 84%, from $0.88 to $0.14 per 1M, and list price cuts on existing models contributed nothing, because caching, the shift to open-weight models and input-heavy traffic drove almost the entire drop.\n\nper OpenRouter https://t.co/61lUy8kK8P"
+      },
+      "summary": {
+        "en": "Paid token prices fell 84%, from $0.88 to $0.14 per 1M, and list price cuts on existing models contributed nothing, because caching, the shift to open-weight models and input-heavy traffic drove almost the entire drop.\n\nper OpenRouter https://t.co/61lUy8kK8P",
+        "ar": "Paid token prices fell 84%, from $0.88 to $0.14 per 1M, and list price cuts on existing models contributed nothing, because caching, the shift to open-weight models and input-heavy traffic drove almost the entire drop.\n\nper OpenRouter https://t.co/61lUy8kK8P"
+      },
+      "source": {
+        "name": {
+          "en": "X · @rohanpaul_ai",
+          "ar": "X · @rohanpaul_ai"
+        },
+        "url": "https://x.com/rohanpaul_ai/status/2132037823381344509"
+      },
+      "publishedAt": "2026-12-13T09:00:03Z",
+      "image": "https://pbs.twimg.com/media/HZZJXtRaIAALoOB.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132036225884098604",
+      "category": "saudi",
+      "title": {
+        "en": "تغيير في آلية رصد الغياب..\n\nوزارة التعليم تعتمد منصة مدرستي لتسجيل حضور وغياب الطلاب بدلًا من نظام نور.",
+        "ar": "تغيير في آلية رصد الغياب..\n\nوزارة التعليم تعتمد منصة مدرستي لتسجيل حضور وغياب الطلاب بدلًا من نظام نور."
+      },
+      "summary": {
+        "en": "تغيير في آلية رصد الغياب..\n\nوزارة التعليم تعتمد منصة مدرستي لتسجيل حضور وغياب الطلاب بدلًا من نظام نور.",
+        "ar": "تغيير في آلية رصد الغياب..\n\nوزارة التعليم تعتمد منصة مدرستي لتسجيل حضور وغياب الطلاب بدلًا من نظام نور."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132036225884098604"
+      },
+      "publishedAt": "2026-12-13T08:53:42Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132030265312633210",
+      "category": "economy",
+      "title": {
+        "en": "🛑الأسواق تترقب 24 قراراً للفائدة وبيانات التضخم عالمياً\n\n📌بنوك \"اليابان\" والمركزي الأوروبي و\"إنجلترا\" تستعد لرفع الفائدة قبل نهاية العام\n\n📌الاقتصادات المتقدمة تستقبل عام 2027 بموقف نقدي متشدد ومتزامن بعد أن أدت حرب الشرق الأوسط إلى ارتفاع أسعار الطاقة\n\nالتفاصيل: https://t.co/9F8uaJFZGR",
+        "ar": "🛑الأسواق تترقب 24 قراراً للفائدة وبيانات التضخم عالمياً\n\n📌بنوك \"اليابان\" والمركزي الأوروبي و\"إنجلترا\" تستعد لرفع الفائدة قبل نهاية العام\n\n📌الاقتصادات المتقدمة تستقبل عام 2027 بموقف نقدي متشدد ومتزامن بعد أن أدت حرب الشرق الأوسط إلى ارتفاع أسعار الطاقة\n\nالتفاصيل: https://t.co/9F8uaJFZGR"
+      },
+      "summary": {
+        "en": "🛑الأسواق تترقب 24 قراراً للفائدة وبيانات التضخم عالمياً\n\n📌بنوك \"اليابان\" والمركزي الأوروبي و\"إنجلترا\" تستعد لرفع الفائدة قبل نهاية العام\n\n📌الاقتصادات المتقدمة تستقبل عام 2027 بموقف نقدي متشدد ومتزامن بعد أن أدت حرب الشرق الأوسط إلى ارتفاع أسعار الطاقة\n\nالتفاصيل: https://t.co/9F8uaJFZGR",
+        "ar": "🛑الأسواق تترقب 24 قراراً للفائدة وبيانات التضخم عالمياً\n\n📌بنوك \"اليابان\" والمركزي الأوروبي و\"إنجلترا\" تستعد لرفع الفائدة قبل نهاية العام\n\n📌الاقتصادات المتقدمة تستقبل عام 2027 بموقف نقدي متشدد ومتزامن بعد أن أدت حرب الشرق الأوسط إلى ارتفاع أسعار الطاقة\n\nالتفاصيل: https://t.co/9F8uaJFZGR"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2132030265312633210"
+      },
+      "publishedAt": "2026-12-13T08:30:01Z",
+      "image": "https://pbs.twimg.com/media/HZZ2i3GXEAAiIQg.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132024049186361587",
+      "category": "economy",
+      "title": {
+        "en": "شركة الاستثمار الأميركية \"KKR\": أنابيب الخليج قد تنقل 8 ملايين برميل إضافية يومياً بعيداً عن هرمز\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n\n@mohamed_alselti https://t.co/KTVtR3bbg3",
+        "ar": "شركة الاستثمار الأميركية \"KKR\": أنابيب الخليج قد تنقل 8 ملايين برميل إضافية يومياً بعيداً عن هرمز\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n\n@mohamed_alselti https://t.co/KTVtR3bbg3"
+      },
+      "summary": {
+        "en": "شركة الاستثمار الأميركية \"KKR\": أنابيب الخليج قد تنقل 8 ملايين برميل إضافية يومياً بعيداً عن هرمز\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n\n@mohamed_alselti https://t.co/KTVtR3bbg3",
+        "ar": "شركة الاستثمار الأميركية \"KKR\": أنابيب الخليج قد تنقل 8 ملايين برميل إضافية يومياً بعيداً عن هرمز\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n\n@mohamed_alselti https://t.co/KTVtR3bbg3"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2132024049186361587"
+      },
+      "publishedAt": "2026-12-13T08:05:19Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132024021692596224/img/pDB9_kbSKGAz-CUU.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132024021692596224/vid/avc1/608x1080/KwokL7bWexpcLbD2.mp4?tag=16"
+    },
     {
       "id": "s-2132020746826252616",
       "category": "politics",
@@ -789,6 +1669,42 @@
       "comments": []
     },
     {
+      "id": "s-2131971343981723838",
+      "category": "forwife",
+      "title": {
+        "en": "去钓龙虾～ https://t.co/WBFh88xLMU",
+        "ar": "去钓龙虾～ https://t.co/WBFh88xLMU"
+      },
+      "summary": {
+        "en": "去钓龙虾～ https://t.co/WBFh88xLMU",
+        "ar": "去钓龙虾～ https://t.co/WBFh88xLMU"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2131971343981723838"
+      },
+      "publishedAt": "2026-12-13T04:35:53Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131971240197787648/img/GcUJF1LZ3RnRYy2X.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2131971240197787648/vid/avc1/1280x720/poVXhqjZe1kC6xBw.mp4"
+    },
+    {
       "id": "s-2131970801901465741",
       "category": "forwife",
       "title": {
@@ -1274,6 +2190,42 @@
       },
       "comments": [],
       "image": "https://pbs.twimg.com/media/HZYp64xWMAAqABp.jpg"
+    },
+    {
+      "id": "s-2131931885953601987",
+      "category": "forwife",
+      "title": {
+        "en": "你是想把我换了😅 https://t.co/yH3EtmLSsF",
+        "ar": "你是想把我换了😅 https://t.co/yH3EtmLSsF"
+      },
+      "summary": {
+        "en": "你是想把我换了😅 https://t.co/yH3EtmLSsF",
+        "ar": "你是想把我换了😅 https://t.co/yH3EtmLSsF"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2131931885953601987"
+      },
+      "publishedAt": "2026-12-13T01:59:05Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131931741602353152/img/US8cIGemHeUs0mqi.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2131931741602353152/vid/avc1/1280x720/4TG1qmYFA0UOrTtb.mp4"
     },
     {
       "id": "s-2131927592882110910",
@@ -11493,737 +12445,6 @@
         "url": "https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion"
       },
       "publishedAt": "2026-12-10T12:00:00Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "sports-2130991862584676677",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\nغضب على مواقع التواصل الاجتماعي ضد فينيسيوس ومبابي بسبب صور ظهرا فيها بعد مباراة أرسنال وهما يضحكان برفقة علم المغرب، في حين رفضا دعم سكان مدينة سبتة عقب الاجتياح. https://t.co/SsEn7k9T2K",
-        "ar": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\nغضب على مواقع التواصل الاجتماعي ضد فينيسيوس ومبابي بسبب صور ظهرا فيها بعد مباراة أرسنال وهما يضحكان برفقة علم المغرب، في حين رفضا دعم سكان مدينة سبتة عقب الاجتياح. https://t.co/SsEn7k9T2K"
-      },
-      "summary": {
-        "en": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\nغضب على مواقع التواصل الاجتماعي ضد فينيسيوس ومبابي بسبب صور ظهرا فيها بعد مباراة أرسنال وهما يضحكان برفقة علم المغرب، في حين رفضا دعم سكان مدينة سبتة عقب الاجتياح. https://t.co/SsEn7k9T2K",
-        "ar": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\nغضب على مواقع التواصل الاجتماعي ضد فينيسيوس ومبابي بسبب صور ظهرا فيها بعد مباراة أرسنال وهما يضحكان برفقة علم المغرب، في حين رفضا دعم سكان مدينة سبتة عقب الاجتياح. https://t.co/SsEn7k9T2K"
-      },
-      "source": {
-        "name": {
-          "en": "@1SMi_",
-          "ar": "@1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2130991862584676677"
-      },
-      "publishedAt": "2026-12-10T11:43:46Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2130910072813260801/img/m-XK_g9V1ZsprtxR.jpg",
-      "video": "https://video.twimg.com/amplify_video/2130910072813260801/vid/avc1/1280x720/Uu3r3KmALgaBF7Ba.mp4"
-    },
-    {
-      "id": "s-2130987342529749253",
-      "category": "tech",
-      "title": {
-        "en": "وصلنا مقر حدث هواوي في اسطنبول\n\nالمؤتمر يبدأ بعد قليل للإعلان عن أحدث منتجات الشركة عالميًا ♥️\n\n⁦⁦⁦#HuaweiLaunch⁩⁩⁩ ⁦⁦⁦#WidentheWow⁩⁩⁩ https://t.co/NDdHPDbM9r",
-        "ar": "وصلنا مقر حدث هواوي في اسطنبول\n\nالمؤتمر يبدأ بعد قليل للإعلان عن أحدث منتجات الشركة عالميًا ♥️\n\n⁦⁦⁦#HuaweiLaunch⁩⁩⁩ ⁦⁦⁦#WidentheWow⁩⁩⁩ https://t.co/NDdHPDbM9r"
-      },
-      "summary": {
-        "en": "وصلنا مقر حدث هواوي في اسطنبول\n\nالمؤتمر يبدأ بعد قليل للإعلان عن أحدث منتجات الشركة عالميًا ♥️\n\n⁦⁦⁦#HuaweiLaunch⁩⁩⁩ ⁦⁦⁦#WidentheWow⁩⁩⁩ https://t.co/NDdHPDbM9r",
-        "ar": "وصلنا مقر حدث هواوي في اسطنبول\n\nالمؤتمر يبدأ بعد قليل للإعلان عن أحدث منتجات الشركة عالميًا ♥️\n\n⁦⁦⁦#HuaweiLaunch⁩⁩⁩ ⁦⁦⁦#WidentheWow⁩⁩⁩ https://t.co/NDdHPDbM9r"
-      },
-      "source": {
-        "name": {
-          "en": "@SaudiAndroid",
-          "ar": "@SaudiAndroid"
-        },
-        "url": "https://x.com/SaudiAndroid/status/2130987342529749253"
-      },
-      "publishedAt": "2026-12-10T11:25:48Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZLJn2rXgAIN5OH.jpg"
-    },
-    {
-      "id": "sports-2130986933434331394",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nنادي استون فيلا يعلن تجديد عقد اوناي ايمري لـعام 2031م!!!!\n\n😱😱😱😱😱😱😱😱😱😱😱😱😱😱😱\n💜💜💜💜💜💜💜💜💜💜💜💜💜💜💜 https://t.co/1kCrcyk1D5",
-        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nنادي استون فيلا يعلن تجديد عقد اوناي ايمري لـعام 2031م!!!!\n\n😱😱😱😱😱😱😱😱😱😱😱😱😱😱😱\n💜💜💜💜💜💜💜💜💜💜💜💜💜💜💜 https://t.co/1kCrcyk1D5"
-      },
-      "summary": {
-        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nنادي استون فيلا يعلن تجديد عقد اوناي ايمري لـعام 2031م!!!!\n\n😱😱😱😱😱😱😱😱😱😱😱😱😱😱😱\n💜💜💜💜💜💜💜💜💜💜💜💜💜💜💜 https://t.co/1kCrcyk1D5",
-        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nنادي استون فيلا يعلن تجديد عقد اوناي ايمري لـعام 2031م!!!!\n\n😱😱😱😱😱😱😱😱😱😱😱😱😱😱😱\n💜💜💜💜💜💜💜💜💜💜💜💜💜💜💜 https://t.co/1kCrcyk1D5"
-      },
-      "source": {
-        "name": {
-          "en": "@1SMi_",
-          "ar": "@1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2130986933434331394"
-      },
-      "publishedAt": "2026-12-10T11:24:11Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZLDPxgW4AAjfGx.jpg"
-    },
-    {
-      "id": "sports-2130986783404150908",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨🚨🚨🗣️ كـورتوا:\n\nإذا تركتم مبابي  في مواجهة فردية…\n\nفأنتم شبه متأكدين من الخسارة 🥶🤍 https://t.co/PO5eW6gkpm",
-        "ar": "🚨🚨🚨🚨🚨🗣️ كـورتوا:\n\nإذا تركتم مبابي  في مواجهة فردية…\n\nفأنتم شبه متأكدين من الخسارة 🥶🤍 https://t.co/PO5eW6gkpm"
-      },
-      "summary": {
-        "en": "🚨🚨🚨🚨🚨🗣️ كـورتوا:\n\nإذا تركتم مبابي  في مواجهة فردية…\n\nفأنتم شبه متأكدين من الخسارة 🥶🤍 https://t.co/PO5eW6gkpm",
-        "ar": "🚨🚨🚨🚨🚨🗣️ كـورتوا:\n\nإذا تركتم مبابي  في مواجهة فردية…\n\nفأنتم شبه متأكدين من الخسارة 🥶🤍 https://t.co/PO5eW6gkpm"
-      },
-      "source": {
-        "name": {
-          "en": "@1SMi_",
-          "ar": "@1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2130986783404150908"
-      },
-      "publishedAt": "2026-12-10T11:23:35Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZLJLpqW4AAveFa.jpg"
-    },
-    {
-      "id": "sports-2130985542406062372",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨 عـاااااااااااااااااااااااااااااااااااااااااااااااااااااجل!!!!!!!! \n\n مارتينيز سيصبح المدرب الجديد لمنتخب قطر 🇶🇦🤯\n\nمن المنتظر الإعلان الرسمي خلال الأيام المقبلة! ✅\n\n[ صحيفة الشرق القطرية ]\n\n😨😨😨😨😨😨😨♥️♥️♥️♥️♥️♥️♥️♥️ https://t.co/p1bxC7v3JD",
-        "ar": "🚨🚨 عـاااااااااااااااااااااااااااااااااااااااااااااااااااااجل!!!!!!!! \n\n مارتينيز سيصبح المدرب الجديد لمنتخب قطر 🇶🇦🤯\n\nمن المنتظر الإعلان الرسمي خلال الأيام المقبلة! ✅\n\n[ صحيفة الشرق القطرية ]\n\n😨😨😨😨😨😨😨♥️♥️♥️♥️♥️♥️♥️♥️ https://t.co/p1bxC7v3JD"
-      },
-      "summary": {
-        "en": "🚨🚨 عـاااااااااااااااااااااااااااااااااااااااااااااااااااااجل!!!!!!!! \n\n مارتينيز سيصبح المدرب الجديد لمنتخب قطر 🇶🇦🤯\n\nمن المنتظر الإعلان الرسمي خلال الأيام المقبلة! ✅\n\n[ صحيفة الشرق القطرية ]\n\n😨😨😨😨😨😨😨♥️♥️♥️♥️♥️♥️♥️♥️ https://t.co/p1bxC7v3JD",
-        "ar": "🚨🚨 عـاااااااااااااااااااااااااااااااااااااااااااااااااااااجل!!!!!!!! \n\n مارتينيز سيصبح المدرب الجديد لمنتخب قطر 🇶🇦🤯\n\nمن المنتظر الإعلان الرسمي خلال الأيام المقبلة! ✅\n\n[ صحيفة الشرق القطرية ]\n\n😨😨😨😨😨😨😨♥️♥️♥️♥️♥️♥️♥️♥️ https://t.co/p1bxC7v3JD"
-      },
-      "source": {
-        "name": {
-          "en": "@1SMi_",
-          "ar": "@1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2130985542406062372"
-      },
-      "publishedAt": "2026-12-10T11:18:39Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZLIDMxXcAALYbr.jpg"
-    },
-    {
-      "id": "s-2130982673594089655",
-      "category": "economy",
-      "title": {
-        "en": "شراكة استراتيجية تتجاوز قيمتها 1.5 مليار ريال بين مجموعة رواجح وشركة أوج القابضة، لتطوير مواقع حضرية واعدة في الرياض وجدة؛ إذ تأتي هذه الشراكة ضمن توجه المجموعة نحو تنمية استثماراتها النوعية.\n#مجموعة_رواجح #نستبق_الغد https://t.co/yucbCPaBnA",
-        "ar": "شراكة استراتيجية تتجاوز قيمتها 1.5 مليار ريال بين مجموعة رواجح وشركة أوج القابضة، لتطوير مواقع حضرية واعدة في الرياض وجدة؛ إذ تأتي هذه الشراكة ضمن توجه المجموعة نحو تنمية استثماراتها النوعية.\n#مجموعة_رواجح #نستبق_الغد https://t.co/yucbCPaBnA"
-      },
-      "summary": {
-        "en": "شراكة استراتيجية تتجاوز قيمتها 1.5 مليار ريال بين مجموعة رواجح وشركة أوج القابضة، لتطوير مواقع حضرية واعدة في الرياض وجدة؛ إذ تأتي هذه الشراكة ضمن توجه المجموعة نحو تنمية استثماراتها النوعية.\n#مجموعة_رواجح #نستبق_الغد https://t.co/yucbCPaBnA",
-        "ar": "شراكة استراتيجية تتجاوز قيمتها 1.5 مليار ريال بين مجموعة رواجح وشركة أوج القابضة، لتطوير مواقع حضرية واعدة في الرياض وجدة؛ إذ تأتي هذه الشراكة ضمن توجه المجموعة نحو تنمية استثماراتها النوعية.\n#مجموعة_رواجح #نستبق_الغد https://t.co/yucbCPaBnA"
-      },
-      "source": {
-        "name": {
-          "en": "@SaudiNews50",
-          "ar": "@SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130982673594089655"
-      },
-      "publishedAt": "2026-12-10T11:07:15Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZLFcGVWwAAuESq.jpg"
-    },
-    {
-      "id": "s-2130982488231031215",
-      "category": "politics",
-      "title": {
-        "en": "تطور جديد في المشهد السوداني..\n\nحميدتي يعترف بارتكاب بعض قوات الدعم السريع انتهاكات في الفاشر.\n\n- https://t.co/plUh2Nd28E",
-        "ar": "تطور جديد في المشهد السوداني..\n\nحميدتي يعترف بارتكاب بعض قوات الدعم السريع انتهاكات في الفاشر.\n\n- https://t.co/plUh2Nd28E"
-      },
-      "summary": {
-        "en": "تطور جديد في المشهد السوداني..\n\nحميدتي يعترف بارتكاب بعض قوات الدعم السريع انتهاكات في الفاشر.\n\n- https://t.co/plUh2Nd28E",
-        "ar": "تطور جديد في المشهد السوداني..\n\nحميدتي يعترف بارتكاب بعض قوات الدعم السريع انتهاكات في الفاشر.\n\n- https://t.co/plUh2Nd28E"
-      },
-      "source": {
-        "name": {
-          "en": "@SaudiNews50",
-          "ar": "@SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130982488231031215"
-      },
-      "publishedAt": "2026-12-10T11:06:31Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZLFRniWcAA6OLQ.jpg"
-    },
-    {
-      "id": "s-20261210-kitco-fed",
-      "category": "gold",
-      "title": {
-        "en": "Gold falls below $3,800, silver tumbles as Fed signals more rate hikes - Kitco AM Report",
-        "ar": "Gold falls below $3,800, silver tumbles as Fed signals more rate hikes - Kitco AM Report"
-      },
-      "summary": {
-        "en": "Gold falls below $3,800, silver tumbles as Fed signals more rate hikes - Kitco AM Report",
-        "ar": "Gold falls below $3,800, silver tumbles as Fed signals more rate hikes - Kitco AM Report"
-      },
-      "source": {
-        "name": {
-          "en": "Kitco",
-          "ar": "Kitco"
-        },
-        "url": "https://www.kitco.com/news/article/2026-12-10/gold-falls-below-3800-silver-tumbles-fed-signals-more-rate-hikes-kitco-am"
-      },
-      "publishedAt": "2026-12-10T10:58:00Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2130970465015300530",
-      "category": "politics",
-      "title": {
-        "en": "قات وطائفية وثكنات عسكرية..\n\nالحوثيون يستولون على 4,666 مسجدًا في مديريات غرب وجنوب تعز.\n\nأبرز الانتهاكات:\n\n• فرض الأذان الطائفي.\n\n• تعيين خطباء وأئمة موالين للميليشيا.\n\n• توزيع الملازم والخطب الطائفية.\n\n• بث خطابات زعيم الميليشيا عبر مكبرات الصوت.\n\n• تحويل مساجد إلى ثكنات عسكرية.\n\n• استخدام المساجد أماكن للمبيت ومضغ القات.\n\n(مكتب تعز الحقوقي)",
-        "ar": "قات وطائفية وثكنات عسكرية..\n\nالحوثيون يستولون على 4,666 مسجدًا في مديريات غرب وجنوب تعز.\n\nأبرز الانتهاكات:\n\n• فرض الأذان الطائفي.\n\n• تعيين خطباء وأئمة موالين للميليشيا.\n\n• توزيع الملازم والخطب الطائفية.\n\n• بث خطابات زعيم الميليشيا عبر مكبرات الصوت.\n\n• تحويل مساجد إلى ثكنات عسكرية.\n\n• استخدام المساجد أماكن للمبيت ومضغ القات.\n\n(مكتب تعز الحقوقي)"
-      },
-      "summary": {
-        "en": "قات وطائفية وثكنات عسكرية..\n\nالحوثيون يستولون على 4,666 مسجدًا في مديريات غرب وجنوب تعز.\n\nأبرز الانتهاكات:\n\n• فرض الأذان الطائفي.\n\n• تعيين خطباء وأئمة موالين للميليشيا.\n\n• توزيع الملازم والخطب الطائفية.\n\n• بث خطابات زعيم الميليشيا عبر مكبرات الصوت.\n\n• تحويل مساجد إلى ثكنات عسكرية.\n\n• استخدام المساجد أماكن للمبيت ومضغ القات.\n\n(مكتب تعز الحقوقي)",
-        "ar": "قات وطائفية وثكنات عسكرية..\n\nالحوثيون يستولون على 4,666 مسجدًا في مديريات غرب وجنوب تعز.\n\nأبرز الانتهاكات:\n\n• فرض الأذان الطائفي.\n\n• تعيين خطباء وأئمة موالين للميليشيا.\n\n• توزيع الملازم والخطب الطائفية.\n\n• بث خطابات زعيم الميليشيا عبر مكبرات الصوت.\n\n• تحويل مساجد إلى ثكنات عسكرية.\n\n• استخدام المساجد أماكن للمبيت ومضغ القات.\n\n(مكتب تعز الحقوقي)"
-      },
-      "source": {
-        "name": {
-          "en": "@SaudiNews50",
-          "ar": "@SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130970465015300530"
-      },
-      "publishedAt": "2026-12-10T10:18:45Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2130968932156608561",
-      "category": "politics",
-      "title": {
-        "en": "مكتب التحقيقات الفيدرالي الأمريكي يطلب معلومات تقود إلى توقيف اثنين من قيادات نظام الأسد السابق:\n\n• جميل الحسن، الرئيس السابق لإدارة المخابرات الجوية.\n\n• عبد السلام محمود، الضابط السابق في المخابرات الجوية.\n\n•يواجه الاثنان اتهامات بإخضاع معتقلين مدنيين لمعاملة قاسية وغير إنسانية داخل مراكز الاحتجاز بمطار المزة العسكري في دمشق.\n\n-",
-        "ar": "مكتب التحقيقات الفيدرالي الأمريكي يطلب معلومات تقود إلى توقيف اثنين من قيادات نظام الأسد السابق:\n\n• جميل الحسن، الرئيس السابق لإدارة المخابرات الجوية.\n\n• عبد السلام محمود، الضابط السابق في المخابرات الجوية.\n\n•يواجه الاثنان اتهامات بإخضاع معتقلين مدنيين لمعاملة قاسية وغير إنسانية داخل مراكز الاحتجاز بمطار المزة العسكري في دمشق.\n\n-"
-      },
-      "summary": {
-        "en": "مكتب التحقيقات الفيدرالي الأمريكي يطلب معلومات تقود إلى توقيف اثنين من قيادات نظام الأسد السابق:\n\n• جميل الحسن، الرئيس السابق لإدارة المخابرات الجوية.\n\n• عبد السلام محمود، الضابط السابق في المخابرات الجوية.\n\n•يواجه الاثنان اتهامات بإخضاع معتقلين مدنيين لمعاملة قاسية وغير إنسانية داخل مراكز الاحتجاز بمطار المزة العسكري في دمشق.\n\n-",
-        "ar": "مكتب التحقيقات الفيدرالي الأمريكي يطلب معلومات تقود إلى توقيف اثنين من قيادات نظام الأسد السابق:\n\n• جميل الحسن، الرئيس السابق لإدارة المخابرات الجوية.\n\n• عبد السلام محمود، الضابط السابق في المخابرات الجوية.\n\n•يواجه الاثنان اتهامات بإخضاع معتقلين مدنيين لمعاملة قاسية وغير إنسانية داخل مراكز الاحتجاز بمطار المزة العسكري في دمشق.\n\n-"
-      },
-      "source": {
-        "name": {
-          "en": "@SaudiNews50",
-          "ar": "@SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130968932156608561"
-      },
-      "publishedAt": "2026-12-10T10:12:39Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZK48imWAAAvU5Y.jpg"
-    },
-    {
-      "id": "s-20261210-1500-axios-ai-hacking",
-      "category": "tech",
-      "title": {
-        "en": "Scoop: Hidden AI hacking wave hits thousands as FBI warns of surge",
-        "ar": "Scoop: Hidden AI hacking wave hits thousands as FBI warns of surge"
-      },
-      "summary": {
-        "en": "Hackers have carried out thousands of AI-assisted cyberattacks in recent months, far exceeding what's been publicly disclosed, sources tell Axios.",
-        "ar": "Hackers have carried out thousands of AI-assisted cyberattacks in recent months, far exceeding what's been publicly disclosed, sources tell Axios."
-      },
-      "source": {
-        "name": {
-          "en": "Axios",
-          "ar": "Axios"
-        },
-        "url": "https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks"
-      },
-      "publishedAt": "2026-12-10T13:00:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://images.axios.com/ALUj8eNnDrJ7sUqAsc-I5q3V9e4=/1366x768/smart/2023/01/18/005715-1674003435126.jpg"
-    },
-    {
-      "id": "s-2130961587624120374",
-      "category": "politics",
-      "title": {
-        "en": "فرنسا:\n\nندين بشدة استمرار الهجمات الحوثية غير المقبولة ضد السعودية، والتي تستهدف البنية التحتية المدنية.",
-        "ar": "فرنسا:\n\nندين بشدة استمرار الهجمات الحوثية غير المقبولة ضد السعودية، والتي تستهدف البنية التحتية المدنية."
-      },
-      "summary": {
-        "en": "فرنسا:\n\nندين بشدة استمرار الهجمات الحوثية غير المقبولة ضد السعودية، والتي تستهدف البنية التحتية المدنية.",
-        "ar": "فرنسا:\n\nندين بشدة استمرار الهجمات الحوثية غير المقبولة ضد السعودية، والتي تستهدف البنية التحتية المدنية."
-      },
-      "source": {
-        "name": {
-          "en": "@SaudiNews50",
-          "ar": "@SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130961587624120374"
-      },
-      "publishedAt": "2026-12-10T09:43:28Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2130960369078407598",
-      "category": "saudi",
-      "title": {
-        "en": "ترقب لتساقط الثلوج..\n\nمنخفض قطبي محمّل بالثلوج يقترب من شمال السعودية، خلال الأسبوع القادم.\n\n(المختص عبدالله الحربي)\n\n- https://t.co/tSeJxmsTOz",
-        "ar": "ترقب لتساقط الثلوج..\n\nمنخفض قطبي محمّل بالثلوج يقترب من شمال السعودية، خلال الأسبوع القادم.\n\n(المختص عبدالله الحربي)\n\n- https://t.co/tSeJxmsTOz"
-      },
-      "summary": {
-        "en": "ترقب لتساقط الثلوج..\n\nمنخفض قطبي محمّل بالثلوج يقترب من شمال السعودية، خلال الأسبوع القادم.\n\n(المختص عبدالله الحربي)\n\n- https://t.co/tSeJxmsTOz",
-        "ar": "ترقب لتساقط الثلوج..\n\nمنخفض قطبي محمّل بالثلوج يقترب من شمال السعودية، خلال الأسبوع القادم.\n\n(المختص عبدالله الحربي)\n\n- https://t.co/tSeJxmsTOz"
-      },
-      "source": {
-        "name": {
-          "en": "@SaudiNews50",
-          "ar": "@SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130960369078407598"
-      },
-      "publishedAt": "2026-12-10T09:38:37Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZKxKBQWUAA7ZAw.jpg"
-    },
-    {
-      "id": "s-20261210-yuphora-tech",
-      "category": "tech",
-      "title": {
-        "en": "NemesIIS attacks spread, HCP Terraform breached, and more",
-        "ar": "NemesIIS attacks spread, HCP Terraform breached, and more"
-      },
-      "summary": {
-        "en": "Britain's competition watchdog takes on Meta over rival AI agents in WhatsApp, Nvidia's late filing lists its troubles, and Oura's ring patent loses a round.",
-        "ar": "Britain's competition watchdog takes on Meta over rival AI agents in WhatsApp, Nvidia's late filing lists its troubles, and Oura's ring patent loses a round."
-      },
-      "source": {
-        "name": {
-          "en": "Yuphora",
-          "ar": "Yuphora"
-        },
-        "url": "https://yuphora.com/news/tech-news-roundup-2026-12-10"
-      },
-      "publishedAt": "2026-12-10T09:38:00Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://yuphora.com/news/tech-news-roundup-2026-12-10/opengraph-image-5nvrt4/card?eb9a84feeed87339"
-    },
-    {
-      "id": "s-2130954968840491389",
-      "category": "politics",
-      "title": {
-        "en": "تقدم جديد في النووي السعودي الأمريكي..\n\nمجلس الشيوخ الأمريكي يصوّت لصالح تقدم التعاون النووي مع الرياض:\n\n• المملكة ترحب بنتيجة تصويت مجلس الشيوخ الأمريكي التي تتيح المضي قدمًا في اتفاقية التعاون النووي المدني بين البلدين.\n\n• المملكة ملتزمة بالاستخدامات السلمية للطاقة النووية وفق أعلى المعايير الدولية للسلامة والأمن النوويين وعدم الانتشار.\n\n• الاتفاقية تعزز المصالح الاستراتيجية والاقتصادية المشتركة.\n\n• الاتفاقية تفتح آفاقًا جديدة للشركات والعمال الأمريكيين والابتكار التكنولوجي.\n\n• دعم أمن الطاقة في المملكة وتنويع اقتصادها وتحقيق النمو المستدام وفق رؤية 2030.\n\n• الاتفاقية تشكّل محطة بارزة في شراكة استراتيجية راسخة تمتد لأكثر من 8 عقود.\n\n(السفارة السعودية في أمريكا)\n\n-",
-        "ar": "تقدم جديد في النووي السعودي الأمريكي..\n\nمجلس الشيوخ الأمريكي يصوّت لصالح تقدم التعاون النووي مع الرياض:\n\n• المملكة ترحب بنتيجة تصويت مجلس الشيوخ الأمريكي التي تتيح المضي قدمًا في اتفاقية التعاون النووي المدني بين البلدين.\n\n• المملكة ملتزمة بالاستخدامات السلمية للطاقة النووية وفق أعلى المعايير الدولية للسلامة والأمن النوويين وعدم الانتشار.\n\n• الاتفاقية تعزز المصالح الاستراتيجية والاقتصادية المشتركة.\n\n• الاتفاقية تفتح آفاقًا جديدة للشركات والعمال الأمريكيين والابتكار التكنولوجي.\n\n• دعم أمن الطاقة في المملكة وتنويع اقتصادها وتحقيق النمو المستدام وفق رؤية 2030.\n\n• الاتفاقية تشكّل محطة بارزة في شراكة استراتيجية راسخة تمتد لأكثر من 8 عقود.\n\n(السفارة السعودية في أمريكا)\n\n-"
-      },
-      "summary": {
-        "en": "تقدم جديد في النووي السعودي الأمريكي..\n\nمجلس الشيوخ الأمريكي يصوّت لصالح تقدم التعاون النووي مع الرياض:\n\n• المملكة ترحب بنتيجة تصويت مجلس الشيوخ الأمريكي التي تتيح المضي قدمًا في اتفاقية التعاون النووي المدني بين البلدين.\n\n• المملكة ملتزمة بالاستخدامات السلمية للطاقة النووية وفق أعلى المعايير الدولية للسلامة والأمن النوويين وعدم الانتشار.\n\n• الاتفاقية تعزز المصالح الاستراتيجية والاقتصادية المشتركة.\n\n• الاتفاقية تفتح آفاقًا جديدة للشركات والعمال الأمريكيين والابتكار التكنولوجي.\n\n• دعم أمن الطاقة في المملكة وتنويع اقتصادها وتحقيق النمو المستدام وفق رؤية 2030.\n\n• الاتفاقية تشكّل محطة بارزة في شراكة استراتيجية راسخة تمتد لأكثر من 8 عقود.\n\n(السفارة السعودية في أمريكا)\n\n-",
-        "ar": "تقدم جديد في النووي السعودي الأمريكي..\n\nمجلس الشيوخ الأمريكي يصوّت لصالح تقدم التعاون النووي مع الرياض:\n\n• المملكة ترحب بنتيجة تصويت مجلس الشيوخ الأمريكي التي تتيح المضي قدمًا في اتفاقية التعاون النووي المدني بين البلدين.\n\n• المملكة ملتزمة بالاستخدامات السلمية للطاقة النووية وفق أعلى المعايير الدولية للسلامة والأمن النوويين وعدم الانتشار.\n\n• الاتفاقية تعزز المصالح الاستراتيجية والاقتصادية المشتركة.\n\n• الاتفاقية تفتح آفاقًا جديدة للشركات والعمال الأمريكيين والابتكار التكنولوجي.\n\n• دعم أمن الطاقة في المملكة وتنويع اقتصادها وتحقيق النمو المستدام وفق رؤية 2030.\n\n• الاتفاقية تشكّل محطة بارزة في شراكة استراتيجية راسخة تمتد لأكثر من 8 عقود.\n\n(السفارة السعودية في أمريكا)\n\n-"
-      },
-      "source": {
-        "name": {
-          "en": "@SaudiNews50",
-          "ar": "@SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130954968840491389"
-      },
-      "publishedAt": "2026-12-10T09:17:10Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZKsP1CXUAA-KLe.jpg"
-    },
-    {
-      "id": "s-2130952923484168396",
-      "category": "politics",
-      "title": {
-        "en": "القوات المسلحة اليمنية تحبط هجومًا حوثيًا عنيفًا استمر لساعات غرب مدينة تعز.",
-        "ar": "القوات المسلحة اليمنية تحبط هجومًا حوثيًا عنيفًا استمر لساعات غرب مدينة تعز."
-      },
-      "summary": {
-        "en": "القوات المسلحة اليمنية تحبط هجومًا حوثيًا عنيفًا استمر لساعات غرب مدينة تعز.",
-        "ar": "القوات المسلحة اليمنية تحبط هجومًا حوثيًا عنيفًا استمر لساعات غرب مدينة تعز."
-      },
-      "source": {
-        "name": {
-          "en": "@SaudiNews50",
-          "ar": "@SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130952923484168396"
-      },
-      "publishedAt": "2026-12-10T09:09:02Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-hf-ling32",
-      "category": "ai",
-      "title": {
-        "en": "inclusionAI/Ling-3.2-flash",
-        "ar": "inclusionAI/Ling-3.2-flash"
-      },
-      "summary": {
-        "en": "We introduce Ling-3.2-flash, a native multimodal mixture-of-experts model with 560B total parameters and 25B active per token. It supports text, image, and video inputs in a 1M-token context window.",
-        "ar": "We introduce Ling-3.2-flash, a native multimodal mixture-of-experts model with 560B total parameters and 25B active per token. It supports text, image, and video inputs in a 1M-token context window."
-      },
-      "source": {
-        "name": {
-          "en": "Hugging Face",
-          "ar": "Hugging Face"
-        },
-        "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash"
-      },
-      "publishedAt": "2026-12-10T12:00:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/Ling-3.2-flash.png"
-    },
-    {
-      "id": "s-20261210-twa-vllm035",
-      "category": "ai",
-      "title": {
-        "en": "vLLM 0.35's MXFP4 Cache Cuts Row Storage 73.4%",
-        "ar": "vLLM 0.35's MXFP4 Cache Cuts Row Storage 73.4%"
-      },
-      "summary": {
-        "en": "vLLM's ROCm MXFP4 cache stores a 512-value NoPE row in 272 bytes versus 1,024 for BF16. Qualify the backend and quality before using that capacity.",
-        "ar": "vLLM's ROCm MXFP4 cache stores a 512-value NoPE row in 272 bytes versus 1,024 for BF16. Qualify the backend and quality before using that capacity."
-      },
-      "source": {
-        "name": {
-          "en": "The Weighted Average",
-          "ar": "The Weighted Average"
-        },
-        "url": "https://theweightedaverage.com/posts/2026-12-10-vllm035-mxfp4-cache-row-budget/"
-      },
-      "publishedAt": "2026-12-10T12:00:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2130950401612488961",
-      "category": "economy",
-      "title": {
-        "en": "وكالة التصنيف الائتماني العالمية \"ستاندرد آند بورز\":\n\nنمو الاقتصاد السعودي بنسبة 7.3% خلال عام 2027، مدعومًا بتعافي الإنتاج والصادرات النفطية وقوة الطلب المحلي ونمو القطاع غير النفطي.\n\n- https://t.co/DbdAbQEYoE",
-        "ar": "وكالة التصنيف الائتماني العالمية \"ستاندرد آند بورز\":\n\nنمو الاقتصاد السعودي بنسبة 7.3% خلال عام 2027، مدعومًا بتعافي الإنتاج والصادرات النفطية وقوة الطلب المحلي ونمو القطاع غير النفطي.\n\n- https://t.co/DbdAbQEYoE"
-      },
-      "summary": {
-        "en": "وكالة التصنيف الائتماني العالمية \"ستاندرد آند بورز\":\n\nنمو الاقتصاد السعودي بنسبة 7.3% خلال عام 2027، مدعومًا بتعافي الإنتاج والصادرات النفطية وقوة الطلب المحلي ونمو القطاع غير النفطي.\n\n- https://t.co/DbdAbQEYoE",
-        "ar": "وكالة التصنيف الائتماني العالمية \"ستاندرد آند بورز\":\n\nنمو الاقتصاد السعودي بنسبة 7.3% خلال عام 2027، مدعومًا بتعافي الإنتاج والصادرات النفطية وقوة الطلب المحلي ونمو القطاع غير النفطي.\n\n- https://t.co/DbdAbQEYoE"
-      },
-      "source": {
-        "name": {
-          "en": "@SaudiNews50",
-          "ar": "@SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130950401612488961"
-      },
-      "publishedAt": "2026-12-10T08:59:01Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZKoF6VWEAAbWkl.jpg"
-    },
-    {
-      "id": "s-2130945296666616186",
-      "category": "saudi",
-      "title": {
-        "en": "صباح شديد البرودة في العاصمة..\n\nالرياض تسجل اليوم درجة حرارة متدنية بلغت 7 درجات مئوية.\n\n- https://t.co/KgjEVZRDQt",
-        "ar": "صباح شديد البرودة في العاصمة..\n\nالرياض تسجل اليوم درجة حرارة متدنية بلغت 7 درجات مئوية.\n\n- https://t.co/KgjEVZRDQt"
-      },
-      "summary": {
-        "en": "صباح شديد البرودة في العاصمة..\n\nالرياض تسجل اليوم درجة حرارة متدنية بلغت 7 درجات مئوية.\n\n- https://t.co/KgjEVZRDQt",
-        "ar": "صباح شديد البرودة في العاصمة..\n\nالرياض تسجل اليوم درجة حرارة متدنية بلغت 7 درجات مئوية.\n\n- https://t.co/KgjEVZRDQt"
-      },
-      "source": {
-        "name": {
-          "en": "@SaudiNews50",
-          "ar": "@SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130945296666616186"
-      },
-      "publishedAt": "2026-12-10T08:38:44Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZKjcvFWgAAjTNy.jpg"
-    },
-    {
-      "id": "sports-2130940940781281709",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨🚨🚨🗣️ جوزيه مورينيو:\n\nلو كانت المباراة أمام فريق إسباني، لكان نصف الجماهير قد غادر الملعب بعد 10 دقائق.\n\nلكن إنجلترا مختلفة، المباريات تُلعب حتى الثانية الأخيرة.\n\nعندما يكون لاعبون مثل بيلينغهام ومبابي وديوماندي في يومهم، لا أحد يستطيع إيقافهم. https://t.co/PkEAbKV5ib",
-        "ar": "🚨🚨🚨🚨🚨🗣️ جوزيه مورينيو:\n\nلو كانت المباراة أمام فريق إسباني، لكان نصف الجماهير قد غادر الملعب بعد 10 دقائق.\n\nلكن إنجلترا مختلفة، المباريات تُلعب حتى الثانية الأخيرة.\n\nعندما يكون لاعبون مثل بيلينغهام ومبابي وديوماندي في يومهم، لا أحد يستطيع إيقافهم. https://t.co/PkEAbKV5ib"
-      },
-      "summary": {
-        "en": "🚨🚨🚨🚨🚨🗣️ جوزيه مورينيو:\n\nلو كانت المباراة أمام فريق إسباني، لكان نصف الجماهير قد غادر الملعب بعد 10 دقائق.\n\nلكن إنجلترا مختلفة، المباريات تُلعب حتى الثانية الأخيرة.\n\nعندما يكون لاعبون مثل بيلينغهام ومبابي وديوماندي في يومهم، لا أحد يستطيع إيقافهم. https://t.co/PkEAbKV5ib",
-        "ar": "🚨🚨🚨🚨🚨🗣️ جوزيه مورينيو:\n\nلو كانت المباراة أمام فريق إسباني، لكان نصف الجماهير قد غادر الملعب بعد 10 دقائق.\n\nلكن إنجلترا مختلفة، المباريات تُلعب حتى الثانية الأخيرة.\n\nعندما يكون لاعبون مثل بيلينغهام ومبابي وديوماندي في يومهم، لا أحد يستطيع إيقافهم. https://t.co/PkEAbKV5ib"
-      },
-      "source": {
-        "name": {
-          "en": "سهم (@1SMi_)",
-          "ar": "سهم (@1SMi_)"
-        },
-        "url": "https://x.com/1SMi_/status/2130940940781281709"
-      },
-      "publishedAt": "2026-12-10T11:21:25+03:00",
-      "image": "https://pbs.twimg.com/media/HZKffNHXcAAe8aZ.jpg",
       "author": {
         "en": "",
         "ar": ""
