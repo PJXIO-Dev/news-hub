@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-13T00:04:33+03:00",
+  "lastUpdated": "2026-12-13T06:58:13+03:00",
   "alerts": [
+    {
+      "id": "a-2131898303503540403",
+      "title": {
+        "en": "عاجل:\n\nالآن دوي انفجارات في الحديدة.",
+        "ar": "عاجل:\n\nالآن دوي انفجارات في الحديدة."
+      },
+      "publishedAt": "2026-12-12T23:45:38Z"
+    },
     {
       "id": "a-2131827200794173940",
       "title": {
@@ -75,6 +83,947 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-20261213-0700-kitco-live",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,729.80 an ounce, up $47.60 (+1.29%)",
+        "ar": "Gold at $3,729.80 an ounce, up $47.60 (+1.29%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 12 2026 22:55 NY time (last updated 10:54 p.m. EST = 6:54 AM Riyadh, Dec 13; weekend, unchanged since Friday's close): $3,729.80/oz, +47.60 (+1.29%); ask 3,731.80; $119.92/g (+1.53). Day's range 3,640.90–3,741.10. Converted at the 3.75 SAR peg: SAR 13,986.75/oz (+178.50) and SAR 449.70/g.",
+        "ar": "Kitco spot bid, Dec 12 2026 22:55 NY time (last updated 10:54 p.m. EST = 6:54 AM Riyadh, Dec 13; weekend, unchanged since Friday's close): $3,729.80/oz, +47.60 (+1.29%); ask 3,731.80; $119.92/g (+1.53). Day's range 3,640.90–3,741.10. Converted at the 3.75 SAR peg: SAR 13,986.75/oz (+178.50) and SAR 449.70/g."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "Kitco"
+        },
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-13T03:54:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131958842829250633",
+      "category": "economy",
+      "title": {
+        "en": "مناقشات السوق السعودي ليوم الأحد 13 ديسمبر 2026\n\nأنهى مؤشر السوق الرئيسي – تاسي، جلسة الخميس الماضي، على ارتفاع بنسبة 0.2% ليغلق عند 10146 نقطة (+18 نقطة)، بتداولات بلغت قيمتها الإجمالية نحو 3 مليارات ريال.\n\nوفيما يخص الأسواق العالمية.. انخفض مؤشر \"داو جونز\" الصناعي، الجمعة https://t.co/3eQO3HFGhr",
+        "ar": "مناقشات السوق السعودي ليوم الأحد 13 ديسمبر 2026\n\nأنهى مؤشر السوق الرئيسي – تاسي، جلسة الخميس الماضي، على ارتفاع بنسبة 0.2% ليغلق عند 10146 نقطة (+18 نقطة)، بتداولات بلغت قيمتها الإجمالية نحو 3 مليارات ريال.\n\nوفيما يخص الأسواق العالمية.. انخفض مؤشر \"داو جونز\" الصناعي، الجمعة https://t.co/3eQO3HFGhr"
+      },
+      "summary": {
+        "en": "مناقشات السوق السعودي ليوم الأحد 13 ديسمبر 2026\n\nأنهى مؤشر السوق الرئيسي – تاسي، جلسة الخميس الماضي، على ارتفاع بنسبة 0.2% ليغلق عند 10146 نقطة (+18 نقطة)، بتداولات بلغت قيمتها الإجمالية نحو 3 مليارات ريال.\n\nوفيما يخص الأسواق العالمية.. انخفض مؤشر \"داو جونز\" الصناعي، الجمعة https://t.co/3eQO3HFGhr",
+        "ar": "مناقشات السوق السعودي ليوم الأحد 13 ديسمبر 2026\n\nأنهى مؤشر السوق الرئيسي – تاسي، جلسة الخميس الماضي، على ارتفاع بنسبة 0.2% ليغلق عند 10146 نقطة (+18 نقطة)، بتداولات بلغت قيمتها الإجمالية نحو 3 مليارات ريال.\n\nوفيما يخص الأسواق العالمية.. انخفض مؤشر \"داو جونز\" الصناعي، الجمعة https://t.co/3eQO3HFGhr"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Argaam",
+          "ar": "X · @Argaam"
+        },
+        "url": "https://x.com/Argaam/status/2131958842829250633"
+      },
+      "publishedAt": "2026-12-13T03:46:12Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZY9RQGXkAAWsa7.jpg"
+    },
+    {
+      "id": "s-2131954764229321125",
+      "category": "saudi",
+      "title": {
+        "en": "مع بداية هذا اليوم الدراسي .. الفصل الدراسي الأول يقترب من طي صفحاته متبقيا منه 3 أسابيع قبيل الاختبارات النهائية للفصل الدراسي الأول. https://t.co/zY5izqpBvx",
+        "ar": "مع بداية هذا اليوم الدراسي .. الفصل الدراسي الأول يقترب من طي صفحاته متبقيا منه 3 أسابيع قبيل الاختبارات النهائية للفصل الدراسي الأول. https://t.co/zY5izqpBvx"
+      },
+      "summary": {
+        "en": "مع بداية هذا اليوم الدراسي .. الفصل الدراسي الأول يقترب من طي صفحاته متبقيا منه 3 أسابيع قبيل الاختبارات النهائية للفصل الدراسي الأول. https://t.co/zY5izqpBvx",
+        "ar": "مع بداية هذا اليوم الدراسي .. الفصل الدراسي الأول يقترب من طي صفحاته متبقيا منه 3 أسابيع قبيل الاختبارات النهائية للفصل الدراسي الأول. https://t.co/zY5izqpBvx"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AbtTrend",
+          "ar": "X · @AbtTrend"
+        },
+        "url": "https://x.com/AbtTrend/status/2131954764229321125"
+      },
+      "publishedAt": "2026-12-13T03:30:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZXRr0EW0AAob5Q.jpg"
+    },
+    {
+      "id": "s-2131954009468756362",
+      "category": "ai",
+      "title": {
+        "en": "Can an LLM that loops over the same layers work as a retriever? 🔁\n\nLoop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers\nhttps://t.co/lT28lyHW1Z\n\n❓ What is Loop2Vec?\n💡 A way to turn depth-recurrent LLMs, which reapply a block of layers, into embedding retrievers. They add",
+        "ar": "Can an LLM that loops over the same layers work as a retriever? 🔁\n\nLoop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers\nhttps://t.co/lT28lyHW1Z\n\n❓ What is Loop2Vec?\n💡 A way to turn depth-recurrent LLMs, which reapply a block of layers, into embedding retrievers. They add"
+      },
+      "summary": {
+        "en": "Can an LLM that loops over the same layers work as a retriever? 🔁\n\nLoop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers\nhttps://t.co/lT28lyHW1Z\n\n❓ What is Loop2Vec?\n💡 A way to turn depth-recurrent LLMs, which reapply a block of layers, into embedding retrievers. They add",
+        "ar": "Can an LLM that loops over the same layers work as a retriever? 🔁\n\nLoop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers\nhttps://t.co/lT28lyHW1Z\n\n❓ What is Loop2Vec?\n💡 A way to turn depth-recurrent LLMs, which reapply a block of layers, into embedding retrievers. They add"
+      },
+      "source": {
+        "name": {
+          "en": "X · @cv_usk",
+          "ar": "X · @cv_usk"
+        },
+        "url": "https://x.com/cv_usk/status/2131954009468756362"
+      },
+      "publishedAt": "2026-12-13T03:27:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131953853633273954",
+      "category": "politics",
+      "title": {
+        "en": "ترامب: بوتين سيشارك بقمة العشرين بميامي عبر الفيديو https://t.co/IgZQ1fAEUc",
+        "ar": "ترامب: بوتين سيشارك بقمة العشرين بميامي عبر الفيديو https://t.co/IgZQ1fAEUc"
+      },
+      "summary": {
+        "en": "ترامب: بوتين سيشارك بقمة العشرين بميامي عبر الفيديو https://t.co/IgZQ1fAEUc",
+        "ar": "ترامب: بوتين سيشارك بقمة العشرين بميامي عبر الفيديو https://t.co/IgZQ1fAEUc"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya",
+          "ar": "X · @AlArabiya"
+        },
+        "url": "https://x.com/AlArabiya/status/2131953853633273954"
+      },
+      "publishedAt": "2026-12-13T03:26:23Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131952357588226414",
+      "category": "economy",
+      "title": {
+        "en": "قالت الولايات المتحدة إن المكسيك تتبع إجراءات وسياسات وممارسات \"تسهم في فائض هيكلي في الطاقة الإنتاجية والإنتاج\"، في نتيجة قد تؤدي إلى تصاعد التوترات قبيل قمة مجموعة العشرين الأسبوع المقبل، وفقا لـ \"بلومبرغ\"\n\n- مكسيكو سيتي ترفض الاتهامات وتؤكد ثقتها بالتوصل إلى اتفاق https://t.co/2Ja1hBLtPA",
+        "ar": "قالت الولايات المتحدة إن المكسيك تتبع إجراءات وسياسات وممارسات \"تسهم في فائض هيكلي في الطاقة الإنتاجية والإنتاج\"، في نتيجة قد تؤدي إلى تصاعد التوترات قبيل قمة مجموعة العشرين الأسبوع المقبل، وفقا لـ \"بلومبرغ\"\n\n- مكسيكو سيتي ترفض الاتهامات وتؤكد ثقتها بالتوصل إلى اتفاق https://t.co/2Ja1hBLtPA"
+      },
+      "summary": {
+        "en": "قالت الولايات المتحدة إن المكسيك تتبع إجراءات وسياسات وممارسات \"تسهم في فائض هيكلي في الطاقة الإنتاجية والإنتاج\"، في نتيجة قد تؤدي إلى تصاعد التوترات قبيل قمة مجموعة العشرين الأسبوع المقبل، وفقا لـ \"بلومبرغ\"\n\n- مكسيكو سيتي ترفض الاتهامات وتؤكد ثقتها بالتوصل إلى اتفاق https://t.co/2Ja1hBLtPA",
+        "ar": "قالت الولايات المتحدة إن المكسيك تتبع إجراءات وسياسات وممارسات \"تسهم في فائض هيكلي في الطاقة الإنتاجية والإنتاج\"، في نتيجة قد تؤدي إلى تصاعد التوترات قبيل قمة مجموعة العشرين الأسبوع المقبل، وفقا لـ \"بلومبرغ\"\n\n- مكسيكو سيتي ترفض الاتهامات وتؤكد ثقتها بالتوصل إلى اتفاق https://t.co/2Ja1hBLtPA"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aleqtisadiah",
+          "ar": "X · @aleqtisadiah"
+        },
+        "url": "https://x.com/aleqtisadiah/status/2131952357588226414"
+      },
+      "publishedAt": "2026-12-13T03:20:26Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZY3Qm2W8AAAuwD.jpg"
+    },
+    {
+      "id": "s-2131950295445860421",
+      "category": "politics",
+      "title": {
+        "en": "أعلن المركز الإعلامي للقوات المسلحة اليمنية أن الطيران الحربي نفّذ، السبت، 68 غارة جوية استهدفت مواقع وتجمعات للحوثيين في محافظة تعز، وطالت مخازن أسلحة ومراكز قيادة في جبهات غربي المدينة وصبر والجبهة الشرقية، إسناداً للعمليات البرية التي تخوضها القوات المسلحة، بمساندة المقاومة https://t.co/1vWaLwMhVk",
+        "ar": "أعلن المركز الإعلامي للقوات المسلحة اليمنية أن الطيران الحربي نفّذ، السبت، 68 غارة جوية استهدفت مواقع وتجمعات للحوثيين في محافظة تعز، وطالت مخازن أسلحة ومراكز قيادة في جبهات غربي المدينة وصبر والجبهة الشرقية، إسناداً للعمليات البرية التي تخوضها القوات المسلحة، بمساندة المقاومة https://t.co/1vWaLwMhVk"
+      },
+      "summary": {
+        "en": "أعلن المركز الإعلامي للقوات المسلحة اليمنية أن الطيران الحربي نفّذ، السبت، 68 غارة جوية استهدفت مواقع وتجمعات للحوثيين في محافظة تعز، وطالت مخازن أسلحة ومراكز قيادة في جبهات غربي المدينة وصبر والجبهة الشرقية، إسناداً للعمليات البرية التي تخوضها القوات المسلحة، بمساندة المقاومة https://t.co/1vWaLwMhVk",
+        "ar": "أعلن المركز الإعلامي للقوات المسلحة اليمنية أن الطيران الحربي نفّذ، السبت، 68 غارة جوية استهدفت مواقع وتجمعات للحوثيين في محافظة تعز، وطالت مخازن أسلحة ومراكز قيادة في جبهات غربي المدينة وصبر والجبهة الشرقية، إسناداً للعمليات البرية التي تخوضها القوات المسلحة، بمساندة المقاومة https://t.co/1vWaLwMhVk"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqNews",
+          "ar": "X · @AsharqNews"
+        },
+        "url": "https://x.com/AsharqNews/status/2131950295445860421"
+      },
+      "publishedAt": "2026-12-13T03:12:14Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZY1fp_WUAATbB7.jpg"
+    },
+    {
+      "id": "s-20261213-0700-anthropic-half-million",
+      "category": "ai",
+      "title": {
+        "en": "What half a million people want from AI — Your thoughts on AI",
+        "ar": "What half a million people want from AI — Your thoughts on AI"
+      },
+      "summary": {
+        "en": "In higher-income countries, people most often asked for safer AI. In lower-income countries, they tended to ask for cheaper, more accessible AI.",
+        "ar": "In higher-income countries, people most often asked for safer AI. In lower-income countries, they tended to ask for cheaper, more accessible AI."
+      },
+      "source": {
+        "name": {
+          "en": "Anthropic",
+          "ar": "Anthropic"
+        },
+        "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+      },
+      "publishedAt": "2026-12-13T03:11:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131949736299045095",
+      "category": "economy",
+      "title": {
+        "en": "قال نائب الرئيس الأميركي جي دي فانس، السبت، إن عصر العولمة انتهى، وإن الولايات المتحدة دخلت حقبة اقتصادية جديدة تقوم على تعزيز التصنيع المحلي وإعطاء الأولوية للعمال الأميركيين، في إطار ما وصفه بتبني نموذج اقتصادي جديد.\n\nالتفاصيل: https://t.co/svE7V85HTC https://t.co/EQ5ZzYkwwP",
+        "ar": "قال نائب الرئيس الأميركي جي دي فانس، السبت، إن عصر العولمة انتهى، وإن الولايات المتحدة دخلت حقبة اقتصادية جديدة تقوم على تعزيز التصنيع المحلي وإعطاء الأولوية للعمال الأميركيين، في إطار ما وصفه بتبني نموذج اقتصادي جديد.\n\nالتفاصيل: https://t.co/svE7V85HTC https://t.co/EQ5ZzYkwwP"
+      },
+      "summary": {
+        "en": "قال نائب الرئيس الأميركي جي دي فانس، السبت، إن عصر العولمة انتهى، وإن الولايات المتحدة دخلت حقبة اقتصادية جديدة تقوم على تعزيز التصنيع المحلي وإعطاء الأولوية للعمال الأميركيين، في إطار ما وصفه بتبني نموذج اقتصادي جديد.\n\nالتفاصيل: https://t.co/svE7V85HTC https://t.co/EQ5ZzYkwwP",
+        "ar": "قال نائب الرئيس الأميركي جي دي فانس، السبت، إن عصر العولمة انتهى، وإن الولايات المتحدة دخلت حقبة اقتصادية جديدة تقوم على تعزيز التصنيع المحلي وإعطاء الأولوية للعمال الأميركيين، في إطار ما وصفه بتبني نموذج اقتصادي جديد.\n\nالتفاصيل: https://t.co/svE7V85HTC https://t.co/EQ5ZzYkwwP"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqNews",
+          "ar": "X · @AsharqNews"
+        },
+        "url": "https://x.com/AsharqNews/status/2131949736299045095"
+      },
+      "publishedAt": "2026-12-13T03:10:01Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZY0_J8XoAA7lhH.jpg"
+    },
+    {
+      "id": "s-2131948593548271679",
+      "category": "sports",
+      "title": {
+        "en": "على خلفية ديربي النصر و الشباب والحالات التحكيمية الجدلية .. تراشق إعلامي كبير بين الناديين عبر منصة X. https://t.co/veFoQfJVMW",
+        "ar": "على خلفية ديربي النصر و الشباب والحالات التحكيمية الجدلية .. تراشق إعلامي كبير بين الناديين عبر منصة X. https://t.co/veFoQfJVMW"
+      },
+      "summary": {
+        "en": "على خلفية ديربي النصر و الشباب والحالات التحكيمية الجدلية .. تراشق إعلامي كبير بين الناديين عبر منصة X. https://t.co/veFoQfJVMW",
+        "ar": "على خلفية ديربي النصر و الشباب والحالات التحكيمية الجدلية .. تراشق إعلامي كبير بين الناديين عبر منصة X. https://t.co/veFoQfJVMW"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AbtTrend",
+          "ar": "X · @AbtTrend"
+        },
+        "url": "https://x.com/AbtTrend/status/2131948593548271679"
+      },
+      "publishedAt": "2026-12-13T03:05:29Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZYz7HIWwAAvkcF.jpg"
+    },
+    {
+      "id": "s-2131947216923197862",
+      "category": "politics",
+      "title": {
+        "en": "واشنطن تلوّح بخيارات عسكرية وتعرض التنحي والمنفى على قادة كوبا.. وترمب يصعّد الضغوط على هافانا بالعقوبات وقطع إمدادات النفط مستحضرًا مصير مادورو كورقة تهديد لتغيير النظام\n\n#العربية https://t.co/6KvoGZhdb5",
+        "ar": "واشنطن تلوّح بخيارات عسكرية وتعرض التنحي والمنفى على قادة كوبا.. وترمب يصعّد الضغوط على هافانا بالعقوبات وقطع إمدادات النفط مستحضرًا مصير مادورو كورقة تهديد لتغيير النظام\n\n#العربية https://t.co/6KvoGZhdb5"
+      },
+      "summary": {
+        "en": "واشنطن تلوّح بخيارات عسكرية وتعرض التنحي والمنفى على قادة كوبا.. وترمب يصعّد الضغوط على هافانا بالعقوبات وقطع إمدادات النفط مستحضرًا مصير مادورو كورقة تهديد لتغيير النظام\n\n#العربية https://t.co/6KvoGZhdb5",
+        "ar": "واشنطن تلوّح بخيارات عسكرية وتعرض التنحي والمنفى على قادة كوبا.. وترمب يصعّد الضغوط على هافانا بالعقوبات وقطع إمدادات النفط مستحضرًا مصير مادورو كورقة تهديد لتغيير النظام\n\n#العربية https://t.co/6KvoGZhdb5"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya",
+          "ar": "X · @AlArabiya"
+        },
+        "url": "https://x.com/AlArabiya/status/2131947216923197862"
+      },
+      "publishedAt": "2026-12-13T03:00:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZYKVoaWIAAQ46y.jpg"
+    },
+    {
+      "id": "s-2131938470658515310",
+      "category": "politics",
+      "title": {
+        "en": "اتهم الرئيس الأميركي دونالد ترمب نظيره الأوكراني فولوديمير زيلينسكي بعرقلة جهود إنهاء الحرب مع روسيا، وشكك في استعداد كييف للتوصل إلى تسوية، خلال اتصال هاتفي \"متوتر\" استمر 50 دقيقة، الجمعة، حثه خلاله على التوجه إلى موسكو للتفاوض مباشرة مع الرئيس الروسي فلاديمير بوتين، وفق ما https://t.co/zuE6dlX43F",
+        "ar": "اتهم الرئيس الأميركي دونالد ترمب نظيره الأوكراني فولوديمير زيلينسكي بعرقلة جهود إنهاء الحرب مع روسيا، وشكك في استعداد كييف للتوصل إلى تسوية، خلال اتصال هاتفي \"متوتر\" استمر 50 دقيقة، الجمعة، حثه خلاله على التوجه إلى موسكو للتفاوض مباشرة مع الرئيس الروسي فلاديمير بوتين، وفق ما https://t.co/zuE6dlX43F"
+      },
+      "summary": {
+        "en": "اتهم الرئيس الأميركي دونالد ترمب نظيره الأوكراني فولوديمير زيلينسكي بعرقلة جهود إنهاء الحرب مع روسيا، وشكك في استعداد كييف للتوصل إلى تسوية، خلال اتصال هاتفي \"متوتر\" استمر 50 دقيقة، الجمعة، حثه خلاله على التوجه إلى موسكو للتفاوض مباشرة مع الرئيس الروسي فلاديمير بوتين، وفق ما https://t.co/zuE6dlX43F",
+        "ar": "اتهم الرئيس الأميركي دونالد ترمب نظيره الأوكراني فولوديمير زيلينسكي بعرقلة جهود إنهاء الحرب مع روسيا، وشكك في استعداد كييف للتوصل إلى تسوية، خلال اتصال هاتفي \"متوتر\" استمر 50 دقيقة، الجمعة، حثه خلاله على التوجه إلى موسكو للتفاوض مباشرة مع الرئيس الروسي فلاديمير بوتين، وفق ما https://t.co/zuE6dlX43F"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqNews",
+          "ar": "X · @AsharqNews"
+        },
+        "url": "https://x.com/AsharqNews/status/2131938470658515310"
+      },
+      "publishedAt": "2026-12-13T02:25:15Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZYqvYEXAAANSWd.jpg"
+    },
+    {
+      "id": "s-2131937568870502566",
+      "category": "economy",
+      "title": {
+        "en": "أعلنت وزارة التجارة الصينية، السبت، أنها استدعت مسؤولين من شركة \"جنرال موتورز\" وشركات تصنيع سيارات أميركية أخرى، على خلفية مشروع قانون يهدف إلى فرض قيود على استيراد وإنتاج وبيع المركبات الصينية المتصلة بالإنترنت في الولايات المتحدة، محذرة من أي إجراءات من شأنها تقويض العلاقات https://t.co/sZYvs1t8X2",
+        "ar": "أعلنت وزارة التجارة الصينية، السبت، أنها استدعت مسؤولين من شركة \"جنرال موتورز\" وشركات تصنيع سيارات أميركية أخرى، على خلفية مشروع قانون يهدف إلى فرض قيود على استيراد وإنتاج وبيع المركبات الصينية المتصلة بالإنترنت في الولايات المتحدة، محذرة من أي إجراءات من شأنها تقويض العلاقات https://t.co/sZYvs1t8X2"
+      },
+      "summary": {
+        "en": "أعلنت وزارة التجارة الصينية، السبت، أنها استدعت مسؤولين من شركة \"جنرال موتورز\" وشركات تصنيع سيارات أميركية أخرى، على خلفية مشروع قانون يهدف إلى فرض قيود على استيراد وإنتاج وبيع المركبات الصينية المتصلة بالإنترنت في الولايات المتحدة، محذرة من أي إجراءات من شأنها تقويض العلاقات https://t.co/sZYvs1t8X2",
+        "ar": "أعلنت وزارة التجارة الصينية، السبت، أنها استدعت مسؤولين من شركة \"جنرال موتورز\" وشركات تصنيع سيارات أميركية أخرى، على خلفية مشروع قانون يهدف إلى فرض قيود على استيراد وإنتاج وبيع المركبات الصينية المتصلة بالإنترنت في الولايات المتحدة، محذرة من أي إجراءات من شأنها تقويض العلاقات https://t.co/sZYvs1t8X2"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqNews",
+          "ar": "X · @AsharqNews"
+        },
+        "url": "https://x.com/AsharqNews/status/2131937568870502566"
+      },
+      "publishedAt": "2026-12-13T02:21:40Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZYp64xWMAAqABp.jpg"
+    },
+    {
+      "id": "s-2131927592882110910",
+      "category": "sports",
+      "title": {
+        "en": "🚨 تدري اليوم وش بتتابع يا عزيزي الكروي!🚨\n\n😱😱😱😱😱😱😱🔥🔥🔥🔥🔥🔥🔥🔥🔥\n\n🇪🇸 ريال مدريد و اساسونا بـالسانتياغو برنابيو\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 ارسنال ضد بورنموث بملعب الامارات\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 مانشستر يونايتد ضد كريستال بالاس\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 برايتون ضد ايفرتون\n🇮🇹 ميلان ضد نابولي\n🇮🇹 لاتسيو ضد روما الديربي\n🇮🇹 انتر ضد تورينو",
+        "ar": "🚨 تدري اليوم وش بتتابع يا عزيزي الكروي!🚨\n\n😱😱😱😱😱😱😱🔥🔥🔥🔥🔥🔥🔥🔥🔥\n\n🇪🇸 ريال مدريد و اساسونا بـالسانتياغو برنابيو\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 ارسنال ضد بورنموث بملعب الامارات\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 مانشستر يونايتد ضد كريستال بالاس\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 برايتون ضد ايفرتون\n🇮🇹 ميلان ضد نابولي\n🇮🇹 لاتسيو ضد روما الديربي\n🇮🇹 انتر ضد تورينو"
+      },
+      "summary": {
+        "en": "🚨 تدري اليوم وش بتتابع يا عزيزي الكروي!🚨\n\n😱😱😱😱😱😱😱🔥🔥🔥🔥🔥🔥🔥🔥🔥\n\n🇪🇸 ريال مدريد و اساسونا بـالسانتياغو برنابيو\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 ارسنال ضد بورنموث بملعب الامارات\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 مانشستر يونايتد ضد كريستال بالاس\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 برايتون ضد ايفرتون\n🇮🇹 ميلان ضد نابولي\n🇮🇹 لاتسيو ضد روما الديربي\n🇮🇹 انتر ضد تورينو",
+        "ar": "🚨 تدري اليوم وش بتتابع يا عزيزي الكروي!🚨\n\n😱😱😱😱😱😱😱🔥🔥🔥🔥🔥🔥🔥🔥🔥\n\n🇪🇸 ريال مدريد و اساسونا بـالسانتياغو برنابيو\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 ارسنال ضد بورنموث بملعب الامارات\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 مانشستر يونايتد ضد كريستال بالاس\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 برايتون ضد ايفرتون\n🇮🇹 ميلان ضد نابولي\n🇮🇹 لاتسيو ضد روما الديربي\n🇮🇹 انتر ضد تورينو"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131927592882110910"
+      },
+      "publishedAt": "2026-12-13T01:42:02Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131921085520101875",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\nاراء بعض المحليين التحكيميين حول تدخل كريستيانو رونالدو بالكوع على توماس بارتي 😱😱😱😱😱:\n\n• محمد كمال ريشة : كرت أصفر ثاني وطرد ❌\n\n• سمير عثمان : كرت أصفر ثاني وطرد ❌\n\n• أحمد الكاف : كرت أصفر ثاني وطرد ❌\n\n• جمال الغندور : كرت أصفر ثاني",
+        "ar": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\nاراء بعض المحليين التحكيميين حول تدخل كريستيانو رونالدو بالكوع على توماس بارتي 😱😱😱😱😱:\n\n• محمد كمال ريشة : كرت أصفر ثاني وطرد ❌\n\n• سمير عثمان : كرت أصفر ثاني وطرد ❌\n\n• أحمد الكاف : كرت أصفر ثاني وطرد ❌\n\n• جمال الغندور : كرت أصفر ثاني"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\nاراء بعض المحليين التحكيميين حول تدخل كريستيانو رونالدو بالكوع على توماس بارتي 😱😱😱😱😱:\n\n• محمد كمال ريشة : كرت أصفر ثاني وطرد ❌\n\n• سمير عثمان : كرت أصفر ثاني وطرد ❌\n\n• أحمد الكاف : كرت أصفر ثاني وطرد ❌\n\n• جمال الغندور : كرت أصفر ثاني",
+        "ar": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\nاراء بعض المحليين التحكيميين حول تدخل كريستيانو رونالدو بالكوع على توماس بارتي 😱😱😱😱😱:\n\n• محمد كمال ريشة : كرت أصفر ثاني وطرد ❌\n\n• سمير عثمان : كرت أصفر ثاني وطرد ❌\n\n• أحمد الكاف : كرت أصفر ثاني وطرد ❌\n\n• جمال الغندور : كرت أصفر ثاني"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131921085520101875"
+      },
+      "publishedAt": "2026-12-13T01:16:10Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131805424374489089/img/ST5KhwbsxVGJKos9.jpg",
+      "video": "https://video.twimg.com/amplify_video/2131805424374489089/vid/avc1/720x1280/FyhfKkV7p59P5fMK.mp4"
+    },
+    {
+      "id": "s-2131915813024051210",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🚨🗣️ مورينهو: \n\nفي أحد أنجح الفرق التي درّبتها، كان لدي لاعبان لا يتحدثان مع بعضهما إطلاقاً\n\nلم يكونا يتبادلان حتى تحية «صباح الخير» أو «مساء الخير»!!!!\n\n😨😨😨😨😨😨🔥🔥🔥🔥🔥🔥🔥🔥 https://t.co/IlMABPwToR",
+        "ar": "🚨🚨🚨🚨🚨🗣️ مورينهو: \n\nفي أحد أنجح الفرق التي درّبتها، كان لدي لاعبان لا يتحدثان مع بعضهما إطلاقاً\n\nلم يكونا يتبادلان حتى تحية «صباح الخير» أو «مساء الخير»!!!!\n\n😨😨😨😨😨😨🔥🔥🔥🔥🔥🔥🔥🔥 https://t.co/IlMABPwToR"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🚨🗣️ مورينهو: \n\nفي أحد أنجح الفرق التي درّبتها، كان لدي لاعبان لا يتحدثان مع بعضهما إطلاقاً\n\nلم يكونا يتبادلان حتى تحية «صباح الخير» أو «مساء الخير»!!!!\n\n😨😨😨😨😨😨🔥🔥🔥🔥🔥🔥🔥🔥 https://t.co/IlMABPwToR",
+        "ar": "🚨🚨🚨🚨🚨🗣️ مورينهو: \n\nفي أحد أنجح الفرق التي درّبتها، كان لدي لاعبان لا يتحدثان مع بعضهما إطلاقاً\n\nلم يكونا يتبادلان حتى تحية «صباح الخير» أو «مساء الخير»!!!!\n\n😨😨😨😨😨😨🔥🔥🔥🔥🔥🔥🔥🔥 https://t.co/IlMABPwToR"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131915813024051210"
+      },
+      "publishedAt": "2026-12-13T00:55:13Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131859927907872768/img/VAe5wmJ6o0ngj9dm.jpg",
+      "video": "https://video.twimg.com/amplify_video/2131859927907872768/vid/avc1/720x1280/FnRwCfpeHrM8loje.mp4"
+    },
+    {
+      "id": "s-2131913981426340096",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\nمباريات الهلال القادمة في دوري روشن :\n\n• أمام أبها — طاقم تحكيم أجنبي.\n\n• أمام الرياض — طاقم تحكيم أجنبي.\n\n• أمام  النصر — رفع طلب لاستقطاب طاقم تحكيم أجنبي بالكامل.\n\n@khald_63 https://t.co/93sC7ga8IX",
+        "ar": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\nمباريات الهلال القادمة في دوري روشن :\n\n• أمام أبها — طاقم تحكيم أجنبي.\n\n• أمام الرياض — طاقم تحكيم أجنبي.\n\n• أمام  النصر — رفع طلب لاستقطاب طاقم تحكيم أجنبي بالكامل.\n\n@khald_63 https://t.co/93sC7ga8IX"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\nمباريات الهلال القادمة في دوري روشن :\n\n• أمام أبها — طاقم تحكيم أجنبي.\n\n• أمام الرياض — طاقم تحكيم أجنبي.\n\n• أمام  النصر — رفع طلب لاستقطاب طاقم تحكيم أجنبي بالكامل.\n\n@khald_63 https://t.co/93sC7ga8IX",
+        "ar": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\nمباريات الهلال القادمة في دوري روشن :\n\n• أمام أبها — طاقم تحكيم أجنبي.\n\n• أمام الرياض — طاقم تحكيم أجنبي.\n\n• أمام  النصر — رفع طلب لاستقطاب طاقم تحكيم أجنبي بالكامل.\n\n@khald_63 https://t.co/93sC7ga8IX"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131913981426340096"
+      },
+      "publishedAt": "2026-12-13T00:47:56Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZYUdwFXoAA0CI4.jpg"
+    },
+    {
+      "id": "s-2131902334208819645",
+      "category": "tech",
+      "title": {
+        "en": "The deliberately rude Ex-Bot is meant to stop you from contacting a former flame. Could it help me move on? https://t.co/VmUz6rywRj",
+        "ar": "The deliberately rude Ex-Bot is meant to stop you from contacting a former flame. Could it help me move on? https://t.co/VmUz6rywRj"
+      },
+      "summary": {
+        "en": "The deliberately rude Ex-Bot is meant to stop you from contacting a former flame. Could it help me move on? https://t.co/VmUz6rywRj",
+        "ar": "The deliberately rude Ex-Bot is meant to stop you from contacting a former flame. Could it help me move on? https://t.co/VmUz6rywRj"
+      },
+      "source": {
+        "name": {
+          "en": "X · @WIRED",
+          "ar": "X · @WIRED"
+        },
+        "url": "https://x.com/WIRED/status/2131902334208819645"
+      },
+      "publishedAt": "2026-12-13T00:01:39Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131898303503540403",
+      "category": "politics",
+      "title": {
+        "en": "عاجل:\n\nالآن دوي انفجارات في الحديدة.",
+        "ar": "عاجل:\n\nالآن دوي انفجارات في الحديدة."
+      },
+      "summary": {
+        "en": "عاجل:\n\nالآن دوي انفجارات في الحديدة.",
+        "ar": "عاجل:\n\nالآن دوي انفجارات في الحديدة."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131898303503540403"
+      },
+      "publishedAt": "2026-12-12T23:45:38Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131895783750611289",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨 عـااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااجل / \n\nرئيس الشباب يعلن بإنه سيتم إتخاذ الاجراءات القانونية ضد المركز الإعلامي بنادي النصر بسبب وضع شعار الشباب في مكان غير لائق!!!!\n\n😱😱😱😱😱😱😱😱😱😱💣💣💣💣💣💣 https://t.co/7wovgKpml3",
+        "ar": "🚨🚨 عـااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااجل / \n\nرئيس الشباب يعلن بإنه سيتم إتخاذ الاجراءات القانونية ضد المركز الإعلامي بنادي النصر بسبب وضع شعار الشباب في مكان غير لائق!!!!\n\n😱😱😱😱😱😱😱😱😱😱💣💣💣💣💣💣 https://t.co/7wovgKpml3"
+      },
+      "summary": {
+        "en": "🚨🚨 عـااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااجل / \n\nرئيس الشباب يعلن بإنه سيتم إتخاذ الاجراءات القانونية ضد المركز الإعلامي بنادي النصر بسبب وضع شعار الشباب في مكان غير لائق!!!!\n\n😱😱😱😱😱😱😱😱😱😱💣💣💣💣💣💣 https://t.co/7wovgKpml3",
+        "ar": "🚨🚨 عـااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااجل / \n\nرئيس الشباب يعلن بإنه سيتم إتخاذ الاجراءات القانونية ضد المركز الإعلامي بنادي النصر بسبب وضع شعار الشباب في مكان غير لائق!!!!\n\n😱😱😱😱😱😱😱😱😱😱💣💣💣💣💣💣 https://t.co/7wovgKpml3"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2131895783750611289"
+      },
+      "publishedAt": "2026-12-12T23:35:38Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZYD6LjWwAAh-dl.jpg"
+    },
+    {
+      "id": "s-2131894485692936223",
+      "category": "tech",
+      "title": {
+        "en": "New features in Google's December 2026 Googlebook update include a revamped Text app, better Files functionality and a range of bug fixes. https://t.co/SMdjOarPPS",
+        "ar": "New features in Google's December 2026 Googlebook update include a revamped Text app, better Files functionality and a range of bug fixes. https://t.co/SMdjOarPPS"
+      },
+      "summary": {
+        "en": "New features in Google's December 2026 Googlebook update include a revamped Text app, better Files functionality and a range of bug fixes. https://t.co/SMdjOarPPS",
+        "ar": "New features in Google's December 2026 Googlebook update include a revamped Text app, better Files functionality and a range of bug fixes. https://t.co/SMdjOarPPS"
+      },
+      "source": {
+        "name": {
+          "en": "X · @engadget",
+          "ar": "X · @engadget"
+        },
+        "url": "https://x.com/engadget/status/2131894485692936223"
+      },
+      "publishedAt": "2026-12-12T23:30:28Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZYCuMSXcAAXbeG.jpg"
+    },
+    {
+      "id": "s-2131888839744799008",
+      "category": "forwife",
+      "title": {
+        "en": "🤩😘🥰😍 https://t.co/p40qAjeYtm",
+        "ar": "🤩😘🥰😍 https://t.co/p40qAjeYtm"
+      },
+      "summary": {
+        "en": "🤩😘🥰😍 https://t.co/p40qAjeYtm",
+        "ar": "🤩😘🥰😍 https://t.co/p40qAjeYtm"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Bubududu27",
+          "ar": "X · @Bubududu27"
+        },
+        "url": "https://x.com/Bubududu27/status/2131888839744799008"
+      },
+      "publishedAt": "2026-12-12T23:08:02Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZX9mLeWoAAEt3w.jpg"
+    },
+    {
+      "id": "s-2131877049874681891",
+      "category": "saudi",
+      "title": {
+        "en": "امطار ضبا الان https://t.co/ChPHAS6Z9v",
+        "ar": "امطار ضبا الان https://t.co/ChPHAS6Z9v"
+      },
+      "summary": {
+        "en": "امطار ضبا الان https://t.co/ChPHAS6Z9v",
+        "ar": "امطار ضبا الان https://t.co/ChPHAS6Z9v"
+      },
+      "source": {
+        "name": {
+          "en": "X · @saudiweathergr",
+          "ar": "X · @saudiweathergr"
+        },
+        "url": "https://x.com/saudiweathergr/status/2131877049874681891"
+      },
+      "publishedAt": "2026-12-12T22:21:11Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131876954425184256/img/ZAlIF8BrSRuG634U.jpg",
+      "video": "https://video.twimg.com/amplify_video/2131876954425184256/vid/avc1/576x1024/HlmfZDMbUjKjwwAV.mp4"
+    },
+    {
+      "id": "s-2131874977985278277",
+      "category": "tech",
+      "title": {
+        "en": "Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their free time differently (@dkthomp)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their free time differently (@dkthomp)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their free time differently (@dkthomp)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their free time differently (@dkthomp)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2131874977985278277"
+      },
+      "publishedAt": "2026-12-12T22:12:57Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131868242738077844",
+      "category": "saudi",
+      "title": {
+        "en": "تسهيلات جديدة للنصاب التعليمي..\n\nالكشف عن ضوابط تخفيض النصاب للمعلمين والمعلمات:\n\n• تخفيض النصاب 50% لمدة سنة للمصابين بأمراض يُرجى شفاؤها، وفق تقدير اللجنة الطبية.\n\n• تخفيض النصاب 50% لمدة سنتين عند استمرار المرض، وفق ضوابط التقاعد المبكر.\n\n• جواز تخفيض نصاب المكلفين بمهمات تربوية، بحد أدنى 3 حصص.\n\n• جواز إعفاء المكلفين بالأعمال الإدارية من النصاب التعليمي.\n\n-",
+        "ar": "تسهيلات جديدة للنصاب التعليمي..\n\nالكشف عن ضوابط تخفيض النصاب للمعلمين والمعلمات:\n\n• تخفيض النصاب 50% لمدة سنة للمصابين بأمراض يُرجى شفاؤها، وفق تقدير اللجنة الطبية.\n\n• تخفيض النصاب 50% لمدة سنتين عند استمرار المرض، وفق ضوابط التقاعد المبكر.\n\n• جواز تخفيض نصاب المكلفين بمهمات تربوية، بحد أدنى 3 حصص.\n\n• جواز إعفاء المكلفين بالأعمال الإدارية من النصاب التعليمي.\n\n-"
+      },
+      "summary": {
+        "en": "تسهيلات جديدة للنصاب التعليمي..\n\nالكشف عن ضوابط تخفيض النصاب للمعلمين والمعلمات:\n\n• تخفيض النصاب 50% لمدة سنة للمصابين بأمراض يُرجى شفاؤها، وفق تقدير اللجنة الطبية.\n\n• تخفيض النصاب 50% لمدة سنتين عند استمرار المرض، وفق ضوابط التقاعد المبكر.\n\n• جواز تخفيض نصاب المكلفين بمهمات تربوية، بحد أدنى 3 حصص.\n\n• جواز إعفاء المكلفين بالأعمال الإدارية من النصاب التعليمي.\n\n-",
+        "ar": "تسهيلات جديدة للنصاب التعليمي..\n\nالكشف عن ضوابط تخفيض النصاب للمعلمين والمعلمات:\n\n• تخفيض النصاب 50% لمدة سنة للمصابين بأمراض يُرجى شفاؤها، وفق تقدير اللجنة الطبية.\n\n• تخفيض النصاب 50% لمدة سنتين عند استمرار المرض، وفق ضوابط التقاعد المبكر.\n\n• جواز تخفيض نصاب المكلفين بمهمات تربوية، بحد أدنى 3 حصص.\n\n• جواز إعفاء المكلفين بالأعمال الإدارية من النصاب التعليمي.\n\n-"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2131868242738077844"
+      },
+      "publishedAt": "2026-12-12T21:46:11Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZW5FIfWUAAxhgR.jpg"
+    },
+    {
+      "id": "s-2131866672030220572",
+      "category": "forwife",
+      "title": {
+        "en": "布布攒钱送包给一二🥰 https://t.co/wEwQV0lM6W",
+        "ar": "布布攒钱送包给一二🥰 https://t.co/wEwQV0lM6W"
+      },
+      "summary": {
+        "en": "布布攒钱送包给一二🥰 https://t.co/wEwQV0lM6W",
+        "ar": "布布攒钱送包给一二🥰 https://t.co/wEwQV0lM6W"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2131866672030220572"
+      },
+      "publishedAt": "2026-12-12T21:39:57Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131865978577235968/img/1eZ8OAIIzAZIKWFb.jpg",
+      "video": "https://video.twimg.com/amplify_video/2131865978577235968/vid/avc1/1280x720/-m5ad6_9x1jTSqet.mp4"
+    },
+    {
+      "id": "s-2131858477484310848",
+      "category": "saudi",
+      "title": {
+        "en": "ℹ️ \n\nتوقعات الامطار يوم الغد الاحد ( تراكيما )\n\nتنبيهات امطار متوسطه على شمال المملكه 🟠\nتنبيهات امطار خفيفه على منطقه المدينه المنوره\n\nالتغطيه على السناب 🤳 https://t.co/XV9dM6NoPY",
+        "ar": "ℹ️ \n\nتوقعات الامطار يوم الغد الاحد ( تراكيما )\n\nتنبيهات امطار متوسطه على شمال المملكه 🟠\nتنبيهات امطار خفيفه على منطقه المدينه المنوره\n\nالتغطيه على السناب 🤳 https://t.co/XV9dM6NoPY"
+      },
+      "summary": {
+        "en": "ℹ️ \n\nتوقعات الامطار يوم الغد الاحد ( تراكيما )\n\nتنبيهات امطار متوسطه على شمال المملكه 🟠\nتنبيهات امطار خفيفه على منطقه المدينه المنوره\n\nالتغطيه على السناب 🤳 https://t.co/XV9dM6NoPY",
+        "ar": "ℹ️ \n\nتوقعات الامطار يوم الغد الاحد ( تراكيما )\n\nتنبيهات امطار متوسطه على شمال المملكه 🟠\nتنبيهات امطار خفيفه على منطقه المدينه المنوره\n\nالتغطيه على السناب 🤳 https://t.co/XV9dM6NoPY"
+      },
+      "source": {
+        "name": {
+          "en": "X · @hem0o77",
+          "ar": "X · @hem0o77"
+        },
+        "url": "https://x.com/hem0o77/status/2131858477484310848"
+      },
+      "publishedAt": "2026-12-12T21:07:23Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZXhnM6WMAA2BVZ.jpg"
+    },
     {
       "id": "s-20261213-0000-gmt8-longcat-25",
       "category": "ai",
@@ -876,150 +1825,6 @@
       "comments": []
     },
     {
-      "id": "s-2131809954315026752",
-      "category": "forwife",
-      "title": {
-        "en": "I want to wake up like this in the mornings. https://t.co/5r6XIZmKTL",
-        "ar": "I want to wake up like this in the mornings. https://t.co/5r6XIZmKTL"
-      },
-      "summary": {
-        "en": "I want to wake up like this in the mornings. https://t.co/5r6XIZmKTL",
-        "ar": "I want to wake up like this in the mornings. https://t.co/5r6XIZmKTL"
-      },
-      "source": {
-        "name": {
-          "en": "X · @aureevielle",
-          "ar": "X · @aureevielle"
-        },
-        "url": "https://x.com/aureevielle/status/2131809954315026752"
-      },
-      "publishedAt": "2026-12-12T17:54:34Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2091634780898992128/img/_INDcPARx6x46fvM.jpg",
-      "video": "https://video.twimg.com/amplify_video/2091634780898992128/vid/avc1/576x1024/6hWNXBpbXIXWBUjU.mp4"
-    },
-    {
-      "id": "s-2131780731273691486",
-      "category": "forwife",
-      "title": {
-        "en": "窝本来想早点睡，可一闭眼，全是你。 https://t.co/YwOcMkoroT",
-        "ar": "窝本来想早点睡，可一闭眼，全是你。 https://t.co/YwOcMkoroT"
-      },
-      "summary": {
-        "en": "窝本来想早点睡，可一闭眼，全是你。 https://t.co/YwOcMkoroT",
-        "ar": "窝本来想早点睡，可一闭眼，全是你。 https://t.co/YwOcMkoroT"
-      },
-      "source": {
-        "name": {
-          "en": "X · @zzpsr",
-          "ar": "X · @zzpsr"
-        },
-        "url": "https://x.com/zzpsr/status/2131780731273691486"
-      },
-      "publishedAt": "2026-12-12T15:58:27Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2131780659068731392/img/3kuOX0Hf0df2L9gm.jpg",
-      "video": "https://video.twimg.com/amplify_video/2131780659068731392/vid/avc1/720x720/KUowc2Jrs6uasoUR.mp4"
-    },
-    {
-      "id": "s-2131614299592499578",
-      "category": "forwife",
-      "title": {
-        "en": "I will passionately kiss my loved one at least this way..  https://t.co/odJwXOggGg",
-        "ar": "I will passionately kiss my loved one at least this way..  https://t.co/odJwXOggGg"
-      },
-      "summary": {
-        "en": "I will passionately kiss my loved one at least this way..  https://t.co/odJwXOggGg",
-        "ar": "I will passionately kiss my loved one at least this way..  https://t.co/odJwXOggGg"
-      },
-      "source": {
-        "name": {
-          "en": "X · @aureevielle",
-          "ar": "X · @aureevielle"
-        },
-        "url": "https://x.com/aureevielle/status/2131614299592499578"
-      },
-      "publishedAt": "2026-12-12T04:57:07Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2130727017700048896/img/k-kfEJTwl4fj0ZY1.jpg",
-      "video": "https://video.twimg.com/amplify_video/2130727017700048896/vid/avc1/1018x720/LwaVdeLOTk4VIjAv.mp4"
-    },
-    {
-      "id": "s-2131418649839755651",
-      "category": "forwife",
-      "title": {
-        "en": "🥰😍🤩😘😍 https://t.co/EmNxeeu2KH",
-        "ar": "🥰😍🤩😘😍 https://t.co/EmNxeeu2KH"
-      },
-      "summary": {
-        "en": "🥰😍🤩😘😍 https://t.co/EmNxeeu2KH",
-        "ar": "🥰😍🤩😘😍 https://t.co/EmNxeeu2KH"
-      },
-      "source": {
-        "name": {
-          "en": "X · @Bubududu27",
-          "ar": "X · @Bubududu27"
-        },
-        "url": "https://x.com/Bubududu27/status/2131418649839755651"
-      },
-      "publishedAt": "2026-12-11T15:59:40Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2131418630508154880/img/lDkJFSXC4-V8F_tm.jpg",
-      "video": "https://video.twimg.com/amplify_video/2131418630508154880/vid/avc1/576x764/cIc-9UyusCXlYOAd.mp4"
-    },
-    {
       "id": "s-2131825068586246172",
       "category": "sports",
       "title": {
@@ -1191,6 +1996,41 @@
       },
       "comments": [],
       "image": "https://pbs.twimg.com/media/HZXBjSkXMAEYFK1.jpg"
+    },
+    {
+      "id": "s-2131821691219091595",
+      "category": "forwife",
+      "title": {
+        "en": "https://t.co/frOF2XPEbV",
+        "ar": "https://t.co/frOF2XPEbV"
+      },
+      "summary": {
+        "en": "https://t.co/frOF2XPEbV",
+        "ar": "https://t.co/frOF2XPEbV"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2131821691219091595"
+      },
+      "publishedAt": "2026-12-12T18:41:13Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZXAhu0WgAAVlA8.jpg"
     },
     {
       "id": "s-2131819123290063005",
@@ -1469,6 +2309,77 @@
       },
       "comments": [],
       "image": "https://pbs.twimg.com/media/HZWLtdtXAAEV73Z.jpg"
+    },
+    {
+      "id": "s-20261213-0700-thestar-oil-lowest-aug",
+      "category": "economy",
+      "title": {
+        "en": "Hoping for better times: Oil falls to lowest since Aug as US House votes to curb Iran war",
+        "ar": "Hoping for better times: Oil falls to lowest since Aug as US House votes to curb Iran war"
+      },
+      "summary": {
+        "en": "IEA reduces supply outlook, predicting smaller surplus next year; Lost investor confidence in AI boom also pressuring prices, analyst says",
+        "ar": "IEA reduces supply outlook, predicting smaller surplus next year; Lost investor confidence in AI boom also pressuring prices, analyst says"
+      },
+      "source": {
+        "name": {
+          "en": "The Star",
+          "ar": "The Star"
+        },
+        "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/12/hoping-for-better-times-oil-falls-to-lowest-since-aug-as-us-house-votes-to-curb-iran-war"
+      },
+      "publishedAt": "2026-12-12T17:55:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/12/4259601.jpg"
+    },
+    {
+      "id": "s-2131809954315026752",
+      "category": "forwife",
+      "title": {
+        "en": "I want to wake up like this in the mornings. https://t.co/5r6XIZmKTL",
+        "ar": "I want to wake up like this in the mornings. https://t.co/5r6XIZmKTL"
+      },
+      "summary": {
+        "en": "I want to wake up like this in the mornings. https://t.co/5r6XIZmKTL",
+        "ar": "I want to wake up like this in the mornings. https://t.co/5r6XIZmKTL"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2131809954315026752"
+      },
+      "publishedAt": "2026-12-12T17:54:34Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2091634780898992128/img/_INDcPARx6x46fvM.jpg",
+      "video": "https://video.twimg.com/amplify_video/2091634780898992128/vid/avc1/576x1024/6hWNXBpbXIXWBUjU.mp4"
     },
     {
       "id": "s-2131806498858717443",
@@ -1751,6 +2662,42 @@
       "image": "https://pbs.twimg.com/media/HZWuI9xXEAEivND.jpg"
     },
     {
+      "id": "s-2131798980610691331",
+      "category": "forwife",
+      "title": {
+        "en": "the warmth feeling of hugs 🫂🤗🥰 https://t.co/jZUyB8R0mX",
+        "ar": "the warmth feeling of hugs 🫂🤗🥰 https://t.co/jZUyB8R0mX"
+      },
+      "summary": {
+        "en": "the warmth feeling of hugs 🫂🤗🥰 https://t.co/jZUyB8R0mX",
+        "ar": "the warmth feeling of hugs 🫂🤗🥰 https://t.co/jZUyB8R0mX"
+      },
+      "source": {
+        "name": {
+          "en": "X · @chapps_h",
+          "ar": "X · @chapps_h"
+        },
+        "url": "https://x.com/chapps_h/status/2131798980610691331"
+      },
+      "publishedAt": "2026-12-12T17:10:58Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131798963783147520/img/RWyFcS2D_4_zpyht.jpg",
+      "video": "https://video.twimg.com/amplify_video/2131798963783147520/vid/avc1/1280x720/w5eUx6uGQDnla6zb.mp4"
+    },
+    {
       "id": "s-2131798332720787568",
       "category": "economy",
       "title": {
@@ -1960,6 +2907,42 @@
       "image": "https://pbs.twimg.com/media/HZWhI7mWoAEALLq.jpg"
     },
     {
+      "id": "s-2131781822556295188",
+      "category": "forwife",
+      "title": {
+        "en": "Caught in a sudden downpour with no umbrella? Nothing a mad dash home and a warm bear bath from Dudu can’t fix 🌧️🛁🐻🐼\nThe way Dudu takes care of Bubu after getting completely soaked is pure couple goals ✨💛\nFollow @bubududues for daily Bubu &amp; Dudu stories!\n#BubuAndDudu https://t.co/vQYDLdahme",
+        "ar": "Caught in a sudden downpour with no umbrella? Nothing a mad dash home and a warm bear bath from Dudu can’t fix 🌧️🛁🐻🐼\nThe way Dudu takes care of Bubu after getting completely soaked is pure couple goals ✨💛\nFollow @bubududues for daily Bubu &amp; Dudu stories!\n#BubuAndDudu https://t.co/vQYDLdahme"
+      },
+      "summary": {
+        "en": "Caught in a sudden downpour with no umbrella? Nothing a mad dash home and a warm bear bath from Dudu can’t fix 🌧️🛁🐻🐼\nThe way Dudu takes care of Bubu after getting completely soaked is pure couple goals ✨💛\nFollow @bubududues for daily Bubu &amp; Dudu stories!\n#BubuAndDudu https://t.co/vQYDLdahme",
+        "ar": "Caught in a sudden downpour with no umbrella? Nothing a mad dash home and a warm bear bath from Dudu can’t fix 🌧️🛁🐻🐼\nThe way Dudu takes care of Bubu after getting completely soaked is pure couple goals ✨💛\nFollow @bubududues for daily Bubu &amp; Dudu stories!\n#BubuAndDudu https://t.co/vQYDLdahme"
+      },
+      "source": {
+        "name": {
+          "en": "X · @bubududues",
+          "ar": "X · @bubududues"
+        },
+        "url": "https://x.com/bubududues/status/2131781822556295188"
+      },
+      "publishedAt": "2026-12-12T16:02:47Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131781431613677568/img/XwzvAAKzLYMkEIK5.jpg",
+      "video": "https://video.twimg.com/amplify_video/2131781431613677568/vid/avc1/720x720/lwpDirQr2OSbepxQ.mp4"
+    },
+    {
       "id": "s-2131781130189996458",
       "category": "tech",
       "title": {
@@ -1993,6 +2976,42 @@
       },
       "comments": [],
       "image": "https://pbs.twimg.com/media/HZUOrGcWgAAZ8Mw.jpg"
+    },
+    {
+      "id": "s-2131780731273691486",
+      "category": "forwife",
+      "title": {
+        "en": "窝本来想早点睡，可一闭眼，全是你。 https://t.co/YwOcMkoroT",
+        "ar": "窝本来想早点睡，可一闭眼，全是你。 https://t.co/YwOcMkoroT"
+      },
+      "summary": {
+        "en": "窝本来想早点睡，可一闭眼，全是你。 https://t.co/YwOcMkoroT",
+        "ar": "窝本来想早点睡，可一闭眼，全是你。 https://t.co/YwOcMkoroT"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2131780731273691486"
+      },
+      "publishedAt": "2026-12-12T15:58:27Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131780659068731392/img/3kuOX0Hf0df2L9gm.jpg",
+      "video": "https://video.twimg.com/amplify_video/2131780659068731392/vid/avc1/720x720/KUowc2Jrs6uasoUR.mp4"
     },
     {
       "id": "s-2131780303920501102",
@@ -3623,6 +4642,42 @@
       "comments": []
     },
     {
+      "id": "s-2131614299592499578",
+      "category": "forwife",
+      "title": {
+        "en": "I will passionately kiss my loved one at least this way..  https://t.co/odJwXOggGg",
+        "ar": "I will passionately kiss my loved one at least this way..  https://t.co/odJwXOggGg"
+      },
+      "summary": {
+        "en": "I will passionately kiss my loved one at least this way..  https://t.co/odJwXOggGg",
+        "ar": "I will passionately kiss my loved one at least this way..  https://t.co/odJwXOggGg"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2131614299592499578"
+      },
+      "publishedAt": "2026-12-12T04:57:07Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130727017700048896/img/k-kfEJTwl4fj0ZY1.jpg",
+      "video": "https://video.twimg.com/amplify_video/2130727017700048896/vid/avc1/1018x720/LwaVdeLOTk4VIjAv.mp4"
+    },
+    {
       "id": "s-20261212-0700-kitco-live",
       "category": "gold",
       "title": {
@@ -4944,6 +5999,42 @@
         "ar": []
       },
       "comments": []
+    },
+    {
+      "id": "s-2131418649839755651",
+      "category": "forwife",
+      "title": {
+        "en": "🥰😍🤩😘😍 https://t.co/EmNxeeu2KH",
+        "ar": "🥰😍🤩😘😍 https://t.co/EmNxeeu2KH"
+      },
+      "summary": {
+        "en": "🥰😍🤩😘😍 https://t.co/EmNxeeu2KH",
+        "ar": "🥰😍🤩😘😍 https://t.co/EmNxeeu2KH"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Bubududu27",
+          "ar": "X · @Bubududu27"
+        },
+        "url": "https://x.com/Bubududu27/status/2131418649839755651"
+      },
+      "publishedAt": "2026-12-11T15:59:40Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131418630508154880/img/lDkJFSXC4-V8F_tm.jpg",
+      "video": "https://video.twimg.com/amplify_video/2131418630508154880/vid/avc1/576x764/cIc-9UyusCXlYOAd.mp4"
     },
     {
       "id": "s-20261211-1900-kitco-live",
@@ -11083,528 +12174,6 @@
         "url": "https://www.kitco.com/charts/gold"
       },
       "publishedAt": "2026-12-10T06:59:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-oil-drifts-lower",
-      "category": "economy",
-      "title": {
-        "en": "Oil prices today: Crude slips as US stockpiles rise, stronger dollar weighs",
-        "ar": "Oil prices today: Crude slips as US stockpiles rise, stronger dollar weighs"
-      },
-      "summary": {
-        "en": "Oil prices edged lower in early trade on Thursday, extending losses from the previous session as rising US crude and fuel inventories pointed to ample supplies. A stronger US dollar also weighed on prices after the Federal Reserve raised interest rates and signalled further hikes next year.",
-        "ar": "Oil prices edged lower in early trade on Thursday, extending losses from the previous session as rising US crude and fuel inventories pointed to ample supplies. A stronger US dollar also weighed on prices after the Federal Reserve raised interest rates and signalled further hikes next year."
-      },
-      "source": {
-        "name": {
-          "en": "Times of India (Reuters data)",
-          "ar": "تايمز أوف إنديا (بيانات رويترز)"
-        },
-        "url": "https://timesofindia.indiatimes.com/business/international-business/oil-prices-today-crude-slips-as-us-stockpiles-rise-stronger-dollar-weighs/articleshow/136609874.cms"
-      },
-      "publishedAt": "2026-12-10T06:50:00+03:00",
-      "image": "https://static.toiimg.com/thumb/msid-136610218,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-dollar-firms-yen-low",
-      "category": "economy",
-      "title": {
-        "en": "Dollar firms after Fed's hawkish hike; weak yen spurs trader caution",
-        "ar": "Dollar firms after Fed's hawkish hike; weak yen spurs trader caution"
-      },
-      "summary": {
-        "en": "HONG KONG, Dec 10 : The dollar firmed against major peers on Thursday, edging back towards a 21-month peak, after the US Federal Reserve hiked interest rates overnight and signalled further policy tightening next year. The greenback's strength pressured the yen, sending it to a four-month low and pushing it further into the zone that traders see as raising the risk of intervention by Japanese officials. The Fed raised rates by 25 basis points to a range of 4.00 per cent-4.25 per cent in a unanimous decision, while new dot plot projections showed the central bank is likely to increase rates by at least another half a percentage point in 2027. Inflation and growth were also revised higher for next year.",
-        "ar": "HONG KONG, Dec 10 : The dollar firmed against major peers on Thursday, edging back towards a 21-month peak, after the US Federal Reserve hiked interest rates overnight and signalled further policy tightening next year. The greenback's strength pressured the yen, sending it to a four-month low and pushing it further into the zone that traders see as raising the risk of intervention by Japanese officials. The Fed raised rates by 25 basis points to a range of 4.00 per cent-4.25 per cent in a unanimous decision, while new dot plot projections showed the central bank is likely to increase rates by at least another half a percentage point in 2027. Inflation and growth were also revised higher for next year."
-      },
-      "source": {
-        "name": {
-          "en": "CNA (Reuters)",
-          "ar": "سي إن إيه (رويترز)"
-        },
-        "url": "https://www.channelnewsasia.com/business/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-6667511"
-      },
-      "publishedAt": "2026-12-10T06:01:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-asian-stocks-rise-fed",
-      "category": "economy",
-      "title": {
-        "en": "Asian stocks lifted by Fed rate optimism after latest hike",
-        "ar": "Asian stocks lifted by Fed rate optimism after latest hike"
-      },
-      "summary": {
-        "en": "Asian markets rose Thursday after the Federal Reserve lifted interest rates and signalled more to come, which investors took as a sign the bank would be able to bring down stubborn inflation.",
-        "ar": "Asian markets rose Thursday after the Federal Reserve lifted interest rates and signalled more to come, which investors took as a sign the bank would be able to bring down stubborn inflation."
-      },
-      "source": {
-        "name": {
-          "en": "Yahoo Finance (AFP)",
-          "ar": "ياهو فاينانس (فرانس برس)"
-        },
-        "url": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-lifted-fed-rate-023304729.html"
-      },
-      "publishedAt": "2026-12-10T05:33:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-gold-falls-three-week-high",
-      "category": "gold",
-      "title": {
-        "en": "Gold falls from three-week high as markets assess Fed decision",
-        "ar": "Gold falls from three-week high as markets assess Fed decision"
-      },
-      "summary": {
-        "en": "BENGALURU (Dec 10): Gold prices fell nearly 2% on Thursday, retreating from a three-week high hit in the previous session, as investors assessed the US Federal Reserve's interest-rate hike and signals of further tightening.",
-        "ar": "BENGALURU (Dec 10): Gold prices fell nearly 2% on Thursday, retreating from a three-week high hit in the previous session, as investors assessed the US Federal Reserve's interest-rate hike and signals of further tightening."
-      },
-      "source": {
-        "name": {
-          "en": "The Edge Malaysia (Reuters)",
-          "ar": "ذا إيدج ماليزيا (رويترز)"
-        },
-        "url": "https://theedgemalaysia.com/node/829156"
-      },
-      "publishedAt": "2026-12-10T05:00:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-nvidia-10q-risk-factors",
-      "category": "tech",
-      "title": {
-        "en": "Nvidia just issued a slew of new warnings about problems with its business",
-        "ar": "Nvidia just issued a slew of new warnings about problems with its business"
-      },
-      "summary": {
-        "en": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-        "ar": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
-      },
-      "source": {
-        "name": {
-          "en": "TechCrunch",
-          "ar": "تك كرانش"
-        },
-        "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
-      },
-      "publishedAt": "2026-12-10T03:38:00+03:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-taiz-strikes-sanaa-blast",
-      "category": "politics",
-      "title": {
-        "ar": "اليمن:\n\nغارات تستهدف تعزيزات حوثية عند المدخل الجنوبي لمدينة تعز المحاصرة.",
-        "en": "اليمن:\n\nغارات تستهدف تعزيزات حوثية عند المدخل الجنوبي لمدينة تعز المحاصرة."
-      },
-      "summary": {
-        "ar": "اليمن:\n\nغارات تستهدف تعزيزات حوثية عند المدخل الجنوبي لمدينة تعز المحاصرة.",
-        "en": "اليمن:\n\nغارات تستهدف تعزيزات حوثية عند المدخل الجنوبي لمدينة تعز المحاصرة."
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiNews50",
-          "ar": "إكس · @SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130815359829590044"
-      },
-      "publishedAt": "2026-12-10T03:02:25+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-hf-papers-opticslab",
-      "category": "ai",
-      "title": {
-        "en": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
-        "ar": "OpticsLab: Can LLM Agents Run Laboratory Experiments?"
-      },
-      "summary": {
-        "en": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis. Yet in experimental science a sound argument is not enough: answers must be won at the bench from noisy, imperfect instruments under a finite budget, and reported with an error bar that covers the truth. Moving evaluation from reasoning to hands-on experimentation, we introduce OpticsLab, an interactive benchmark testing whether LLM agents can run laboratory experiments.",
-        "ar": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis. Yet in experimental science a sound argument is not enough: answers must be won at the bench from noisy, imperfect instruments under a finite budget, and reported with an error bar that covers the truth. Moving evaluation from reasoning to hands-on experimentation, we introduce OpticsLab, an interactive benchmark testing whether LLM agents can run laboratory experiments."
-      },
-      "source": {
-        "name": {
-          "en": "Hugging Face Papers",
-          "ar": "أوراق هاغينغ فيس"
-        },
-        "url": "https://huggingface.co/papers/2612.13082"
-      },
-      "publishedAt": "2026-12-10T03:00:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "forwife-2130810022506766398",
-      "category": "forwife",
-      "title": {
-        "en": "At 3:39 AM, Dudu's stomach started hurting. He slipped out of bed quietly so Bubu wouldn't wake up…\nBut she did. She boiled water, made his medicine, and fed him sip by sip until he fell asleep again.\n#bubududu #toonora #couplegoals #truelove #midnightcare https://t.co/HnK7Ql7hZ0",
-        "ar": "At 3:39 AM, Dudu's stomach started hurting. He slipped out of bed quietly so Bubu wouldn't wake up…\nBut she did. She boiled water, made his medicine, and fed him sip by sip until he fell asleep again.\n#bubududu #toonora #couplegoals #truelove #midnightcare https://t.co/HnK7Ql7hZ0"
-      },
-      "summary": {
-        "en": "At 3:39 AM, Dudu's stomach started hurting. He slipped out of bed quietly so Bubu wouldn't wake up…\nBut she did. She boiled water, made his medicine, and fed him sip by sip until he fell asleep again.\n#bubududu #toonora #couplegoals #truelove #midnightcare https://t.co/HnK7Ql7hZ0",
-        "ar": "At 3:39 AM, Dudu's stomach started hurting. He slipped out of bed quietly so Bubu wouldn't wake up…\nBut she did. She boiled water, made his medicine, and fed him sip by sip until he fell asleep again.\n#bubududu #toonora #couplegoals #truelove #midnightcare https://t.co/HnK7Ql7hZ0"
-      },
-      "source": {
-        "name": {
-          "en": "X · @bubududues",
-          "ar": "X · @bubududues"
-        },
-        "url": "https://x.com/bubududues/status/2130810022506766398"
-      },
-      "publishedAt": "2026-12-09T23:41:12Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2130809926830399488/img/AWS6sdAie7_oS40L.jpg",
-      "video": "https://video.twimg.com/amplify_video/2130809926830399488/vid/avc1/720x720/ZI99my1ubXDPBEer.mp4"
-    },
-    {
-      "id": "s-20261210-chatgpt-violence-interventions",
-      "category": "tech",
-      "title": {
-        "en": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-        "ar": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others"
-      },
-      "summary": {
-        "en": "OpenAI announced new safeguards in ChatGPT to end potentially violent conversations with in-chat warnings and 24-hour suspensions.",
-        "ar": "OpenAI announced new safeguards in ChatGPT to end potentially violent conversations with in-chat warnings and 24-hour suspensions."
-      },
-      "source": {
-        "name": {
-          "en": "The Verge",
-          "ar": "ذا فيرج"
-        },
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
-      },
-      "publishedAt": "2026-12-10T02:19:00+03:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "forwife-2130798896179802147",
-      "category": "forwife",
-      "title": {
-        "en": "🍽️ “Dinner time with Bubu & Dudu! ❤️🐻 Every meal tastes better with a little love and happiness! 😋🥰” https://t.co/Y3BeUiomsR",
-        "ar": "🍽️ “Dinner time with Bubu & Dudu! ❤️🐻 Every meal tastes better with a little love and happiness! 😋🥰” https://t.co/Y3BeUiomsR"
-      },
-      "summary": {
-        "en": "🍽️ “Dinner time with Bubu & Dudu! ❤️🐻 Every meal tastes better with a little love and happiness! 😋🥰” https://t.co/Y3BeUiomsR",
-        "ar": "🍽️ “Dinner time with Bubu & Dudu! ❤️🐻 Every meal tastes better with a little love and happiness! 😋🥰” https://t.co/Y3BeUiomsR"
-      },
-      "source": {
-        "name": {
-          "en": "X · @Bubududu27",
-          "ar": "X · @Bubududu27"
-        },
-        "url": "https://x.com/Bubududu27/status/2130798896179802147"
-      },
-      "publishedAt": "2026-12-09T22:56:59Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZIeTK3W4AAh_Sj.jpg"
-    },
-    {
-      "id": "sports-2130796525009658291",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨🚨🗣️ جوزيه مورينيو: \n\nتذكروا المباراة رقم 1000 لأرسين فينغر …\n\nتشيلسي 6-0 أرسنال 😨 https://t.co/HN2dwlAO9a",
-        "ar": "🚨🚨🚨🚨🗣️ جوزيه مورينيو: \n\nتذكروا المباراة رقم 1000 لأرسين فينغر …\n\nتشيلسي 6-0 أرسنال 😨 https://t.co/HN2dwlAO9a"
-      },
-      "summary": {
-        "en": "🚨🚨🚨🚨🗣️ جوزيه مورينيو: \n\nتذكروا المباراة رقم 1000 لأرسين فينغر …\n\nتشيلسي 6-0 أرسنال 😨 https://t.co/HN2dwlAO9a",
-        "ar": "🚨🚨🚨🚨🗣️ جوزيه مورينيو: \n\nتذكروا المباراة رقم 1000 لأرسين فينغر …\n\nتشيلسي 6-0 أرسنال 😨 https://t.co/HN2dwlAO9a"
-      },
-      "source": {
-        "name": {
-          "en": "سهم (@1SMi_)",
-          "ar": "سهم (@1SMi_)"
-        },
-        "url": "https://x.com/1SMi_/status/2130796525009658291"
-      },
-      "publishedAt": "2026-12-10T01:47:34+03:00",
-      "image": "https://pbs.twimg.com/media/HZIcJPmXYAAR02Z.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "sports-2130795675231088907",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨🚨🗣️ جود بيلينغهام: \n\nبعد عامين من عدم الفوز بأي ألقاب ؟\n\nنريد إعادة ريال مدريد إلى مكانه الذي يستحقه!!!!\n\n🤯🤯🤯🤯🤯🤯🤯🤯🤍🤍🤍🤍🤍🤍🤍 https://t.co/0wM3dmhmJV",
-        "ar": "🚨🚨🚨🚨🗣️ جود بيلينغهام: \n\nبعد عامين من عدم الفوز بأي ألقاب ؟\n\nنريد إعادة ريال مدريد إلى مكانه الذي يستحقه!!!!\n\n🤯🤯🤯🤯🤯🤯🤯🤯🤍🤍🤍🤍🤍🤍🤍 https://t.co/0wM3dmhmJV"
-      },
-      "summary": {
-        "en": "🚨🚨🚨🚨🗣️ جود بيلينغهام: \n\nبعد عامين من عدم الفوز بأي ألقاب ؟\n\nنريد إعادة ريال مدريد إلى مكانه الذي يستحقه!!!!\n\n🤯🤯🤯🤯🤯🤯🤯🤯🤍🤍🤍🤍🤍🤍🤍 https://t.co/0wM3dmhmJV",
-        "ar": "🚨🚨🚨🚨🗣️ جود بيلينغهام: \n\nبعد عامين من عدم الفوز بأي ألقاب ؟\n\nنريد إعادة ريال مدريد إلى مكانه الذي يستحقه!!!!\n\n🤯🤯🤯🤯🤯🤯🤯🤯🤍🤍🤍🤍🤍🤍🤍 https://t.co/0wM3dmhmJV"
-      },
-      "source": {
-        "name": {
-          "en": "سهم (@1SMi_)",
-          "ar": "سهم (@1SMi_)"
-        },
-        "url": "https://x.com/1SMi_/status/2130795675231088907"
-      },
-      "publishedAt": "2026-12-10T01:44:11+03:00",
-      "image": "https://pbs.twimg.com/media/HZIbXqZXkAAzyh_.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-trump-pickaxe-mountain",
-      "category": "politics",
-      "title": {
-        "ar": "جبل الفأس يعود إلى الواجهة..\n\nترمب يتوقع احتمال الحاجة إلى تنفيذ عملية عسكرية جديدة في جبل الفأس بإيران.\n\n-",
-        "en": "جبل الفأس يعود إلى الواجهة..\n\nترمب يتوقع احتمال الحاجة إلى تنفيذ عملية عسكرية جديدة في جبل الفأس بإيران.\n\n-"
-      },
-      "summary": {
-        "ar": "جبل الفأس يعود إلى الواجهة..\n\nترمب يتوقع احتمال الحاجة إلى تنفيذ عملية عسكرية جديدة في جبل الفأس بإيران.\n\n-",
-        "en": "جبل الفأس يعود إلى الواجهة..\n\nترمب يتوقع احتمال الحاجة إلى تنفيذ عملية عسكرية جديدة في جبل الفأس بإيران.\n\n-"
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiNews50",
-          "ar": "إكس · @SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130781797365498031"
-      },
-      "publishedAt": "2026-12-10T00:49:03+03:00",
-      "image": "https://pbs.twimg.com/media/HZIOv4XXsAIZRWz.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-sakaka-water-freezes",
-      "category": "saudi",
-      "title": {
-        "ar": "تجمد الماء في سكاكا #الجوف",
-        "en": "تجمد الماء في سكاكا #الجوف"
-      },
-      "summary": {
-        "ar": "تجمد الماء في سكاكا #الجوف",
-        "en": "تجمد الماء في سكاكا #الجوف"
-      },
-      "source": {
-        "name": {
-          "en": "X · @saudiweathergr",
-          "ar": "إكس · @saudiweathergr"
-        },
-        "url": "https://x.com/saudiweathergr/status/2130779588158480820"
-      },
-      "publishedAt": "2026-12-10T00:40:16+03:00",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2130779539676569600/img/EWwZQ2Gz-6u0Wb8Y.jpg",
-      "video": "https://video.twimg.com/amplify_video/2130779539676569600/vid/avc1/576x1024/hxeUZf03GfuXJNBK.mp4",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-jeddah-rabigh-wind-orange",
-      "category": "saudi",
-      "title": {
-        "ar": "عاجل ‼️ \nرياح شديدة على #جدة و #رابغ \nمن الساعة 8 صباحاً الى الى الساعة 11 مساءً\nيصحبها شبه إنعدام في الرؤية وارتفاع الامواج .\n\nالإنذار البرتقالي 🟠 من المركز الوطني للأرصاد .",
-        "en": "عاجل ‼️ \nرياح شديدة على #جدة و #رابغ \nمن الساعة 8 صباحاً الى الى الساعة 11 مساءً\nيصحبها شبه إنعدام في الرؤية وارتفاع الامواج .\n\nالإنذار البرتقالي 🟠 من المركز الوطني للأرصاد ."
-      },
-      "summary": {
-        "ar": "عاجل ‼️ \nرياح شديدة على #جدة و #رابغ \nمن الساعة 8 صباحاً الى الى الساعة 11 مساءً\nيصحبها شبه إنعدام في الرؤية وارتفاع الامواج .\n\nالإنذار البرتقالي 🟠 من المركز الوطني للأرصاد .",
-        "en": "عاجل ‼️ \nرياح شديدة على #جدة و #رابغ \nمن الساعة 8 صباحاً الى الى الساعة 11 مساءً\nيصحبها شبه إنعدام في الرؤية وارتفاع الامواج .\n\nالإنذار البرتقالي 🟠 من المركز الوطني للأرصاد ."
-      },
-      "source": {
-        "name": {
-          "en": "X · @jeddahnews_",
-          "ar": "إكس · @jeddahnews_"
-        },
-        "url": "https://x.com/jeddahnews_/status/2130777357707333868"
-      },
-      "publishedAt": "2026-12-10T00:31:24+03:00",
-      "image": "https://pbs.twimg.com/media/HZIKtDHXIAAK30Y.jpg",
       "author": {
         "en": "",
         "ar": ""
