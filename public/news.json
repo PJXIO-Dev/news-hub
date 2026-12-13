@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-13T06:58:13+03:00",
+  "lastUpdated": "2026-12-13T10:58:51+03:00",
   "alerts": [
+    {
+      "id": "a-2131973361899315584",
+      "title": {
+        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/JFlWrfIOHf",
+        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/JFlWrfIOHf"
+      },
+      "publishedAt": "2026-12-13T04:43:54Z"
+    },
     {
       "id": "a-2131898303503540403",
       "title": {
@@ -83,6 +91,739 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-2132020746826252616",
+      "category": "politics",
+      "title": {
+        "en": "الأمم المتحدة تحذر من تفاقم الوضع الإنساني في تعز مع استمرار حصار ميليشيات الحوثي\n\n#العربية https://t.co/ayUV3smgw4",
+        "ar": "الأمم المتحدة تحذر من تفاقم الوضع الإنساني في تعز مع استمرار حصار ميليشيات الحوثي\n\n#العربية https://t.co/ayUV3smgw4"
+      },
+      "summary": {
+        "en": "الأمم المتحدة تحذر من تفاقم الوضع الإنساني في تعز مع استمرار حصار ميليشيات الحوثي\n\n#العربية https://t.co/ayUV3smgw4",
+        "ar": "الأمم المتحدة تحذر من تفاقم الوضع الإنساني في تعز مع استمرار حصار ميليشيات الحوثي\n\n#العربية https://t.co/ayUV3smgw4"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya",
+          "ar": "X · @AlArabiya"
+        },
+        "url": "https://x.com/AlArabiya/status/2132020746826252616"
+      },
+      "publishedAt": "2026-12-13T07:52:11Z",
+      "image": "https://pbs.twimg.com/media/HZZ1kX5X0AAVF1p.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132020207136760165",
+      "category": "tech",
+      "title": {
+        "en": "Samsung is considering an equity investment of about 300 billion won ($226 million) in South Korean chip designer Rebellions, Yonhap News reported on Sunday, citing unidentified industry sources https://t.co/UYKXa47EOs",
+        "ar": "Samsung is considering an equity investment of about 300 billion won ($226 million) in South Korean chip designer Rebellions, Yonhap News reported on Sunday, citing unidentified industry sources https://t.co/UYKXa47EOs"
+      },
+      "summary": {
+        "en": "Samsung is considering an equity investment of about 300 billion won ($226 million) in South Korean chip designer Rebellions, Yonhap News reported on Sunday, citing unidentified industry sources https://t.co/UYKXa47EOs",
+        "ar": "Samsung is considering an equity investment of about 300 billion won ($226 million) in South Korean chip designer Rebellions, Yonhap News reported on Sunday, citing unidentified industry sources https://t.co/UYKXa47EOs"
+      },
+      "source": {
+        "name": {
+          "en": "X · @business",
+          "ar": "X · @business"
+        },
+        "url": "https://x.com/business/status/2132020207136760165"
+      },
+      "publishedAt": "2026-12-13T07:50:03Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132018962128842941",
+      "category": "politics",
+      "title": {
+        "en": "Russia says it struck three cargo ships near Ukraine's Odesa https://t.co/7KzHQSJqcW",
+        "ar": "Russia says it struck three cargo ships near Ukraine's Odesa https://t.co/7KzHQSJqcW"
+      },
+      "summary": {
+        "en": "Russia says it struck three cargo ships near Ukraine's Odesa https://t.co/7KzHQSJqcW",
+        "ar": "Russia says it struck three cargo ships near Ukraine's Odesa https://t.co/7KzHQSJqcW"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Reuters",
+          "ar": "X · @Reuters"
+        },
+        "url": "https://x.com/Reuters/status/2132018962128842941"
+      },
+      "publishedAt": "2026-12-13T07:45:06Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132018685912952852",
+      "category": "politics",
+      "title": {
+        "en": "وزير الخزانة الأميركي سكوت بيسنت: الحصار البحري يقطع صادرات إيران إلى الصين.. وواردات بكين من الخام تقفز 20% في نوفمبر إلى أعلى مستوى هذا العام\n#العربية https://t.co/ATi2d2vpFQ",
+        "ar": "وزير الخزانة الأميركي سكوت بيسنت: الحصار البحري يقطع صادرات إيران إلى الصين.. وواردات بكين من الخام تقفز 20% في نوفمبر إلى أعلى مستوى هذا العام\n#العربية https://t.co/ATi2d2vpFQ"
+      },
+      "summary": {
+        "en": "وزير الخزانة الأميركي سكوت بيسنت: الحصار البحري يقطع صادرات إيران إلى الصين.. وواردات بكين من الخام تقفز 20% في نوفمبر إلى أعلى مستوى هذا العام\n#العربية https://t.co/ATi2d2vpFQ",
+        "ar": "وزير الخزانة الأميركي سكوت بيسنت: الحصار البحري يقطع صادرات إيران إلى الصين.. وواردات بكين من الخام تقفز 20% في نوفمبر إلى أعلى مستوى هذا العام\n#العربية https://t.co/ATi2d2vpFQ"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya",
+          "ar": "X · @AlArabiya"
+        },
+        "url": "https://x.com/AlArabiya/status/2132018685912952852"
+      },
+      "publishedAt": "2026-12-13T07:44:00Z",
+      "image": "https://pbs.twimg.com/media/HZZgzqvXMAE3ZDl.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132018415686533386",
+      "category": "economy",
+      "title": {
+        "en": "ارتفع إجمالي الأصول المدارة لدى مؤسسات السوق المالية في السعودية إلى نحو 1.42 تريليون ريال بنهاية الربع الثالث 2026، بزيادة بلغت 15.5% على أساس سنوي، و3.8% مقارنة بنهاية الربع السابق.\n\nواصلت الأهلي المالية تصدر مؤسسات السوق المالية بنهاية الربع الثالث 2026، بأصول مدارة بلغت 306.2 مليار ريال فيما تراجعت حصتها السوقية إلى 21.6%.\n\nبلغت الأصول المدارة لدى أكبر خمس مؤسسات نحو 831.7 مليار ريال، ما يمثل 58.7% من إجمالي الأصول المدارة.\n\nتصدرت الصناديق الخاصة مكونات الأصول المدارة بنهاية الربع الثالث 2026 بقيمة بلغت 778.7 مليار ريال، وبحصة بلغت 55%.\n\nلمزيد من التفاصيل: https://t.co/ZS18kDoF8H",
+        "ar": "ارتفع إجمالي الأصول المدارة لدى مؤسسات السوق المالية في السعودية إلى نحو 1.42 تريليون ريال بنهاية الربع الثالث 2026، بزيادة بلغت 15.5% على أساس سنوي، و3.8% مقارنة بنهاية الربع السابق.\n\nواصلت الأهلي المالية تصدر مؤسسات السوق المالية بنهاية الربع الثالث 2026، بأصول مدارة بلغت 306.2 مليار ريال فيما تراجعت حصتها السوقية إلى 21.6%.\n\nبلغت الأصول المدارة لدى أكبر خمس مؤسسات نحو 831.7 مليار ريال، ما يمثل 58.7% من إجمالي الأصول المدارة.\n\nتصدرت الصناديق الخاصة مكونات الأصول المدارة بنهاية الربع الثالث 2026 بقيمة بلغت 778.7 مليار ريال، وبحصة بلغت 55%.\n\nلمزيد من التفاصيل: https://t.co/ZS18kDoF8H"
+      },
+      "summary": {
+        "en": "ارتفع إجمالي الأصول المدارة لدى مؤسسات السوق المالية في السعودية إلى نحو 1.42 تريليون ريال بنهاية الربع الثالث 2026، بزيادة بلغت 15.5% على أساس سنوي، و3.8% مقارنة بنهاية الربع السابق.\n\nواصلت الأهلي المالية تصدر مؤسسات السوق المالية بنهاية الربع الثالث 2026، بأصول مدارة بلغت 306.2 مليار ريال فيما تراجعت حصتها السوقية إلى 21.6%.\n\nبلغت الأصول المدارة لدى أكبر خمس مؤسسات نحو 831.7 مليار ريال، ما يمثل 58.7% من إجمالي الأصول المدارة.\n\nتصدرت الصناديق الخاصة مكونات الأصول المدارة بنهاية الربع الثالث 2026 بقيمة بلغت 778.7 مليار ريال، وبحصة بلغت 55%.\n\nلمزيد من التفاصيل: https://t.co/ZS18kDoF8H",
+        "ar": "ارتفع إجمالي الأصول المدارة لدى مؤسسات السوق المالية في السعودية إلى نحو 1.42 تريليون ريال بنهاية الربع الثالث 2026، بزيادة بلغت 15.5% على أساس سنوي، و3.8% مقارنة بنهاية الربع السابق.\n\nواصلت الأهلي المالية تصدر مؤسسات السوق المالية بنهاية الربع الثالث 2026، بأصول مدارة بلغت 306.2 مليار ريال فيما تراجعت حصتها السوقية إلى 21.6%.\n\nبلغت الأصول المدارة لدى أكبر خمس مؤسسات نحو 831.7 مليار ريال، ما يمثل 58.7% من إجمالي الأصول المدارة.\n\nتصدرت الصناديق الخاصة مكونات الأصول المدارة بنهاية الربع الثالث 2026 بقيمة بلغت 778.7 مليار ريال، وبحصة بلغت 55%.\n\nلمزيد من التفاصيل: https://t.co/ZS18kDoF8H"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Argaam",
+          "ar": "X · @Argaam"
+        },
+        "url": "https://x.com/Argaam/status/2132018415686533386"
+      },
+      "publishedAt": "2026-12-13T07:42:55Z",
+      "image": "https://pbs.twimg.com/media/HZZzc2BWgAAV-5E.png",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132016680175853906",
+      "category": "politics",
+      "title": {
+        "en": "الاتحاد الأوروبي ومجلس التعاون الخليجي يعقدان اجتماعهما الوزاري الـ30 برئاسة كايا كالاس وعبداللطيف بن راشد الزياني لبحث تطورات ملفات إيران واليمن وغزة وسوريا ولبنان وأمن الملاحة   \n#العربية https://t.co/zA6Cem096u",
+        "ar": "الاتحاد الأوروبي ومجلس التعاون الخليجي يعقدان اجتماعهما الوزاري الـ30 برئاسة كايا كالاس وعبداللطيف بن راشد الزياني لبحث تطورات ملفات إيران واليمن وغزة وسوريا ولبنان وأمن الملاحة   \n#العربية https://t.co/zA6Cem096u"
+      },
+      "summary": {
+        "en": "الاتحاد الأوروبي ومجلس التعاون الخليجي يعقدان اجتماعهما الوزاري الـ30 برئاسة كايا كالاس وعبداللطيف بن راشد الزياني لبحث تطورات ملفات إيران واليمن وغزة وسوريا ولبنان وأمن الملاحة   \n#العربية https://t.co/zA6Cem096u",
+        "ar": "الاتحاد الأوروبي ومجلس التعاون الخليجي يعقدان اجتماعهما الوزاري الـ30 برئاسة كايا كالاس وعبداللطيف بن راشد الزياني لبحث تطورات ملفات إيران واليمن وغزة وسوريا ولبنان وأمن الملاحة   \n#العربية https://t.co/zA6Cem096u"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya",
+          "ar": "X · @AlArabiya"
+        },
+        "url": "https://x.com/AlArabiya/status/2132016680175853906"
+      },
+      "publishedAt": "2026-12-13T07:36:02Z",
+      "image": "https://pbs.twimg.com/media/HZZx30EWkAAAnLT.png",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132016345646542932",
+      "category": "politics",
+      "title": {
+        "en": "ترمب يكشف تفاصيل مكالمته العاصفة مع زيلينسكي ويطالبه بالتوصل إلى اتفاق مع روسيا.. ويتهم الرئيس الأوكراني بالتسبب في مقتل كثيرين ويرى أن بوتين أكثر رغبة في السلام\n\n==========\n🔴 ترمب يكشف تفاصيل مكالمته الهاتفية مع زيلينسكي، مؤكداً أنه طالبه بالتوصل إلى اتفاق لإنهاء الحرب، وقال https://t.co/dXLTSbDifa",
+        "ar": "ترمب يكشف تفاصيل مكالمته العاصفة مع زيلينسكي ويطالبه بالتوصل إلى اتفاق مع روسيا.. ويتهم الرئيس الأوكراني بالتسبب في مقتل كثيرين ويرى أن بوتين أكثر رغبة في السلام\n\n==========\n🔴 ترمب يكشف تفاصيل مكالمته الهاتفية مع زيلينسكي، مؤكداً أنه طالبه بالتوصل إلى اتفاق لإنهاء الحرب، وقال https://t.co/dXLTSbDifa"
+      },
+      "summary": {
+        "en": "ترمب يكشف تفاصيل مكالمته العاصفة مع زيلينسكي ويطالبه بالتوصل إلى اتفاق مع روسيا.. ويتهم الرئيس الأوكراني بالتسبب في مقتل كثيرين ويرى أن بوتين أكثر رغبة في السلام\n\n==========\n🔴 ترمب يكشف تفاصيل مكالمته الهاتفية مع زيلينسكي، مؤكداً أنه طالبه بالتوصل إلى اتفاق لإنهاء الحرب، وقال https://t.co/dXLTSbDifa",
+        "ar": "ترمب يكشف تفاصيل مكالمته العاصفة مع زيلينسكي ويطالبه بالتوصل إلى اتفاق مع روسيا.. ويتهم الرئيس الأوكراني بالتسبب في مقتل كثيرين ويرى أن بوتين أكثر رغبة في السلام\n\n==========\n🔴 ترمب يكشف تفاصيل مكالمته الهاتفية مع زيلينسكي، مؤكداً أنه طالبه بالتوصل إلى اتفاق لإنهاء الحرب، وقال https://t.co/dXLTSbDifa"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya",
+          "ar": "X · @AlArabiya"
+        },
+        "url": "https://x.com/AlArabiya/status/2132016345646542932"
+      },
+      "publishedAt": "2026-12-13T07:34:42Z",
+      "image": "https://pbs.twimg.com/media/HZZxkSbWEAAC0dt.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132015164085981402",
+      "category": "ai",
+      "title": {
+        "en": "Since September 28, 2026, OpenRouter has processed more tokens every single week than in the entire 12 months from December 2024 to November 2025, pushing yearly volume up 25x to 3.13 quadrillion. https://t.co/DfEDDPpXs0",
+        "ar": "Since September 28, 2026, OpenRouter has processed more tokens every single week than in the entire 12 months from December 2024 to November 2025, pushing yearly volume up 25x to 3.13 quadrillion. https://t.co/DfEDDPpXs0"
+      },
+      "summary": {
+        "en": "Since September 28, 2026, OpenRouter has processed more tokens every single week than in the entire 12 months from December 2024 to November 2025, pushing yearly volume up 25x to 3.13 quadrillion. https://t.co/DfEDDPpXs0",
+        "ar": "Since September 28, 2026, OpenRouter has processed more tokens every single week than in the entire 12 months from December 2024 to November 2025, pushing yearly volume up 25x to 3.13 quadrillion. https://t.co/DfEDDPpXs0"
+      },
+      "source": {
+        "name": {
+          "en": "X · @rohanpaul_ai",
+          "ar": "X · @rohanpaul_ai"
+        },
+        "url": "https://x.com/rohanpaul_ai/status/2132015164085981402"
+      },
+      "publishedAt": "2026-12-13T07:30:00Z",
+      "image": "https://pbs.twimg.com/media/HZZGKwyaUAA-uDw.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132012723219128348",
+      "category": "economy",
+      "title": {
+        "en": "#الأسهم_السعودية تستهل تعاملات جلسة مطلع الأسبوع  على انخفاض طفيف ليتداول #تاسي عند مستوى 10135 نقطة\n\nالتراجع جاء وسط انخفاض سهم #أرامكو و #البنك_الأهلي، فيما بلغت قيم التداولات نحو 350 مليون ريال https://t.co/gGuopFzv0Q",
+        "ar": "#الأسهم_السعودية تستهل تعاملات جلسة مطلع الأسبوع  على انخفاض طفيف ليتداول #تاسي عند مستوى 10135 نقطة\n\nالتراجع جاء وسط انخفاض سهم #أرامكو و #البنك_الأهلي، فيما بلغت قيم التداولات نحو 350 مليون ريال https://t.co/gGuopFzv0Q"
+      },
+      "summary": {
+        "en": "#الأسهم_السعودية تستهل تعاملات جلسة مطلع الأسبوع  على انخفاض طفيف ليتداول #تاسي عند مستوى 10135 نقطة\n\nالتراجع جاء وسط انخفاض سهم #أرامكو و #البنك_الأهلي، فيما بلغت قيم التداولات نحو 350 مليون ريال https://t.co/gGuopFzv0Q",
+        "ar": "#الأسهم_السعودية تستهل تعاملات جلسة مطلع الأسبوع  على انخفاض طفيف ليتداول #تاسي عند مستوى 10135 نقطة\n\nالتراجع جاء وسط انخفاض سهم #أرامكو و #البنك_الأهلي، فيما بلغت قيم التداولات نحو 350 مليون ريال https://t.co/gGuopFzv0Q"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aleqtisadiah",
+          "ar": "X · @aleqtisadiah"
+        },
+        "url": "https://x.com/aleqtisadiah/status/2132012723219128348"
+      },
+      "publishedAt": "2026-12-13T07:20:18Z",
+      "image": "https://pbs.twimg.com/media/HZZuRTcWwAAm9Nn.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132008605658591474",
+      "category": "economy",
+      "title": {
+        "en": "الصندوق العقاري السعودي يفك رهون عقارية لنحو 37.5 ألف مواطن خلال الأعوام الـ 3 الأخيرة، وفق بيانات رسمية اطلعت عليها #الاقتصادية \n\nالصندوق لـ \"الاقتصادية\" : الفك جاء بعد سداد كافة الإلتزمات المالية، وأوقفنا عمليات الرهن في 2017 بعد تحويل المستفيدين إلى البنوك\n\n@mr_a_alrougui https://t.co/g6Cs2o3elz",
+        "ar": "الصندوق العقاري السعودي يفك رهون عقارية لنحو 37.5 ألف مواطن خلال الأعوام الـ 3 الأخيرة، وفق بيانات رسمية اطلعت عليها #الاقتصادية \n\nالصندوق لـ \"الاقتصادية\" : الفك جاء بعد سداد كافة الإلتزمات المالية، وأوقفنا عمليات الرهن في 2017 بعد تحويل المستفيدين إلى البنوك\n\n@mr_a_alrougui https://t.co/g6Cs2o3elz"
+      },
+      "summary": {
+        "en": "الصندوق العقاري السعودي يفك رهون عقارية لنحو 37.5 ألف مواطن خلال الأعوام الـ 3 الأخيرة، وفق بيانات رسمية اطلعت عليها #الاقتصادية \n\nالصندوق لـ \"الاقتصادية\" : الفك جاء بعد سداد كافة الإلتزمات المالية، وأوقفنا عمليات الرهن في 2017 بعد تحويل المستفيدين إلى البنوك\n\n@mr_a_alrougui https://t.co/g6Cs2o3elz",
+        "ar": "الصندوق العقاري السعودي يفك رهون عقارية لنحو 37.5 ألف مواطن خلال الأعوام الـ 3 الأخيرة، وفق بيانات رسمية اطلعت عليها #الاقتصادية \n\nالصندوق لـ \"الاقتصادية\" : الفك جاء بعد سداد كافة الإلتزمات المالية، وأوقفنا عمليات الرهن في 2017 بعد تحويل المستفيدين إلى البنوك\n\n@mr_a_alrougui https://t.co/g6Cs2o3elz"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aleqtisadiah",
+          "ar": "X · @aleqtisadiah"
+        },
+        "url": "https://x.com/aleqtisadiah/status/2132008605658591474"
+      },
+      "publishedAt": "2026-12-13T07:03:57Z",
+      "image": "https://pbs.twimg.com/media/HZZqgIsWMAAPmq6.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132007292115558624",
+      "category": "saudi",
+      "title": {
+        "en": "امطار طريف #الحدود_الشمالية فجر اليوم https://t.co/7EtOE56qL7",
+        "ar": "امطار طريف #الحدود_الشمالية فجر اليوم https://t.co/7EtOE56qL7"
+      },
+      "summary": {
+        "en": "امطار طريف #الحدود_الشمالية فجر اليوم https://t.co/7EtOE56qL7",
+        "ar": "امطار طريف #الحدود_الشمالية فجر اليوم https://t.co/7EtOE56qL7"
+      },
+      "source": {
+        "name": {
+          "en": "X · @saudiweathergr",
+          "ar": "X · @saudiweathergr"
+        },
+        "url": "https://x.com/saudiweathergr/status/2132007292115558624"
+      },
+      "publishedAt": "2026-12-13T06:58:43Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132007237933477888/img/ksNzQ2HMNHnBRkpI.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132007237933477888/vid/avc1/576x1024/0o0ulMdM6iXczeUx.mp4"
+    },
+    {
+      "id": "s-2132007185445966191",
+      "category": "economy",
+      "title": {
+        "en": "شركة المملكة القابضة توقع مذكرة تفاهم غير ملزمة مع صندوق الاستثمارات العامة السعودي لبحث صفقة محتملة تستحوذ الشركة بموجبها على 17% من حصة الصندوق في بنك الرياض، مقابل 14.3 مليار ريال \n\n🔴 تابعوا الشرق بلومبرغ للمزيد \n\n@madeleg86 https://t.co/EqnaFS0MaQ",
+        "ar": "شركة المملكة القابضة توقع مذكرة تفاهم غير ملزمة مع صندوق الاستثمارات العامة السعودي لبحث صفقة محتملة تستحوذ الشركة بموجبها على 17% من حصة الصندوق في بنك الرياض، مقابل 14.3 مليار ريال \n\n🔴 تابعوا الشرق بلومبرغ للمزيد \n\n@madeleg86 https://t.co/EqnaFS0MaQ"
+      },
+      "summary": {
+        "en": "شركة المملكة القابضة توقع مذكرة تفاهم غير ملزمة مع صندوق الاستثمارات العامة السعودي لبحث صفقة محتملة تستحوذ الشركة بموجبها على 17% من حصة الصندوق في بنك الرياض، مقابل 14.3 مليار ريال \n\n🔴 تابعوا الشرق بلومبرغ للمزيد \n\n@madeleg86 https://t.co/EqnaFS0MaQ",
+        "ar": "شركة المملكة القابضة توقع مذكرة تفاهم غير ملزمة مع صندوق الاستثمارات العامة السعودي لبحث صفقة محتملة تستحوذ الشركة بموجبها على 17% من حصة الصندوق في بنك الرياض، مقابل 14.3 مليار ريال \n\n🔴 تابعوا الشرق بلومبرغ للمزيد \n\n@madeleg86 https://t.co/EqnaFS0MaQ"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2132007185445966191"
+      },
+      "publishedAt": "2026-12-13T06:58:18Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132007154076839936/img/gYpLdUxa__sfDiXE.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132007154076839936/vid/avc1/1280x720/3T2jF32dRCGk95wR.mp4?tag=16"
+    },
+    {
+      "id": "s-2132006706745888895",
+      "category": "economy",
+      "title": {
+        "en": "\"لوبريف\" توقع اتفاقية مع \"أرامكو\" لتوريد زيت الوقود لمدة 10 سنوات https://t.co/33RoTiygFB",
+        "ar": "\"لوبريف\" توقع اتفاقية مع \"أرامكو\" لتوريد زيت الوقود لمدة 10 سنوات https://t.co/33RoTiygFB"
+      },
+      "summary": {
+        "en": "\"لوبريف\" توقع اتفاقية مع \"أرامكو\" لتوريد زيت الوقود لمدة 10 سنوات https://t.co/33RoTiygFB",
+        "ar": "\"لوبريف\" توقع اتفاقية مع \"أرامكو\" لتوريد زيت الوقود لمدة 10 سنوات https://t.co/33RoTiygFB"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2132006706745888895"
+      },
+      "publishedAt": "2026-12-13T06:56:24Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132000065552339018",
+      "category": "ai",
+      "title": {
+        "en": "New Meta paper finds that today's best AI agents almost never match expert-level results when asked to run real LLM training research.\n\nAgents that can run AI research on their own could speed up model development a lot. Most tests of this give agents 1 GPU or none, and small https://t.co/eTXxWAltwR",
+        "ar": "New Meta paper finds that today's best AI agents almost never match expert-level results when asked to run real LLM training research.\n\nAgents that can run AI research on their own could speed up model development a lot. Most tests of this give agents 1 GPU or none, and small https://t.co/eTXxWAltwR"
+      },
+      "summary": {
+        "en": "New Meta paper finds that today's best AI agents almost never match expert-level results when asked to run real LLM training research.\n\nAgents that can run AI research on their own could speed up model development a lot. Most tests of this give agents 1 GPU or none, and small https://t.co/eTXxWAltwR",
+        "ar": "New Meta paper finds that today's best AI agents almost never match expert-level results when asked to run real LLM training research.\n\nAgents that can run AI research on their own could speed up model development a lot. Most tests of this give agents 1 GPU or none, and small https://t.co/eTXxWAltwR"
+      },
+      "source": {
+        "name": {
+          "en": "X · @rohanpaul_ai",
+          "ar": "X · @rohanpaul_ai"
+        },
+        "url": "https://x.com/rohanpaul_ai/status/2132000065552339018"
+      },
+      "publishedAt": "2026-12-13T06:30:00Z",
+      "image": "https://pbs.twimg.com/media/HZZADHKboAErxNV.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131994172295196828",
+      "category": "tech",
+      "title": {
+        "en": "India says messaging apps like WhatsApp must link new accounts to a phone's SIM card from January 1; the rules for existing users will also be tightened (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "India says messaging apps like WhatsApp must link new accounts to a phone's SIM card from January 1; the rules for existing users will also be tightened (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "India says messaging apps like WhatsApp must link new accounts to a phone's SIM card from January 1; the rules for existing users will also be tightened (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "India says messaging apps like WhatsApp must link new accounts to a phone's SIM card from January 1; the rules for existing users will also be tightened (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2131994172295196828"
+      },
+      "publishedAt": "2026-12-13T06:06:35Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131991639157588210",
+      "category": "saudi",
+      "title": {
+        "en": "#عاجل| \n\n«عكاظ» تكشف تفاصيل فاجعة الطالبين أحمد وسلطان.. صداقة بدأت في مقاعد الدراسة وانتهت في بئر المصعد\n\nللاطلاع على التفاصيل:\n\nhttps://t.co/cx7K57r1Ly https://t.co/3mYZn5z2jB",
+        "ar": "#عاجل| \n\n«عكاظ» تكشف تفاصيل فاجعة الطالبين أحمد وسلطان.. صداقة بدأت في مقاعد الدراسة وانتهت في بئر المصعد\n\nللاطلاع على التفاصيل:\n\nhttps://t.co/cx7K57r1Ly https://t.co/3mYZn5z2jB"
+      },
+      "summary": {
+        "en": "#عاجل| \n\n«عكاظ» تكشف تفاصيل فاجعة الطالبين أحمد وسلطان.. صداقة بدأت في مقاعد الدراسة وانتهت في بئر المصعد\n\nللاطلاع على التفاصيل:\n\nhttps://t.co/cx7K57r1Ly https://t.co/3mYZn5z2jB",
+        "ar": "#عاجل| \n\n«عكاظ» تكشف تفاصيل فاجعة الطالبين أحمد وسلطان.. صداقة بدأت في مقاعد الدراسة وانتهت في بئر المصعد\n\nللاطلاع على التفاصيل:\n\nhttps://t.co/cx7K57r1Ly https://t.co/3mYZn5z2jB"
+      },
+      "source": {
+        "name": {
+          "en": "X · @OKAZ_online",
+          "ar": "X · @OKAZ_online"
+        },
+        "url": "https://x.com/OKAZ_online/status/2131991639157588210"
+      },
+      "publishedAt": "2026-12-13T05:56:31Z",
+      "image": "https://pbs.twimg.com/media/HZZbFDKXUAAsGVw.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131973638874091972",
+      "category": "saudi",
+      "title": {
+        "en": "#عاجل | \n\nغبار في 6 مناطق.. وأمطار وضباب على المرتفعات\n\nللاطلاع على التفاصيل:\nhttps://t.co/XvC6GXt7xj https://t.co/hM5BZIeLWO",
+        "ar": "#عاجل | \n\nغبار في 6 مناطق.. وأمطار وضباب على المرتفعات\n\nللاطلاع على التفاصيل:\nhttps://t.co/XvC6GXt7xj https://t.co/hM5BZIeLWO"
+      },
+      "summary": {
+        "en": "#عاجل | \n\nغبار في 6 مناطق.. وأمطار وضباب على المرتفعات\n\nللاطلاع على التفاصيل:\nhttps://t.co/XvC6GXt7xj https://t.co/hM5BZIeLWO",
+        "ar": "#عاجل | \n\nغبار في 6 مناطق.. وأمطار وضباب على المرتفعات\n\nللاطلاع على التفاصيل:\nhttps://t.co/XvC6GXt7xj https://t.co/hM5BZIeLWO"
+      },
+      "source": {
+        "name": {
+          "en": "X · @OKAZ_online",
+          "ar": "X · @OKAZ_online"
+        },
+        "url": "https://x.com/OKAZ_online/status/2131973638874091972"
+      },
+      "publishedAt": "2026-12-13T04:45:00Z",
+      "image": "https://pbs.twimg.com/media/HZZKudbWoAAOQTa.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131973361899315584",
+      "category": "saudi",
+      "title": {
+        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/JFlWrfIOHf",
+        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/JFlWrfIOHf"
+      },
+      "summary": {
+        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/JFlWrfIOHf",
+        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/JFlWrfIOHf"
+      },
+      "source": {
+        "name": {
+          "en": "X · @CJFCSpox",
+          "ar": "X · @CJFCSpox"
+        },
+        "url": "https://x.com/CJFCSpox/status/2131973361899315584"
+      },
+      "publishedAt": "2026-12-13T04:43:54Z",
+      "image": "https://pbs.twimg.com/media/HZZINH_XoAAsck6.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131972722255405062",
+      "category": "tech",
+      "title": {
+        "en": "Seagate says it has sold out 2027's production volume; gross margins, once at 20%, have risen to 60%; and it keeps upping HDD prices but failing to find a peak (@kunalneo / Tom's Hardware)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Seagate says it has sold out 2027's production volume; gross margins, once at 20%, have risen to 60%; and it keeps upping HDD prices but failing to find a peak (@kunalneo / Tom's Hardware)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Seagate says it has sold out 2027's production volume; gross margins, once at 20%, have risen to 60%; and it keeps upping HDD prices but failing to find a peak (@kunalneo / Tom's Hardware)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Seagate says it has sold out 2027's production volume; gross margins, once at 20%, have risen to 60%; and it keeps upping HDD prices but failing to find a peak (@kunalneo / Tom's Hardware)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2131972722255405062"
+      },
+      "publishedAt": "2026-12-13T04:41:21Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131972489479934406",
+      "category": "ai",
+      "title": {
+        "en": "New National University of Singapore paper shows a model can pass safety tests, then turn harmful after an agent stores its hidden markers in memory.\n\nMany agents improve by saving notes from past tasks and reading them back later. That loop also lets text the model wrote earlier https://t.co/PnsqbyWQhP",
+        "ar": "New National University of Singapore paper shows a model can pass safety tests, then turn harmful after an agent stores its hidden markers in memory.\n\nMany agents improve by saving notes from past tasks and reading them back later. That loop also lets text the model wrote earlier https://t.co/PnsqbyWQhP"
+      },
+      "summary": {
+        "en": "New National University of Singapore paper shows a model can pass safety tests, then turn harmful after an agent stores its hidden markers in memory.\n\nMany agents improve by saving notes from past tasks and reading them back later. That loop also lets text the model wrote earlier https://t.co/PnsqbyWQhP",
+        "ar": "New National University of Singapore paper shows a model can pass safety tests, then turn harmful after an agent stores its hidden markers in memory.\n\nMany agents improve by saving notes from past tasks and reading them back later. That loop also lets text the model wrote earlier https://t.co/PnsqbyWQhP"
+      },
+      "source": {
+        "name": {
+          "en": "X · @rohanpaul_ai",
+          "ar": "X · @rohanpaul_ai"
+        },
+        "url": "https://x.com/rohanpaul_ai/status/2131972489479934406"
+      },
+      "publishedAt": "2026-12-13T04:40:26Z",
+      "image": "https://pbs.twimg.com/media/HZZJoY1bcAAs615.png",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131970801901465741",
+      "category": "forwife",
+      "title": {
+        "en": "My biggest dream…  https://t.co/rqhN9TXZKo",
+        "ar": "My biggest dream…  https://t.co/rqhN9TXZKo"
+      },
+      "summary": {
+        "en": "My biggest dream…  https://t.co/rqhN9TXZKo",
+        "ar": "My biggest dream…  https://t.co/rqhN9TXZKo"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2131970801901465741"
+      },
+      "publishedAt": "2026-12-13T04:33:43Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2120816952230715392/img/D01mXzluBLIbIPzK.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2120816952230715392/vid/avc1/720x1280/6fsoXETTe63Wd3O_.mp4"
+    },
     {
       "id": "s-20261213-0700-kitco-live",
       "category": "gold",
@@ -849,6 +1590,42 @@
       "image": "https://pbs.twimg.com/media/HZX9mLeWoAAEt3w.jpg"
     },
     {
+      "id": "s-2131877088554516991",
+      "category": "forwife",
+      "title": {
+        "en": "🥰😍🤩🤩😘😘😘😘 https://t.co/Xsg4o6IZ5h",
+        "ar": "🥰😍🤩🤩😘😘😘😘 https://t.co/Xsg4o6IZ5h"
+      },
+      "summary": {
+        "en": "🥰😍🤩🤩😘😘😘😘 https://t.co/Xsg4o6IZ5h",
+        "ar": "🥰😍🤩🤩😘😘😘😘 https://t.co/Xsg4o6IZ5h"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Bubududu27",
+          "ar": "X · @Bubududu27"
+        },
+        "url": "https://x.com/Bubududu27/status/2131877088554516991"
+      },
+      "publishedAt": "2026-12-12T22:21:20Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131877069038428160/img/EUnzRAjwDooXhAPU.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2131877069038428160/vid/avc1/576x1024/Rih8LWE9A6GmDQ4z.mp4"
+    },
+    {
       "id": "s-2131877049874681891",
       "category": "saudi",
       "title": {
@@ -1306,6 +2083,42 @@
       "image": "https://pbs.twimg.com/media/HZXeCXnWsAAaGQT.png"
     },
     {
+      "id": "s-2131848495019790561",
+      "category": "forwife",
+      "title": {
+        "en": "布布开始扭屁股啦😂 https://t.co/zYHRsoETM8",
+        "ar": "布布开始扭屁股啦😂 https://t.co/zYHRsoETM8"
+      },
+      "summary": {
+        "en": "布布开始扭屁股啦😂 https://t.co/zYHRsoETM8",
+        "ar": "布布开始扭屁股啦😂 https://t.co/zYHRsoETM8"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2131848495019790561"
+      },
+      "publishedAt": "2026-12-12T20:27:43Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131848449695899648/img/RO2xuIbf3CLAiq2u.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2131848449695899648/vid/avc1/720x960/MLkWnjqhQtHW-Y9P.mp4"
+    },
+    {
       "id": "s-2131846366221472227",
       "category": "economy",
       "title": {
@@ -1653,6 +2466,42 @@
       },
       "comments": [],
       "image": "https://pbs.twimg.com/media/HZXD6dlXcAACDJa.jpg"
+    },
+    {
+      "id": "s-2131831606814155024",
+      "category": "forwife",
+      "title": {
+        "en": "https://t.co/tPwStDy9qK",
+        "ar": "https://t.co/tPwStDy9qK"
+      },
+      "summary": {
+        "en": "https://t.co/tPwStDy9qK",
+        "ar": "https://t.co/tPwStDy9qK"
+      },
+      "source": {
+        "name": {
+          "en": "X · @BubuDuduCloud",
+          "ar": "X · @BubuDuduCloud"
+        },
+        "url": "https://x.com/BubuDuduCloud/status/2131831606814155024"
+      },
+      "publishedAt": "2026-12-12T19:20:37Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131831541290369024/img/JcGeJc9QiY-tIqb7.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2131831541290369024/vid/avc1/720x1280/tzUuSsolLLW4CWvN.mp4?tag=14"
     },
     {
       "id": "s-2131830198148723141",
@@ -2870,6 +3719,41 @@
       },
       "comments": [],
       "image": "https://pbs.twimg.com/media/HZWniTgWQAE4HXc.jpg"
+    },
+    {
+      "id": "s-2131789931446227244",
+      "category": "forwife",
+      "title": {
+        "en": "https://t.co/eD3dUjqQtL",
+        "ar": "https://t.co/eD3dUjqQtL"
+      },
+      "summary": {
+        "en": "https://t.co/eD3dUjqQtL",
+        "ar": "https://t.co/eD3dUjqQtL"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2131789931446227244"
+      },
+      "publishedAt": "2026-12-12T16:35:01Z",
+      "image": "https://pbs.twimg.com/media/HZWjpD8WQAAO6AL.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
     },
     {
       "id": "s-2131787183820612008",
@@ -11340,840 +12224,6 @@
       },
       "publishedAt": "2026-12-10T11:21:25+03:00",
       "image": "https://pbs.twimg.com/media/HZKffNHXcAAe8aZ.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-sn50-food",
-      "category": "saudi",
-      "title": {
-        "en": "خلال الربع الثالث من عام 2026..\n\nالسعودية تحبط دخول 1,247 طنًا من الأغذية الملوثة إلى المملكة.",
-        "ar": "خلال الربع الثالث من عام 2026..\n\nالسعودية تحبط دخول 1,247 طنًا من الأغذية الملوثة إلى المملكة."
-      },
-      "summary": {
-        "en": "خلال الربع الثالث من عام 2026..\n\nالسعودية تحبط دخول 1,247 طنًا من الأغذية الملوثة إلى المملكة.",
-        "ar": "خلال الربع الثالث من عام 2026..\n\nالسعودية تحبط دخول 1,247 طنًا من الأغذية الملوثة إلى المملكة."
-      },
-      "source": {
-        "name": {
-          "en": "@SaudiNews50",
-          "ar": "@SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130933924696395895"
-      },
-      "publishedAt": "2026-12-10T10:53:33+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-1100-gold-live-price",
-      "category": "gold",
-      "title": {
-        "en": "Gold at $3,772.10 an ounce, down $59.60 (-1.56%)",
-        "ar": "Gold at $3,772.10 an ounce, down $59.60 (-1.56%)"
-      },
-      "summary": {
-        "en": "Kitco spot bid, Dec 10 2026 2:52 NY time (10:52 AM Riyadh): $3,772.10/oz, -59.60 (-1.56%); $121.28/g. Day's range 3,753.80–3,842.60. Converted at the 3.75 SAR peg: SAR 14,145.38/oz (-223.50) and SAR 454.80/g.",
-        "ar": "Kitco spot bid, Dec 10 2026 2:52 NY time (10:52 AM Riyadh): $3,772.10/oz, -59.60 (-1.56%); $121.28/g. Day's range 3,753.80–3,842.60. Converted at the 3.75 SAR peg: SAR 14,145.38/oz (-223.50) and SAR 454.80/g."
-      },
-      "source": {
-        "name": {
-          "en": "Kitco",
-          "ar": "Kitco"
-        },
-        "url": "https://www.kitco.com/charts/gold"
-      },
-      "publishedAt": "2026-12-10T10:52:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-brent-1100",
-      "category": "economy",
-      "title": {
-        "en": "Brent Crude Oil Price | $90.01 per barrel (-0.88%) | Dec 10, 2026",
-        "ar": "Brent Crude Oil Price | $90.01 per barrel (-0.88%) | Dec 10, 2026"
-      },
-      "summary": {
-        "en": "The Brent Crude Oil price is currently $90.01 per barrel, down $0.80 (-0.88%) from the December 8, 2026 close, as of December 10, 2026.",
-        "ar": "The Brent Crude Oil price is currently $90.01 per barrel, down $0.80 (-0.88%) from the December 8, 2026 close, as of December 10, 2026."
-      },
-      "source": {
-        "name": {
-          "en": "exa.ai",
-          "ar": "exa.ai"
-        },
-        "url": "https://exa.ai/library/markets/commodity/oil?series=brent"
-      },
-      "publishedAt": "2026-12-10T10:52:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-sn50-cold10",
-      "category": "saudi",
-      "title": {
-        "en": "البرد يشتد والصفر يقترب..\n\n 10 مدن سعودية تسجل اليوم أقل من 10 درجات مئوية:\n\nطريف 1\n\nتبوك 1\n\nعرعر 2\n\nسكاكا 2\n\nالقريات 2\n\nرفحاء 3\n\nحائل 5\n\nبريدة 7\n\nالدوادمي 8\n\nالقيصومة 8\n\n- https://t.co/gCjYdxUMot",
-        "ar": "البرد يشتد والصفر يقترب..\n\n 10 مدن سعودية تسجل اليوم أقل من 10 درجات مئوية:\n\nطريف 1\n\nتبوك 1\n\nعرعر 2\n\nسكاكا 2\n\nالقريات 2\n\nرفحاء 3\n\nحائل 5\n\nبريدة 7\n\nالدوادمي 8\n\nالقيصومة 8\n\n- https://t.co/gCjYdxUMot"
-      },
-      "summary": {
-        "en": "البرد يشتد والصفر يقترب..\n\n 10 مدن سعودية تسجل اليوم أقل من 10 درجات مئوية:\n\nطريف 1\n\nتبوك 1\n\nعرعر 2\n\nسكاكا 2\n\nالقريات 2\n\nرفحاء 3\n\nحائل 5\n\nبريدة 7\n\nالدوادمي 8\n\nالقيصومة 8\n\n- https://t.co/gCjYdxUMot",
-        "ar": "البرد يشتد والصفر يقترب..\n\n 10 مدن سعودية تسجل اليوم أقل من 10 درجات مئوية:\n\nطريف 1\n\nتبوك 1\n\nعرعر 2\n\nسكاكا 2\n\nالقريات 2\n\nرفحاء 3\n\nحائل 5\n\nبريدة 7\n\nالدوادمي 8\n\nالقيصومة 8\n\n- https://t.co/gCjYdxUMot"
-      },
-      "source": {
-        "name": {
-          "en": "@SaudiNews50",
-          "ar": "@SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130931441227780364"
-      },
-      "publishedAt": "2026-12-10T10:43:41+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZKW2WrWoAAGrag.jpg"
-    },
-    {
-      "id": "sports-2130930765030396249",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨🚨🚨🗣️ كيليان مبابي عن هدفه أمام أرسنال:\n\nفي البداية حاول المدافع شد قميصي، وكان هدفي السيطرة على الكرة والتوجه نحو المرمى، لكن زاوية التسديد لم تكن مناسبة.\n\nقررت المراوغة وتغيير اتجاهي، كنت أعلم أنه إذا لمسني فستُحتسب ركلة جزاء، لذلك لم يكن بإمكانه التدخل.\n\nكل ما تبقى هو التسديد بقدمي اليسرى. https://t.co/nP7VHvym17",
-        "ar": "🚨🚨🚨🚨🚨🗣️ كيليان مبابي عن هدفه أمام أرسنال:\n\nفي البداية حاول المدافع شد قميصي، وكان هدفي السيطرة على الكرة والتوجه نحو المرمى، لكن زاوية التسديد لم تكن مناسبة.\n\nقررت المراوغة وتغيير اتجاهي، كنت أعلم أنه إذا لمسني فستُحتسب ركلة جزاء، لذلك لم يكن بإمكانه التدخل.\n\nكل ما تبقى هو التسديد بقدمي اليسرى. https://t.co/nP7VHvym17"
-      },
-      "summary": {
-        "en": "🚨🚨🚨🚨🚨🗣️ كيليان مبابي عن هدفه أمام أرسنال:\n\nفي البداية حاول المدافع شد قميصي، وكان هدفي السيطرة على الكرة والتوجه نحو المرمى، لكن زاوية التسديد لم تكن مناسبة.\n\nقررت المراوغة وتغيير اتجاهي، كنت أعلم أنه إذا لمسني فستُحتسب ركلة جزاء، لذلك لم يكن بإمكانه التدخل.\n\nكل ما تبقى هو التسديد بقدمي اليسرى. https://t.co/nP7VHvym17",
-        "ar": "🚨🚨🚨🚨🚨🗣️ كيليان مبابي عن هدفه أمام أرسنال:\n\nفي البداية حاول المدافع شد قميصي، وكان هدفي السيطرة على الكرة والتوجه نحو المرمى، لكن زاوية التسديد لم تكن مناسبة.\n\nقررت المراوغة وتغيير اتجاهي، كنت أعلم أنه إذا لمسني فستُحتسب ركلة جزاء، لذلك لم يكن بإمكانه التدخل.\n\nكل ما تبقى هو التسديد بقدمي اليسرى. https://t.co/nP7VHvym17"
-      },
-      "source": {
-        "name": {
-          "en": "سهم (@1SMi_)",
-          "ar": "سهم (@1SMi_)"
-        },
-        "url": "https://x.com/1SMi_/status/2130930765030396249"
-      },
-      "publishedAt": "2026-12-10T10:40:59+03:00",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2130855494546079745/img/nMWJMRgr6GF_b9QG.jpg",
-      "video": "https://video.twimg.com/amplify_video/2130855494546079745/vid/avc1/1280x720/5GKfR5kpXKKM9Aah.mp4",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-sn50-egypt-fuel",
-      "category": "economy",
-      "title": {
-        "en": "مصر:\n\nزيادة أسعار الوقود بنحو 10%.",
-        "ar": "مصر:\n\nزيادة أسعار الوقود بنحو 10%."
-      },
-      "summary": {
-        "en": "مصر:\n\nزيادة أسعار الوقود بنحو 10%.",
-        "ar": "مصر:\n\nزيادة أسعار الوقود بنحو 10%."
-      },
-      "source": {
-        "name": {
-          "en": "@SaudiNews50",
-          "ar": "@SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130930466434023720"
-      },
-      "publishedAt": "2026-12-10T10:39:48+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-sn50-industrial",
-      "category": "economy",
-      "title": {
-        "en": "بدعم من قطاع النفط.. \n\nالإنتاج الصناعي السعودي يعاود النمو في أكتوبر، بعد 7 أشهر متتالية من التراجع.",
-        "ar": "بدعم من قطاع النفط.. \n\nالإنتاج الصناعي السعودي يعاود النمو في أكتوبر، بعد 7 أشهر متتالية من التراجع."
-      },
-      "summary": {
-        "en": "بدعم من قطاع النفط.. \n\nالإنتاج الصناعي السعودي يعاود النمو في أكتوبر، بعد 7 أشهر متتالية من التراجع.",
-        "ar": "بدعم من قطاع النفط.. \n\nالإنتاج الصناعي السعودي يعاود النمو في أكتوبر، بعد 7 أشهر متتالية من التراجع."
-      },
-      "source": {
-        "name": {
-          "en": "@SaudiNews50",
-          "ar": "@SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130930264201195560"
-      },
-      "publishedAt": "2026-12-10T10:39:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-taiz-army",
-      "category": "politics",
-      "title": {
-        "en": "الجيش اليمني يقصف مواقع للحوثيين في عدد من جبهات تعز.",
-        "ar": "الجيش اليمني يقصف مواقع للحوثيين في عدد من جبهات تعز."
-      },
-      "summary": {
-        "en": "الجيش اليمني يقصف مواقع للحوثيين في عدد من جبهات تعز.",
-        "ar": "الجيش اليمني يقصف مواقع للحوثيين في عدد من جبهات تعز."
-      },
-      "source": {
-        "name": {
-          "en": "@SaudiNews50",
-          "ar": "@SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2130929929525313758"
-      },
-      "publishedAt": "2026-12-10T10:37:40+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-tasi-open",
-      "category": "economy",
-      "title": {
-        "en": "مؤشر سوق الأسهم السعودية يتراجع 0.1% في مستهل تداولات الخميس",
-        "ar": "مؤشر سوق الأسهم السعودية يتراجع 0.1% في مستهل تداولات الخميس"
-      },
-      "summary": {
-        "en": "مؤشر سوق الأسهم السعودية يتراجع 0.1% في مستهل تداولات الخميس",
-        "ar": "مؤشر سوق الأسهم السعودية يتراجع 0.1% في مستهل تداولات الخميس"
-      },
-      "source": {
-        "name": {
-          "en": "Al Yaum",
-          "ar": "Al Yaum"
-        },
-        "url": "https://www.alyaum.com/articles/6693894/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%A3%D8%B3%D9%87%D9%85/%D9%85%D8%A4%D8%B4%D8%B1-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-01-%D9%81%D9%8A-%D9%85%D8%B3%D8%AA%D9%87%D9%84-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3"
-      },
-      "publishedAt": "2026-12-10T10:30:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://www.alyaum.com/uploads/images/2026/12/10/3216908.jpg"
-    },
-    {
-      "id": "s-20261210-france24-live",
-      "category": "politics",
-      "title": {
-        "en": "مباشر: غارات للتحالف بقيادة السعودية على مناطق يمنية غداة هجوم حوثي استهدف الرياض - فرانس 24 / France 24",
-        "ar": "مباشر: غارات للتحالف بقيادة السعودية على مناطق يمنية غداة هجوم حوثي استهدف الرياض - فرانس 24 / France 24"
-      },
-      "summary": {
-        "en": "مباشر: غارات للتحالف بقيادة السعودية على مناطق يمنية غداة هجوم حوثي استهدف الرياض - فرانس 24 / France 24",
-        "ar": "مباشر: غارات للتحالف بقيادة السعودية على مناطق يمنية غداة هجوم حوثي استهدف الرياض - فرانس 24 / France 24"
-      },
-      "source": {
-        "name": {
-          "en": "France 24",
-          "ar": "France 24"
-        },
-        "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261210-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D8%AE%D8%B1-%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%BA%D8%B2%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A7%D9%84%D8%A7%D8%AD%D9%85%D8%B1"
-      },
-      "publishedAt": "2026-12-10T10:30:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://s.france24.com/media/display/c4c78450-f45c-11f1-b0ba-f7e012e49acf/w:1280/p:16x9/2026-12-09T093117Z-421343044-RC284PA15EQH-RTRMADP-3-IRAN-CRISIS-YEMEN-AFTERMATH.jpg"
-    },
-    {
-      "id": "s-20261210-sky-shahlai",
-      "category": "politics",
-      "title": {
-        "en": "بقيادة \"شهلائي\".. إيران طلبت من الحوثيين التصعيد ضد السعودية | سكاي نيوز عربية",
-        "ar": "بقيادة \"شهلائي\".. إيران طلبت من الحوثيين التصعيد ضد السعودية | سكاي نيوز عربية"
-      },
-      "summary": {
-        "en": "بقيادة \"شهلائي\".. إيران طلبت من الحوثيين التصعيد ضد السعودية | سكاي نيوز عربية",
-        "ar": "بقيادة \"شهلائي\".. إيران طلبت من الحوثيين التصعيد ضد السعودية | سكاي نيوز عربية"
-      },
-      "source": {
-        "name": {
-          "en": "Sky News Arabia",
-          "ar": "Sky News Arabia"
-        },
-        "url": "https://www.skynewsarabia.com/live-story/1855676/77553-%D8%A8%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%B4%D9%87%D9%84%D8%A7%D8%A6%D9%8A-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%B7%D9%84%D8%A8%D8%AA-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%B6%D8%AF-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9"
-      },
-      "publishedAt": "2026-12-10T10:30:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-gemini-agent",
-      "category": "tech",
-      "title": {
-        "en": "Google CEO Sundar Pichai announced the global launch of the Gemini agent for business, which executes multi-step work and is accessible via web, mobile, CLI, and Google Workspace apps, with multi-model governance.",
-        "ar": "Google CEO Sundar Pichai announced the global launch of the Gemini agent for business, which executes multi-step work and is accessible via web, mobile, CLI, and Google Workspace apps, with multi-model governance."
-      },
-      "summary": {
-        "en": "Google CEO Sundar Pichai announced the global launch of the Gemini agent for business, which executes multi-step work and is accessible via web, mobile, CLI, and Google Workspace apps, with multi-model governance.",
-        "ar": "Google CEO Sundar Pichai announced the global launch of the Gemini agent for business, which executes multi-step work and is accessible via web, mobile, CLI, and Google Workspace apps, with multi-model governance."
-      },
-      "source": {
-        "name": {
-          "en": "WorldAttention",
-          "ar": "WorldAttention"
-        },
-        "url": "https://worldattention.com/daily-briefing/2026-12-10"
-      },
-      "publishedAt": "2026-12-10T10:30:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-nex-n3",
-      "category": "ai",
-      "title": {
-        "en": "266B Parameters With 500B Training Tokens Attached — What Is Shanghai's Nex N3 Actually Open?",
-        "ar": "266B Parameters With 500B Training Tokens Attached — What Is Shanghai's Nex N3 Actually Open?"
-      },
-      "summary": {
-        "en": "266B Parameters With 500B Training Tokens Attached — What Is Shanghai's Nex N3 Actually Open?",
-        "ar": "266B Parameters With 500B Training Tokens Attached — What Is Shanghai's Nex N3 Actually Open?"
-      },
-      "source": {
-        "name": {
-          "en": "NeuroAI",
-          "ar": "NeuroAI"
-        },
-        "url": "https://neuroai.site/a/na-02-model-nex-n3"
-      },
-      "publishedAt": "2026-12-10T10:30:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-prelude-9b",
-      "category": "ai",
-      "title": {
-        "en": "OpenEuroLLM Releases Prelude 9B as Its First Open-Source Language Model » LCCI",
-        "ar": "OpenEuroLLM Releases Prelude 9B as Its First Open-Source Language Model » LCCI"
-      },
-      "summary": {
-        "en": "OpenEuroLLM Releases Prelude 9B as Its First Open-Source Language Model » LCCI",
-        "ar": "OpenEuroLLM Releases Prelude 9B as Its First Open-Source Language Model » LCCI"
-      },
-      "source": {
-        "name": {
-          "en": "LCCI",
-          "ar": "LCCI"
-        },
-        "url": "https://lcci.pk/openeurollm-releases-prelude-9b-as-its-first-open-source-language-model/"
-      },
-      "publishedAt": "2026-12-10T10:30:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://lcci.pk/core/uploads/2026/12/OpenEuroLLM-Releases-Prelude-9B-as-Its-First-Open-Source-Language-Model.webp"
-    },
-    {
-      "id": "sports-2130917754131927215",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨🚨🗣️ ميكيل أرتيتا:\n\nلا أريد التقليل من ريال مدريد وأهنئهم على الفوز.\n\nلكنني أعتقد أننا ساهمنا بشكل كبير جدًا في انتصارهم. https://t.co/brDLHTjXSo",
-        "ar": "🚨🚨🚨🚨🗣️ ميكيل أرتيتا:\n\nلا أريد التقليل من ريال مدريد وأهنئهم على الفوز.\n\nلكنني أعتقد أننا ساهمنا بشكل كبير جدًا في انتصارهم. https://t.co/brDLHTjXSo"
-      },
-      "summary": {
-        "en": "🚨🚨🚨🚨🗣️ ميكيل أرتيتا:\n\nلا أريد التقليل من ريال مدريد وأهنئهم على الفوز.\n\nلكنني أعتقد أننا ساهمنا بشكل كبير جدًا في انتصارهم. https://t.co/brDLHTjXSo",
-        "ar": "🚨🚨🚨🚨🗣️ ميكيل أرتيتا:\n\nلا أريد التقليل من ريال مدريد وأهنئهم على الفوز.\n\nلكنني أعتقد أننا ساهمنا بشكل كبير جدًا في انتصارهم. https://t.co/brDLHTjXSo"
-      },
-      "source": {
-        "name": {
-          "en": "@1SMi_",
-          "ar": "@1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2130917754131927215"
-      },
-      "publishedAt": "2026-12-10T06:49:17Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZKKYfSWYAAbxjn.jpg"
-    },
-    {
-      "id": "s-20261210-1500-oil-arabnews",
-      "category": "economy",
-      "title": {
-        "en": "Oil little changed, growth in supply exerts downward pressure",
-        "ar": "Oil little changed, growth in supply exerts downward pressure"
-      },
-      "summary": {
-        "en": "SINGAPORE: Oil prices held largely steady on Thursday amid persistent downward pressure from growing supply and a stronger dollar, though tensions in the Middle East provided a floor.",
-        "ar": "SINGAPORE: Oil prices held largely steady on Thursday amid persistent downward pressure from growing supply and a stronger dollar, though tensions in the Middle East provided a floor."
-      },
-      "source": {
-        "name": {
-          "en": "Arab News (Reuters)",
-          "ar": "Arab News (Reuters)"
-        },
-        "url": "https://www.arabnews.com/energy/oil-little-changed-growth-in-supply-exerts-downward-pressure-3015913"
-      },
-      "publishedAt": "2026-12-10T09:33:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/arabnews-import/2015/09/file-14-1442243211268220100.jpg"
-    },
-    {
-      "id": "s-20261210-blockchaino-fed",
-      "category": "economy",
-      "title": {
-        "en": "رفع الفيدرالي الامريكي (وتبعا له ساما) للفائدة أمس بمقدار ٠.٢٥٪ وكان ذلك مؤكدا قبل الاجتماع.. \n\nلكن المعلومة الأهم من الاجتماع هي أن هناك توقع برفع إضافي بنسبة ٠.٥٪ خلال ٢٠٢٧ عبر زيادتين كل واحدة ٠.٢٥٪ \n\nتعديل العوائد في البنوك السعودية لا يظهر مباشرة خصوصا مع ارتفاع السايبور بالأيام الماضية واتساع الفجوة بين العائد على الدولار والعائد على الريال\n\nأقصد ليس بالضرورة أن نرى ارتفاع بمقدار ٠.٢٥٪ في كل الفترات الزمنية بعد الزيادة\n\nبعض المتابعين يطلب مني تحديث أرقام العائد بشكل يومي، و من وجهة نظري، ليس الاهم متابعة الأرقام بشكل دقيق، فهي مضيعة للوقت والجهد \n\nالأهم من وجهة نظري \n١- بنك موثوق\n٢- اعتماد فوري وأقصد بدء فترة الوديعة مباشرة عند ربط الوديعة وليس اعتبار ربط الوديعة طلب يتم اعتماده لاحقا وبالتالي تكون النسبة المعروضة صورية وليست حقيقية\n٣- سهولة كسر الوديعة \n٤- وجود عائد ولو بسيط عند كسر الوديعة قدر الإمكان\n٥- إعفاء من الزكاة\n\nالخمس شروط السابقة من تجربتي أجدها في البلاد ثم الإنماء حتى لو كان هناك فروقات بسيطة بينهم من شهر لآخر",
-        "ar": "رفع الفيدرالي الامريكي (وتبعا له ساما) للفائدة أمس بمقدار ٠.٢٥٪ وكان ذلك مؤكدا قبل الاجتماع.. \n\nلكن المعلومة الأهم من الاجتماع هي أن هناك توقع برفع إضافي بنسبة ٠.٥٪ خلال ٢٠٢٧ عبر زيادتين كل واحدة ٠.٢٥٪ \n\nتعديل العوائد في البنوك السعودية لا يظهر مباشرة خصوصا مع ارتفاع السايبور بالأيام الماضية واتساع الفجوة بين العائد على الدولار والعائد على الريال\n\nأقصد ليس بالضرورة أن نرى ارتفاع بمقدار ٠.٢٥٪ في كل الفترات الزمنية بعد الزيادة\n\nبعض المتابعين يطلب مني تحديث أرقام العائد بشكل يومي، و من وجهة نظري، ليس الاهم متابعة الأرقام بشكل دقيق، فهي مضيعة للوقت والجهد \n\nالأهم من وجهة نظري \n١- بنك موثوق\n٢- اعتماد فوري وأقصد بدء فترة الوديعة مباشرة عند ربط الوديعة وليس اعتبار ربط الوديعة طلب يتم اعتماده لاحقا وبالتالي تكون النسبة المعروضة صورية وليست حقيقية\n٣- سهولة كسر الوديعة \n٤- وجود عائد ولو بسيط عند كسر الوديعة قدر الإمكان\n٥- إعفاء من الزكاة\n\nالخمس شروط السابقة من تجربتي أجدها في البلاد ثم الإنماء حتى لو كان هناك فروقات بسيطة بينهم من شهر لآخر"
-      },
-      "summary": {
-        "en": "رفع الفيدرالي الامريكي (وتبعا له ساما) للفائدة أمس بمقدار ٠.٢٥٪ وكان ذلك مؤكدا قبل الاجتماع.. \n\nلكن المعلومة الأهم من الاجتماع هي أن هناك توقع برفع إضافي بنسبة ٠.٥٪ خلال ٢٠٢٧ عبر زيادتين كل واحدة ٠.٢٥٪ \n\nتعديل العوائد في البنوك السعودية لا يظهر مباشرة خصوصا مع ارتفاع السايبور بالأيام الماضية واتساع الفجوة بين العائد على الدولار والعائد على الريال\n\nأقصد ليس بالضرورة أن نرى ارتفاع بمقدار ٠.٢٥٪ في كل الفترات الزمنية بعد الزيادة\n\nبعض المتابعين يطلب مني تحديث أرقام العائد بشكل يومي، و من وجهة نظري، ليس الاهم متابعة الأرقام بشكل دقيق، فهي مضيعة للوقت والجهد \n\nالأهم من وجهة نظري \n١- بنك موثوق\n٢- اعتماد فوري وأقصد بدء فترة الوديعة مباشرة عند ربط الوديعة وليس اعتبار ربط الوديعة طلب يتم اعتماده لاحقا وبالتالي تكون النسبة المعروضة صورية وليست حقيقية\n٣- سهولة كسر الوديعة \n٤- وجود عائد ولو بسيط عند كسر الوديعة قدر الإمكان\n٥- إعفاء من الزكاة\n\nالخمس شروط السابقة من تجربتي أجدها في البلاد ثم الإنماء حتى لو كان هناك فروقات بسيطة بينهم من شهر لآخر",
-        "ar": "رفع الفيدرالي الامريكي (وتبعا له ساما) للفائدة أمس بمقدار ٠.٢٥٪ وكان ذلك مؤكدا قبل الاجتماع.. \n\nلكن المعلومة الأهم من الاجتماع هي أن هناك توقع برفع إضافي بنسبة ٠.٥٪ خلال ٢٠٢٧ عبر زيادتين كل واحدة ٠.٢٥٪ \n\nتعديل العوائد في البنوك السعودية لا يظهر مباشرة خصوصا مع ارتفاع السايبور بالأيام الماضية واتساع الفجوة بين العائد على الدولار والعائد على الريال\n\nأقصد ليس بالضرورة أن نرى ارتفاع بمقدار ٠.٢٥٪ في كل الفترات الزمنية بعد الزيادة\n\nبعض المتابعين يطلب مني تحديث أرقام العائد بشكل يومي، و من وجهة نظري، ليس الاهم متابعة الأرقام بشكل دقيق، فهي مضيعة للوقت والجهد \n\nالأهم من وجهة نظري \n١- بنك موثوق\n٢- اعتماد فوري وأقصد بدء فترة الوديعة مباشرة عند ربط الوديعة وليس اعتبار ربط الوديعة طلب يتم اعتماده لاحقا وبالتالي تكون النسبة المعروضة صورية وليست حقيقية\n٣- سهولة كسر الوديعة \n٤- وجود عائد ولو بسيط عند كسر الوديعة قدر الإمكان\n٥- إعفاء من الزكاة\n\nالخمس شروط السابقة من تجربتي أجدها في البلاد ثم الإنماء حتى لو كان هناك فروقات بسيطة بينهم من شهر لآخر"
-      },
-      "source": {
-        "name": {
-          "en": "@blockchaino",
-          "ar": "@blockchaino"
-        },
-        "url": "https://x.com/blockchaino/status/2130913324527161783"
-      },
-      "publishedAt": "2026-12-10T09:31:41+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZKGX0JXAAAPVr0.jpg"
-    },
-    {
-      "id": "sports-2130908556698231202",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨🚨— نادي الزلفي 🧡 /\n\nيُدشن مشروع الملعب الرديف وفق معايير جودة وتصنيف أرضيات ملاعب كرة القدم المعتمدة من الاتحاد الدولي لكرة القدم FIFA مروراً بمراحل البنية التحتية الشاملة، واختبار الجودة والتقييم، لخلق بيئة رياضية احترافية ومرافق ذات كفاءة عالية☑️ https://t.co/p8eFPhCNpJ",
-        "ar": "🚨🚨🚨🚨— نادي الزلفي 🧡 /\n\nيُدشن مشروع الملعب الرديف وفق معايير جودة وتصنيف أرضيات ملاعب كرة القدم المعتمدة من الاتحاد الدولي لكرة القدم FIFA مروراً بمراحل البنية التحتية الشاملة، واختبار الجودة والتقييم، لخلق بيئة رياضية احترافية ومرافق ذات كفاءة عالية☑️ https://t.co/p8eFPhCNpJ"
-      },
-      "summary": {
-        "en": "🚨🚨🚨🚨— نادي الزلفي 🧡 /\n\nيُدشن مشروع الملعب الرديف وفق معايير جودة وتصنيف أرضيات ملاعب كرة القدم المعتمدة من الاتحاد الدولي لكرة القدم FIFA مروراً بمراحل البنية التحتية الشاملة، واختبار الجودة والتقييم، لخلق بيئة رياضية احترافية ومرافق ذات كفاءة عالية☑️ https://t.co/p8eFPhCNpJ",
-        "ar": "🚨🚨🚨🚨— نادي الزلفي 🧡 /\n\nيُدشن مشروع الملعب الرديف وفق معايير جودة وتصنيف أرضيات ملاعب كرة القدم المعتمدة من الاتحاد الدولي لكرة القدم FIFA مروراً بمراحل البنية التحتية الشاملة، واختبار الجودة والتقييم، لخلق بيئة رياضية احترافية ومرافق ذات كفاءة عالية☑️ https://t.co/p8eFPhCNpJ"
-      },
-      "source": {
-        "name": {
-          "en": "سهم (@1SMi_)",
-          "ar": "سهم (@1SMi_)"
-        },
-        "url": "https://x.com/1SMi_/status/2130908556698231202"
-      },
-      "publishedAt": "2026-12-10T09:12:44+03:00",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2130715715615277056/img/BMUoiGdKNMVBn88E.jpg",
-      "video": "https://video.twimg.com/amplify_video/2130715715615277056/vid/avc1/1280x720/pVnORzOo16JI_eev.mp4",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "sports-2130900673117987153",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨🚨🚨🚨 حديث الأسطورة سالم الدوسري من غرفة الملابس قبل مواجهة العين:\n\nهذه المباريات مختلفة، وهذه إحدى المباريات المختلفة\n\nبطولة آسيا لنا لأننا أفضل فريق في آسيا\n\nليس بالأقوال، بل بالأفعال 💙💙💙 https://t.co/yAngbQNPAQ",
-        "ar": "🚨🚨🚨🚨🚨🚨 حديث الأسطورة سالم الدوسري من غرفة الملابس قبل مواجهة العين:\n\nهذه المباريات مختلفة، وهذه إحدى المباريات المختلفة\n\nبطولة آسيا لنا لأننا أفضل فريق في آسيا\n\nليس بالأقوال، بل بالأفعال 💙💙💙 https://t.co/yAngbQNPAQ"
-      },
-      "summary": {
-        "en": "🚨🚨🚨🚨🚨🚨 حديث الأسطورة سالم الدوسري من غرفة الملابس قبل مواجهة العين:\n\nهذه المباريات مختلفة، وهذه إحدى المباريات المختلفة\n\nبطولة آسيا لنا لأننا أفضل فريق في آسيا\n\nليس بالأقوال، بل بالأفعال 💙💙💙 https://t.co/yAngbQNPAQ",
-        "ar": "🚨🚨🚨🚨🚨🚨 حديث الأسطورة سالم الدوسري من غرفة الملابس قبل مواجهة العين:\n\nهذه المباريات مختلفة، وهذه إحدى المباريات المختلفة\n\nبطولة آسيا لنا لأننا أفضل فريق في آسيا\n\nليس بالأقوال، بل بالأفعال 💙💙💙 https://t.co/yAngbQNPAQ"
-      },
-      "source": {
-        "name": {
-          "en": "سهم (@1SMi_)",
-          "ar": "سهم (@1SMi_)"
-        },
-        "url": "https://x.com/1SMi_/status/2130900673117987153"
-      },
-      "publishedAt": "2026-12-10T08:41:25+03:00",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2130803834159050752/img/4P05lYqSubrnKhFL.jpg",
-      "video": "https://video.twimg.com/amplify_video/2130803834159050752/vid/avc1/1280x720/MKCxkOZBcedtGWgW.mp4",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261210-1900-cnbc-oil",
-      "category": "economy",
-      "title": {
-        "en": "Oil ticks higher as tanker attack worries offset supply pressure",
-        "ar": "Oil ticks higher as tanker attack worries offset supply pressure"
-      },
-      "summary": {
-        "en": "Oil prices rose slightly on Thursday as worries about attacks on tankers in the Middle East offset downward pressure from greater supplies.",
-        "ar": "Oil prices rose slightly on Thursday as worries about attacks on tankers in the Middle East offset downward pressure from greater supplies."
-      },
-      "source": {
-        "name": {
-          "en": "CNBC",
-          "ar": "CNBC"
-        },
-        "url": "https://www.cnbc.com/2026/12/10/oil-wti-brent-hormuz-dollar.html"
-      },
-      "publishedAt": "2026-12-10T08:21:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://image.cnbcfm.com/api/v1/image/108280048-1774614650012-108280048-1773886769851-gettyimages-995754110-132687243.jpeg?v=1796871999&w=1920&h=1080"
-    },
-    {
-      "id": "forwife-2130891532399993182",
-      "category": "forwife",
-      "title": {
-        "en": "my biggest wish for the new year..  https://t.co/nYp4H7ATDh",
-        "ar": "my biggest wish for the new year..  https://t.co/nYp4H7ATDh"
-      },
-      "summary": {
-        "en": "my biggest wish for the new year..  https://t.co/nYp4H7ATDh",
-        "ar": "my biggest wish for the new year..  https://t.co/nYp4H7ATDh"
-      },
-      "source": {
-        "name": {
-          "en": "X · @aureevielle",
-          "ar": "X · @aureevielle"
-        },
-        "url": "https://x.com/aureevielle/status/2130891532399993182"
-      },
-      "publishedAt": "2026-12-10T05:05:06Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2048525120608911360/img/bUDjwQh3zgWaPKlq.jpg",
-      "video": "https://video.twimg.com/amplify_video/2048525120608911360/vid/avc1/720x1280/_eCG_RAucQrtxMns.mp4"
-    },
-    {
-      "id": "s-20261210-1500-openai-engineering",
-      "category": "ai",
-      "title": {
-        "en": "LEAD: OpenAI's internal model doubles its engineering score with more thinking time",
-        "ar": "LEAD: OpenAI's internal model doubles its engineering score with more thinking time"
-      },
-      "summary": {
-        "en": "OpenAI's internal model doubles its engineering score with more thinking time",
-        "ar": "OpenAI's internal model doubles its engineering score with more thinking time"
-      },
-      "source": {
-        "name": {
-          "en": "ToolSift LLM Daily",
-          "ar": "ToolSift LLM Daily"
-        },
-        "url": "https://toolsift.ai/llm-news/2026-12-10"
-      },
-      "publishedAt": "2026-12-10T08:00:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "forwife-2130877963470069970",
-      "category": "forwife",
-      "title": {
-        "en": "the relationship that should be >>>> https://t.co/f6KAf915IE",
-        "ar": "the relationship that should be >>>> https://t.co/f6KAf915IE"
-      },
-      "summary": {
-        "en": "the relationship that should be >>>> https://t.co/f6KAf915IE",
-        "ar": "the relationship that should be >>>> https://t.co/f6KAf915IE"
-      },
-      "source": {
-        "name": {
-          "en": "X · @aureevielle",
-          "ar": "X · @aureevielle"
-        },
-        "url": "https://x.com/aureevielle/status/2130877963470069970"
-      },
-      "publishedAt": "2026-12-10T04:11:10Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2108923884317667329/img/PTwAgJARchcrOSiL.jpg",
-      "video": "https://video.twimg.com/amplify_video/2108923884317667329/vid/avc1/960x720/cDRN-vR_7Aog3cDZ.mp4"
-    },
-    {
-      "id": "s-20261210-0700-gold-live-price",
-      "category": "gold",
-      "title": {
-        "en": "Gold at $3,780.10 an ounce, down $51.60 (-1.35%), off a three-week high",
-        "ar": "الذهب عند 3,780.10 دولارًا للأونصة، بتراجع 51.60 دولارًا (-1.35%) بعد قمة ثلاثة أسابيع"
-      },
-      "summary": {
-        "en": "Kitco spot bid at 11:00 PM New York (7:00 AM Riyadh): $3,780.10/oz, -51.60 (-1.35%); $121.53/g. Day's range 3,717.10–3,854.20. Converted at the 3.75 SAR peg: SAR 14,175.38/oz (-193.50) and SAR 455.74/g.",
-        "ar": "سعر العرض الفوري لدى كيتكو الساعة 11 مساءً بتوقيت نيويورك (7 صباحًا بتوقيت الرياض): 3,780.10 دولارًا للأونصة، -51.60 (-1.35%)؛ 121.53 دولارًا للغرام. نطاق اليوم 3,717.10–3,854.20. بالتحويل عند ربط 3.75 ريال: 14,175.38 ريالًا للأونصة (-193.50) و455.74 ريالًا للغرام."
-      },
-      "source": {
-        "name": {
-          "en": "Kitco",
-          "ar": "كيتكو"
-        },
-        "url": "https://www.kitco.com/charts/gold"
-      },
-      "publishedAt": "2026-12-10T06:59:00+03:00",
       "author": {
         "en": "",
         "ar": ""
