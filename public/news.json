@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-14T10:55:03+03:00",
+  "lastUpdated": "2026-12-14T15:01:21+03:00",
   "alerts": [
+    {
+      "id": "a-2132437979926867992",
+      "title": {
+        "en": "Iran's IRGC says it targeted US drone communication centre in Kuwait https://t.co/Tboiznxk3b",
+        "ar": "Iran's IRGC says it targeted US drone communication centre in Kuwait https://t.co/Tboiznxk3b"
+      },
+      "publishedAt": "2026-12-14T11:30:07Z"
+    },
     {
       "id": "a-2132383166694404391",
       "title": {
@@ -120,17 +128,1116 @@
         "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه غرب المملكة."
       },
       "publishedAt": "2026-12-11T13:47:32.000Z"
-    },
-    {
-      "id": "a-2131330576678588521",
-      "title": {
-        "en": "عاجل:\n\nقصف مركز قيادة حوثي في ميناء الحديدة.",
-        "ar": "عاجل:\n\nقصف مركز قيادة حوثي في ميناء الحديدة."
-      },
-      "publishedAt": "2026-12-11T10:09:42.000Z"
     }
   ],
   "stories": [
+    {
+      "id": "s-20261214-1500-kitco-live",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,689.90 an ounce, down $39.90 (-1.07%)",
+        "ar": "Gold at $3,689.90 an ounce, down $39.90 (-1.07%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 14 2026 6:58 NY time (last updated 6:57 a.m. EST = 2:57 PM Riyadh): $3,689.90/oz, -39.90 (-1.07%); ask 3,691.90; $118.63/g (-1.28). Day's range 3,674.70–3,748.60. Converted at the 3.75 SAR peg: SAR 13,837.13/oz (-149.63) and SAR 444.86/g.",
+        "ar": "Kitco spot bid, Dec 14 2026 6:58 NY time (last updated 6:57 a.m. EST = 2:57 PM Riyadh): $3,689.90/oz, -39.90 (-1.07%); ask 3,691.90; $118.63/g (-1.28). Day's range 3,674.70–3,748.60. Converted at the 3.75 SAR peg: SAR 13,837.13/oz (-149.63) and SAR 444.86/g."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "Kitco"
+        },
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-14T11:57:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132442188722155736",
+      "category": "economy",
+      "title": {
+        "en": "صندوق الاستثمارات العامة يوقّع 18 اتفاقية إطارية منفصلة مع مديري صناديق عقارية.\n\nتستهدف الاتفاقيات تسهيل دخول رأس المال الخاص إلى مشاريع الصندوق وشركات محفظته .\n\n تهدف الاتفاقيات  إلى تمكين شركات محفظة الصندوق من الاستفادة بشكل أكبر من خبرات مديري الصناديق في هيكلة الصناديق الاستثمارية العقارية.\n\nلمزيد من التفاصيل: https://t.co/gcjnICUS49",
+        "ar": "صندوق الاستثمارات العامة يوقّع 18 اتفاقية إطارية منفصلة مع مديري صناديق عقارية.\n\nتستهدف الاتفاقيات تسهيل دخول رأس المال الخاص إلى مشاريع الصندوق وشركات محفظته .\n\n تهدف الاتفاقيات  إلى تمكين شركات محفظة الصندوق من الاستفادة بشكل أكبر من خبرات مديري الصناديق في هيكلة الصناديق الاستثمارية العقارية.\n\nلمزيد من التفاصيل: https://t.co/gcjnICUS49"
+      },
+      "summary": {
+        "en": "صندوق الاستثمارات العامة يوقّع 18 اتفاقية إطارية منفصلة مع مديري صناديق عقارية.\n\nتستهدف الاتفاقيات تسهيل دخول رأس المال الخاص إلى مشاريع الصندوق وشركات محفظته .\n\n تهدف الاتفاقيات  إلى تمكين شركات محفظة الصندوق من الاستفادة بشكل أكبر من خبرات مديري الصناديق في هيكلة الصناديق الاستثمارية العقارية.\n\nلمزيد من التفاصيل: https://t.co/gcjnICUS49",
+        "ar": "صندوق الاستثمارات العامة يوقّع 18 اتفاقية إطارية منفصلة مع مديري صناديق عقارية.\n\nتستهدف الاتفاقيات تسهيل دخول رأس المال الخاص إلى مشاريع الصندوق وشركات محفظته .\n\n تهدف الاتفاقيات  إلى تمكين شركات محفظة الصندوق من الاستفادة بشكل أكبر من خبرات مديري الصناديق في هيكلة الصناديق الاستثمارية العقارية.\n\nلمزيد من التفاصيل: https://t.co/gcjnICUS49"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Argaam",
+          "ar": "X · @Argaam"
+        },
+        "url": "https://x.com/Argaam/status/2132442188722155736"
+      },
+      "publishedAt": "2026-12-14T11:46:51Z",
+      "image": "https://pbs.twimg.com/media/HZf03tUWEAAt0qU.png",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132441878016782365",
+      "category": "tech",
+      "title": {
+        "en": "UK neobank Monzo raised $500M led by DE Shaw at a $9.4B valuation, up from $5.9B in October 2024, to expand in Europe, and says it now has 17M customers (@reuterslawrence / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "UK neobank Monzo raised $500M led by DE Shaw at a $9.4B valuation, up from $5.9B in October 2024, to expand in Europe, and says it now has 17M customers (@reuterslawrence / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "UK neobank Monzo raised $500M led by DE Shaw at a $9.4B valuation, up from $5.9B in October 2024, to expand in Europe, and says it now has 17M customers (@reuterslawrence / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "UK neobank Monzo raised $500M led by DE Shaw at a $9.4B valuation, up from $5.9B in October 2024, to expand in Europe, and says it now has 17M customers (@reuterslawrence / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132441878016782365"
+      },
+      "publishedAt": "2026-12-14T11:45:37Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132439940327690393",
+      "category": "politics",
+      "title": {
+        "en": "حكومة آيزنكوت في أول اجتماع رسمي: لجنة تحقيق رسمية تبحث إخفاقات 7 أكتوبر وأداء المستويين السياسي والأمني خلال الحرب على غزة وملف استعادة الرهائن والحملات الإعلامية https://t.co/S0yCiOl0Bv",
+        "ar": "حكومة آيزنكوت في أول اجتماع رسمي: لجنة تحقيق رسمية تبحث إخفاقات 7 أكتوبر وأداء المستويين السياسي والأمني خلال الحرب على غزة وملف استعادة الرهائن والحملات الإعلامية https://t.co/S0yCiOl0Bv"
+      },
+      "summary": {
+        "en": "حكومة آيزنكوت في أول اجتماع رسمي: لجنة تحقيق رسمية تبحث إخفاقات 7 أكتوبر وأداء المستويين السياسي والأمني خلال الحرب على غزة وملف استعادة الرهائن والحملات الإعلامية https://t.co/S0yCiOl0Bv",
+        "ar": "حكومة آيزنكوت في أول اجتماع رسمي: لجنة تحقيق رسمية تبحث إخفاقات 7 أكتوبر وأداء المستويين السياسي والأمني خلال الحرب على غزة وملف استعادة الرهائن والحملات الإعلامية https://t.co/S0yCiOl0Bv"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlHadath",
+          "ar": "X · @AlHadath"
+        },
+        "url": "https://x.com/AlHadath/status/2132439940327690393"
+      },
+      "publishedAt": "2026-12-14T11:37:55Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132439875504726016/img/GqgGvO7BBjOR3gI5.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132439875504726016/vid/avc1/720x1280/GoX7g0JtsvsbUgQn.mp4?tag=16"
+    },
+    {
+      "id": "s-2132439710584734162",
+      "category": "politics",
+      "title": {
+        "en": "الكرملين يؤكد أن ملف أوكرانيا سيناقش في قمة مجموعة الـ20 لكن بوتين لن يكون ضمن تلك المناقشات \n#العربية https://t.co/l9LZHGlCS5",
+        "ar": "الكرملين يؤكد أن ملف أوكرانيا سيناقش في قمة مجموعة الـ20 لكن بوتين لن يكون ضمن تلك المناقشات \n#العربية https://t.co/l9LZHGlCS5"
+      },
+      "summary": {
+        "en": "الكرملين يؤكد أن ملف أوكرانيا سيناقش في قمة مجموعة الـ20 لكن بوتين لن يكون ضمن تلك المناقشات \n#العربية https://t.co/l9LZHGlCS5",
+        "ar": "الكرملين يؤكد أن ملف أوكرانيا سيناقش في قمة مجموعة الـ20 لكن بوتين لن يكون ضمن تلك المناقشات \n#العربية https://t.co/l9LZHGlCS5"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya",
+          "ar": "X · @AlArabiya"
+        },
+        "url": "https://x.com/AlArabiya/status/2132439710584734162"
+      },
+      "publishedAt": "2026-12-14T11:37:00Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132439684336783361/img/Ln-9C3uMgp-15iZk.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132439684336783361/vid/avc1/720x1280/sXq9bs7Pim-nmXZo.mp4?tag=16"
+    },
+    {
+      "id": "s-2132439381583802644",
+      "category": "ai",
+      "title": {
+        "en": "A UN panel publishes a report detailing 10 risk areas of AI for children, including sexual exploitation and privacy violations, to help guide safety regulations (@ceciliakang / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "A UN panel publishes a report detailing 10 risk areas of AI for children, including sexual exploitation and privacy violations, to help guide safety regulations (@ceciliakang / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "A UN panel publishes a report detailing 10 risk areas of AI for children, including sexual exploitation and privacy violations, to help guide safety regulations (@ceciliakang / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "A UN panel publishes a report detailing 10 risk areas of AI for children, including sexual exploitation and privacy violations, to help guide safety regulations (@ceciliakang / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132439381583802644"
+      },
+      "publishedAt": "2026-12-14T11:35:42Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132438602256728114",
+      "category": "saudi",
+      "title": {
+        "en": "\"التخصصي\" يسجل أقل وزن عالمياً لجراحة استئصال نصف الدماغ https://t.co/VsbCQ8jz7T",
+        "ar": "\"التخصصي\" يسجل أقل وزن عالمياً لجراحة استئصال نصف الدماغ https://t.co/VsbCQ8jz7T"
+      },
+      "summary": {
+        "en": "\"التخصصي\" يسجل أقل وزن عالمياً لجراحة استئصال نصف الدماغ https://t.co/VsbCQ8jz7T",
+        "ar": "\"التخصصي\" يسجل أقل وزن عالمياً لجراحة استئصال نصف الدماغ https://t.co/VsbCQ8jz7T"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya_KSA",
+          "ar": "X · @AlArabiya_KSA"
+        },
+        "url": "https://x.com/AlArabiya_KSA/status/2132438602256728114"
+      },
+      "publishedAt": "2026-12-14T11:32:36Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132437979926867992",
+      "category": "politics",
+      "title": {
+        "en": "Iran's IRGC says it targeted US drone communication centre in Kuwait https://t.co/Tboiznxk3b",
+        "ar": "Iran's IRGC says it targeted US drone communication centre in Kuwait https://t.co/Tboiznxk3b"
+      },
+      "summary": {
+        "en": "Iran's IRGC says it targeted US drone communication centre in Kuwait https://t.co/Tboiznxk3b",
+        "ar": "Iran's IRGC says it targeted US drone communication centre in Kuwait https://t.co/Tboiznxk3b"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Reuters",
+          "ar": "X · @Reuters"
+        },
+        "url": "https://x.com/Reuters/status/2132437979926867992"
+      },
+      "publishedAt": "2026-12-14T11:30:07Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132434513229721922",
+      "category": "economy",
+      "title": {
+        "en": "رصد لـ أرقام: عدد من الأسهم تسجل أدنى سعر منذ الإدراج في تاسي\n\nجاهز: 7.51 ريال (التغير مقارنة بإغلاق أول جلسة: -84%).\n\nأسمنت نجران: 4.67 ريال (التغير مقارنة بإغلاق أول جلسة: -79%).\n\nالفخارية: 38.80 ريال (التغير مقارنة بإغلاق أول جلسة: -79%).\n\nسماسكو: 4.08 ريال (التغير مقارنة بإغلاق أول جلسة: -55%).\n\nأملاك: 7.16 ريال (التغير مقارنة بإغلاق أول جلسة-54%).\n\nتمكين: 34.42 ريال (التغير مقارنة بإغلاق أول جلسة: -47%).\n\nأسمنت تبوك: 5.21 ريال (التغير مقارنة بإغلاق أول جلسة: -41%).\n\nالراجحي ريت: 6.42 ريال (التغير مقارنة بإغلاق أول جلسة: -33%).\n\nطباعة وتغليف: 38.00 ريال (التغير مقارنة بإغلاق أول جلسة: -24%).\n\nأسمنت أم القرى: 8.51 ريال (التغير مقارنة بإغلاق أول جلسة: -23%).\n\nعطاء: 25.82 ريال (التغير مقارنة بإغلاق أول جلسة: -19%).\n\nكاتريون: 51.95 ريال (التغير مقارنة بإغلاق أول جلسة: -16%).\n\nوذلك خلال تداولات الإثنين 14 ديسمبر 2026.\n\nلمزيد من التفاصيل: https://t.co/IxWKbQZ1bN",
+        "ar": "رصد لـ أرقام: عدد من الأسهم تسجل أدنى سعر منذ الإدراج في تاسي\n\nجاهز: 7.51 ريال (التغير مقارنة بإغلاق أول جلسة: -84%).\n\nأسمنت نجران: 4.67 ريال (التغير مقارنة بإغلاق أول جلسة: -79%).\n\nالفخارية: 38.80 ريال (التغير مقارنة بإغلاق أول جلسة: -79%).\n\nسماسكو: 4.08 ريال (التغير مقارنة بإغلاق أول جلسة: -55%).\n\nأملاك: 7.16 ريال (التغير مقارنة بإغلاق أول جلسة-54%).\n\nتمكين: 34.42 ريال (التغير مقارنة بإغلاق أول جلسة: -47%).\n\nأسمنت تبوك: 5.21 ريال (التغير مقارنة بإغلاق أول جلسة: -41%).\n\nالراجحي ريت: 6.42 ريال (التغير مقارنة بإغلاق أول جلسة: -33%).\n\nطباعة وتغليف: 38.00 ريال (التغير مقارنة بإغلاق أول جلسة: -24%).\n\nأسمنت أم القرى: 8.51 ريال (التغير مقارنة بإغلاق أول جلسة: -23%).\n\nعطاء: 25.82 ريال (التغير مقارنة بإغلاق أول جلسة: -19%).\n\nكاتريون: 51.95 ريال (التغير مقارنة بإغلاق أول جلسة: -16%).\n\nوذلك خلال تداولات الإثنين 14 ديسمبر 2026.\n\nلمزيد من التفاصيل: https://t.co/IxWKbQZ1bN"
+      },
+      "summary": {
+        "en": "رصد لـ أرقام: عدد من الأسهم تسجل أدنى سعر منذ الإدراج في تاسي\n\nجاهز: 7.51 ريال (التغير مقارنة بإغلاق أول جلسة: -84%).\n\nأسمنت نجران: 4.67 ريال (التغير مقارنة بإغلاق أول جلسة: -79%).\n\nالفخارية: 38.80 ريال (التغير مقارنة بإغلاق أول جلسة: -79%).\n\nسماسكو: 4.08 ريال (التغير مقارنة بإغلاق أول جلسة: -55%).\n\nأملاك: 7.16 ريال (التغير مقارنة بإغلاق أول جلسة-54%).\n\nتمكين: 34.42 ريال (التغير مقارنة بإغلاق أول جلسة: -47%).\n\nأسمنت تبوك: 5.21 ريال (التغير مقارنة بإغلاق أول جلسة: -41%).\n\nالراجحي ريت: 6.42 ريال (التغير مقارنة بإغلاق أول جلسة: -33%).\n\nطباعة وتغليف: 38.00 ريال (التغير مقارنة بإغلاق أول جلسة: -24%).\n\nأسمنت أم القرى: 8.51 ريال (التغير مقارنة بإغلاق أول جلسة: -23%).\n\nعطاء: 25.82 ريال (التغير مقارنة بإغلاق أول جلسة: -19%).\n\nكاتريون: 51.95 ريال (التغير مقارنة بإغلاق أول جلسة: -16%).\n\nوذلك خلال تداولات الإثنين 14 ديسمبر 2026.\n\nلمزيد من التفاصيل: https://t.co/IxWKbQZ1bN",
+        "ar": "رصد لـ أرقام: عدد من الأسهم تسجل أدنى سعر منذ الإدراج في تاسي\n\nجاهز: 7.51 ريال (التغير مقارنة بإغلاق أول جلسة: -84%).\n\nأسمنت نجران: 4.67 ريال (التغير مقارنة بإغلاق أول جلسة: -79%).\n\nالفخارية: 38.80 ريال (التغير مقارنة بإغلاق أول جلسة: -79%).\n\nسماسكو: 4.08 ريال (التغير مقارنة بإغلاق أول جلسة: -55%).\n\nأملاك: 7.16 ريال (التغير مقارنة بإغلاق أول جلسة-54%).\n\nتمكين: 34.42 ريال (التغير مقارنة بإغلاق أول جلسة: -47%).\n\nأسمنت تبوك: 5.21 ريال (التغير مقارنة بإغلاق أول جلسة: -41%).\n\nالراجحي ريت: 6.42 ريال (التغير مقارنة بإغلاق أول جلسة: -33%).\n\nطباعة وتغليف: 38.00 ريال (التغير مقارنة بإغلاق أول جلسة: -24%).\n\nأسمنت أم القرى: 8.51 ريال (التغير مقارنة بإغلاق أول جلسة: -23%).\n\nعطاء: 25.82 ريال (التغير مقارنة بإغلاق أول جلسة: -19%).\n\nكاتريون: 51.95 ريال (التغير مقارنة بإغلاق أول جلسة: -16%).\n\nوذلك خلال تداولات الإثنين 14 ديسمبر 2026.\n\nلمزيد من التفاصيل: https://t.co/IxWKbQZ1bN"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Argaam",
+          "ar": "X · @Argaam"
+        },
+        "url": "https://x.com/Argaam/status/2132434513229721922"
+      },
+      "publishedAt": "2026-12-14T11:16:21Z",
+      "image": "https://pbs.twimg.com/media/HZft466WkAAbbiu.png",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132434202767306753",
+      "category": "economy",
+      "title": {
+        "en": "Bank of England set to raise rates again to tackle Iran war inflation risks https://t.co/VOUxURxNQs",
+        "ar": "Bank of England set to raise rates again to tackle Iran war inflation risks https://t.co/VOUxURxNQs"
+      },
+      "summary": {
+        "en": "Bank of England set to raise rates again to tackle Iran war inflation risks https://t.co/VOUxURxNQs",
+        "ar": "Bank of England set to raise rates again to tackle Iran war inflation risks https://t.co/VOUxURxNQs"
+      },
+      "source": {
+        "name": {
+          "en": "X · @ReutersBiz",
+          "ar": "X · @ReutersBiz"
+        },
+        "url": "https://x.com/ReutersBiz/status/2132434202767306753"
+      },
+      "publishedAt": "2026-12-14T11:15:07Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132430741753704879",
+      "category": "saudi",
+      "title": {
+        "en": "لا صحة لما يتم تداوله بشأن اندلاع حرائق في ميناء جدة الإسلامي، والمقطع المتداول قديم ويعود لحرائق وقعت خارج المملكة.",
+        "ar": "لا صحة لما يتم تداوله بشأن اندلاع حرائق في ميناء جدة الإسلامي، والمقطع المتداول قديم ويعود لحرائق وقعت خارج المملكة."
+      },
+      "summary": {
+        "en": "لا صحة لما يتم تداوله بشأن اندلاع حرائق في ميناء جدة الإسلامي، والمقطع المتداول قديم ويعود لحرائق وقعت خارج المملكة.",
+        "ar": "لا صحة لما يتم تداوله بشأن اندلاع حرائق في ميناء جدة الإسلامي، والمقطع المتداول قديم ويعود لحرائق وقعت خارج المملكة."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132430741753704879"
+      },
+      "publishedAt": "2026-12-14T11:01:22Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132430689136001479",
+      "category": "tech",
+      "title": {
+        "en": "Here is your step-by-step guide to how they built China’s illicit chip pipeline and cashed in. https://t.co/143FuIir9Y",
+        "ar": "Here is your step-by-step guide to how they built China’s illicit chip pipeline and cashed in. https://t.co/143FuIir9Y"
+      },
+      "summary": {
+        "en": "Here is your step-by-step guide to how they built China’s illicit chip pipeline and cashed in. https://t.co/143FuIir9Y",
+        "ar": "Here is your step-by-step guide to how they built China’s illicit chip pipeline and cashed in. https://t.co/143FuIir9Y"
+      },
+      "source": {
+        "name": {
+          "en": "X · @WIRED",
+          "ar": "X · @WIRED"
+        },
+        "url": "https://x.com/WIRED/status/2132430689136001479"
+      },
+      "publishedAt": "2026-12-14T11:01:09Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132429544355254466",
+      "category": "gold",
+      "title": {
+        "en": "📌الذهب يواصل الانخفاض ويتراجع 1.4% تحت 3700 دولار وسط توقعات رفع أسعار الفائدة\n\n-انخفض المعدن الأصفر في المعاملات الفورية إلى 3678 دولارا للأونصة\n\n-الفضة تفاقم خسائرها وتهبط 3% في المعاملات الفورية إلى 42.5 دولار للأونصة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/jiN8puS7oX",
+        "ar": "📌الذهب يواصل الانخفاض ويتراجع 1.4% تحت 3700 دولار وسط توقعات رفع أسعار الفائدة\n\n-انخفض المعدن الأصفر في المعاملات الفورية إلى 3678 دولارا للأونصة\n\n-الفضة تفاقم خسائرها وتهبط 3% في المعاملات الفورية إلى 42.5 دولار للأونصة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/jiN8puS7oX"
+      },
+      "summary": {
+        "en": "📌الذهب يواصل الانخفاض ويتراجع 1.4% تحت 3700 دولار وسط توقعات رفع أسعار الفائدة\n\n-انخفض المعدن الأصفر في المعاملات الفورية إلى 3678 دولارا للأونصة\n\n-الفضة تفاقم خسائرها وتهبط 3% في المعاملات الفورية إلى 42.5 دولار للأونصة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/jiN8puS7oX",
+        "ar": "📌الذهب يواصل الانخفاض ويتراجع 1.4% تحت 3700 دولار وسط توقعات رفع أسعار الفائدة\n\n-انخفض المعدن الأصفر في المعاملات الفورية إلى 3678 دولارا للأونصة\n\n-الفضة تفاقم خسائرها وتهبط 3% في المعاملات الفورية إلى 42.5 دولار للأونصة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/jiN8puS7oX"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2132429544355254466"
+      },
+      "publishedAt": "2026-12-14T10:56:36Z",
+      "image": "https://pbs.twimg.com/media/HZfpXpIXQAEe2KD.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132429148962308168",
+      "category": "economy",
+      "title": {
+        "en": "The Sell America trade never really took root, and the dollar is now on fire thanks to higher interest rates. https://t.co/nZSDOZTaJJ",
+        "ar": "The Sell America trade never really took root, and the dollar is now on fire thanks to higher interest rates. https://t.co/nZSDOZTaJJ"
+      },
+      "summary": {
+        "en": "The Sell America trade never really took root, and the dollar is now on fire thanks to higher interest rates. https://t.co/nZSDOZTaJJ",
+        "ar": "The Sell America trade never really took root, and the dollar is now on fire thanks to higher interest rates. https://t.co/nZSDOZTaJJ"
+      },
+      "source": {
+        "name": {
+          "en": "X · @business",
+          "ar": "X · @business"
+        },
+        "url": "https://x.com/business/status/2132429148962308168"
+      },
+      "publishedAt": "2026-12-14T10:55:02Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132426815272833209",
+      "category": "tech",
+      "title": {
+        "en": "Chinese state-backed server supplier H3C is halving its credit guarantee to buy Nvidia chips to $1B for April 2027 to May 2029, as companies brace for US curbs (@cheng_leng_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Chinese state-backed server supplier H3C is halving its credit guarantee to buy Nvidia chips to $1B for April 2027 to May 2029, as companies brace for US curbs (@cheng_leng_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Chinese state-backed server supplier H3C is halving its credit guarantee to buy Nvidia chips to $1B for April 2027 to May 2029, as companies brace for US curbs (@cheng_leng_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Chinese state-backed server supplier H3C is halving its credit guarantee to buy Nvidia chips to $1B for April 2027 to May 2029, as companies brace for US curbs (@cheng_leng_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132426815272833209"
+      },
+      "publishedAt": "2026-12-14T10:45:45Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132425368518938987",
+      "category": "tech",
+      "title": {
+        "en": "Microsoft’s moderation tools were incorrectly issuing bans for an automatically shared lewd achievement. https://t.co/GNrvidi13i",
+        "ar": "Microsoft’s moderation tools were incorrectly issuing bans for an automatically shared lewd achievement. https://t.co/GNrvidi13i"
+      },
+      "summary": {
+        "en": "Microsoft’s moderation tools were incorrectly issuing bans for an automatically shared lewd achievement. https://t.co/GNrvidi13i",
+        "ar": "Microsoft’s moderation tools were incorrectly issuing bans for an automatically shared lewd achievement. https://t.co/GNrvidi13i"
+      },
+      "source": {
+        "name": {
+          "en": "X · @verge",
+          "ar": "X · @verge"
+        },
+        "url": "https://x.com/verge/status/2132425368518938987"
+      },
+      "publishedAt": "2026-12-14T10:40:01Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132421923325808958",
+      "category": "economy",
+      "title": {
+        "en": "تراجعت القيمة السوقية للأسهم المدرجة في تاسي، بنحو 0.44% إلى نحو 9.41 تريليون ريال بنهاية الأسبوع المنتهي في 10 ديسمبر 2026، وبقيمة بلغت 41.49 مليار ريال مقارنةً بالأسبوع الذي سبقه.\n\nوشكّلت قيمة ملكية المستثمر الأجنبي ما نسبته 4.37% من إجمالي القيمة السوقية للأسهم.\n\nلمزيد من التفاصيل: https://t.co/UicQIO5KQ3",
+        "ar": "تراجعت القيمة السوقية للأسهم المدرجة في تاسي، بنحو 0.44% إلى نحو 9.41 تريليون ريال بنهاية الأسبوع المنتهي في 10 ديسمبر 2026، وبقيمة بلغت 41.49 مليار ريال مقارنةً بالأسبوع الذي سبقه.\n\nوشكّلت قيمة ملكية المستثمر الأجنبي ما نسبته 4.37% من إجمالي القيمة السوقية للأسهم.\n\nلمزيد من التفاصيل: https://t.co/UicQIO5KQ3"
+      },
+      "summary": {
+        "en": "تراجعت القيمة السوقية للأسهم المدرجة في تاسي، بنحو 0.44% إلى نحو 9.41 تريليون ريال بنهاية الأسبوع المنتهي في 10 ديسمبر 2026، وبقيمة بلغت 41.49 مليار ريال مقارنةً بالأسبوع الذي سبقه.\n\nوشكّلت قيمة ملكية المستثمر الأجنبي ما نسبته 4.37% من إجمالي القيمة السوقية للأسهم.\n\nلمزيد من التفاصيل: https://t.co/UicQIO5KQ3",
+        "ar": "تراجعت القيمة السوقية للأسهم المدرجة في تاسي، بنحو 0.44% إلى نحو 9.41 تريليون ريال بنهاية الأسبوع المنتهي في 10 ديسمبر 2026، وبقيمة بلغت 41.49 مليار ريال مقارنةً بالأسبوع الذي سبقه.\n\nوشكّلت قيمة ملكية المستثمر الأجنبي ما نسبته 4.37% من إجمالي القيمة السوقية للأسهم.\n\nلمزيد من التفاصيل: https://t.co/UicQIO5KQ3"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Argaam",
+          "ar": "X · @Argaam"
+        },
+        "url": "https://x.com/Argaam/status/2132421923325808958"
+      },
+      "publishedAt": "2026-12-14T10:26:19Z",
+      "image": "https://pbs.twimg.com/media/HZficE0XUAAdy4w.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132413777169489954",
+      "category": "saudi",
+      "title": {
+        "en": "عاجل:\n\nالسعودية تدين وتستنكر الاعتداءات الإيرانية الآثمة على دولة الكويت الشقيقة باستخدام طائرات مسيّرة.",
+        "ar": "عاجل:\n\nالسعودية تدين وتستنكر الاعتداءات الإيرانية الآثمة على دولة الكويت الشقيقة باستخدام طائرات مسيّرة."
+      },
+      "summary": {
+        "en": "عاجل:\n\nالسعودية تدين وتستنكر الاعتداءات الإيرانية الآثمة على دولة الكويت الشقيقة باستخدام طائرات مسيّرة.",
+        "ar": "عاجل:\n\nالسعودية تدين وتستنكر الاعتداءات الإيرانية الآثمة على دولة الكويت الشقيقة باستخدام طائرات مسيّرة."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132413777169489954"
+      },
+      "publishedAt": "2026-12-14T09:53:57Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132409165251580040",
+      "category": "ai",
+      "title": {
+        "en": "South Korea, a top market for paid AI, plans to roll out free, state-backed AI services with SK Telecom, KT, and Kakao, using Kakao and LG AI models (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "South Korea, a top market for paid AI, plans to roll out free, state-backed AI services with SK Telecom, KT, and Kakao, using Kakao and LG AI models (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "South Korea, a top market for paid AI, plans to roll out free, state-backed AI services with SK Telecom, KT, and Kakao, using Kakao and LG AI models (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "South Korea, a top market for paid AI, plans to roll out free, state-backed AI services with SK Telecom, KT, and Kakao, using Kakao and LG AI models (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132409165251580040"
+      },
+      "publishedAt": "2026-12-14T09:35:37Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132408676493509066",
+      "category": "politics",
+      "title": {
+        "en": "مجلس التعاون الخليجي:\n\nندين بأشد العبارات استمرار الاعتداءات الإيرانية على دولة الكويت باستخدام الطائرات المسيّرة.",
+        "ar": "مجلس التعاون الخليجي:\n\nندين بأشد العبارات استمرار الاعتداءات الإيرانية على دولة الكويت باستخدام الطائرات المسيّرة."
+      },
+      "summary": {
+        "en": "مجلس التعاون الخليجي:\n\nندين بأشد العبارات استمرار الاعتداءات الإيرانية على دولة الكويت باستخدام الطائرات المسيّرة.",
+        "ar": "مجلس التعاون الخليجي:\n\nندين بأشد العبارات استمرار الاعتداءات الإيرانية على دولة الكويت باستخدام الطائرات المسيّرة."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132408676493509066"
+      },
+      "publishedAt": "2026-12-14T09:33:41Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132403969637130262",
+      "category": "politics",
+      "title": {
+        "en": "بالتزامن مع اجتماع لقيادات حوثية بينهم إيرانيون..\n\nالقوات اليمنية تعلن تدمير مركز قيادة حوثي في تبة سوفتيل شرقي تعز.",
+        "ar": "بالتزامن مع اجتماع لقيادات حوثية بينهم إيرانيون..\n\nالقوات اليمنية تعلن تدمير مركز قيادة حوثي في تبة سوفتيل شرقي تعز."
+      },
+      "summary": {
+        "en": "بالتزامن مع اجتماع لقيادات حوثية بينهم إيرانيون..\n\nالقوات اليمنية تعلن تدمير مركز قيادة حوثي في تبة سوفتيل شرقي تعز.",
+        "ar": "بالتزامن مع اجتماع لقيادات حوثية بينهم إيرانيون..\n\nالقوات اليمنية تعلن تدمير مركز قيادة حوثي في تبة سوفتيل شرقي تعز."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132403969637130262"
+      },
+      "publishedAt": "2026-12-14T09:14:59Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132400221367701663",
+      "category": "ai",
+      "title": {
+        "en": "WSJ:  Congress wants exported AI chips to prove their location, and Nvidia has softened its stance on a bill that would require location tracking for AI chips sent abroad.\n\nCongress's only physics Ph.D. wants restricted Nvidia chips to prove their location using light speed.\n\nRep. Bill Foster's plan has a server time each chip's reply, because any chip answering within 1 millisecond must sit inside 93 miles.\n\nA chip that answers a central server's ping within 1 millisecond can't be more than 93 miles away, so timing the reply checks location in a way smugglers can't fake by editing software.\n\nJensen Huang told lawmakers in 2025 that tracking wasn't needed, while US Rep. Bill Foster says Nvidia's own engineers privately told him the ping system would work.",
+        "ar": "WSJ:  Congress wants exported AI chips to prove their location, and Nvidia has softened its stance on a bill that would require location tracking for AI chips sent abroad.\n\nCongress's only physics Ph.D. wants restricted Nvidia chips to prove their location using light speed.\n\nRep. Bill Foster's plan has a server time each chip's reply, because any chip answering within 1 millisecond must sit inside 93 miles.\n\nA chip that answers a central server's ping within 1 millisecond can't be more than 93 miles away, so timing the reply checks location in a way smugglers can't fake by editing software.\n\nJensen Huang told lawmakers in 2025 that tracking wasn't needed, while US Rep. Bill Foster says Nvidia's own engineers privately told him the ping system would work."
+      },
+      "summary": {
+        "en": "WSJ:  Congress wants exported AI chips to prove their location, and Nvidia has softened its stance on a bill that would require location tracking for AI chips sent abroad.\n\nCongress's only physics Ph.D. wants restricted Nvidia chips to prove their location using light speed.\n\nRep. Bill Foster's plan has a server time each chip's reply, because any chip answering within 1 millisecond must sit inside 93 miles.\n\nA chip that answers a central server's ping within 1 millisecond can't be more than 93 miles away, so timing the reply checks location in a way smugglers can't fake by editing software.\n\nJensen Huang told lawmakers in 2025 that tracking wasn't needed, while US Rep. Bill Foster says Nvidia's own engineers privately told him the ping system would work.",
+        "ar": "WSJ:  Congress wants exported AI chips to prove their location, and Nvidia has softened its stance on a bill that would require location tracking for AI chips sent abroad.\n\nCongress's only physics Ph.D. wants restricted Nvidia chips to prove their location using light speed.\n\nRep. Bill Foster's plan has a server time each chip's reply, because any chip answering within 1 millisecond must sit inside 93 miles.\n\nA chip that answers a central server's ping within 1 millisecond can't be more than 93 miles away, so timing the reply checks location in a way smugglers can't fake by editing software.\n\nJensen Huang told lawmakers in 2025 that tracking wasn't needed, while US Rep. Bill Foster says Nvidia's own engineers privately told him the ping system would work."
+      },
+      "source": {
+        "name": {
+          "en": "X · @rohanpaul_ai",
+          "ar": "X · @rohanpaul_ai"
+        },
+        "url": "https://x.com/rohanpaul_ai/status/2132400221367701663"
+      },
+      "publishedAt": "2026-12-14T09:00:05Z",
+      "image": "https://pbs.twimg.com/media/HZe5iNpaQAA-G8d.png",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132400219119563134",
+      "category": "saudi",
+      "title": {
+        "en": "الأرصاد ينبّه من هطول أمطار على الرياض حتى الساعة 10 مساء اليوم، وتشمل:\n\nالغاط.\nالمجمعة.\nالزلفي.\nشقراء.\nضرما.\nحريملاء.\nثادق.\nمرات.\nرماح.\nالدوادمي.\nعفيف.",
+        "ar": "الأرصاد ينبّه من هطول أمطار على الرياض حتى الساعة 10 مساء اليوم، وتشمل:\n\nالغاط.\nالمجمعة.\nالزلفي.\nشقراء.\nضرما.\nحريملاء.\nثادق.\nمرات.\nرماح.\nالدوادمي.\nعفيف."
+      },
+      "summary": {
+        "en": "الأرصاد ينبّه من هطول أمطار على الرياض حتى الساعة 10 مساء اليوم، وتشمل:\n\nالغاط.\nالمجمعة.\nالزلفي.\nشقراء.\nضرما.\nحريملاء.\nثادق.\nمرات.\nرماح.\nالدوادمي.\nعفيف.",
+        "ar": "الأرصاد ينبّه من هطول أمطار على الرياض حتى الساعة 10 مساء اليوم، وتشمل:\n\nالغاط.\nالمجمعة.\nالزلفي.\nشقراء.\nضرما.\nحريملاء.\nثادق.\nمرات.\nرماح.\nالدوادمي.\nعفيف."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132400219119563134"
+      },
+      "publishedAt": "2026-12-14T09:00:04Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132397595532439564",
+      "category": "ai",
+      "title": {
+        "en": "Inside a week of upheaval in math: Anthropic settles the invariant subspace problem, an anonymous 4.5M-line Lean proof resolves singularities, and more (@kkakaes / Quanta Magazine)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Inside a week of upheaval in math: Anthropic settles the invariant subspace problem, an anonymous 4.5M-line Lean proof resolves singularities, and more (@kkakaes / Quanta Magazine)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Inside a week of upheaval in math: Anthropic settles the invariant subspace problem, an anonymous 4.5M-line Lean proof resolves singularities, and more (@kkakaes / Quanta Magazine)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Inside a week of upheaval in math: Anthropic settles the invariant subspace problem, an anonymous 4.5M-line Lean proof resolves singularities, and more (@kkakaes / Quanta Magazine)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132397595532439564"
+      },
+      "publishedAt": "2026-12-14T08:49:39Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132395234491564132",
+      "category": "saudi",
+      "title": {
+        "en": "بناءً على اقتراح ولي العهد..\n\nخادم الحرمين الشريفين يوجه بإطلاق اسم الأمير مقرن بن عبدالعزيز على مطار حائل الدولي ليكون \"مطار الأمير مقرن بن عبدالعزيز الدولي\".\n\n- https://t.co/D8FfMTbeyH",
+        "ar": "بناءً على اقتراح ولي العهد..\n\nخادم الحرمين الشريفين يوجه بإطلاق اسم الأمير مقرن بن عبدالعزيز على مطار حائل الدولي ليكون \"مطار الأمير مقرن بن عبدالعزيز الدولي\".\n\n- https://t.co/D8FfMTbeyH"
+      },
+      "summary": {
+        "en": "بناءً على اقتراح ولي العهد..\n\nخادم الحرمين الشريفين يوجه بإطلاق اسم الأمير مقرن بن عبدالعزيز على مطار حائل الدولي ليكون \"مطار الأمير مقرن بن عبدالعزيز الدولي\".\n\n- https://t.co/D8FfMTbeyH",
+        "ar": "بناءً على اقتراح ولي العهد..\n\nخادم الحرمين الشريفين يوجه بإطلاق اسم الأمير مقرن بن عبدالعزيز على مطار حائل الدولي ليكون \"مطار الأمير مقرن بن عبدالعزيز الدولي\".\n\n- https://t.co/D8FfMTbeyH"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132395234491564132"
+      },
+      "publishedAt": "2026-12-14T08:40:16Z",
+      "image": "https://pbs.twimg.com/media/HZfKJ_AWUAAQ5ym.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132389629748036062",
+      "category": "ai",
+      "title": {
+        "en": "Asked what smart AI regulation should do, Dario Amodei's first answer is a legal speed limit/circuit breaker on AI improving itself (RSI)\n\n\"One is that RSI loop. We need a circuit breaker in that loop. It can only go so fast. It needs to be slowed down to human speed. We need a speed limit on it so that humans can see what's happening.\"\n\n----\nFull video on \"60 Minutes\" YouTube channel, (link in comment)",
+        "ar": "Asked what smart AI regulation should do, Dario Amodei's first answer is a legal speed limit/circuit breaker on AI improving itself (RSI)\n\n\"One is that RSI loop. We need a circuit breaker in that loop. It can only go so fast. It needs to be slowed down to human speed. We need a speed limit on it so that humans can see what's happening.\"\n\n----\nFull video on \"60 Minutes\" YouTube channel, (link in comment)"
+      },
+      "summary": {
+        "en": "Asked what smart AI regulation should do, Dario Amodei's first answer is a legal speed limit/circuit breaker on AI improving itself (RSI)\n\n\"One is that RSI loop. We need a circuit breaker in that loop. It can only go so fast. It needs to be slowed down to human speed. We need a speed limit on it so that humans can see what's happening.\"\n\n----\nFull video on \"60 Minutes\" YouTube channel, (link in comment)",
+        "ar": "Asked what smart AI regulation should do, Dario Amodei's first answer is a legal speed limit/circuit breaker on AI improving itself (RSI)\n\n\"One is that RSI loop. We need a circuit breaker in that loop. It can only go so fast. It needs to be slowed down to human speed. We need a speed limit on it so that humans can see what's happening.\"\n\n----\nFull video on \"60 Minutes\" YouTube channel, (link in comment)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @rohanpaul_ai",
+          "ar": "X · @rohanpaul_ai"
+        },
+        "url": "https://x.com/rohanpaul_ai/status/2132389629748036062"
+      },
+      "publishedAt": "2026-12-14T08:18:00Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132374014308106240/img/_Qy9tX_9Dfx-KOCc.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132374014308106240/vid/avc1/1280x720/CThqfkUJMjAXK7Zs.mp4"
+    },
+    {
+      "id": "s-20261214-1500-guardian-pl-talking-points",
+      "category": "sports",
+      "title": {
+        "en": "Premier League: 10 talking points from the weekend’s action",
+        "ar": "Premier League: 10 talking points from the weekend’s action"
+      },
+      "summary": {
+        "en": "Bruno Guimarães snaps back, Alexander Isak is suffering and can Marcus Rashford be Manchester United’s saviour?",
+        "ar": "Bruno Guimarães snaps back, Alexander Isak is suffering and can Marcus Rashford be Manchester United’s saviour?"
+      },
+      "source": {
+        "name": {
+          "en": "The Guardian",
+          "ar": "The Guardian"
+        },
+        "url": "https://www.theguardian.com/football/2026/dec/14/premier-league-10-talking-points-from-the-weekends-action"
+      },
+      "publishedAt": "2026-12-14T08:00:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261214-1500-afc-west-asia-wrap",
+      "category": "sports",
+      "title": {
+        "en": "West Asia Wrap: Al Nassr go level; Al Jazira go top",
+        "ar": "West Asia Wrap: Al Nassr go level; Al Jazira go top"
+      },
+      "summary": {
+        "en": "Al Nassr Club took advantage of Al Hilal SFC's dropped points to pull level on points at the top of the Saudi Pro League.",
+        "ar": "Al Nassr Club took advantage of Al Hilal SFC's dropped points to pull level on points at the top of the Saudi Pro League."
+      },
+      "source": {
+        "name": {
+          "en": "AFC (the-afc.com)",
+          "ar": "AFC (the-afc.com)"
+        },
+        "url": "https://www.the-afc.com/en/more/domestic_leagues.html/news/west-asia-wrap-al-nassr-go-level-al-jazira-go-top"
+      },
+      "publishedAt": "2026-12-14T03:00:15Z",
+      "image": "https://www.the-afc.com/image/Domestic_Leagues/West_Wraps/2026-27/Al-Nassr---Dec-14.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132224195950247938",
+      "category": "forwife",
+      "title": {
+        "en": "https://t.co/EyyNBGnPzp",
+        "ar": "https://t.co/EyyNBGnPzp"
+      },
+      "summary": {
+        "en": "https://t.co/EyyNBGnPzp",
+        "ar": "https://t.co/EyyNBGnPzp"
+      },
+      "source": {
+        "name": {
+          "en": "X · @bubududues",
+          "ar": "X · @bubududues"
+        },
+        "url": "https://x.com/bubududues/status/2132224195950247938"
+      },
+      "publishedAt": "2026-12-13T21:20:37Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132223693032165376/img/4ckdrI3lvFchxtop.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132223693032165376/vid/avc1/720x1280/7uc_hzRjVo2AC3P7.mp4"
+    },
+    {
+      "id": "s-2132120154498626014",
+      "category": "forwife",
+      "title": {
+        "en": "https://t.co/QfQbpOTLNr",
+        "ar": "https://t.co/QfQbpOTLNr"
+      },
+      "summary": {
+        "en": "https://t.co/QfQbpOTLNr",
+        "ar": "https://t.co/QfQbpOTLNr"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2132120154498626014"
+      },
+      "publishedAt": "2026-12-13T14:27:12Z",
+      "image": "https://pbs.twimg.com/media/HZbP-lbXMAAFPcb.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2131755788511088958",
+      "category": "forwife",
+      "title": {
+        "en": "😅😅😅😅🤣🤣🤣🤣🤣🤣 https://t.co/Sk7gkoMrij",
+        "ar": "😅😅😅😅🤣🤣🤣🤣🤣🤣 https://t.co/Sk7gkoMrij"
+      },
+      "summary": {
+        "en": "😅😅😅😅🤣🤣🤣🤣🤣🤣 https://t.co/Sk7gkoMrij",
+        "ar": "😅😅😅😅🤣🤣🤣🤣🤣🤣 https://t.co/Sk7gkoMrij"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Bubududu27",
+          "ar": "X · @Bubududu27"
+        },
+        "url": "https://x.com/Bubududu27/status/2131755788511088958"
+      },
+      "publishedAt": "2026-12-12T14:19:20Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131755765555695617/img/x0Q530Zo0rtTwE9I.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2131755765555695617/vid/avc1/576x1024/cezbBIg70al8uBkZ.mp4"
+    },
+    {
+      "id": "s-2131623433293435377",
+      "category": "forwife",
+      "title": {
+        "en": "https://t.co/ChzN7eXG48",
+        "ar": "https://t.co/ChzN7eXG48"
+      },
+      "summary": {
+        "en": "https://t.co/ChzN7eXG48",
+        "ar": "https://t.co/ChzN7eXG48"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2131623433293435377"
+      },
+      "publishedAt": "2026-12-12T05:33:24Z",
+      "image": "https://pbs.twimg.com/media/HZUMNnLXMAAdZXQ.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
     {
       "id": "s-2132383166694404391",
       "category": "saudi",
@@ -12851,282 +13958,6 @@
       "comments": []
     },
     {
-      "id": "s-20261211-aa-bilge",
-      "category": "ai",
-      "title": {
-        "en": "Türkiye launches open-weight Turkish AI model BILGE",
-        "ar": "Türkiye launches open-weight Turkish AI model BILGE"
-      },
-      "summary": {
-        "en": "Turkish Industry and Technology Minister Mehmet Fatih Kacir says BILGE cuts energy use in half compared with foreign models and targets a higher-capacity version on June 2027. | Anadolu",
-        "ar": "Turkish Industry and Technology Minister Mehmet Fatih Kacir says BILGE cuts energy use in half compared with foreign models and targets a higher-capacity version on June 2027. | Anadolu"
-      },
-      "source": {
-        "name": {
-          "en": "Anadolu Agency",
-          "ar": "Anadolu Agency"
-        },
-        "url": "https://aa.com.tr/en/turkiye/turkiye-launches-open-weight-turkish-ai-model-bilge/4155645"
-      },
-      "publishedAt": "2026-12-11T15:00:00+03:00",
-      "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/11/thumbs_b_c_f64463df8d99e85c990d0ec9ce6506a4.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261211-kakao-kanana",
-      "category": "ai",
-      "title": {
-        "en": "Kakao open-sources kanana-2-o-1.3b, a small on-device model that understands text, images and speech in Korean and English",
-        "ar": "Kakao open-sources kanana-2-o-1.3b, a small on-device model that understands text, images and speech in Korean and English"
-      },
-      "summary": {
-        "en": "Most multimodal assistants still send your photos and voice to the cloud. A model this small that can see, listen and call tools on a phone makes private.",
-        "ar": "Most multimodal assistants still send your photos and voice to the cloud. A model this small that can see, listen and call tools on a phone makes private."
-      },
-      "source": {
-        "name": {
-          "en": "AI Explorers Hub",
-          "ar": "AI Explorers Hub"
-        },
-        "url": "https://aiexplorershub.com/news/2026-12-11-kakao-open-sources-kanana-2-o-1-3b-a-small-on-device-model-that-understands-text/"
-      },
-      "publishedAt": "2026-12-11T15:00:00+03:00",
-      "image": "https://aiexplorershub.com/og/2026-12-11-kakao-open-sources-kanana-2-o-1-3b-a-small-on-device-model-that-understands-text.png",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261211-1500-kitco-live",
-      "category": "gold",
-      "title": {
-        "en": "Gold at $3,735.60 an ounce, up $53.40 (+1.45%)",
-        "ar": "Gold at $3,735.60 an ounce, up $53.40 (+1.45%)"
-      },
-      "summary": {
-        "en": "Kitco spot bid, Dec 11 2026 7:00 NY time (3:00 PM Riyadh): $3,735.60/oz, +53.40 (+1.45%); ask 3,737.60; $120.10/g (+1.72). Day's range 3,640.90–3,741.10. Converted at the 3.75 SAR peg: SAR 14,008.50/oz and SAR 450.38/g.",
-        "ar": "Kitco spot bid, Dec 11 2026 7:00 NY time (3:00 PM Riyadh): $3,735.60/oz, +53.40 (+1.45%); ask 3,737.60; $120.10/g (+1.72). Day's range 3,640.90–3,741.10. Converted at the 3.75 SAR peg: SAR 14,008.50/oz and SAR 450.38/g."
-      },
-      "source": {
-        "name": {
-          "en": "Kitco",
-          "ar": "Kitco"
-        },
-        "url": "https://www.kitco.com/charts/gold"
-      },
-      "publishedAt": "2026-12-11T15:00:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261211-1500-cnbc-oil",
-      "category": "economy",
-      "title": {
-        "en": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-        "ar": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation"
-      },
-      "summary": {
-        "en": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
-        "ar": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict."
-      },
-      "source": {
-        "name": {
-          "en": "CNBC",
-          "ar": "CNBC"
-        },
-        "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
-      },
-      "publishedAt": "2026-12-11T14:50:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://image.cnbcfm.com/api/v1/image/108560543-1796022840625-gettyimages-2301068668-cfoto-oilstora261022_npI2v.jpeg?v=1796024071&w=1920&h=1080"
-    },
-    {
-      "id": "s-20261211-1500-dawn-yemen",
-      "category": "politics",
-      "title": {
-        "en": "Saudis hit targets in Yemen after attack on Riyadh tower",
-        "ar": "Saudis hit targets in Yemen after attack on Riyadh tower"
-      },
-      "summary": {
-        "en": "SANAA: The Saudi-led coalition on Thursday launched widespread strikes on Yemen, including its capital, a day after the Houthis hit a landmark skyscraper in the heart of Riyadh.",
-        "ar": "SANAA: The Saudi-led coalition on Thursday launched widespread strikes on Yemen, including its capital, a day after the Houthis hit a landmark skyscraper in the heart of Riyadh."
-      },
-      "source": {
-        "name": {
-          "en": "Dawn (AFP)",
-          "ar": "Dawn (AFP)"
-        },
-        "url": "https://www.dawn.com/news/2050470"
-      },
-      "publishedAt": "2026-12-11T14:50:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261211-1500-bloomberg-nvidia",
-      "category": "tech",
-      "title": {
-        "en": "Huang Is Turning Nvidia Into World’s Gatekeeper of AI Computing",
-        "ar": "Huang Is Turning Nvidia Into World’s Gatekeeper of AI Computing"
-      },
-      "summary": {
-        "en": "Nvidia Corp.’s push to prevent chip smuggling and assert more control over its technology threatens to bring a far-reaching consequence: turning the company into a global gatekeeper for artificial intelligence computing.",
-        "ar": "Nvidia Corp.’s push to prevent chip smuggling and assert more control over its technology threatens to bring a far-reaching consequence: turning the company into a global gatekeeper for artificial intelligence computing."
-      },
-      "source": {
-        "name": {
-          "en": "Bloomberg Law",
-          "ar": "Bloomberg Law"
-        },
-        "url": "https://news.bloomberglaw.com/artificial-intelligence/nvidia-says-it-will-control-where-chips-are-used-keep-ownership"
-      },
-      "publishedAt": "2026-12-11T14:50:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261211-1500-register-search",
-      "category": "ai",
-      "title": {
-        "en": "AI models often skew searches by guessing, then finding online sources that match their guesses",
-        "ar": "AI models often skew searches by guessing, then finding online sources that match their guesses"
-      },
-      "summary": {
-        "en": "AI models often skew searches by guessing, then finding online sources that match their guesses",
-        "ar": "AI models often skew searches by guessing, then finding online sources that match their guesses"
-      },
-      "source": {
-        "name": {
-          "en": "The Register",
-          "ar": "The Register"
-        },
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941"
-      },
-      "publishedAt": "2026-12-11T14:50:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://image.theregister.com/5315949.jpg?imageId=5315949&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
-    },
-    {
-      "id": "s-20261211-1500-toolhalla",
-      "category": "ai",
-      "title": {
-        "en": "This Week in Local AI: 5–11 December 2026",
-        "ar": "This Week in Local AI: 5–11 December 2026"
-      },
-      "summary": {
-        "en": "Qwen refreshed Qwen4's MTP weights, Google's MedGemma 2 got llama.cpp-team GGUFs, inclusionAI released the 560B Ling-3.2-flash under MIT, and Cohere opened Transcribe 2. Also: Ideogram 4.6 Dev, OpenRouter's token data and a US draft bill on open weights.",
-        "ar": "Qwen refreshed Qwen4's MTP weights, Google's MedGemma 2 got llama.cpp-team GGUFs, inclusionAI released the 560B Ling-3.2-flash under MIT, and Cohere opened Transcribe 2. Also: Ideogram 4.6 Dev, OpenRouter's token data and a US draft bill on open weights."
-      },
-      "source": {
-        "name": {
-          "en": "Toolhalla",
-          "ar": "Toolhalla"
-        },
-        "url": "https://toolhalla.ai/blog/this-week-in-local-ai-2026-12-11"
-      },
-      "publishedAt": "2026-12-11T14:50:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
       "id": "s-20261212-fxstreet-gold-weekly",
       "category": "gold",
       "title": {
@@ -13145,701 +13976,6 @@
         "url": "https://www.fxstreet.com/analysis/gold-weekly-forecast-hawkish-fed-outlook-caps-precious-metals-upside-202612111505"
       },
       "publishedAt": "2026-12-11T12:05:00Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261212-1900-qwen4-35b-a3b",
-      "category": "ai",
-      "title": {
-        "en": "Alibaba Qwen releases open-weight Qwen4-35B-A3B under Apache-2.0 license",
-        "ar": "Alibaba Qwen releases open-weight Qwen4-35B-A3B under Apache-2.0 license"
-      },
-      "summary": {
-        "en": "Alibaba Qwen has released Qwen4-35B-A3B with open weights, the first model in its open Qwen4 series. The model has 35B total parameters with 3B active per token, plus a 20B n-gram embedding and a 2B MTP module, and uses a hybrid of linear and sparse attention. It supports a native 1M-token context window and is licensed under Apache-2.0.",
-        "ar": "Alibaba Qwen has released Qwen4-35B-A3B with open weights, the first model in its open Qwen4 series. The model has 35B total parameters with 3B active per token, plus a 20B n-gram embedding and a 2B MTP module, and uses a hybrid of linear and sparse attention. It supports a native 1M-token context window and is licensed under Apache-2.0."
-      },
-      "source": {
-        "name": {
-          "en": "Laplace Atlas",
-          "ar": "Laplace Atlas"
-        },
-        "url": "https://www.laplaceatlas.com/stories/alibaba-qwen-releases-open-weight-qwen4-35b-a3b-under-apache-2-0-license-cba5d40d"
-      },
-      "publishedAt": "2026-12-11T12:00:00Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261211-ms-artex",
-      "category": "tech",
-      "title": {
-        "en": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-        "ar": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX"
-      },
-      "summary": {
-        "en": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs).",
-        "ar": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs)."
-      },
-      "source": {
-        "name": {
-          "en": "Microsoft Security Blog",
-          "ar": "Microsoft Security Blog"
-        },
-        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
-      },
-      "publishedAt": "2026-12-11T12:00:00Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/MS_Actional-Insights_Vulnerabilities-exploitation.jpg"
-    },
-    {
-      "id": "s-2131357645407928571",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨🚨🚨🗣️ إنزو ماريسكا:\n\nإذا فزنا على تشيلسي، فقد يصبح الفارق بيننا وبين أرسنال نقطة واحدة\n\nإذا فزنا بالمباراتين المتبقيتين في دوري أبطال أوروبا، سننهي المرحلة ضمن الثمانية الأوائل\n\nنحن على بُعد مباراة واحدة من نصف نهائي كأس الرابطة.\n\nماذا تريدون أكثر من ذلك؟؟؟ https://t.co/TBpfw8cRtx",
-        "ar": "🚨🚨🚨🚨🚨🗣️ إنزو ماريسكا:\n\nإذا فزنا على تشيلسي، فقد يصبح الفارق بيننا وبين أرسنال نقطة واحدة\n\nإذا فزنا بالمباراتين المتبقيتين في دوري أبطال أوروبا، سننهي المرحلة ضمن الثمانية الأوائل\n\nنحن على بُعد مباراة واحدة من نصف نهائي كأس الرابطة.\n\nماذا تريدون أكثر من ذلك؟؟؟ https://t.co/TBpfw8cRtx"
-      },
-      "summary": {
-        "en": "🚨🚨🚨🚨🚨🗣️ إنزو ماريسكا:\n\nإذا فزنا على تشيلسي، فقد يصبح الفارق بيننا وبين أرسنال نقطة واحدة\n\nإذا فزنا بالمباراتين المتبقيتين في دوري أبطال أوروبا، سننهي المرحلة ضمن الثمانية الأوائل\n\nنحن على بُعد مباراة واحدة من نصف نهائي كأس الرابطة.\n\nماذا تريدون أكثر من ذلك؟؟؟ https://t.co/TBpfw8cRtx",
-        "ar": "🚨🚨🚨🚨🚨🗣️ إنزو ماريسكا:\n\nإذا فزنا على تشيلسي، فقد يصبح الفارق بيننا وبين أرسنال نقطة واحدة\n\nإذا فزنا بالمباراتين المتبقيتين في دوري أبطال أوروبا، سننهي المرحلة ضمن الثمانية الأوائل\n\nنحن على بُعد مباراة واحدة من نصف نهائي كأس الرابطة.\n\nماذا تريدون أكثر من ذلك؟؟؟ https://t.co/TBpfw8cRtx"
-      },
-      "source": {
-        "name": {
-          "en": "@1SMi_",
-          "ar": "@1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131357645407928571"
-      },
-      "publishedAt": "2026-12-11T11:57:16.000Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZQaetcXoAA6hMz.jpg"
-    },
-    {
-      "id": "s-2131356706512740489",
-      "category": "tech",
-      "title": {
-        "en": "وش سالفة #TheGameAwards\n\nهو حفل سنوي عالمي يُعد من أبرز الفعاليات في صناعة ألعاب الفيديو، يكرم أفضل الألعاب والمطورين خلال العام، ويشهد الإعلان عن ألعاب ومشاريع جديدة قادمة\n\nبنلخص لكم في سلسلة تغريدات ابرز ماجاء فيه: https://t.co/Ob5kUyiJZq",
-        "ar": "وش سالفة #TheGameAwards\n\nهو حفل سنوي عالمي يُعد من أبرز الفعاليات في صناعة ألعاب الفيديو، يكرم أفضل الألعاب والمطورين خلال العام، ويشهد الإعلان عن ألعاب ومشاريع جديدة قادمة\n\nبنلخص لكم في سلسلة تغريدات ابرز ماجاء فيه: https://t.co/Ob5kUyiJZq"
-      },
-      "summary": {
-        "en": "وش سالفة #TheGameAwards\n\nهو حفل سنوي عالمي يُعد من أبرز الفعاليات في صناعة ألعاب الفيديو، يكرم أفضل الألعاب والمطورين خلال العام، ويشهد الإعلان عن ألعاب ومشاريع جديدة قادمة\n\nبنلخص لكم في سلسلة تغريدات ابرز ماجاء فيه: https://t.co/Ob5kUyiJZq",
-        "ar": "وش سالفة #TheGameAwards\n\nهو حفل سنوي عالمي يُعد من أبرز الفعاليات في صناعة ألعاب الفيديو، يكرم أفضل الألعاب والمطورين خلال العام، ويشهد الإعلان عن ألعاب ومشاريع جديدة قادمة\n\nبنلخص لكم في سلسلة تغريدات ابرز ماجاء فيه: https://t.co/Ob5kUyiJZq"
-      },
-      "source": {
-        "name": {
-          "en": "X",
-          "ar": "X"
-        },
-        "url": "https://x.com/i/status/2131356706512740489"
-      },
-      "publishedAt": "2026-12-11T11:53:32.000Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZQZMj9W8AA_Yl-.jpg"
-    },
-    {
-      "id": "s-2131356633628336173",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨🚨🚨🚨 عاجل — ذا أثلتيك:\n\nإلغاء حفل جوائز ذا بيست 2026، الذي كان من المقرر إقامته في دبي \n\nسيتم الإعلان عن الفائزين بجوائز أفضل اللاعبين والمدربين في العالم عبر الإنترنت مباشرة!!!!❌ https://t.co/jdzcFPEnDz",
-        "ar": "🚨🚨🚨🚨🚨🚨 عاجل — ذا أثلتيك:\n\nإلغاء حفل جوائز ذا بيست 2026، الذي كان من المقرر إقامته في دبي \n\nسيتم الإعلان عن الفائزين بجوائز أفضل اللاعبين والمدربين في العالم عبر الإنترنت مباشرة!!!!❌ https://t.co/jdzcFPEnDz"
-      },
-      "summary": {
-        "en": "🚨🚨🚨🚨🚨🚨 عاجل — ذا أثلتيك:\n\nإلغاء حفل جوائز ذا بيست 2026، الذي كان من المقرر إقامته في دبي \n\nسيتم الإعلان عن الفائزين بجوائز أفضل اللاعبين والمدربين في العالم عبر الإنترنت مباشرة!!!!❌ https://t.co/jdzcFPEnDz",
-        "ar": "🚨🚨🚨🚨🚨🚨 عاجل — ذا أثلتيك:\n\nإلغاء حفل جوائز ذا بيست 2026، الذي كان من المقرر إقامته في دبي \n\nسيتم الإعلان عن الفائزين بجوائز أفضل اللاعبين والمدربين في العالم عبر الإنترنت مباشرة!!!!❌ https://t.co/jdzcFPEnDz"
-      },
-      "source": {
-        "name": {
-          "en": "@1SMi_",
-          "ar": "@1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131356633628336173"
-      },
-      "publishedAt": "2026-12-11T11:53:14.000Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZQZj1qWcAAF__T.jpg"
-    },
-    {
-      "id": "s-2131355702677344345",
-      "category": "politics",
-      "title": {
-        "en": "ضربة جوية دقيقة في الجوف..\n\nالقوات اليمنية تعلن استهداف الطيران الحربي مواقع حوثية في قطاع العلم، وإلحاق خسائر بالمليشيا.",
-        "ar": "ضربة جوية دقيقة في الجوف..\n\nالقوات اليمنية تعلن استهداف الطيران الحربي مواقع حوثية في قطاع العلم، وإلحاق خسائر بالمليشيا."
-      },
-      "summary": {
-        "en": "ضربة جوية دقيقة في الجوف..\n\nالقوات اليمنية تعلن استهداف الطيران الحربي مواقع حوثية في قطاع العلم، وإلحاق خسائر بالمليشيا.",
-        "ar": "ضربة جوية دقيقة في الجوف..\n\nالقوات اليمنية تعلن استهداف الطيران الحربي مواقع حوثية في قطاع العلم، وإلحاق خسائر بالمليشيا."
-      },
-      "source": {
-        "name": {
-          "en": "X",
-          "ar": "X"
-        },
-        "url": "https://x.com/i/status/2131355702677344345"
-      },
-      "publishedAt": "2026-12-11T11:49:32.000Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131355021933682930",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nالحكم البلجيكي إريك لامبريختس يقود مواجهة الهلال والخلود مساء اليوم!🇧🇪✅ https://t.co/byYIpSfUsa",
-        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nالحكم البلجيكي إريك لامبريختس يقود مواجهة الهلال والخلود مساء اليوم!🇧🇪✅ https://t.co/byYIpSfUsa"
-      },
-      "summary": {
-        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nالحكم البلجيكي إريك لامبريختس يقود مواجهة الهلال والخلود مساء اليوم!🇧🇪✅ https://t.co/byYIpSfUsa",
-        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nالحكم البلجيكي إريك لامبريختس يقود مواجهة الهلال والخلود مساء اليوم!🇧🇪✅ https://t.co/byYIpSfUsa"
-      },
-      "source": {
-        "name": {
-          "en": "@1SMi_",
-          "ar": "@1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131355021933682930"
-      },
-      "publishedAt": "2026-12-11T11:46:50.000Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZQYFuLWYAAA9rH.jpg"
-    },
-    {
-      "id": "s-2131354588422746241",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nخالد الطريس حكمًا لديربي جدة الاتحاد والاهلي اليوم!!!!🟡🟢 https://t.co/SKH6fI5CD6",
-        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nخالد الطريس حكمًا لديربي جدة الاتحاد والاهلي اليوم!!!!🟡🟢 https://t.co/SKH6fI5CD6"
-      },
-      "summary": {
-        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nخالد الطريس حكمًا لديربي جدة الاتحاد والاهلي اليوم!!!!🟡🟢 https://t.co/SKH6fI5CD6",
-        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nخالد الطريس حكمًا لديربي جدة الاتحاد والاهلي اليوم!!!!🟡🟢 https://t.co/SKH6fI5CD6"
-      },
-      "source": {
-        "name": {
-          "en": "@1SMi_",
-          "ar": "@1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131354588422746241"
-      },
-      "publishedAt": "2026-12-11T11:45:07.000Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZQXsm4WwAAIS7V.jpg"
-    },
-    {
-      "id": "s-2131353718972977483",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nانطلقت اول مباراة في ملعب ارامكو الجديد القادسية والفتح!!!!♥️💙 https://t.co/27U0EhC2Jb",
-        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nانطلقت اول مباراة في ملعب ارامكو الجديد القادسية والفتح!!!!♥️💙 https://t.co/27U0EhC2Jb"
-      },
-      "summary": {
-        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nانطلقت اول مباراة في ملعب ارامكو الجديد القادسية والفتح!!!!♥️💙 https://t.co/27U0EhC2Jb",
-        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nانطلقت اول مباراة في ملعب ارامكو الجديد القادسية والفتح!!!!♥️💙 https://t.co/27U0EhC2Jb"
-      },
-      "source": {
-        "name": {
-          "en": "@1SMi_",
-          "ar": "@1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131353718972977483"
-      },
-      "publishedAt": "2026-12-11T11:41:39.000Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2131353567197900800/img/EYJ2RRF_aMEsNNz9.jpg",
-      "video": "https://video.twimg.com/amplify_video/2131353567197900800/vid/avc1/720x1280/3rx6ZFgYnfezrRkd.mp4"
-    },
-    {
-      "id": "s-2131348731849220286",
-      "category": "economy",
-      "title": {
-        "en": "توقعات عالمية بنمو قوي للاقتصاد السعودي خلال عام 2027:\n\n• وزارة المالية السعودية: 10.9%.\n\n• صندوق النقد الدولي: 7.9%.\n\n• البنك الدولي: 7.9%.\n\n• ستاندرد آند بورز: 7.3%.\n\n- https://t.co/D7884BNP2h",
-        "ar": "توقعات عالمية بنمو قوي للاقتصاد السعودي خلال عام 2027:\n\n• وزارة المالية السعودية: 10.9%.\n\n• صندوق النقد الدولي: 7.9%.\n\n• البنك الدولي: 7.9%.\n\n• ستاندرد آند بورز: 7.3%.\n\n- https://t.co/D7884BNP2h"
-      },
-      "summary": {
-        "en": "توقعات عالمية بنمو قوي للاقتصاد السعودي خلال عام 2027:\n\n• وزارة المالية السعودية: 10.9%.\n\n• صندوق النقد الدولي: 7.9%.\n\n• البنك الدولي: 7.9%.\n\n• ستاندرد آند بورز: 7.3%.\n\n- https://t.co/D7884BNP2h",
-        "ar": "توقعات عالمية بنمو قوي للاقتصاد السعودي خلال عام 2027:\n\n• وزارة المالية السعودية: 10.9%.\n\n• صندوق النقد الدولي: 7.9%.\n\n• البنك الدولي: 7.9%.\n\n• ستاندرد آند بورز: 7.3%.\n\n- https://t.co/D7884BNP2h"
-      },
-      "source": {
-        "name": {
-          "en": "X",
-          "ar": "X"
-        },
-        "url": "https://x.com/i/status/2131348731849220286"
-      },
-      "publishedAt": "2026-12-11T11:21:50.000Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZQSX4MWIAA_Yqr.jpg"
-    },
-    {
-      "id": "s-2131345434828488831",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nفيرتز يحصل على جائزة لاعب الشهر في الدوري الانجليزي!♥️✅ https://t.co/cJlBlrOQfD",
-        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nفيرتز يحصل على جائزة لاعب الشهر في الدوري الانجليزي!♥️✅ https://t.co/cJlBlrOQfD"
-      },
-      "summary": {
-        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nفيرتز يحصل على جائزة لاعب الشهر في الدوري الانجليزي!♥️✅ https://t.co/cJlBlrOQfD",
-        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nفيرتز يحصل على جائزة لاعب الشهر في الدوري الانجليزي!♥️✅ https://t.co/cJlBlrOQfD"
-      },
-      "source": {
-        "name": {
-          "en": "@1SMi_",
-          "ar": "@1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131345434828488831"
-      },
-      "publishedAt": "2026-12-11T11:08:44.000Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZQPVF3WgAEK96l.jpg"
-    },
-    {
-      "id": "s-2131344493622312981",
-      "category": "saudi",
-      "title": {
-        "en": "حساب \"يقين\" الحكومي في اول تغريدة له، يرد على شائعات الحوثي.\n\nحساب يقين @SaudiYaqeen اطلقته وزارة الاعلام لرصد الشائعات والمعلومات المضللة والتحقق منها وتصحيحها. 👍🏻 https://t.co/0a9P3WwzyC",
-        "ar": "حساب \"يقين\" الحكومي في اول تغريدة له، يرد على شائعات الحوثي.\n\nحساب يقين @SaudiYaqeen اطلقته وزارة الاعلام لرصد الشائعات والمعلومات المضللة والتحقق منها وتصحيحها. 👍🏻 https://t.co/0a9P3WwzyC"
-      },
-      "summary": {
-        "en": "حساب \"يقين\" الحكومي في اول تغريدة له، يرد على شائعات الحوثي.\n\nحساب يقين @SaudiYaqeen اطلقته وزارة الاعلام لرصد الشائعات والمعلومات المضللة والتحقق منها وتصحيحها. 👍🏻 https://t.co/0a9P3WwzyC",
-        "ar": "حساب \"يقين\" الحكومي في اول تغريدة له، يرد على شائعات الحوثي.\n\nحساب يقين @SaudiYaqeen اطلقته وزارة الاعلام لرصد الشائعات والمعلومات المضللة والتحقق منها وتصحيحها. 👍🏻 https://t.co/0a9P3WwzyC"
-      },
-      "source": {
-        "name": {
-          "en": "X",
-          "ar": "X"
-        },
-        "url": "https://x.com/i/status/2131344493622312981"
-      },
-      "publishedAt": "2026-12-11T11:05:00.000Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261211-1100-kitco-live",
-      "category": "gold",
-      "title": {
-        "en": "Gold at $3,693.00 an ounce, up $10.80 (+0.29%)",
-        "ar": "Gold at $3,693.00 an ounce, up $10.80 (+0.29%)"
-      },
-      "summary": {
-        "en": "Kitco spot bid, Dec 11 2026 2:57 NY time (10:57 AM Riyadh): $3,693.00/oz, +10.80 (+0.29%); ask 3,695.00; $118.73/g (+0.35). Day's range 3,640.90–3,698.20. Converted at the 3.75 SAR peg: SAR 13,848.75/oz and SAR 445.24/g.",
-        "ar": "Kitco spot bid, Dec 11 2026 2:57 NY time (10:57 AM Riyadh): $3,693.00/oz, +10.80 (+0.29%); ask 3,695.00; $118.73/g (+0.35). Day's range 3,640.90–3,698.20. Converted at the 3.75 SAR peg: SAR 13,848.75/oz and SAR 445.24/g."
-      },
-      "source": {
-        "name": {
-          "en": "Kitco",
-          "ar": "Kitco"
-        },
-        "url": "https://www.kitco.com/charts/gold"
-      },
-      "publishedAt": "2026-12-11T10:57:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131341706595553509",
-      "category": "economy",
-      "title": {
-        "en": "إشادة عالمية بالإقتصاد السعودي..\n\nارتفاع قدرة الاقتصاد السعودي على الصمود رغم التوترات الجيوسياسية.\n\n(وكالة التصنيف العالمية ستاندرد آند بورز)\n\n- https://t.co/cGtf49vJBr",
-        "ar": "إشادة عالمية بالإقتصاد السعودي..\n\nارتفاع قدرة الاقتصاد السعودي على الصمود رغم التوترات الجيوسياسية.\n\n(وكالة التصنيف العالمية ستاندرد آند بورز)\n\n- https://t.co/cGtf49vJBr"
-      },
-      "summary": {
-        "en": "إشادة عالمية بالإقتصاد السعودي..\n\nارتفاع قدرة الاقتصاد السعودي على الصمود رغم التوترات الجيوسياسية.\n\n(وكالة التصنيف العالمية ستاندرد آند بورز)\n\n- https://t.co/cGtf49vJBr",
-        "ar": "إشادة عالمية بالإقتصاد السعودي..\n\nارتفاع قدرة الاقتصاد السعودي على الصمود رغم التوترات الجيوسياسية.\n\n(وكالة التصنيف العالمية ستاندرد آند بورز)\n\n- https://t.co/cGtf49vJBr"
-      },
-      "source": {
-        "name": {
-          "en": "X",
-          "ar": "X"
-        },
-        "url": "https://x.com/i/status/2131341706595553509"
-      },
-      "publishedAt": "2026-12-11T10:53:55.000Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZQL-cUXoAAPveF.jpg"
-    },
-    {
-      "id": "s-2131340576603906278",
-      "category": "saudi",
-      "title": {
-        "en": "غزة ليست وحدها..\n\nالسعودية تنفذ تدخلات إغاثية عاجلة لإيواء الأسر النازحة في غزة، بعد أن تضررت خيامها جراء الأمطار والرياح المصاحبة للمنخفض الجوي.\n\n- https://t.co/REPB8aVeCf",
-        "ar": "غزة ليست وحدها..\n\nالسعودية تنفذ تدخلات إغاثية عاجلة لإيواء الأسر النازحة في غزة، بعد أن تضررت خيامها جراء الأمطار والرياح المصاحبة للمنخفض الجوي.\n\n- https://t.co/REPB8aVeCf"
-      },
-      "summary": {
-        "en": "غزة ليست وحدها..\n\nالسعودية تنفذ تدخلات إغاثية عاجلة لإيواء الأسر النازحة في غزة، بعد أن تضررت خيامها جراء الأمطار والرياح المصاحبة للمنخفض الجوي.\n\n- https://t.co/REPB8aVeCf",
-        "ar": "غزة ليست وحدها..\n\nالسعودية تنفذ تدخلات إغاثية عاجلة لإيواء الأسر النازحة في غزة، بعد أن تضررت خيامها جراء الأمطار والرياح المصاحبة للمنخفض الجوي.\n\n- https://t.co/REPB8aVeCf"
-      },
-      "source": {
-        "name": {
-          "en": "X",
-          "ar": "X"
-        },
-        "url": "https://x.com/i/status/2131340576603906278"
-      },
-      "publishedAt": "2026-12-11T10:49:26.000Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZNVLudWgAIeuxM.jpg"
-    },
-    {
-      "id": "s-2131337454539952423",
-      "category": "saudi",
-      "title": {
-        "en": "المملكة على وقع أجواء شديدة البرودة..\n\nأقل درجات الحرارة المسجلة اليوم الجمعة:\n\n• طريف: 1\n\n• القريات: 1\n\n• حائل: 3\n\n• رفحاء: 4\n\n• سكاكا: 4\n\n• القيصومة: 5\n\n• تبوك: 5\n\n• عرعر: 5\n\n• بريدة: 6\n\n• الرياض: 6\n\n- https://t.co/gc3F6pIFoO",
-        "ar": "المملكة على وقع أجواء شديدة البرودة..\n\nأقل درجات الحرارة المسجلة اليوم الجمعة:\n\n• طريف: 1\n\n• القريات: 1\n\n• حائل: 3\n\n• رفحاء: 4\n\n• سكاكا: 4\n\n• القيصومة: 5\n\n• تبوك: 5\n\n• عرعر: 5\n\n• بريدة: 6\n\n• الرياض: 6\n\n- https://t.co/gc3F6pIFoO"
-      },
-      "summary": {
-        "en": "المملكة على وقع أجواء شديدة البرودة..\n\nأقل درجات الحرارة المسجلة اليوم الجمعة:\n\n• طريف: 1\n\n• القريات: 1\n\n• حائل: 3\n\n• رفحاء: 4\n\n• سكاكا: 4\n\n• القيصومة: 5\n\n• تبوك: 5\n\n• عرعر: 5\n\n• بريدة: 6\n\n• الرياض: 6\n\n- https://t.co/gc3F6pIFoO",
-        "ar": "المملكة على وقع أجواء شديدة البرودة..\n\nأقل درجات الحرارة المسجلة اليوم الجمعة:\n\n• طريف: 1\n\n• القريات: 1\n\n• حائل: 3\n\n• رفحاء: 4\n\n• سكاكا: 4\n\n• القيصومة: 5\n\n• تبوك: 5\n\n• عرعر: 5\n\n• بريدة: 6\n\n• الرياض: 6\n\n- https://t.co/gc3F6pIFoO"
-      },
-      "source": {
-        "name": {
-          "en": "X",
-          "ar": "X"
-        },
-        "url": "https://x.com/i/status/2131337454539952423"
-      },
-      "publishedAt": "2026-12-11T10:37:02.000Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZQE7BxXEAANoBW.jpg"
-    },
-    {
-      "id": "s-2131333243731664969",
-      "category": "saudi",
-      "title": {
-        "en": "للمرة الأولى منذ الشتاء الماضي..\n\nالرياض سجلت اليوم درجة حرارة متدنية، حيث بلغت 6 درجات مئوية.\n\n- https://t.co/ayd6dgTvAE",
-        "ar": "للمرة الأولى منذ الشتاء الماضي..\n\nالرياض سجلت اليوم درجة حرارة متدنية، حيث بلغت 6 درجات مئوية.\n\n- https://t.co/ayd6dgTvAE"
-      },
-      "summary": {
-        "en": "للمرة الأولى منذ الشتاء الماضي..\n\nالرياض سجلت اليوم درجة حرارة متدنية، حيث بلغت 6 درجات مئوية.\n\n- https://t.co/ayd6dgTvAE",
-        "ar": "للمرة الأولى منذ الشتاء الماضي..\n\nالرياض سجلت اليوم درجة حرارة متدنية، حيث بلغت 6 درجات مئوية.\n\n- https://t.co/ayd6dgTvAE"
-      },
-      "source": {
-        "name": {
-          "en": "X",
-          "ar": "X"
-        },
-        "url": "https://x.com/i/status/2131333243731664969"
-      },
-      "publishedAt": "2026-12-11T10:20:18.000Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZQESRKXcAEh5qz.jpg"
-    },
-    {
-      "id": "s-2131329246949720545",
-      "category": "politics",
-      "title": {
-        "en": "عاجل:\n\nغارات جوية تدك قدرات تشغيلية تابعة للحوثيين في ميناء الحديدة.",
-        "ar": "عاجل:\n\nغارات جوية تدك قدرات تشغيلية تابعة للحوثيين في ميناء الحديدة."
-      },
-      "summary": {
-        "en": "عاجل:\n\nغارات جوية تدك قدرات تشغيلية تابعة للحوثيين في ميناء الحديدة.",
-        "ar": "عاجل:\n\nغارات جوية تدك قدرات تشغيلية تابعة للحوثيين في ميناء الحديدة."
-      },
-      "source": {
-        "name": {
-          "en": "X",
-          "ar": "X"
-        },
-        "url": "https://x.com/i/status/2131329246949720545"
-      },
-      "publishedAt": "2026-12-11T10:04:25.000Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131327079950037492",
-      "category": "politics",
-      "title": {
-        "en": "استمرار أزمة الطاقة في إيران..\n\nالحكومة تعلن غدًا السبت عطلة رسمية لتوفير الطاقة.\n\n- https://t.co/BeAsOyKpAq",
-        "ar": "استمرار أزمة الطاقة في إيران..\n\nالحكومة تعلن غدًا السبت عطلة رسمية لتوفير الطاقة.\n\n- https://t.co/BeAsOyKpAq"
-      },
-      "summary": {
-        "en": "استمرار أزمة الطاقة في إيران..\n\nالحكومة تعلن غدًا السبت عطلة رسمية لتوفير الطاقة.\n\n- https://t.co/BeAsOyKpAq",
-        "ar": "استمرار أزمة الطاقة في إيران..\n\nالحكومة تعلن غدًا السبت عطلة رسمية لتوفير الطاقة.\n\n- https://t.co/BeAsOyKpAq"
-      },
-      "source": {
-        "name": {
-          "en": "X",
-          "ar": "X"
-        },
-        "url": "https://x.com/i/status/2131327079950037492"
-      },
-      "publishedAt": "2026-12-11T09:55:48.000Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZP-qf3X0AEf33N.jpg"
-    },
-    {
-      "id": "s-2131322036542906856",
-      "category": "economy",
-      "title": {
-        "en": "وكالة الطاقة الدولية: \n\nدول أعضاء تتجه لسحب 50 مليون برميل إضافية من احتياطيات النفط الاستراتيجية حتى نهاية فبراير 2027.",
-        "ar": "وكالة الطاقة الدولية: \n\nدول أعضاء تتجه لسحب 50 مليون برميل إضافية من احتياطيات النفط الاستراتيجية حتى نهاية فبراير 2027."
-      },
-      "summary": {
-        "en": "وكالة الطاقة الدولية: \n\nدول أعضاء تتجه لسحب 50 مليون برميل إضافية من احتياطيات النفط الاستراتيجية حتى نهاية فبراير 2027.",
-        "ar": "وكالة الطاقة الدولية: \n\nدول أعضاء تتجه لسحب 50 مليون برميل إضافية من احتياطيات النفط الاستراتيجية حتى نهاية فبراير 2027."
-      },
-      "source": {
-        "name": {
-          "en": "X",
-          "ar": "X"
-        },
-        "url": "https://x.com/i/status/2131322036542906856"
-      },
-      "publishedAt": "2026-12-11T09:35:46.000Z",
       "author": {
         "en": "",
         "ar": ""
