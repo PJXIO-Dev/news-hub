@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-14T15:01:21+03:00",
+  "lastUpdated": "2026-12-14T18:58:44+03:00",
   "alerts": [
+    {
+      "id": "a-2132493770096861270",
+      "title": {
+        "en": "التحالف: \n\nإحباط محاولة اعتداء لأحد الأعيان المدنية في الرياض بطائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية. https://t.co/L8Ur4TCv68",
+        "ar": "التحالف: \n\nإحباط محاولة اعتداء لأحد الأعيان المدنية في الرياض بطائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية. https://t.co/L8Ur4TCv68"
+      },
+      "publishedAt": "2026-12-14T15:11:49Z"
+    },
     {
       "id": "a-2132437979926867992",
       "title": {
@@ -120,17 +128,1189 @@
         "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه الرياض."
       },
       "publishedAt": "2026-12-11T21:01:54Z"
-    },
-    {
-      "id": "a-2131385396005339289",
-      "title": {
-        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه غرب المملكة.",
-        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه غرب المملكة."
-      },
-      "publishedAt": "2026-12-11T13:47:32.000Z"
     }
   ],
   "stories": [
+    {
+      "id": "s-2132504995429773795",
+      "category": "economy",
+      "title": {
+        "en": "الأسهم الأميركية ترتفع قبيل نتائج \"أوراكل\" وصدور بيانات تضخم https://t.co/LmH8a6h0Yd",
+        "ar": "الأسهم الأميركية ترتفع قبيل نتائج \"أوراكل\" وصدور بيانات تضخم https://t.co/LmH8a6h0Yd"
+      },
+      "summary": {
+        "en": "الأسهم الأميركية ترتفع قبيل نتائج \"أوراكل\" وصدور بيانات تضخم https://t.co/LmH8a6h0Yd",
+        "ar": "الأسهم الأميركية ترتفع قبيل نتائج \"أوراكل\" وصدور بيانات تضخم https://t.co/LmH8a6h0Yd"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2132504995429773795"
+      },
+      "publishedAt": "2026-12-14T15:56:25Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132504890249490645",
+      "category": "tech",
+      "title": {
+        "en": "JPMorgan: ASML could lose ~$8.5B in revenue, or ~10% of its projected 2028 total, under a worst-case MATCH Act scenario; ASML's China sales were €9.52B in 2025 (@jiyoungjsohn / Wall Street Journal)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "JPMorgan: ASML could lose ~$8.5B in revenue, or ~10% of its projected 2028 total, under a worst-case MATCH Act scenario; ASML's China sales were €9.52B in 2025 (@jiyoungjsohn / Wall Street Journal)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "JPMorgan: ASML could lose ~$8.5B in revenue, or ~10% of its projected 2028 total, under a worst-case MATCH Act scenario; ASML's China sales were €9.52B in 2025 (@jiyoungjsohn / Wall Street Journal)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "JPMorgan: ASML could lose ~$8.5B in revenue, or ~10% of its projected 2028 total, under a worst-case MATCH Act scenario; ASML's China sales were €9.52B in 2025 (@jiyoungjsohn / Wall Street Journal)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132504890249490645"
+      },
+      "publishedAt": "2026-12-14T15:56:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132504785123201533",
+      "category": "politics",
+      "title": {
+        "en": "تزامناً مع قمة مجموعة الـ20 في ميامي.. الرئيس الصيني يقول إن بلاده \"ليست مصدر\" المشكلات التي تواجه أوروبا ويجب ألا تتحول إلى إقصاء بكين أو فك الارتباط معها\n\n#العربية https://t.co/IjHSDGcIBB",
+        "ar": "تزامناً مع قمة مجموعة الـ20 في ميامي.. الرئيس الصيني يقول إن بلاده \"ليست مصدر\" المشكلات التي تواجه أوروبا ويجب ألا تتحول إلى إقصاء بكين أو فك الارتباط معها\n\n#العربية https://t.co/IjHSDGcIBB"
+      },
+      "summary": {
+        "en": "تزامناً مع قمة مجموعة الـ20 في ميامي.. الرئيس الصيني يقول إن بلاده \"ليست مصدر\" المشكلات التي تواجه أوروبا ويجب ألا تتحول إلى إقصاء بكين أو فك الارتباط معها\n\n#العربية https://t.co/IjHSDGcIBB",
+        "ar": "تزامناً مع قمة مجموعة الـ20 في ميامي.. الرئيس الصيني يقول إن بلاده \"ليست مصدر\" المشكلات التي تواجه أوروبا ويجب ألا تتحول إلى إقصاء بكين أو فك الارتباط معها\n\n#العربية https://t.co/IjHSDGcIBB"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya",
+          "ar": "X · @AlArabiya"
+        },
+        "url": "https://x.com/AlArabiya/status/2132504785123201533"
+      },
+      "publishedAt": "2026-12-14T15:55:35Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132504688842899456/img/FHdXkkyLIpEFZ8Et.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132504688842899456/vid/avc1/720x1280/uRs_FZvsPR5JAhnC.mp4?tag=16"
+    },
+    {
+      "id": "s-2132504650196586927",
+      "category": "ai",
+      "title": {
+        "en": "Chinese firm DeepSeek has upgraded its most advanced model using Nvidia and Huawei chips, training its AI using American technology that the US is working to restrict https://t.co/s4oYztAhaB",
+        "ar": "Chinese firm DeepSeek has upgraded its most advanced model using Nvidia and Huawei chips, training its AI using American technology that the US is working to restrict https://t.co/s4oYztAhaB"
+      },
+      "summary": {
+        "en": "Chinese firm DeepSeek has upgraded its most advanced model using Nvidia and Huawei chips, training its AI using American technology that the US is working to restrict https://t.co/s4oYztAhaB",
+        "ar": "Chinese firm DeepSeek has upgraded its most advanced model using Nvidia and Huawei chips, training its AI using American technology that the US is working to restrict https://t.co/s4oYztAhaB"
+      },
+      "source": {
+        "name": {
+          "en": "X · @business",
+          "ar": "X · @business"
+        },
+        "url": "https://x.com/business/status/2132504650196586927"
+      },
+      "publishedAt": "2026-12-14T15:55:03Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261214-1900-kitco-live",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,665.40 an ounce, down $64.40 (-1.73%)",
+        "ar": "Gold at $3,665.40 an ounce, down $64.40 (-1.73%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 14 2026 10:55 NY time (last updated 10:55 a.m. EST = 6:55 PM Riyadh): $3,665.40/oz, -64.40 (-1.73%); ask 3,667.40; $117.85/g (-2.07). Day's range 3,664.30–3,748.60. Converted at the 3.75 SAR peg: SAR 13,745.25/oz (-241.50) and SAR 441.94/g.",
+        "ar": "Kitco spot bid, Dec 14 2026 10:55 NY time (last updated 10:55 a.m. EST = 6:55 PM Riyadh): $3,665.40/oz, -64.40 (-1.73%); ask 3,667.40; $117.85/g (-2.07). Day's range 3,664.30–3,748.60. Converted at the 3.75 SAR peg: SAR 13,745.25/oz (-241.50) and SAR 441.94/g."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "Kitco"
+        },
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-14T15:55:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132503926150738102",
+      "category": "politics",
+      "title": {
+        "en": "عاجل | كايا كالاس: وزراء خارجية الاتحاد الأوروبي فرضوا عقوبات على وحدة إلكترونية للحرس الثوري ومسؤولين إيرانيين",
+        "ar": "عاجل | كايا كالاس: وزراء خارجية الاتحاد الأوروبي فرضوا عقوبات على وحدة إلكترونية للحرس الثوري ومسؤولين إيرانيين"
+      },
+      "summary": {
+        "en": "عاجل | كايا كالاس: وزراء خارجية الاتحاد الأوروبي فرضوا عقوبات على وحدة إلكترونية للحرس الثوري ومسؤولين إيرانيين",
+        "ar": "عاجل | كايا كالاس: وزراء خارجية الاتحاد الأوروبي فرضوا عقوبات على وحدة إلكترونية للحرس الثوري ومسؤولين إيرانيين"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AJABreaking",
+          "ar": "X · @AJABreaking"
+        },
+        "url": "https://x.com/AJABreaking/status/2132503926150738102"
+      },
+      "publishedAt": "2026-12-14T15:52:10Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132503734030901637",
+      "category": "politics",
+      "title": {
+        "en": "جامعة الدول العربية:\n\nالاعتداءات الإيرانية على دولة الكويت انتهاكاً صارخاً لسيادتها وسلامة أراضيها، وخرقاً لقواعد القانون الدولي وميثاق الأمم المتحدة.",
+        "ar": "جامعة الدول العربية:\n\nالاعتداءات الإيرانية على دولة الكويت انتهاكاً صارخاً لسيادتها وسلامة أراضيها، وخرقاً لقواعد القانون الدولي وميثاق الأمم المتحدة."
+      },
+      "summary": {
+        "en": "جامعة الدول العربية:\n\nالاعتداءات الإيرانية على دولة الكويت انتهاكاً صارخاً لسيادتها وسلامة أراضيها، وخرقاً لقواعد القانون الدولي وميثاق الأمم المتحدة.",
+        "ar": "جامعة الدول العربية:\n\nالاعتداءات الإيرانية على دولة الكويت انتهاكاً صارخاً لسيادتها وسلامة أراضيها، وخرقاً لقواعد القانون الدولي وميثاق الأمم المتحدة."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132503734030901637"
+      },
+      "publishedAt": "2026-12-14T15:51:24Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132503332304658702",
+      "category": "gold",
+      "title": {
+        "en": "الاحتياطي #الفيدرالي الأمريكي لا يستعجل التدخل لخفض أسعار الفائدة وإنقاذ الأسواق، مع ظهور تصدعات في قطاع الإسكان وأسهم التكنولوجيا وسندات الشركات الأعلى مخاطرة، فما الأسباب وفق \"وول ستريت جورنال\"؟\n\nمزيد من التفاصيل في التعليقات 👇 https://t.co/rP5Ffneycq",
+        "ar": "الاحتياطي #الفيدرالي الأمريكي لا يستعجل التدخل لخفض أسعار الفائدة وإنقاذ الأسواق، مع ظهور تصدعات في قطاع الإسكان وأسهم التكنولوجيا وسندات الشركات الأعلى مخاطرة، فما الأسباب وفق \"وول ستريت جورنال\"؟\n\nمزيد من التفاصيل في التعليقات 👇 https://t.co/rP5Ffneycq"
+      },
+      "summary": {
+        "en": "الاحتياطي #الفيدرالي الأمريكي لا يستعجل التدخل لخفض أسعار الفائدة وإنقاذ الأسواق، مع ظهور تصدعات في قطاع الإسكان وأسهم التكنولوجيا وسندات الشركات الأعلى مخاطرة، فما الأسباب وفق \"وول ستريت جورنال\"؟\n\nمزيد من التفاصيل في التعليقات 👇 https://t.co/rP5Ffneycq",
+        "ar": "الاحتياطي #الفيدرالي الأمريكي لا يستعجل التدخل لخفض أسعار الفائدة وإنقاذ الأسواق، مع ظهور تصدعات في قطاع الإسكان وأسهم التكنولوجيا وسندات الشركات الأعلى مخاطرة، فما الأسباب وفق \"وول ستريت جورنال\"؟\n\nمزيد من التفاصيل في التعليقات 👇 https://t.co/rP5Ffneycq"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aleqtisadiah",
+          "ar": "X · @aleqtisadiah"
+        },
+        "url": "https://x.com/aleqtisadiah/status/2132503332304658702"
+      },
+      "publishedAt": "2026-12-14T15:49:49Z",
+      "image": "https://pbs.twimg.com/media/HZgsU_7WoAAlFrW.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132502672196428035",
+      "category": "economy",
+      "title": {
+        "en": "\"أكوا\" تتوسع بطاقة الرياح في مصر.. وتتطلع لدخول سوق بطاريات التخزين https://t.co/kckyjoVBbV",
+        "ar": "\"أكوا\" تتوسع بطاقة الرياح في مصر.. وتتطلع لدخول سوق بطاريات التخزين https://t.co/kckyjoVBbV"
+      },
+      "summary": {
+        "en": "\"أكوا\" تتوسع بطاقة الرياح في مصر.. وتتطلع لدخول سوق بطاريات التخزين https://t.co/kckyjoVBbV",
+        "ar": "\"أكوا\" تتوسع بطاقة الرياح في مصر.. وتتطلع لدخول سوق بطاريات التخزين https://t.co/kckyjoVBbV"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2132502672196428035"
+      },
+      "publishedAt": "2026-12-14T15:47:11Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132502607159583092",
+      "category": "saudi",
+      "title": {
+        "en": "يقين: لا صحة لما يُتداول عن تصاعد دخان من برج الفيصلية في الرياض، والصورة مولّدة بالذكاء الاصطناعي. https://t.co/zTU71sa7aJ",
+        "ar": "يقين: لا صحة لما يُتداول عن تصاعد دخان من برج الفيصلية في الرياض، والصورة مولّدة بالذكاء الاصطناعي. https://t.co/zTU71sa7aJ"
+      },
+      "summary": {
+        "en": "يقين: لا صحة لما يُتداول عن تصاعد دخان من برج الفيصلية في الرياض، والصورة مولّدة بالذكاء الاصطناعي. https://t.co/zTU71sa7aJ",
+        "ar": "يقين: لا صحة لما يُتداول عن تصاعد دخان من برج الفيصلية في الرياض، والصورة مولّدة بالذكاء الاصطناعي. https://t.co/zTU71sa7aJ"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya_KSA",
+          "ar": "X · @AlArabiya_KSA"
+        },
+        "url": "https://x.com/AlArabiya_KSA/status/2132502607159583092"
+      },
+      "publishedAt": "2026-12-14T15:46:56Z",
+      "image": "https://pbs.twimg.com/media/HZgr0hFXQAAC6WP.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132501385006686677",
+      "category": "saudi",
+      "title": {
+        "en": "ممثلًا دولة المملكة العربية السعودية، وزير الخارجية الأمير فيصل بن فرحان يصل إلى مقر انعقاد قمة G20 https://t.co/9RHKjkkbMF",
+        "ar": "ممثلًا دولة المملكة العربية السعودية، وزير الخارجية الأمير فيصل بن فرحان يصل إلى مقر انعقاد قمة G20 https://t.co/9RHKjkkbMF"
+      },
+      "summary": {
+        "en": "ممثلًا دولة المملكة العربية السعودية، وزير الخارجية الأمير فيصل بن فرحان يصل إلى مقر انعقاد قمة G20 https://t.co/9RHKjkkbMF",
+        "ar": "ممثلًا دولة المملكة العربية السعودية، وزير الخارجية الأمير فيصل بن فرحان يصل إلى مقر انعقاد قمة G20 https://t.co/9RHKjkkbMF"
+      },
+      "source": {
+        "name": {
+          "en": "X · @mfu46",
+          "ar": "X · @mfu46"
+        },
+        "url": "https://x.com/mfu46/status/2132501385006686677"
+      },
+      "publishedAt": "2026-12-14T15:42:04Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132501194484391937/img/4ySrwcAOBw5TvQYj.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132501194484391937/vid/avc1/1320x716/d70H1Rl_ZqINsbK6.mp4"
+    },
+    {
+      "id": "s-2132500862513631401",
+      "category": "tech",
+      "title": {
+        "en": "ميزة تسجيل مكالمات واتساب وتيليجرام مع تفريغها وترجمتها قادمة في تحديث One UI 9.5 .. إليكم طريقة استخدامها⬇️\nhttps://t.co/PwvvEhpbX4 https://t.co/7daYoiNwMa",
+        "ar": "ميزة تسجيل مكالمات واتساب وتيليجرام مع تفريغها وترجمتها قادمة في تحديث One UI 9.5 .. إليكم طريقة استخدامها⬇️\nhttps://t.co/PwvvEhpbX4 https://t.co/7daYoiNwMa"
+      },
+      "summary": {
+        "en": "ميزة تسجيل مكالمات واتساب وتيليجرام مع تفريغها وترجمتها قادمة في تحديث One UI 9.5 .. إليكم طريقة استخدامها⬇️\nhttps://t.co/PwvvEhpbX4 https://t.co/7daYoiNwMa",
+        "ar": "ميزة تسجيل مكالمات واتساب وتيليجرام مع تفريغها وترجمتها قادمة في تحديث One UI 9.5 .. إليكم طريقة استخدامها⬇️\nhttps://t.co/PwvvEhpbX4 https://t.co/7daYoiNwMa"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiAndroid",
+          "ar": "X · @SaudiAndroid"
+        },
+        "url": "https://x.com/SaudiAndroid/status/2132500862513631401"
+      },
+      "publishedAt": "2026-12-14T15:40:00Z",
+      "image": "https://pbs.twimg.com/media/HZgVh5gXQAAoGz-.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132499639530148149",
+      "category": "politics",
+      "title": {
+        "en": "روسيا تستدعي رئيس بعثة الاتحاد الأوروبي بسبب الأصول المجمدة\n\n#العربية https://t.co/j6Zmicfr1V",
+        "ar": "روسيا تستدعي رئيس بعثة الاتحاد الأوروبي بسبب الأصول المجمدة\n\n#العربية https://t.co/j6Zmicfr1V"
+      },
+      "summary": {
+        "en": "روسيا تستدعي رئيس بعثة الاتحاد الأوروبي بسبب الأصول المجمدة\n\n#العربية https://t.co/j6Zmicfr1V",
+        "ar": "روسيا تستدعي رئيس بعثة الاتحاد الأوروبي بسبب الأصول المجمدة\n\n#العربية https://t.co/j6Zmicfr1V"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya",
+          "ar": "X · @AlArabiya"
+        },
+        "url": "https://x.com/AlArabiya/status/2132499639530148149"
+      },
+      "publishedAt": "2026-12-14T15:35:08Z",
+      "image": "https://pbs.twimg.com/media/HZgpHprXsAAHtrb.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132499620748042243",
+      "category": "tech",
+      "title": {
+        "en": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows https://t.co/DLB3C2kbdQ",
+        "ar": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows https://t.co/DLB3C2kbdQ"
+      },
+      "summary": {
+        "en": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows https://t.co/DLB3C2kbdQ",
+        "ar": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows https://t.co/DLB3C2kbdQ"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Reuters",
+          "ar": "X · @Reuters"
+        },
+        "url": "https://x.com/Reuters/status/2132499620748042243"
+      },
+      "publishedAt": "2026-12-14T15:35:04Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132499404720373964",
+      "category": "economy",
+      "title": {
+        "en": "📌 البنك المركزي الأوروبي يعيّن الإسباني بابلو إرنانديز دي كوس رئيساً له، على أن يبدأ مهامه في 8 فبراير\n\n📍 أعلن مجلس محافظي البنك المركزي الأوروبي عدم اعتراضه على ترشيح دي كوس، فيما يبقى تعيينه الرسمي بانتظار رأي البرلمان الأوروبي وقرار المجلس الأوروبي\n\n📍 يشغل حالياً منصب https://t.co/UdpGW8SvxQ",
+        "ar": "📌 البنك المركزي الأوروبي يعيّن الإسباني بابلو إرنانديز دي كوس رئيساً له، على أن يبدأ مهامه في 8 فبراير\n\n📍 أعلن مجلس محافظي البنك المركزي الأوروبي عدم اعتراضه على ترشيح دي كوس، فيما يبقى تعيينه الرسمي بانتظار رأي البرلمان الأوروبي وقرار المجلس الأوروبي\n\n📍 يشغل حالياً منصب https://t.co/UdpGW8SvxQ"
+      },
+      "summary": {
+        "en": "📌 البنك المركزي الأوروبي يعيّن الإسباني بابلو إرنانديز دي كوس رئيساً له، على أن يبدأ مهامه في 8 فبراير\n\n📍 أعلن مجلس محافظي البنك المركزي الأوروبي عدم اعتراضه على ترشيح دي كوس، فيما يبقى تعيينه الرسمي بانتظار رأي البرلمان الأوروبي وقرار المجلس الأوروبي\n\n📍 يشغل حالياً منصب https://t.co/UdpGW8SvxQ",
+        "ar": "📌 البنك المركزي الأوروبي يعيّن الإسباني بابلو إرنانديز دي كوس رئيساً له، على أن يبدأ مهامه في 8 فبراير\n\n📍 أعلن مجلس محافظي البنك المركزي الأوروبي عدم اعتراضه على ترشيح دي كوس، فيما يبقى تعيينه الرسمي بانتظار رأي البرلمان الأوروبي وقرار المجلس الأوروبي\n\n📍 يشغل حالياً منصب https://t.co/UdpGW8SvxQ"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2132499404720373964"
+      },
+      "publishedAt": "2026-12-14T15:34:12Z",
+      "image": "https://pbs.twimg.com/media/HZgo6BDWYAAWWvt.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132499056576352699",
+      "category": "economy",
+      "title": {
+        "en": "📌الأمين العام لمنظمة \"أوبك\" هيثم الغيص: تلبية الطلب المستقبلي على النفط ستتطلب استثمارات تراكمية بقيمة 17.7 تريليون دولار بين عامي 2026 و2050\n\n-توافر رأس المال واستقرار السياسات سيكونان عاملين حاسمين في المضي قدما في هذه المشروعات وضمان إمدادات موثوقة وبأسعار معقولة\n\n--الأمين https://t.co/ffTfWHGLJb",
+        "ar": "📌الأمين العام لمنظمة \"أوبك\" هيثم الغيص: تلبية الطلب المستقبلي على النفط ستتطلب استثمارات تراكمية بقيمة 17.7 تريليون دولار بين عامي 2026 و2050\n\n-توافر رأس المال واستقرار السياسات سيكونان عاملين حاسمين في المضي قدما في هذه المشروعات وضمان إمدادات موثوقة وبأسعار معقولة\n\n--الأمين https://t.co/ffTfWHGLJb"
+      },
+      "summary": {
+        "en": "📌الأمين العام لمنظمة \"أوبك\" هيثم الغيص: تلبية الطلب المستقبلي على النفط ستتطلب استثمارات تراكمية بقيمة 17.7 تريليون دولار بين عامي 2026 و2050\n\n-توافر رأس المال واستقرار السياسات سيكونان عاملين حاسمين في المضي قدما في هذه المشروعات وضمان إمدادات موثوقة وبأسعار معقولة\n\n--الأمين https://t.co/ffTfWHGLJb",
+        "ar": "📌الأمين العام لمنظمة \"أوبك\" هيثم الغيص: تلبية الطلب المستقبلي على النفط ستتطلب استثمارات تراكمية بقيمة 17.7 تريليون دولار بين عامي 2026 و2050\n\n-توافر رأس المال واستقرار السياسات سيكونان عاملين حاسمين في المضي قدما في هذه المشروعات وضمان إمدادات موثوقة وبأسعار معقولة\n\n--الأمين https://t.co/ffTfWHGLJb"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2132499056576352699"
+      },
+      "publishedAt": "2026-12-14T15:32:49Z",
+      "image": "https://pbs.twimg.com/media/HZgoly_X0AAtcOV.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132498351748939917",
+      "category": "ai",
+      "title": {
+        "en": "AI companies are pointing to a court decision saying scan-and-destroy qualifies as fair use of print books. https://t.co/55a39MeMfg",
+        "ar": "AI companies are pointing to a court decision saying scan-and-destroy qualifies as fair use of print books. https://t.co/55a39MeMfg"
+      },
+      "summary": {
+        "en": "AI companies are pointing to a court decision saying scan-and-destroy qualifies as fair use of print books. https://t.co/55a39MeMfg",
+        "ar": "AI companies are pointing to a court decision saying scan-and-destroy qualifies as fair use of print books. https://t.co/55a39MeMfg"
+      },
+      "source": {
+        "name": {
+          "en": "X · @verge",
+          "ar": "X · @verge"
+        },
+        "url": "https://x.com/verge/status/2132498351748939917"
+      },
+      "publishedAt": "2026-12-14T15:30:01Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132494575440924804",
+      "category": "ai",
+      "title": {
+        "en": "What happens to the biggest coding community when AI writes all the code? https://t.co/ZHyP7LFMUs",
+        "ar": "What happens to the biggest coding community when AI writes all the code? https://t.co/ZHyP7LFMUs"
+      },
+      "summary": {
+        "en": "What happens to the biggest coding community when AI writes all the code? https://t.co/ZHyP7LFMUs",
+        "ar": "What happens to the biggest coding community when AI writes all the code? https://t.co/ZHyP7LFMUs"
+      },
+      "source": {
+        "name": {
+          "en": "X · @verge",
+          "ar": "X · @verge"
+        },
+        "url": "https://x.com/verge/status/2132494575440924804"
+      },
+      "publishedAt": "2026-12-14T15:15:01Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132493770096861270",
+      "category": "saudi",
+      "title": {
+        "en": "التحالف: \n\nإحباط محاولة اعتداء لأحد الأعيان المدنية في الرياض بطائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية. https://t.co/L8Ur4TCv68",
+        "ar": "التحالف: \n\nإحباط محاولة اعتداء لأحد الأعيان المدنية في الرياض بطائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية. https://t.co/L8Ur4TCv68"
+      },
+      "summary": {
+        "en": "التحالف: \n\nإحباط محاولة اعتداء لأحد الأعيان المدنية في الرياض بطائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية. https://t.co/L8Ur4TCv68",
+        "ar": "التحالف: \n\nإحباط محاولة اعتداء لأحد الأعيان المدنية في الرياض بطائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية. https://t.co/L8Ur4TCv68"
+      },
+      "source": {
+        "name": {
+          "en": "X · @CJFCSpox",
+          "ar": "X · @CJFCSpox"
+        },
+        "url": "https://x.com/CJFCSpox/status/2132493770096861270"
+      },
+      "publishedAt": "2026-12-14T15:11:49Z",
+      "image": "https://pbs.twimg.com/media/HZgjxvzWoAAomDu.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132492546488352938",
+      "category": "tech",
+      "title": {
+        "en": "SCOTUS declines to hear Apple's appeal challenging the ITC's December 2023 import ban on Apple Watches in its long-running dispute with Danaher-owned Masimo (@blakebrittain / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "SCOTUS declines to hear Apple's appeal challenging the ITC's December 2023 import ban on Apple Watches in its long-running dispute with Danaher-owned Masimo (@blakebrittain / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "SCOTUS declines to hear Apple's appeal challenging the ITC's December 2023 import ban on Apple Watches in its long-running dispute with Danaher-owned Masimo (@blakebrittain / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "SCOTUS declines to hear Apple's appeal challenging the ITC's December 2023 import ban on Apple Watches in its long-running dispute with Danaher-owned Masimo (@blakebrittain / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132492546488352938"
+      },
+      "publishedAt": "2026-12-14T15:06:57Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132492098423136656",
+      "category": "saudi",
+      "title": {
+        "en": "وزارة الداخلية: الغرامة والسجن والترحيل عقوبة الوافد الذي يعمل لحسابه الخاص.\nhttps://t.co/ycpinsv4jL\n#واس https://t.co/fArQWztX4f",
+        "ar": "وزارة الداخلية: الغرامة والسجن والترحيل عقوبة الوافد الذي يعمل لحسابه الخاص.\nhttps://t.co/ycpinsv4jL\n#واس https://t.co/fArQWztX4f"
+      },
+      "summary": {
+        "en": "وزارة الداخلية: الغرامة والسجن والترحيل عقوبة الوافد الذي يعمل لحسابه الخاص.\nhttps://t.co/ycpinsv4jL\n#واس https://t.co/fArQWztX4f",
+        "ar": "وزارة الداخلية: الغرامة والسجن والترحيل عقوبة الوافد الذي يعمل لحسابه الخاص.\nhttps://t.co/ycpinsv4jL\n#واس https://t.co/fArQWztX4f"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SPAregions",
+          "ar": "X · @SPAregions"
+        },
+        "url": "https://x.com/SPAregions/status/2132492098423136656"
+      },
+      "publishedAt": "2026-12-14T15:05:10Z",
+      "image": "https://pbs.twimg.com/media/HZghvSTXoAEht_8.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132488807538950185",
+      "category": "saudi",
+      "title": {
+        "en": "عاجل:\n\nإطلاق الإنذار المبكر في جازان.",
+        "ar": "عاجل:\n\nإطلاق الإنذار المبكر في جازان."
+      },
+      "summary": {
+        "en": "عاجل:\n\nإطلاق الإنذار المبكر في جازان.",
+        "ar": "عاجل:\n\nإطلاق الإنذار المبكر في جازان."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132488807538950185"
+      },
+      "publishedAt": "2026-12-14T14:52:06Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132484836879438147",
+      "category": "sports",
+      "title": {
+        "en": "نادي أبها يُعلن تعاقده مع المدرب الجزائري نور الدين بن زكري.\n\n- https://t.co/pRaSgm3N0G",
+        "ar": "نادي أبها يُعلن تعاقده مع المدرب الجزائري نور الدين بن زكري.\n\n- https://t.co/pRaSgm3N0G"
+      },
+      "summary": {
+        "en": "نادي أبها يُعلن تعاقده مع المدرب الجزائري نور الدين بن زكري.\n\n- https://t.co/pRaSgm3N0G",
+        "ar": "نادي أبها يُعلن تعاقده مع المدرب الجزائري نور الدين بن زكري.\n\n- https://t.co/pRaSgm3N0G"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132484836879438147"
+      },
+      "publishedAt": "2026-12-14T14:36:19Z",
+      "image": "https://pbs.twimg.com/media/HZgbpkzbsAAsW7k.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132483946416050317",
+      "category": "politics",
+      "title": {
+        "en": "السفارة الأمريكية باليمن:\n\nعلى الحوثيين رفع الحصار عن تعز فورًا، ونقف إلى جانب سكان المدينة.",
+        "ar": "السفارة الأمريكية باليمن:\n\nعلى الحوثيين رفع الحصار عن تعز فورًا، ونقف إلى جانب سكان المدينة."
+      },
+      "summary": {
+        "en": "السفارة الأمريكية باليمن:\n\nعلى الحوثيين رفع الحصار عن تعز فورًا، ونقف إلى جانب سكان المدينة.",
+        "ar": "السفارة الأمريكية باليمن:\n\nعلى الحوثيين رفع الحصار عن تعز فورًا، ونقف إلى جانب سكان المدينة."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132483946416050317"
+      },
+      "publishedAt": "2026-12-14T14:32:47Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132480919571472540",
+      "category": "tech",
+      "title": {
+        "en": "Database management startup ClickHouse raised a $500M Series E at a $25.5B valuation and says it expects to pass $500M in annualized revenue by the end of 2026 (@rebeccatorrenc5 / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Database management startup ClickHouse raised a $500M Series E at a $25.5B valuation and says it expects to pass $500M in annualized revenue by the end of 2026 (@rebeccatorrenc5 / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Database management startup ClickHouse raised a $500M Series E at a $25.5B valuation and says it expects to pass $500M in annualized revenue by the end of 2026 (@rebeccatorrenc5 / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Database management startup ClickHouse raised a $500M Series E at a $25.5B valuation and says it expects to pass $500M in annualized revenue by the end of 2026 (@rebeccatorrenc5 / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132480919571472540"
+      },
+      "publishedAt": "2026-12-14T14:20:45Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132475036753858746",
+      "category": "ai",
+      "title": {
+        "en": "DeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models (Interconnects AI)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "DeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models (Interconnects AI)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "DeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models (Interconnects AI)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "DeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models (Interconnects AI)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132475036753858746"
+      },
+      "publishedAt": "2026-12-14T13:57:22Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132474908969967813",
+      "category": "sports",
+      "title": {
+        "en": "🚨🇮🇹 Former AC Milan and Monza CEO Adriano Galliani becomes the new president of Italian Federation — FIGC. https://t.co/PEttj2oiOv",
+        "ar": "🚨🇮🇹 Former AC Milan and Monza CEO Adriano Galliani becomes the new president of Italian Federation — FIGC. https://t.co/PEttj2oiOv"
+      },
+      "summary": {
+        "en": "🚨🇮🇹 Former AC Milan and Monza CEO Adriano Galliani becomes the new president of Italian Federation — FIGC. https://t.co/PEttj2oiOv",
+        "ar": "🚨🇮🇹 Former AC Milan and Monza CEO Adriano Galliani becomes the new president of Italian Federation — FIGC. https://t.co/PEttj2oiOv"
+      },
+      "source": {
+        "name": {
+          "en": "X · @FabrizioRomano",
+          "ar": "X · @FabrizioRomano"
+        },
+        "url": "https://x.com/FabrizioRomano/status/2132474908969967813"
+      },
+      "publishedAt": "2026-12-14T13:56:52Z",
+      "image": "https://pbs.twimg.com/media/HZgSoFvWoAA0ttT.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132466957471367295",
+      "category": "forwife",
+      "title": {
+        "en": "🥰😍🤩🤣🤣🤣🤣🤣 https://t.co/Z0Ej0kuI8V",
+        "ar": "🥰😍🤩🤣🤣🤣🤣🤣 https://t.co/Z0Ej0kuI8V"
+      },
+      "summary": {
+        "en": "🥰😍🤩🤣🤣🤣🤣🤣 https://t.co/Z0Ej0kuI8V",
+        "ar": "🥰😍🤩🤣🤣🤣🤣🤣 https://t.co/Z0Ej0kuI8V"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Bubududu27",
+          "ar": "X · @Bubududu27"
+        },
+        "url": "https://x.com/Bubududu27/status/2132466957471367295"
+      },
+      "publishedAt": "2026-12-14T13:25:16Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132466938710200320/img/Wc6QiyMBhTCD90f-.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132466938710200320/vid/avc1/576x1024/_G_WtrBt74T_QEcf.mp4"
+    },
+    {
+      "id": "s-2132464649027105149",
+      "category": "economy",
+      "title": {
+        "en": "أوبك تعلن ارتفاع إمدادات المملكة النفطية للأسواق إلى 9.534 مليون برميل يوميا في نوفمبر.\n\n- https://t.co/xPXgQ04vX9",
+        "ar": "أوبك تعلن ارتفاع إمدادات المملكة النفطية للأسواق إلى 9.534 مليون برميل يوميا في نوفمبر.\n\n- https://t.co/xPXgQ04vX9"
+      },
+      "summary": {
+        "en": "أوبك تعلن ارتفاع إمدادات المملكة النفطية للأسواق إلى 9.534 مليون برميل يوميا في نوفمبر.\n\n- https://t.co/xPXgQ04vX9",
+        "ar": "أوبك تعلن ارتفاع إمدادات المملكة النفطية للأسواق إلى 9.534 مليون برميل يوميا في نوفمبر.\n\n- https://t.co/xPXgQ04vX9"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132464649027105149"
+      },
+      "publishedAt": "2026-12-14T13:16:06Z",
+      "image": "https://pbs.twimg.com/media/HZgJSMjW4AAq0Er.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132459299158810913",
+      "category": "forwife",
+      "title": {
+        "en": "坚定不移选择你！ https://t.co/n9iwxA6Xd4",
+        "ar": "坚定不移选择你！ https://t.co/n9iwxA6Xd4"
+      },
+      "summary": {
+        "en": "坚定不移选择你！ https://t.co/n9iwxA6Xd4",
+        "ar": "坚定不移选择你！ https://t.co/n9iwxA6Xd4"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2132459299158810913"
+      },
+      "publishedAt": "2026-12-14T12:54:50Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132459228971384832/img/2vcg1li3hnxZQcEa.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132459228971384832/vid/avc1/1280x720/ysT3aeS_cgI8PO3o.mp4"
+    },
+    {
+      "id": "s-2132455372514288111",
+      "category": "forwife",
+      "title": {
+        "en": "🤩🤩 https://t.co/yPMPfASLRT",
+        "ar": "🤩🤩 https://t.co/yPMPfASLRT"
+      },
+      "summary": {
+        "en": "🤩🤩 https://t.co/yPMPfASLRT",
+        "ar": "🤩🤩 https://t.co/yPMPfASLRT"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Bubududu27",
+          "ar": "X · @Bubududu27"
+        },
+        "url": "https://x.com/Bubududu27/status/2132455372514288111"
+      },
+      "publishedAt": "2026-12-14T12:39:14Z",
+      "image": "https://pbs.twimg.com/media/HZgA2vzXgAA1o8p.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132453264335810815",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨\n\n وليد الركراكي مدربًا لنادي رين الفرنسي!🇲🇦✅ https://t.co/Bu4z3mz9JB",
+        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨\n\n وليد الركراكي مدربًا لنادي رين الفرنسي!🇲🇦✅ https://t.co/Bu4z3mz9JB"
+      },
+      "summary": {
+        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨\n\n وليد الركراكي مدربًا لنادي رين الفرنسي!🇲🇦✅ https://t.co/Bu4z3mz9JB",
+        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨\n\n وليد الركراكي مدربًا لنادي رين الفرنسي!🇲🇦✅ https://t.co/Bu4z3mz9JB"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2132453264335810815"
+      },
+      "publishedAt": "2026-12-14T12:30:51Z",
+      "image": "https://pbs.twimg.com/media/HZf-7v-WkAEmiff.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132452693746864478",
+      "category": "ai",
+      "title": {
+        "en": "🚀 DeepSeek-V4.1-Flash-1214 is here! More autonomy. Less effort.\n\nNow live across Web, App & API, with stronger agentic capabilities and faster task completion. API calls remain unchanged.\n\nV4.1-Flash-1214 systematically addresses key limitations of its predecessor and https://t.co/nIjw0UjMvo",
+        "ar": "🚀 DeepSeek-V4.1-Flash-1214 is here! More autonomy. Less effort.\n\nNow live across Web, App & API, with stronger agentic capabilities and faster task completion. API calls remain unchanged.\n\nV4.1-Flash-1214 systematically addresses key limitations of its predecessor and https://t.co/nIjw0UjMvo"
+      },
+      "summary": {
+        "en": "🚀 DeepSeek-V4.1-Flash-1214 is here! More autonomy. Less effort.\n\nNow live across Web, App & API, with stronger agentic capabilities and faster task completion. API calls remain unchanged.\n\nV4.1-Flash-1214 systematically addresses key limitations of its predecessor and https://t.co/nIjw0UjMvo",
+        "ar": "🚀 DeepSeek-V4.1-Flash-1214 is here! More autonomy. Less effort.\n\nNow live across Web, App & API, with stronger agentic capabilities and faster task completion. API calls remain unchanged.\n\nV4.1-Flash-1214 systematically addresses key limitations of its predecessor and https://t.co/nIjw0UjMvo"
+      },
+      "source": {
+        "name": {
+          "en": "X · @deepseek_ai",
+          "ar": "X · @deepseek_ai"
+        },
+        "url": "https://x.com/deepseek_ai/status/2132452693746864478"
+      },
+      "publishedAt": "2026-12-14T12:28:35Z",
+      "image": "https://pbs.twimg.com/media/HZf9DpVakAADeK4.png",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132351915656729069",
+      "category": "forwife",
+      "title": {
+        "en": "要不要加入他们一起跳？ https://t.co/OskQKdH6TB",
+        "ar": "要不要加入他们一起跳？ https://t.co/OskQKdH6TB"
+      },
+      "summary": {
+        "en": "要不要加入他们一起跳？ https://t.co/OskQKdH6TB",
+        "ar": "要不要加入他们一起跳？ https://t.co/OskQKdH6TB"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2132351915656729069"
+      },
+      "publishedAt": "2026-12-14T05:48:08Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132351818550132736/img/bbsHMoD3KWnQeSQG.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132351818550132736/vid/avc1/1280x544/m0QYsCr7XP0_yCaH.mp4"
+    },
     {
       "id": "s-20261214-1500-kitco-live",
       "category": "gold",
@@ -13020,283 +14200,6 @@
       "comments": []
     },
     {
-      "id": "s-20261211-1900-kitco-live",
-      "category": "gold",
-      "title": {
-        "en": "Gold at $3,696.70 an ounce, up $14.50 (+0.39%)",
-        "ar": "Gold at $3,696.70 an ounce, up $14.50 (+0.39%)"
-      },
-      "summary": {
-        "en": "Kitco spot bid, Dec 11 2026 10:57 NY time (6:57 PM Riyadh): $3,696.70/oz, +14.50 (+0.39%); ask 3,698.70; $118.85/g (+0.47). Day's range 3,640.90–3,741.10. Converted at the 3.75 SAR peg: SAR 13,862.63/oz and SAR 445.69/g.",
-        "ar": "Kitco spot bid, Dec 11 2026 10:57 NY time (6:57 PM Riyadh): $3,696.70/oz, +14.50 (+0.39%); ask 3,698.70; $118.85/g (+0.47). Day's range 3,640.90–3,741.10. Converted at the 3.75 SAR peg: SAR 13,862.63/oz and SAR 445.69/g."
-      },
-      "source": {
-        "name": {
-          "en": "Kitco",
-          "ar": "Kitco"
-        },
-        "url": "https://www.kitco.com/charts/gold"
-      },
-      "publishedAt": "2026-12-11T18:57:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131416152207163399",
-      "category": "sports",
-      "title": {
-        "en": "🚨- مواجهات #الاهلي والاتحاد في ملعب ( الجوهرة ) :\n\n🟢 فوز الاهلي\n🟢فوز الاهلي \n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟡 فوز الاتحاد\n🟡 فوز الاتحاد\n🤝 تعادل\n🤝 تعادل\n🤝 تعادل\n🤝 تعادل\n🤝 تعادل\n\n(21) مباراة 🏟\n(12) إنتصارات للأهلي 🟢\n(6) تعادلات 🤝\n(3) انتصارات للإتحاد 🟡",
-        "ar": "🚨- مواجهات #الاهلي والاتحاد في ملعب ( الجوهرة ) :\n\n🟢 فوز الاهلي\n🟢فوز الاهلي \n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟡 فوز الاتحاد\n🟡 فوز الاتحاد\n🤝 تعادل\n🤝 تعادل\n🤝 تعادل\n🤝 تعادل\n🤝 تعادل\n\n(21) مباراة 🏟\n(12) إنتصارات للأهلي 🟢\n(6) تعادلات 🤝\n(3) انتصارات للإتحاد 🟡"
-      },
-      "summary": {
-        "en": "🚨- مواجهات #الاهلي والاتحاد في ملعب ( الجوهرة ) :\n\n🟢 فوز الاهلي\n🟢فوز الاهلي \n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟡 فوز الاتحاد\n🟡 فوز الاتحاد\n🤝 تعادل\n🤝 تعادل\n🤝 تعادل\n🤝 تعادل\n🤝 تعادل\n\n(21) مباراة 🏟\n(12) إنتصارات للأهلي 🟢\n(6) تعادلات 🤝\n(3) انتصارات للإتحاد 🟡",
-        "ar": "🚨- مواجهات #الاهلي والاتحاد في ملعب ( الجوهرة ) :\n\n🟢 فوز الاهلي\n🟢فوز الاهلي \n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟢 فوز الاهلي\n🟡 فوز الاتحاد\n🟡 فوز الاتحاد\n🤝 تعادل\n🤝 تعادل\n🤝 تعادل\n🤝 تعادل\n🤝 تعادل\n\n(21) مباراة 🏟\n(12) إنتصارات للأهلي 🟢\n(6) تعادلات 🤝\n(3) انتصارات للإتحاد 🟡"
-      },
-      "source": {
-        "name": {
-          "en": "X · @1SMi_",
-          "ar": "X · @1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131416152207163399"
-      },
-      "publishedAt": "2026-12-11T18:49:45+03:00",
-      "image": "https://pbs.twimg.com/media/HZRPn77XkAE0R2V.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131414762277786079",
-      "category": "sports",
-      "title": {
-        "en": "🚨— نهاية الشوط الاول:\n\n• الـهـلال 0-1 الـخـلـود!!!!! https://t.co/enQXzij52W",
-        "ar": "🚨— نهاية الشوط الاول:\n\n• الـهـلال 0-1 الـخـلـود!!!!! https://t.co/enQXzij52W"
-      },
-      "summary": {
-        "en": "🚨— نهاية الشوط الاول:\n\n• الـهـلال 0-1 الـخـلـود!!!!! https://t.co/enQXzij52W",
-        "ar": "🚨— نهاية الشوط الاول:\n\n• الـهـلال 0-1 الـخـلـود!!!!! https://t.co/enQXzij52W"
-      },
-      "source": {
-        "name": {
-          "en": "X · @1SMi_",
-          "ar": "X · @1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131414762277786079"
-      },
-      "publishedAt": "2026-12-11T18:44:13+03:00",
-      "image": "https://pbs.twimg.com/media/HZRNjsDXQAARn9l.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131414199406649809",
-      "category": "saudi",
-      "title": {
-        "en": "وزارة الدفاع:\n\nالوطن منيعٌ بأبطاله\n\nآمنٌ بحماته\n\nعصيٌّ على أعدائه\n\n- https://t.co/SYywxGWwKW",
-        "ar": "وزارة الدفاع:\n\nالوطن منيعٌ بأبطاله\n\nآمنٌ بحماته\n\nعصيٌّ على أعدائه\n\n- https://t.co/SYywxGWwKW"
-      },
-      "summary": {
-        "en": "وزارة الدفاع:\n\nالوطن منيعٌ بأبطاله\n\nآمنٌ بحماته\n\nعصيٌّ على أعدائه\n\n- https://t.co/SYywxGWwKW",
-        "ar": "وزارة الدفاع:\n\nالوطن منيعٌ بأبطاله\n\nآمنٌ بحماته\n\nعصيٌّ على أعدائه\n\n- https://t.co/SYywxGWwKW"
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiNews50",
-          "ar": "X · @SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2131414199406649809"
-      },
-      "publishedAt": "2026-12-11T18:41:59+03:00",
-      "image": "https://pbs.twimg.com/media/HZRN6kGXIAAN5Un.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131411648900444528",
-      "category": "economy",
-      "title": {
-        "en": "الفضة مقابل الأسهم: قرن من الدورات، ونقطة اختبار جديدة\nنسبة الفضة إلى مؤشر S&P 500 تكشف ما لا يظهر في سعر الفضة وحده: أين يفضّل رأس المال أن يكون، في الأصول الحقيقية أم في الأصول المالية؟\nوخلال مئة عام، لم تتفوق الفضة على الأسهم بشكل حاسم إلا مرتين.\nالبنية التاريخية\n↑ قمة في 1920، تلاها انحدار لعقود تحت مقاومة هابطة. ↑ ثم قاعدة أفقية، فاختراق للمقاومة، فانطلاقة انتهت بقمة 1980. ↓ بعدها أكثر من أربعة عقود من تفوق الأسهم.\nجاء الاختراق السابق متزامناً مع صعود عائد سندات الخزانة الأمريكية لأجل 10 سنوات فوق 5.50%. عند هذا المستوى تتحول كلفة الدين من عبء إلى ضغط على النظام المالي، ويبدأ رأس المال في البحث عن حماية خارج الأصول الورقية.\nالوضع الحالي\nالنسبة قرب 0.0063، أي نحو 45 دولاراً للفضة أمام نحو 7,250 نقطة للمؤشر. وهي تبني قاعدة أفقية منذ سنوات، واختبرت مؤخراً المقاومة الهابطة من قمة 1980، ثم ارتدت عنها. والعائد يقترب مجدداً من 5.50%.\nالعناصر الثلاثة التي سبقت التحول الأخير حاضرة كلها، لكن واحداً منها فقط اكتمل حتى الآن، وهو القاعدة.\nالمسار المرجّح لسعر الفضة\nبافتراض بقاء S&P 500 قرب مستوياته الحالية:\n1على المدى القريب: اختبار جديد لقاعدة النسبة قرب 0.005، وهو ما يعادل نحو 36–38 دولاراً. هذا التراجع، إن حدث، يبقى جزءاً من تشكل القاع، لا كسراً له.\n2مستوى الحسم: يعادل اختراق المقاومة الهابطة سعراً للفضة في منطقة 65–70 دولاراً. ولن يكتسب الاختراق وزناً ما لم يتزامن مع ثبات العائد فوق 5.50%.\n3بعد الاختراق: يصبح الهدف التالي استعادة قمة النسبة الأخيرة قرب 0.013، أي نحو 95–100 دولار.\nمتى تسقط القراءة؟\nإذا استقرت النسبة دون 0.005، أي الفضة دون 36 دولاراً تقريباً، أو تراجع العائد بوضوح بعيداً عن 5.50%، فالسيناريو يتأجل أو يسقط.\nملاحظة جوهرية\nهذه الأهداف مشتقة من نسبة، لا من سعر مطلق. فإذا هبطت الأسهم، قد تتفوق الفضة دون أن تبلغ هذه الأسعار. وإذا صعدت الأسهم، ترتفع العتبات معها.\nالتحولات الكبرى لا تبدأ بالعناوين، بل تبدأ بقاعدة صامتة على رسم طويل الأجل، وتحتاج إلى سنوات لا إلى أسابيع.",
-        "ar": "الفضة مقابل الأسهم: قرن من الدورات، ونقطة اختبار جديدة\nنسبة الفضة إلى مؤشر S&P 500 تكشف ما لا يظهر في سعر الفضة وحده: أين يفضّل رأس المال أن يكون، في الأصول الحقيقية أم في الأصول المالية؟\nوخلال مئة عام، لم تتفوق الفضة على الأسهم بشكل حاسم إلا مرتين.\nالبنية التاريخية\n↑ قمة في 1920، تلاها انحدار لعقود تحت مقاومة هابطة. ↑ ثم قاعدة أفقية، فاختراق للمقاومة، فانطلاقة انتهت بقمة 1980. ↓ بعدها أكثر من أربعة عقود من تفوق الأسهم.\nجاء الاختراق السابق متزامناً مع صعود عائد سندات الخزانة الأمريكية لأجل 10 سنوات فوق 5.50%. عند هذا المستوى تتحول كلفة الدين من عبء إلى ضغط على النظام المالي، ويبدأ رأس المال في البحث عن حماية خارج الأصول الورقية.\nالوضع الحالي\nالنسبة قرب 0.0063، أي نحو 45 دولاراً للفضة أمام نحو 7,250 نقطة للمؤشر. وهي تبني قاعدة أفقية منذ سنوات، واختبرت مؤخراً المقاومة الهابطة من قمة 1980، ثم ارتدت عنها. والعائد يقترب مجدداً من 5.50%.\nالعناصر الثلاثة التي سبقت التحول الأخير حاضرة كلها، لكن واحداً منها فقط اكتمل حتى الآن، وهو القاعدة.\nالمسار المرجّح لسعر الفضة\nبافتراض بقاء S&P 500 قرب مستوياته الحالية:\n1على المدى القريب: اختبار جديد لقاعدة النسبة قرب 0.005، وهو ما يعادل نحو 36–38 دولاراً. هذا التراجع، إن حدث، يبقى جزءاً من تشكل القاع، لا كسراً له.\n2مستوى الحسم: يعادل اختراق المقاومة الهابطة سعراً للفضة في منطقة 65–70 دولاراً. ولن يكتسب الاختراق وزناً ما لم يتزامن مع ثبات العائد فوق 5.50%.\n3بعد الاختراق: يصبح الهدف التالي استعادة قمة النسبة الأخيرة قرب 0.013، أي نحو 95–100 دولار.\nمتى تسقط القراءة؟\nإذا استقرت النسبة دون 0.005، أي الفضة دون 36 دولاراً تقريباً، أو تراجع العائد بوضوح بعيداً عن 5.50%، فالسيناريو يتأجل أو يسقط.\nملاحظة جوهرية\nهذه الأهداف مشتقة من نسبة، لا من سعر مطلق. فإذا هبطت الأسهم، قد تتفوق الفضة دون أن تبلغ هذه الأسعار. وإذا صعدت الأسهم، ترتفع العتبات معها.\nالتحولات الكبرى لا تبدأ بالعناوين، بل تبدأ بقاعدة صامتة على رسم طويل الأجل، وتحتاج إلى سنوات لا إلى أسابيع."
-      },
-      "summary": {
-        "en": "الفضة مقابل الأسهم: قرن من الدورات، ونقطة اختبار جديدة\nنسبة الفضة إلى مؤشر S&P 500 تكشف ما لا يظهر في سعر الفضة وحده: أين يفضّل رأس المال أن يكون، في الأصول الحقيقية أم في الأصول المالية؟\nوخلال مئة عام، لم تتفوق الفضة على الأسهم بشكل حاسم إلا مرتين.\nالبنية التاريخية\n↑ قمة في 1920، تلاها انحدار لعقود تحت مقاومة هابطة. ↑ ثم قاعدة أفقية، فاختراق للمقاومة، فانطلاقة انتهت بقمة 1980. ↓ بعدها أكثر من أربعة عقود من تفوق الأسهم.\nجاء الاختراق السابق متزامناً مع صعود عائد سندات الخزانة الأمريكية لأجل 10 سنوات فوق 5.50%. عند هذا المستوى تتحول كلفة الدين من عبء إلى ضغط على النظام المالي، ويبدأ رأس المال في البحث عن حماية خارج الأصول الورقية.\nالوضع الحالي\nالنسبة قرب 0.0063، أي نحو 45 دولاراً للفضة أمام نحو 7,250 نقطة للمؤشر. وهي تبني قاعدة أفقية منذ سنوات، واختبرت مؤخراً المقاومة الهابطة من قمة 1980، ثم ارتدت عنها. والعائد يقترب مجدداً من 5.50%.\nالعناصر الثلاثة التي سبقت التحول الأخير حاضرة كلها، لكن واحداً منها فقط اكتمل حتى الآن، وهو القاعدة.\nالمسار المرجّح لسعر الفضة\nبافتراض بقاء S&P 500 قرب مستوياته الحالية:\n1على المدى القريب: اختبار جديد لقاعدة النسبة قرب 0.005، وهو ما يعادل نحو 36–38 دولاراً. هذا التراجع، إن حدث، يبقى جزءاً من تشكل القاع، لا كسراً له.\n2مستوى الحسم: يعادل اختراق المقاومة الهابطة سعراً للفضة في منطقة 65–70 دولاراً. ولن يكتسب الاختراق وزناً ما لم يتزامن مع ثبات العائد فوق 5.50%.\n3بعد الاختراق: يصبح الهدف التالي استعادة قمة النسبة الأخيرة قرب 0.013، أي نحو 95–100 دولار.\nمتى تسقط القراءة؟\nإذا استقرت النسبة دون 0.005، أي الفضة دون 36 دولاراً تقريباً، أو تراجع العائد بوضوح بعيداً عن 5.50%، فالسيناريو يتأجل أو يسقط.\nملاحظة جوهرية\nهذه الأهداف مشتقة من نسبة، لا من سعر مطلق. فإذا هبطت الأسهم، قد تتفوق الفضة دون أن تبلغ هذه الأسعار. وإذا صعدت الأسهم، ترتفع العتبات معها.\nالتحولات الكبرى لا تبدأ بالعناوين، بل تبدأ بقاعدة صامتة على رسم طويل الأجل، وتحتاج إلى سنوات لا إلى أسابيع.",
-        "ar": "الفضة مقابل الأسهم: قرن من الدورات، ونقطة اختبار جديدة\nنسبة الفضة إلى مؤشر S&P 500 تكشف ما لا يظهر في سعر الفضة وحده: أين يفضّل رأس المال أن يكون، في الأصول الحقيقية أم في الأصول المالية؟\nوخلال مئة عام، لم تتفوق الفضة على الأسهم بشكل حاسم إلا مرتين.\nالبنية التاريخية\n↑ قمة في 1920، تلاها انحدار لعقود تحت مقاومة هابطة. ↑ ثم قاعدة أفقية، فاختراق للمقاومة، فانطلاقة انتهت بقمة 1980. ↓ بعدها أكثر من أربعة عقود من تفوق الأسهم.\nجاء الاختراق السابق متزامناً مع صعود عائد سندات الخزانة الأمريكية لأجل 10 سنوات فوق 5.50%. عند هذا المستوى تتحول كلفة الدين من عبء إلى ضغط على النظام المالي، ويبدأ رأس المال في البحث عن حماية خارج الأصول الورقية.\nالوضع الحالي\nالنسبة قرب 0.0063، أي نحو 45 دولاراً للفضة أمام نحو 7,250 نقطة للمؤشر. وهي تبني قاعدة أفقية منذ سنوات، واختبرت مؤخراً المقاومة الهابطة من قمة 1980، ثم ارتدت عنها. والعائد يقترب مجدداً من 5.50%.\nالعناصر الثلاثة التي سبقت التحول الأخير حاضرة كلها، لكن واحداً منها فقط اكتمل حتى الآن، وهو القاعدة.\nالمسار المرجّح لسعر الفضة\nبافتراض بقاء S&P 500 قرب مستوياته الحالية:\n1على المدى القريب: اختبار جديد لقاعدة النسبة قرب 0.005، وهو ما يعادل نحو 36–38 دولاراً. هذا التراجع، إن حدث، يبقى جزءاً من تشكل القاع، لا كسراً له.\n2مستوى الحسم: يعادل اختراق المقاومة الهابطة سعراً للفضة في منطقة 65–70 دولاراً. ولن يكتسب الاختراق وزناً ما لم يتزامن مع ثبات العائد فوق 5.50%.\n3بعد الاختراق: يصبح الهدف التالي استعادة قمة النسبة الأخيرة قرب 0.013، أي نحو 95–100 دولار.\nمتى تسقط القراءة؟\nإذا استقرت النسبة دون 0.005، أي الفضة دون 36 دولاراً تقريباً، أو تراجع العائد بوضوح بعيداً عن 5.50%، فالسيناريو يتأجل أو يسقط.\nملاحظة جوهرية\nهذه الأهداف مشتقة من نسبة، لا من سعر مطلق. فإذا هبطت الأسهم، قد تتفوق الفضة دون أن تبلغ هذه الأسعار. وإذا صعدت الأسهم، ترتفع العتبات معها.\nالتحولات الكبرى لا تبدأ بالعناوين، بل تبدأ بقاعدة صامتة على رسم طويل الأجل، وتحتاج إلى سنوات لا إلى أسابيع."
-      },
-      "source": {
-        "name": {
-          "en": "X · @Dr_MokhlesNazer",
-          "ar": "X · @Dr_MokhlesNazer"
-        },
-        "url": "https://x.com/Dr_MokhlesNazer/status/2131411648900444528"
-      },
-      "publishedAt": "2026-12-11T18:31:51+03:00",
-      "image": "https://pbs.twimg.com/media/HZRLmEBXsAAjEuw.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131410853505462710",
-      "category": "saudi",
-      "title": {
-        "en": "طفولة تحت القصف..\n\nالحوثيون يستهدفون قرى سكنية بأكثر من 30 قذيفة مدفعية شرق تعز، ما أسفر عن إصابة ثلاثة أطفال وتضرر منازل المدنيين.",
-        "ar": "طفولة تحت القصف..\n\nالحوثيون يستهدفون قرى سكنية بأكثر من 30 قذيفة مدفعية شرق تعز، ما أسفر عن إصابة ثلاثة أطفال وتضرر منازل المدنيين."
-      },
-      "summary": {
-        "en": "طفولة تحت القصف..\n\nالحوثيون يستهدفون قرى سكنية بأكثر من 30 قذيفة مدفعية شرق تعز، ما أسفر عن إصابة ثلاثة أطفال وتضرر منازل المدنيين.",
-        "ar": "طفولة تحت القصف..\n\nالحوثيون يستهدفون قرى سكنية بأكثر من 30 قذيفة مدفعية شرق تعز، ما أسفر عن إصابة ثلاثة أطفال وتضرر منازل المدنيين."
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiNews50",
-          "ar": "X · @SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2131410853505462710"
-      },
-      "publishedAt": "2026-12-11T18:28:41+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131410090682933382",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨 الخلود 1-0 الهلال!!!!",
-        "ar": "🚨🚨🚨 الخلود 1-0 الهلال!!!!"
-      },
-      "summary": {
-        "en": "🚨🚨🚨 الخلود 1-0 الهلال!!!!",
-        "ar": "🚨🚨🚨 الخلود 1-0 الهلال!!!!"
-      },
-      "source": {
-        "name": {
-          "en": "X · @1SMi_",
-          "ar": "X · @1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131410090682933382"
-      },
-      "publishedAt": "2026-12-11T18:25:39+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131407548494582222",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨⚠️ عــاجل ورســمــيًــا ⚠️🚨🚨🚨 \n\n— أجانب الأهلي أمام الاتحاد بالديربي اليوم 🟢🟡:\n\n• ميندي\n• ديميرال\n• اتانغانا\n• سبيرستيان\n• ترينكاو\n• ماتيوس\n• جالينو\n• توني\n\n[@masheelnahar2] https://t.co/r5riQpMOeO",
-        "ar": "🚨🚨🚨⚠️ عــاجل ورســمــيًــا ⚠️🚨🚨🚨 \n\n— أجانب الأهلي أمام الاتحاد بالديربي اليوم 🟢🟡:\n\n• ميندي\n• ديميرال\n• اتانغانا\n• سبيرستيان\n• ترينكاو\n• ماتيوس\n• جالينو\n• توني\n\n[@masheelnahar2] https://t.co/r5riQpMOeO"
-      },
-      "summary": {
-        "en": "🚨🚨🚨⚠️ عــاجل ورســمــيًــا ⚠️🚨🚨🚨 \n\n— أجانب الأهلي أمام الاتحاد بالديربي اليوم 🟢🟡:\n\n• ميندي\n• ديميرال\n• اتانغانا\n• سبيرستيان\n• ترينكاو\n• ماتيوس\n• جالينو\n• توني\n\n[@masheelnahar2] https://t.co/r5riQpMOeO",
-        "ar": "🚨🚨🚨⚠️ عــاجل ورســمــيًــا ⚠️🚨🚨🚨 \n\n— أجانب الأهلي أمام الاتحاد بالديربي اليوم 🟢🟡:\n\n• ميندي\n• ديميرال\n• اتانغانا\n• سبيرستيان\n• ترينكاو\n• ماتيوس\n• جالينو\n• توني\n\n[@masheelnahar2] https://t.co/r5riQpMOeO"
-      },
-      "source": {
-        "name": {
-          "en": "X · @1SMi_",
-          "ar": "X · @1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131407548494582222"
-      },
-      "publishedAt": "2026-12-11T18:15:33+03:00",
-      "image": "https://pbs.twimg.com/media/HZRH3DnWcAAhLqj.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
       "id": "s-2131450730183860314",
       "category": "sports",
       "title": {
@@ -13316,41 +14219,6 @@
       },
       "publishedAt": "2026-12-11T18:07:09Z",
       "image": "https://pbs.twimg.com/media/HZRvJBwXAAEqvDe.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131404892279345190",
-      "category": "tech",
-      "title": {
-        "en": "متجر قوقل بلاي Google Play يستعد لتغيير طريقة تأكيد عمليات الشراء على هواتف أندرويد .. فما الجديد؟⬇️\nhttps://t.co/kvcsZ1F81L https://t.co/gyLF8q52fB",
-        "ar": "متجر قوقل بلاي Google Play يستعد لتغيير طريقة تأكيد عمليات الشراء على هواتف أندرويد .. فما الجديد؟⬇️\nhttps://t.co/kvcsZ1F81L https://t.co/gyLF8q52fB"
-      },
-      "summary": {
-        "en": "متجر قوقل بلاي Google Play يستعد لتغيير طريقة تأكيد عمليات الشراء على هواتف أندرويد .. فما الجديد؟⬇️\nhttps://t.co/kvcsZ1F81L https://t.co/gyLF8q52fB",
-        "ar": "متجر قوقل بلاي Google Play يستعد لتغيير طريقة تأكيد عمليات الشراء على هواتف أندرويد .. فما الجديد؟⬇️\nhttps://t.co/kvcsZ1F81L https://t.co/gyLF8q52fB"
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiAndroid",
-          "ar": "X · @SaudiAndroid"
-        },
-        "url": "https://x.com/SaudiAndroid/status/2131404892279345190"
-      },
-      "publishedAt": "2026-12-11T18:05:00+03:00",
-      "image": "https://pbs.twimg.com/media/HZQ38Q_XYAAm44P.jpg",
       "author": {
         "en": "",
         "ar": ""
@@ -13435,40 +14303,6 @@
       },
       "comments": [],
       "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg"
-    },
-    {
-      "id": "s-2131397610338415049",
-      "category": "politics",
-      "title": {
-        "en": "تصعيد عسكري مرتقب..\n\nالجيش السوداني يعلن استعداداته لتنفيذ أكبر عملية عسكرية نوعية في ولاية غرب كردفان ضد قوات الدعم السريع.",
-        "ar": "تصعيد عسكري مرتقب..\n\nالجيش السوداني يعلن استعداداته لتنفيذ أكبر عملية عسكرية نوعية في ولاية غرب كردفان ضد قوات الدعم السريع."
-      },
-      "summary": {
-        "en": "تصعيد عسكري مرتقب..\n\nالجيش السوداني يعلن استعداداته لتنفيذ أكبر عملية عسكرية نوعية في ولاية غرب كردفان ضد قوات الدعم السريع.",
-        "ar": "تصعيد عسكري مرتقب..\n\nالجيش السوداني يعلن استعداداته لتنفيذ أكبر عملية عسكرية نوعية في ولاية غرب كردفان ضد قوات الدعم السريع."
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiNews50",
-          "ar": "X · @SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2131397610338415049"
-      },
-      "publishedAt": "2026-12-11T17:36:04+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
     },
     {
       "id": "s-2131440311008182758",
@@ -13575,249 +14409,6 @@
       "comments": []
     },
     {
-      "id": "s-2131389259101671795",
-      "category": "tech",
-      "title": {
-        "en": "مايكروسوفت تكشف عن مزايا جديدة لتعزيز أداء الألعاب على Windows 11 ودعم الأجهزة الضعيفة .. إليكم أبرزها ⬇️\nhttps://t.co/Ylp5eQuYbF https://t.co/AdUS4F8Q72",
-        "ar": "مايكروسوفت تكشف عن مزايا جديدة لتعزيز أداء الألعاب على Windows 11 ودعم الأجهزة الضعيفة .. إليكم أبرزها ⬇️\nhttps://t.co/Ylp5eQuYbF https://t.co/AdUS4F8Q72"
-      },
-      "summary": {
-        "en": "مايكروسوفت تكشف عن مزايا جديدة لتعزيز أداء الألعاب على Windows 11 ودعم الأجهزة الضعيفة .. إليكم أبرزها ⬇️\nhttps://t.co/Ylp5eQuYbF https://t.co/AdUS4F8Q72",
-        "ar": "مايكروسوفت تكشف عن مزايا جديدة لتعزيز أداء الألعاب على Windows 11 ودعم الأجهزة الضعيفة .. إليكم أبرزها ⬇️\nhttps://t.co/Ylp5eQuYbF https://t.co/AdUS4F8Q72"
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiAndroid",
-          "ar": "X · @SaudiAndroid"
-        },
-        "url": "https://x.com/SaudiAndroid/status/2131389259101671795"
-      },
-      "publishedAt": "2026-12-11T17:02:53+03:00",
-      "image": "https://pbs.twimg.com/media/HZQ3OUqX0AAJH6_.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131385396005339289",
-      "category": "saudi",
-      "title": {
-        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/9h2rhjLPwM",
-        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/9h2rhjLPwM"
-      },
-      "summary": {
-        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/9h2rhjLPwM",
-        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/9h2rhjLPwM"
-      },
-      "source": {
-        "name": {
-          "en": "X · @CJFCSpox",
-          "ar": "X · @CJFCSpox"
-        },
-        "url": "https://x.com/CJFCSpox/status/2131385396005339289"
-      },
-      "publishedAt": "2026-12-11T16:47:32+03:00",
-      "image": "https://pbs.twimg.com/media/HZQzt69WYAA2OGB.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261211-kitco-am-report",
-      "category": "gold",
-      "title": {
-        "en": "Gold and silver rebound as crude oil, U.S. dollar and Treasury yields retreat – Kitco AM Report",
-        "ar": "Gold and silver rebound as crude oil, U.S. dollar and Treasury yields retreat – Kitco AM Report"
-      },
-      "summary": {
-        "en": "(Kitco NewsWire) - Spot gold and silver prices are higher in early U.S. trading Friday, recovering a portion of Thursday’s steep losses as crude oil prices tumble, the U.S. dollar retreats from…",
-        "ar": "(Kitco NewsWire) - Spot gold and silver prices are higher in early U.S. trading Friday, recovering a portion of Thursday’s steep losses as crude oil prices tumble, the U.S. dollar retreats from…"
-      },
-      "source": {
-        "name": {
-          "en": "Kitco News",
-          "ar": "Kitco News"
-        },
-        "url": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat"
-      },
-      "publishedAt": "2026-12-11T16:40:00+03:00",
-      "image": "https://images.kitco.com/img/extract_0_0_1024_575,width_1200,enlarge,format_jpeg/icms/8329ee1b-e903-4905-90ce-ccd6fe5d1c38.jpeg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "forwife-2131381086382964835",
-      "category": "forwife",
-      "title": {
-        "en": "🥰😍🤩🤩🤩 https://t.co/CsGNZVDnLZ",
-        "ar": "🥰😍🤩🤩🤩 https://t.co/CsGNZVDnLZ"
-      },
-      "summary": {
-        "en": "🥰😍🤩🤩🤩 https://t.co/CsGNZVDnLZ",
-        "ar": "🥰😍🤩🤩🤩 https://t.co/CsGNZVDnLZ"
-      },
-      "source": {
-        "name": {
-          "en": "X · @Bubududu27",
-          "ar": "X · @Bubududu27"
-        },
-        "url": "https://x.com/Bubududu27/status/2131381086382964835"
-      },
-      "publishedAt": "2026-12-11T16:30:24+03:00",
-      "image": "https://pbs.twimg.com/media/HZQvzNiWEAABjvp.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261211-aa-houthi-evac-warnings",
-      "category": "saudi",
-      "title": {
-        "en": "Yemen’s Houthis issue evacuation warnings for Jeddah port, Riyadh financial district",
-        "ar": "Yemen’s Houthis issue evacuation warnings for Jeddah port, Riyadh financial district"
-      },
-      "summary": {
-        "en": "Threats follow reported Saudi airstrikes in Yemen | Anadolu",
-        "ar": "Threats follow reported Saudi airstrikes in Yemen | Anadolu"
-      },
-      "source": {
-        "name": {
-          "en": "Anadolu Agency",
-          "ar": "Anadolu Agency"
-        },
-        "url": "https://aa.com.tr/en/middle-east/yemen-s-houthis-issue-evacuation-warnings-for-jeddah-port-riyadh-financial-district/4155994"
-      },
-      "publishedAt": "2026-12-11T16:30:00+03:00",
-      "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/11/thumbs_b_c_ed3ede0cfc5125b572c7afaa8e5bfca5.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131380015568650447",
-      "category": "tech",
-      "title": {
-        "en": "AXIOS : نفذ القراصنة الإلكترونيون آلاف الهجمات السيبرانية المدعومة بالذكاء الاصطناعي خلال الأشهر الأخيرة، في حصيلة تتجاوز بكثير ما تم الكشف عنه علناً.",
-        "ar": "AXIOS : نفذ القراصنة الإلكترونيون آلاف الهجمات السيبرانية المدعومة بالذكاء الاصطناعي خلال الأشهر الأخيرة، في حصيلة تتجاوز بكثير ما تم الكشف عنه علناً."
-      },
-      "summary": {
-        "en": "AXIOS : نفذ القراصنة الإلكترونيون آلاف الهجمات السيبرانية المدعومة بالذكاء الاصطناعي خلال الأشهر الأخيرة، في حصيلة تتجاوز بكثير ما تم الكشف عنه علناً.",
-        "ar": "AXIOS : نفذ القراصنة الإلكترونيون آلاف الهجمات السيبرانية المدعومة بالذكاء الاصطناعي خلال الأشهر الأخيرة، في حصيلة تتجاوز بكثير ما تم الكشف عنه علناً."
-      },
-      "source": {
-        "name": {
-          "en": "X · @mfu46",
-          "ar": "X · @mfu46"
-        },
-        "url": "https://x.com/mfu46/status/2131380015568650447"
-      },
-      "publishedAt": "2026-12-11T16:26:09+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131375992014835823",
-      "category": "politics",
-      "title": {
-        "en": "رئيس الوزراء العراقي: \n\nلن نسمح لأي جهة تهدد دول الجوار.",
-        "ar": "رئيس الوزراء العراقي: \n\nلن نسمح لأي جهة تهدد دول الجوار."
-      },
-      "summary": {
-        "en": "رئيس الوزراء العراقي: \n\nلن نسمح لأي جهة تهدد دول الجوار.",
-        "ar": "رئيس الوزراء العراقي: \n\nلن نسمح لأي جهة تهدد دول الجوار."
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiNews50",
-          "ar": "X · @SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2131375992014835823"
-      },
-      "publishedAt": "2026-12-11T16:10:10+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
       "id": "s-2131418649839755651",
       "category": "forwife",
       "title": {
@@ -13852,144 +14443,6 @@
       "comments": [],
       "image": "https://pbs.twimg.com/amplify_video_thumb/2131418630508154880/img/lDkJFSXC4-V8F_tm.jpg",
       "video": "https://video.twimg.com/amplify_video/2131418630508154880/vid/avc1/576x764/cIc-9UyusCXlYOAd.mp4"
-    },
-    {
-      "id": "s-2131367934740038027",
-      "category": "saudi",
-      "title": {
-        "en": "مضاعفة العقوبات المالية على مرافق الضيافة السياحية في مكة المكرمة والمدينة المنورة عند تكرار المخالفة خلال موسم الحج ذاته.\n\n(أم القرى)",
-        "ar": "مضاعفة العقوبات المالية على مرافق الضيافة السياحية في مكة المكرمة والمدينة المنورة عند تكرار المخالفة خلال موسم الحج ذاته.\n\n(أم القرى)"
-      },
-      "summary": {
-        "en": "مضاعفة العقوبات المالية على مرافق الضيافة السياحية في مكة المكرمة والمدينة المنورة عند تكرار المخالفة خلال موسم الحج ذاته.\n\n(أم القرى)",
-        "ar": "مضاعفة العقوبات المالية على مرافق الضيافة السياحية في مكة المكرمة والمدينة المنورة عند تكرار المخالفة خلال موسم الحج ذاته.\n\n(أم القرى)"
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiNews50",
-          "ar": "X · @SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2131367934740038027"
-      },
-      "publishedAt": "2026-12-11T15:38:09+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131360972296343999",
-      "category": "politics",
-      "title": {
-        "en": "مسؤول سعودي: \n\nالسعودية تثمن شراكتها الاستراتيجية الراسخة مع أميركا.\n\n- https://t.co/KEbPVfCmpc",
-        "ar": "مسؤول سعودي: \n\nالسعودية تثمن شراكتها الاستراتيجية الراسخة مع أميركا.\n\n- https://t.co/KEbPVfCmpc"
-      },
-      "summary": {
-        "en": "مسؤول سعودي: \n\nالسعودية تثمن شراكتها الاستراتيجية الراسخة مع أميركا.\n\n- https://t.co/KEbPVfCmpc",
-        "ar": "مسؤول سعودي: \n\nالسعودية تثمن شراكتها الاستراتيجية الراسخة مع أميركا.\n\n- https://t.co/KEbPVfCmpc"
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiNews50",
-          "ar": "X · @SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2131360972296343999"
-      },
-      "publishedAt": "2026-12-11T15:10:29+03:00",
-      "image": "https://pbs.twimg.com/media/HZQdgSxXIAAf1yZ.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261212-1900-inkling2-mini-base",
-      "category": "ai",
-      "title": {
-        "en": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
-        "ar": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model"
-      },
-      "summary": {
-        "en": "Thinking Machines Lab has released Inkling 2 Mini Base, the pretrained checkpoint behind its Inkling 2 Mini model. Inkling 2 Mini Base is a 26.4B-parameter looped Mixture-of-Experts model with open weights under Apache 2.0. It is available on Hugging Face and on Tinker for sampling and LoRA fine-tuning.",
-        "ar": "Thinking Machines Lab has released Inkling 2 Mini Base, the pretrained checkpoint behind its Inkling 2 Mini model. Inkling 2 Mini Base is a 26.4B-parameter looped Mixture-of-Experts model with open weights under Apache 2.0. It is available on Hugging Face and on Tinker for sampling and LoRA fine-tuning."
-      },
-      "source": {
-        "name": {
-          "en": "MarkTechPost",
-          "ar": "MarkTechPost"
-        },
-        "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/"
-      },
-      "publishedAt": "2026-12-11T15:00:00Z",
-      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-2-scaled.png",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261212-fxstreet-gold-weekly",
-      "category": "gold",
-      "title": {
-        "en": "Gold Weekly Forecast: Hawkish Fed outlook caps precious metal’s upside",
-        "ar": "Gold Weekly Forecast: Hawkish Fed outlook caps precious metal’s upside"
-      },
-      "summary": {
-        "en": "Gold climbed to a new three-week high above $3,800.",
-        "ar": "Gold climbed to a new three-week high above $3,800."
-      },
-      "source": {
-        "name": {
-          "en": "FXStreet",
-          "ar": "FXStreet"
-        },
-        "url": "https://www.fxstreet.com/analysis/gold-weekly-forecast-hawkish-fed-outlook-caps-precious-metals-upside-202612111505"
-      },
-      "publishedAt": "2026-12-11T12:05:00Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
     }
   ]
 }
