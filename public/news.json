@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-13T22:04:49+03:00",
+  "lastUpdated": "2026-12-14T07:03:12+03:00",
   "alerts": [
+    {
+      "id": "a-2132295950563504260",
+      "title": {
+        "en": "عاجل: الكويت تتصدى حالياً لهجمات طائرات مسيّرة معادية.",
+        "ar": "عاجل: الكويت تتصدى حالياً لهجمات طائرات مسيّرة معادية."
+      },
+      "publishedAt": "2026-12-13T23:05:00Z"
+    },
     {
       "id": "a-2132188166920573323",
       "title": {
@@ -104,17 +112,1225 @@
         "ar": "عاجل:\n\nقصف مركز قيادة حوثي في ميناء الحديدة."
       },
       "publishedAt": "2026-12-11T10:09:42.000Z"
-    },
-    {
-      "id": "a-20261211-riyadh-intercept",
-      "title": {
-        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وجنوب المملكة.",
-        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وجنوب المملكة."
-      },
-      "publishedAt": "2026-12-11T03:03:29Z"
     }
   ],
   "stories": [
+    {
+      "id": "s-2132324906410918164",
+      "category": "saudi",
+      "title": {
+        "en": "#الأرصاد: توقعات هطول أمطار رعدية خفيفة إلى متوسطة مصحوبة برياح نشطة على حائل، القصيم والشرقية تمتد إلى الرياض، وتكون خفيفة على المناطق الغربية والجنوبية الغربية مع تكون الضباب، كذلك على الحدود الشمالية والجوف.\n#واس https://t.co/4CW8CrWyIj",
+        "ar": "#الأرصاد: توقعات هطول أمطار رعدية خفيفة إلى متوسطة مصحوبة برياح نشطة على حائل، القصيم والشرقية تمتد إلى الرياض، وتكون خفيفة على المناطق الغربية والجنوبية الغربية مع تكون الضباب، كذلك على الحدود الشمالية والجوف.\n#واس https://t.co/4CW8CrWyIj"
+      },
+      "summary": {
+        "en": "#الأرصاد: توقعات هطول أمطار رعدية خفيفة إلى متوسطة مصحوبة برياح نشطة على حائل، القصيم والشرقية تمتد إلى الرياض، وتكون خفيفة على المناطق الغربية والجنوبية الغربية مع تكون الضباب، كذلك على الحدود الشمالية والجوف.\n#واس https://t.co/4CW8CrWyIj",
+        "ar": "#الأرصاد: توقعات هطول أمطار رعدية خفيفة إلى متوسطة مصحوبة برياح نشطة على حائل، القصيم والشرقية تمتد إلى الرياض، وتكون خفيفة على المناطق الغربية والجنوبية الغربية مع تكون الضباب، كذلك على الحدود الشمالية والجوف.\n#واس https://t.co/4CW8CrWyIj"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SPAregions",
+          "ar": "X · @SPAregions"
+        },
+        "url": "https://x.com/SPAregions/status/2132324906410918164"
+      },
+      "publishedAt": "2026-12-14T07:00:49+03:00",
+      "image": "https://pbs.twimg.com/media/HZeKKXKWkAIBJsf.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132324809765785998",
+      "category": "politics",
+      "title": {
+        "en": "China's Xi says EU's trade diversification push should not mean excluding China https://t.co/7G9eJPFTRQ",
+        "ar": "China's Xi says EU's trade diversification push should not mean excluding China https://t.co/7G9eJPFTRQ"
+      },
+      "summary": {
+        "en": "China's Xi says EU's trade diversification push should not mean excluding China https://t.co/7G9eJPFTRQ",
+        "ar": "China's Xi says EU's trade diversification push should not mean excluding China https://t.co/7G9eJPFTRQ"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Reuters",
+          "ar": "X · @Reuters"
+        },
+        "url": "https://x.com/Reuters/status/2132324809765785998"
+      },
+      "publishedAt": "2026-12-14T07:00:25+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261214-0700-kitco-live",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,702.90 an ounce, down $26.90 (-0.72%)",
+        "ar": "Gold at $3,702.90 an ounce, down $26.90 (-0.72%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 13 2026 23:01 NY time (last updated 11:00 p.m. EST = 7:00 AM Riyadh, Dec 14; market open): $3,702.90/oz, -26.90 (-0.72%); ask 3,704.90; $119.05/g (-0.86). Day's range 3,700.90–3,748.60. Converted at the 3.75 SAR peg: SAR 13,885.88/oz (-100.88) and SAR 446.44/g.",
+        "ar": "Kitco spot bid, Dec 13 2026 23:01 NY time (last updated 11:00 p.m. EST = 7:00 AM Riyadh, Dec 14; market open): $3,702.90/oz, -26.90 (-0.72%); ask 3,704.90; $119.05/g (-0.86). Day's range 3,700.90–3,748.60. Converted at the 3.75 SAR peg: SAR 13,885.88/oz (-100.88) and SAR 446.44/g."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "Kitco"
+        },
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-14T07:00:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132324694413988067",
+      "category": "economy",
+      "title": {
+        "en": "ارتفعت أسعار النفط خلال تعاملات اليوم الاثنين، متعافية من أدنى مستوياتها في 4 أشهر المسجلة بنهاية الأسبوع الماضي، مع عودة بعض المستثمرين إلى الشراء لتعديل مراكزهم، وسط ترقب التطورات السياسية في إسرائيل والولايات المتحدة، والآمال باحتواء التصعيد في الحرب مع إيران، وفقا لـ \"رويترز\" https://t.co/TKY99Hcpuy",
+        "ar": "ارتفعت أسعار النفط خلال تعاملات اليوم الاثنين، متعافية من أدنى مستوياتها في 4 أشهر المسجلة بنهاية الأسبوع الماضي، مع عودة بعض المستثمرين إلى الشراء لتعديل مراكزهم، وسط ترقب التطورات السياسية في إسرائيل والولايات المتحدة، والآمال باحتواء التصعيد في الحرب مع إيران، وفقا لـ \"رويترز\" https://t.co/TKY99Hcpuy"
+      },
+      "summary": {
+        "en": "ارتفعت أسعار النفط خلال تعاملات اليوم الاثنين، متعافية من أدنى مستوياتها في 4 أشهر المسجلة بنهاية الأسبوع الماضي، مع عودة بعض المستثمرين إلى الشراء لتعديل مراكزهم، وسط ترقب التطورات السياسية في إسرائيل والولايات المتحدة، والآمال باحتواء التصعيد في الحرب مع إيران، وفقا لـ \"رويترز\" https://t.co/TKY99Hcpuy",
+        "ar": "ارتفعت أسعار النفط خلال تعاملات اليوم الاثنين، متعافية من أدنى مستوياتها في 4 أشهر المسجلة بنهاية الأسبوع الماضي، مع عودة بعض المستثمرين إلى الشراء لتعديل مراكزهم، وسط ترقب التطورات السياسية في إسرائيل والولايات المتحدة، والآمال باحتواء التصعيد في الحرب مع إيران، وفقا لـ \"رويترز\" https://t.co/TKY99Hcpuy"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aleqtisadiah",
+          "ar": "X · @aleqtisadiah"
+        },
+        "url": "https://x.com/aleqtisadiah/status/2132324694413988067"
+      },
+      "publishedAt": "2026-12-14T06:59:58+03:00",
+      "image": "https://pbs.twimg.com/media/HZeKAHtWAAATeYr.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132323744165007725",
+      "category": "economy",
+      "title": {
+        "en": "One year after the “Sell America” trade coursed through global markets and sparked dire warnings of the end of dollar hegemony, the greenback is soaring into a new year. https://t.co/OKBRpTsYd0",
+        "ar": "One year after the “Sell America” trade coursed through global markets and sparked dire warnings of the end of dollar hegemony, the greenback is soaring into a new year. https://t.co/OKBRpTsYd0"
+      },
+      "summary": {
+        "en": "One year after the “Sell America” trade coursed through global markets and sparked dire warnings of the end of dollar hegemony, the greenback is soaring into a new year. https://t.co/OKBRpTsYd0",
+        "ar": "One year after the “Sell America” trade coursed through global markets and sparked dire warnings of the end of dollar hegemony, the greenback is soaring into a new year. https://t.co/OKBRpTsYd0"
+      },
+      "source": {
+        "name": {
+          "en": "X · @business",
+          "ar": "X · @business"
+        },
+        "url": "https://x.com/business/status/2132323744165007725"
+      },
+      "publishedAt": "2026-12-14T06:56:11+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132322197242834973",
+      "category": "tech",
+      "title": {
+        "en": "Australia’s agriculture sector is struggling to reroute supply chains as a major hack targeting supermarket giant Woolworths Group leaves empty shelves in cities and oversupply at farm gates right before the festive season. https://t.co/5aTAI3LeDX",
+        "ar": "Australia’s agriculture sector is struggling to reroute supply chains as a major hack targeting supermarket giant Woolworths Group leaves empty shelves in cities and oversupply at farm gates right before the festive season. https://t.co/5aTAI3LeDX"
+      },
+      "summary": {
+        "en": "Australia’s agriculture sector is struggling to reroute supply chains as a major hack targeting supermarket giant Woolworths Group leaves empty shelves in cities and oversupply at farm gates right before the festive season. https://t.co/5aTAI3LeDX",
+        "ar": "Australia’s agriculture sector is struggling to reroute supply chains as a major hack targeting supermarket giant Woolworths Group leaves empty shelves in cities and oversupply at farm gates right before the festive season. https://t.co/5aTAI3LeDX"
+      },
+      "source": {
+        "name": {
+          "en": "X · @business",
+          "ar": "X · @business"
+        },
+        "url": "https://x.com/business/status/2132322197242834973"
+      },
+      "publishedAt": "2026-12-14T06:50:03+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132321100281348296",
+      "category": "gold",
+      "title": {
+        "en": "استقرت أسعار الذهب في المعاملات الفورية خلال تعاملات اليوم الاثنين عند 3725.79 دولار للأوقية، بعد تسجيل أدنى مستوى في أسبوع خلال الجلسة السابقة، وسط ترقب المستثمرين بيانات التضخم الأمريكية، وفقا لـ \"رويترز\"\n\n- الهدوء في أسواق الأسهم الآسيوية يقلل الحاجة إلى استخدام الذهب مصدرا https://t.co/FjEIREsQtf",
+        "ar": "استقرت أسعار الذهب في المعاملات الفورية خلال تعاملات اليوم الاثنين عند 3725.79 دولار للأوقية، بعد تسجيل أدنى مستوى في أسبوع خلال الجلسة السابقة، وسط ترقب المستثمرين بيانات التضخم الأمريكية، وفقا لـ \"رويترز\"\n\n- الهدوء في أسواق الأسهم الآسيوية يقلل الحاجة إلى استخدام الذهب مصدرا https://t.co/FjEIREsQtf"
+      },
+      "summary": {
+        "en": "استقرت أسعار الذهب في المعاملات الفورية خلال تعاملات اليوم الاثنين عند 3725.79 دولار للأوقية، بعد تسجيل أدنى مستوى في أسبوع خلال الجلسة السابقة، وسط ترقب المستثمرين بيانات التضخم الأمريكية، وفقا لـ \"رويترز\"\n\n- الهدوء في أسواق الأسهم الآسيوية يقلل الحاجة إلى استخدام الذهب مصدرا https://t.co/FjEIREsQtf",
+        "ar": "استقرت أسعار الذهب في المعاملات الفورية خلال تعاملات اليوم الاثنين عند 3725.79 دولار للأوقية، بعد تسجيل أدنى مستوى في أسبوع خلال الجلسة السابقة، وسط ترقب المستثمرين بيانات التضخم الأمريكية، وفقا لـ \"رويترز\"\n\n- الهدوء في أسواق الأسهم الآسيوية يقلل الحاجة إلى استخدام الذهب مصدرا https://t.co/FjEIREsQtf"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aleqtisadiah",
+          "ar": "X · @aleqtisadiah"
+        },
+        "url": "https://x.com/aleqtisadiah/status/2132321100281348296"
+      },
+      "publishedAt": "2026-12-14T06:45:41+03:00",
+      "image": "https://pbs.twimg.com/media/HZeGvFkWoAAQjYn.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132319324773707835",
+      "category": "economy",
+      "title": {
+        "en": "مناقشات السوق السعودي ليوم الإثنين 14 ديسمبر 2026\n\nأنهى مؤشر السوق الرئيسية – تاسي، جلسة أمس الأحد، على تراجع بنسبة 0.4%، ليغلق عند 10111 نقطة (-35 نقطة)، بقيمة تداولات إجمالية بلغت نحو 1.6 مليار ريال هي الأدنى منذ يناير 2026.\n\nهذه المدونة وضعت لتسجيل ملاحظاتكم وآرائكم حول السوق https://t.co/d6qNxCg5Wc",
+        "ar": "مناقشات السوق السعودي ليوم الإثنين 14 ديسمبر 2026\n\nأنهى مؤشر السوق الرئيسية – تاسي، جلسة أمس الأحد، على تراجع بنسبة 0.4%، ليغلق عند 10111 نقطة (-35 نقطة)، بقيمة تداولات إجمالية بلغت نحو 1.6 مليار ريال هي الأدنى منذ يناير 2026.\n\nهذه المدونة وضعت لتسجيل ملاحظاتكم وآرائكم حول السوق https://t.co/d6qNxCg5Wc"
+      },
+      "summary": {
+        "en": "مناقشات السوق السعودي ليوم الإثنين 14 ديسمبر 2026\n\nأنهى مؤشر السوق الرئيسية – تاسي، جلسة أمس الأحد، على تراجع بنسبة 0.4%، ليغلق عند 10111 نقطة (-35 نقطة)، بقيمة تداولات إجمالية بلغت نحو 1.6 مليار ريال هي الأدنى منذ يناير 2026.\n\nهذه المدونة وضعت لتسجيل ملاحظاتكم وآرائكم حول السوق https://t.co/d6qNxCg5Wc",
+        "ar": "مناقشات السوق السعودي ليوم الإثنين 14 ديسمبر 2026\n\nأنهى مؤشر السوق الرئيسية – تاسي، جلسة أمس الأحد، على تراجع بنسبة 0.4%، ليغلق عند 10111 نقطة (-35 نقطة)، بقيمة تداولات إجمالية بلغت نحو 1.6 مليار ريال هي الأدنى منذ يناير 2026.\n\nهذه المدونة وضعت لتسجيل ملاحظاتكم وآرائكم حول السوق https://t.co/d6qNxCg5Wc"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Argaam",
+          "ar": "X · @Argaam"
+        },
+        "url": "https://x.com/Argaam/status/2132319324773707835"
+      },
+      "publishedAt": "2026-12-14T06:38:38+03:00",
+      "image": "https://pbs.twimg.com/media/HZeFIDxXQAA9xpZ.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132318686765875672",
+      "category": "ai",
+      "title": {
+        "en": "Dario Amodei says Anthropic has no models considered too dangerous to release; Anthropic said in a report this week that its internal Model 7 was hard to assess (@micahbarkley_ / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Dario Amodei says Anthropic has no models considered too dangerous to release; Anthropic said in a report this week that its internal Model 7 was hard to assess (@micahbarkley_ / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Dario Amodei says Anthropic has no models considered too dangerous to release; Anthropic said in a report this week that its internal Model 7 was hard to assess (@micahbarkley_ / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Dario Amodei says Anthropic has no models considered too dangerous to release; Anthropic said in a report this week that its internal Model 7 was hard to assess (@micahbarkley_ / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132318686765875672"
+      },
+      "publishedAt": "2026-12-14T06:36:06+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132316189867081889",
+      "category": "economy",
+      "title": {
+        "en": "وافقت \"بي بي\" على بيع أعمالها في القطاع البريطاني من بحر الشمال إلى \"سيريكا إنرجي\" مقابل ما يصل إلى 3.6 مليار دولار، لتصبح شركة النفط البريطانية الكبرى آخر عملاق عالمي للطاقة يفكك وحدته القائمة بذاتها في هذا الحوض الذي تقادم عهده بالإنتاج، وفقا لـ \"بلومبرغ\"\n\n- تشمل الصفقة أربعة https://t.co/Ta4t8CtCNn",
+        "ar": "وافقت \"بي بي\" على بيع أعمالها في القطاع البريطاني من بحر الشمال إلى \"سيريكا إنرجي\" مقابل ما يصل إلى 3.6 مليار دولار، لتصبح شركة النفط البريطانية الكبرى آخر عملاق عالمي للطاقة يفكك وحدته القائمة بذاتها في هذا الحوض الذي تقادم عهده بالإنتاج، وفقا لـ \"بلومبرغ\"\n\n- تشمل الصفقة أربعة https://t.co/Ta4t8CtCNn"
+      },
+      "summary": {
+        "en": "وافقت \"بي بي\" على بيع أعمالها في القطاع البريطاني من بحر الشمال إلى \"سيريكا إنرجي\" مقابل ما يصل إلى 3.6 مليار دولار، لتصبح شركة النفط البريطانية الكبرى آخر عملاق عالمي للطاقة يفكك وحدته القائمة بذاتها في هذا الحوض الذي تقادم عهده بالإنتاج، وفقا لـ \"بلومبرغ\"\n\n- تشمل الصفقة أربعة https://t.co/Ta4t8CtCNn",
+        "ar": "وافقت \"بي بي\" على بيع أعمالها في القطاع البريطاني من بحر الشمال إلى \"سيريكا إنرجي\" مقابل ما يصل إلى 3.6 مليار دولار، لتصبح شركة النفط البريطانية الكبرى آخر عملاق عالمي للطاقة يفكك وحدته القائمة بذاتها في هذا الحوض الذي تقادم عهده بالإنتاج، وفقا لـ \"بلومبرغ\"\n\n- تشمل الصفقة أربعة https://t.co/Ta4t8CtCNn"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aleqtisadiah",
+          "ar": "X · @aleqtisadiah"
+        },
+        "url": "https://x.com/aleqtisadiah/status/2132316189867081889"
+      },
+      "publishedAt": "2026-12-14T06:26:10+03:00",
+      "image": "https://pbs.twimg.com/media/HZeCQixXcAADjZG.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132314127674573198",
+      "category": "economy",
+      "title": {
+        "en": "قال الرئيس الأمريكي دونالد ترمب إن الولايات المتحدة والهند باتتا أقرب إلى إبرام اتفاق تجاري، مشيراً إلى إحراز تقدم في مفاوضات مستمرة منذ أكثر من عام، وفقا لـ \"بلومبرغ\"\n\n- زاد قرار المحكمة العليا الأميكيية بإبطال الرسوم الجمركية العالمية التي فرضها ترمب سابقاً من تعقيد المفاوضات https://t.co/15DFc1eWpr",
+        "ar": "قال الرئيس الأمريكي دونالد ترمب إن الولايات المتحدة والهند باتتا أقرب إلى إبرام اتفاق تجاري، مشيراً إلى إحراز تقدم في مفاوضات مستمرة منذ أكثر من عام، وفقا لـ \"بلومبرغ\"\n\n- زاد قرار المحكمة العليا الأميكيية بإبطال الرسوم الجمركية العالمية التي فرضها ترمب سابقاً من تعقيد المفاوضات https://t.co/15DFc1eWpr"
+      },
+      "summary": {
+        "en": "قال الرئيس الأمريكي دونالد ترمب إن الولايات المتحدة والهند باتتا أقرب إلى إبرام اتفاق تجاري، مشيراً إلى إحراز تقدم في مفاوضات مستمرة منذ أكثر من عام، وفقا لـ \"بلومبرغ\"\n\n- زاد قرار المحكمة العليا الأميكيية بإبطال الرسوم الجمركية العالمية التي فرضها ترمب سابقاً من تعقيد المفاوضات https://t.co/15DFc1eWpr",
+        "ar": "قال الرئيس الأمريكي دونالد ترمب إن الولايات المتحدة والهند باتتا أقرب إلى إبرام اتفاق تجاري، مشيراً إلى إحراز تقدم في مفاوضات مستمرة منذ أكثر من عام، وفقا لـ \"بلومبرغ\"\n\n- زاد قرار المحكمة العليا الأميكيية بإبطال الرسوم الجمركية العالمية التي فرضها ترمب سابقاً من تعقيد المفاوضات https://t.co/15DFc1eWpr"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aleqtisadiah",
+          "ar": "X · @aleqtisadiah"
+        },
+        "url": "https://x.com/aleqtisadiah/status/2132314127674573198"
+      },
+      "publishedAt": "2026-12-14T06:17:59+03:00",
+      "image": "https://pbs.twimg.com/media/HZeAYP1WkAAuLox.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132300632115511548",
+      "category": "politics",
+      "title": {
+        "en": "عاجل:\n\nانفجارات عنيفه الآن على معاقل الحوثيين في صنعاء.",
+        "ar": "عاجل:\n\nانفجارات عنيفه الآن على معاقل الحوثيين في صنعاء."
+      },
+      "summary": {
+        "en": "عاجل:\n\nانفجارات عنيفه الآن على معاقل الحوثيين في صنعاء.",
+        "ar": "عاجل:\n\nانفجارات عنيفه الآن على معاقل الحوثيين في صنعاء."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132300632115511548"
+      },
+      "publishedAt": "2026-12-14T05:24:21+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132297908095717649",
+      "category": "ai",
+      "title": {
+        "en": "OpenAI chief Sam Altman says his company found no evidence its models were used in Australia's recent cyberattacks.\n\nper reports from Australia, The Sydney Morning Herald.\n\nHe said so before meeting Australian Prime Minister Anthony Albanese at the G20 in Miami, where Albanese is https://t.co/i43k3GW5aC https://t.co/JM4h0hZhID",
+        "ar": "OpenAI chief Sam Altman says his company found no evidence its models were used in Australia's recent cyberattacks.\n\nper reports from Australia, The Sydney Morning Herald.\n\nHe said so before meeting Australian Prime Minister Anthony Albanese at the G20 in Miami, where Albanese is https://t.co/i43k3GW5aC https://t.co/JM4h0hZhID"
+      },
+      "summary": {
+        "en": "OpenAI chief Sam Altman says his company found no evidence its models were used in Australia's recent cyberattacks.\n\nper reports from Australia, The Sydney Morning Herald.\n\nHe said so before meeting Australian Prime Minister Anthony Albanese at the G20 in Miami, where Albanese is https://t.co/i43k3GW5aC https://t.co/JM4h0hZhID",
+        "ar": "OpenAI chief Sam Altman says his company found no evidence its models were used in Australia's recent cyberattacks.\n\nper reports from Australia, The Sydney Morning Herald.\n\nHe said so before meeting Australian Prime Minister Anthony Albanese at the G20 in Miami, where Albanese is https://t.co/i43k3GW5aC https://t.co/JM4h0hZhID"
+      },
+      "source": {
+        "name": {
+          "en": "X · @rohanpaul_ai",
+          "ar": "X · @rohanpaul_ai"
+        },
+        "url": "https://x.com/rohanpaul_ai/status/2132297908095717649"
+      },
+      "publishedAt": "2026-12-14T05:13:32+03:00",
+      "image": "https://pbs.twimg.com/media/HZdxPt1aEAAXV1Y.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132295950563504260",
+      "category": "politics",
+      "title": {
+        "en": "عاجل:\n\nالكويت تتصدى حالياً لهجمات طائرات مسيّرة معادية.",
+        "ar": "عاجل:\n\nالكويت تتصدى حالياً لهجمات طائرات مسيّرة معادية."
+      },
+      "summary": {
+        "en": "عاجل:\n\nالكويت تتصدى حالياً لهجمات طائرات مسيّرة معادية.",
+        "ar": "عاجل:\n\nالكويت تتصدى حالياً لهجمات طائرات مسيّرة معادية."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132295950563504260"
+      },
+      "publishedAt": "2026-12-14T05:05:45+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132292946120659210",
+      "category": "forwife",
+      "title": {
+        "en": "布布这是准备出门炸街了。 https://t.co/IBv4xBz8i7",
+        "ar": "布布这是准备出门炸街了。 https://t.co/IBv4xBz8i7"
+      },
+      "summary": {
+        "en": "布布这是准备出门炸街了。 https://t.co/IBv4xBz8i7",
+        "ar": "布布这是准备出门炸街了。 https://t.co/IBv4xBz8i7"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2132292946120659210"
+      },
+      "publishedAt": "2026-12-14T04:53:49+03:00",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132292887874260992/img/K4K_vvYxuvCvf92G.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132292887874260992/vid/avc1/720x960/Ri4tVlLy5zpzLQE2.mp4"
+    },
+    {
+      "id": "s-2132288111178555555",
+      "category": "politics",
+      "title": {
+        "en": "ترامب يحذر الحوثيين : نحن نتواصل مع الحوثيين وعليهم أن يتوقفوا عن إطلاق الصواريخ على السعودية\n\nالحوثيين في وضع سيء ومأزق مالي حاليًا. نفطهم على وشك النفاد خلال أسبوعين. لم يتبقى لهم سوى أسبوعين، وربما ثلاثة، ولا يملكون أي أموال بخلاف ما يحصلون عليه من إيران، وإيران ليس لديها الكثير من المال حاليًا. إيران أوشكت على ألا تملك أي مال إطلاقًا.\n\nلا ينبغي للحوثيين أن يفعلوا ما يفعلونه. وهم يعلمون ذلك. لذا، سيتعين علينا إجراء نقاش بسيط معهم https://t.co/xCbsnXAzCo",
+        "ar": "ترامب يحذر الحوثيين : نحن نتواصل مع الحوثيين وعليهم أن يتوقفوا عن إطلاق الصواريخ على السعودية\n\nالحوثيين في وضع سيء ومأزق مالي حاليًا. نفطهم على وشك النفاد خلال أسبوعين. لم يتبقى لهم سوى أسبوعين، وربما ثلاثة، ولا يملكون أي أموال بخلاف ما يحصلون عليه من إيران، وإيران ليس لديها الكثير من المال حاليًا. إيران أوشكت على ألا تملك أي مال إطلاقًا.\n\nلا ينبغي للحوثيين أن يفعلوا ما يفعلونه. وهم يعلمون ذلك. لذا، سيتعين علينا إجراء نقاش بسيط معهم https://t.co/xCbsnXAzCo"
+      },
+      "summary": {
+        "en": "ترامب يحذر الحوثيين : نحن نتواصل مع الحوثيين وعليهم أن يتوقفوا عن إطلاق الصواريخ على السعودية\n\nالحوثيين في وضع سيء ومأزق مالي حاليًا. نفطهم على وشك النفاد خلال أسبوعين. لم يتبقى لهم سوى أسبوعين، وربما ثلاثة، ولا يملكون أي أموال بخلاف ما يحصلون عليه من إيران، وإيران ليس لديها الكثير من المال حاليًا. إيران أوشكت على ألا تملك أي مال إطلاقًا.\n\nلا ينبغي للحوثيين أن يفعلوا ما يفعلونه. وهم يعلمون ذلك. لذا، سيتعين علينا إجراء نقاش بسيط معهم https://t.co/xCbsnXAzCo",
+        "ar": "ترامب يحذر الحوثيين : نحن نتواصل مع الحوثيين وعليهم أن يتوقفوا عن إطلاق الصواريخ على السعودية\n\nالحوثيين في وضع سيء ومأزق مالي حاليًا. نفطهم على وشك النفاد خلال أسبوعين. لم يتبقى لهم سوى أسبوعين، وربما ثلاثة، ولا يملكون أي أموال بخلاف ما يحصلون عليه من إيران، وإيران ليس لديها الكثير من المال حاليًا. إيران أوشكت على ألا تملك أي مال إطلاقًا.\n\nلا ينبغي للحوثيين أن يفعلوا ما يفعلونه. وهم يعلمون ذلك. لذا، سيتعين علينا إجراء نقاش بسيط معهم https://t.co/xCbsnXAzCo"
+      },
+      "source": {
+        "name": {
+          "en": "X · @mfu46",
+          "ar": "X · @mfu46"
+        },
+        "url": "https://x.com/mfu46/status/2132288111178555555"
+      },
+      "publishedAt": "2026-12-14T04:34:36+03:00",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132278842685362177/img/Q5-9HRg3dk2s24pV.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132278842685362177/vid/avc1/1280x720/1WcG0rlJMck2SMcF.mp4"
+    },
+    {
+      "id": "s-2132281562188468322",
+      "category": "tech",
+      "title": {
+        "en": "An Azure Storage failure hits 30+ of its regions; Microsoft says a recent change may be to blame, and that it \"found no evidence of a cybersecurity event\" (@ssharwood / The Register)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "An Azure Storage failure hits 30+ of its regions; Microsoft says a recent change may be to blame, and that it \"found no evidence of a cybersecurity event\" (@ssharwood / The Register)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "An Azure Storage failure hits 30+ of its regions; Microsoft says a recent change may be to blame, and that it \"found no evidence of a cybersecurity event\" (@ssharwood / The Register)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "An Azure Storage failure hits 30+ of its regions; Microsoft says a recent change may be to blame, and that it \"found no evidence of a cybersecurity event\" (@ssharwood / The Register)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132281562188468322"
+      },
+      "publishedAt": "2026-12-14T04:08:34+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132279909472960891",
+      "category": "tech",
+      "title": {
+        "en": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO. https://t.co/Ypl8sHRSio",
+        "ar": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO. https://t.co/Ypl8sHRSio"
+      },
+      "summary": {
+        "en": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO. https://t.co/Ypl8sHRSio",
+        "ar": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO. https://t.co/Ypl8sHRSio"
+      },
+      "source": {
+        "name": {
+          "en": "X · @WIRED",
+          "ar": "X · @WIRED"
+        },
+        "url": "https://x.com/WIRED/status/2132279909472960891"
+      },
+      "publishedAt": "2026-12-14T04:02:00+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132276818543591530",
+      "category": "forwife",
+      "title": {
+        "en": "一二布布摇摆舞 https://t.co/9CnRAumGDI",
+        "ar": "一二布布摇摆舞 https://t.co/9CnRAumGDI"
+      },
+      "summary": {
+        "en": "一二布布摇摆舞 https://t.co/9CnRAumGDI",
+        "ar": "一二布布摇摆舞 https://t.co/9CnRAumGDI"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2132276818543591530"
+      },
+      "publishedAt": "2026-12-14T03:49:43+03:00",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132276782887813120/img/291RHEK4SuZlGsc6.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132276782887813120/vid/avc1/720x720/ZUzAX27pZNKdIImx.mp4"
+    },
+    {
+      "id": "s-2132275983965442432",
+      "category": "saudi",
+      "title": {
+        "en": "الآن..\n\nالرئيس الأمريكي ترمب يستقبل وزير الدفاع الأمير خالد بن سلمان.\n\n- https://t.co/0sXPiJt1yw",
+        "ar": "الآن..\n\nالرئيس الأمريكي ترمب يستقبل وزير الدفاع الأمير خالد بن سلمان.\n\n- https://t.co/0sXPiJt1yw"
+      },
+      "summary": {
+        "en": "الآن..\n\nالرئيس الأمريكي ترمب يستقبل وزير الدفاع الأمير خالد بن سلمان.\n\n- https://t.co/0sXPiJt1yw",
+        "ar": "الآن..\n\nالرئيس الأمريكي ترمب يستقبل وزير الدفاع الأمير خالد بن سلمان.\n\n- https://t.co/0sXPiJt1yw"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132275983965442432"
+      },
+      "publishedAt": "2026-12-14T03:46:25+03:00",
+      "image": "https://pbs.twimg.com/media/HZdds6oXgAAPlyL.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132265751084200188",
+      "category": "ai",
+      "title": {
+        "en": "Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai (@willdepue / Unemployment Labs)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai (@willdepue / Unemployment Labs)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai (@willdepue / Unemployment Labs)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai (@willdepue / Unemployment Labs)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132265751084200188"
+      },
+      "publishedAt": "2026-12-14T03:05:45+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132252980032536589",
+      "category": "ai",
+      "title": {
+        "en": "New Meta paper finds agents doing task after task in 1 session cut effort and skip checks.\n\nFound agents working through long task sessions wrote 20% to 60% fewer tokens, and a 1M-token context made every model worse.\n\nBenchmarks reset the agent between tasks, but real coding and https://t.co/T1DTwjuUTb",
+        "ar": "New Meta paper finds agents doing task after task in 1 session cut effort and skip checks.\n\nFound agents working through long task sessions wrote 20% to 60% fewer tokens, and a 1M-token context made every model worse.\n\nBenchmarks reset the agent between tasks, but real coding and https://t.co/T1DTwjuUTb"
+      },
+      "summary": {
+        "en": "New Meta paper finds agents doing task after task in 1 session cut effort and skip checks.\n\nFound agents working through long task sessions wrote 20% to 60% fewer tokens, and a 1M-token context made every model worse.\n\nBenchmarks reset the agent between tasks, but real coding and https://t.co/T1DTwjuUTb",
+        "ar": "New Meta paper finds agents doing task after task in 1 session cut effort and skip checks.\n\nFound agents working through long task sessions wrote 20% to 60% fewer tokens, and a 1M-token context made every model worse.\n\nBenchmarks reset the agent between tasks, but real coding and https://t.co/T1DTwjuUTb"
+      },
+      "source": {
+        "name": {
+          "en": "X · @rohanpaul_ai",
+          "ar": "X · @rohanpaul_ai"
+        },
+        "url": "https://x.com/rohanpaul_ai/status/2132252980032536589"
+      },
+      "publishedAt": "2026-12-14T02:15:00+03:00",
+      "image": "https://pbs.twimg.com/media/HZdCOYZaUAAkKQS.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132249207306379718",
+      "category": "ai",
+      "title": {
+        "en": "New Microsoft paper finds that coding agents break about half or more of their process rules, and passing tests says nothing about it.\n\nTeams give coding agents rules on how to work, like reproducing a bug first or staying in scope. Benchmarks only check whether the final patch https://t.co/vIpHDEuUy1",
+        "ar": "New Microsoft paper finds that coding agents break about half or more of their process rules, and passing tests says nothing about it.\n\nTeams give coding agents rules on how to work, like reproducing a bug first or staying in scope. Benchmarks only check whether the final patch https://t.co/vIpHDEuUy1"
+      },
+      "summary": {
+        "en": "New Microsoft paper finds that coding agents break about half or more of their process rules, and passing tests says nothing about it.\n\nTeams give coding agents rules on how to work, like reproducing a bug first or staying in scope. Benchmarks only check whether the final patch https://t.co/vIpHDEuUy1",
+        "ar": "New Microsoft paper finds that coding agents break about half or more of their process rules, and passing tests says nothing about it.\n\nTeams give coding agents rules on how to work, like reproducing a bug first or staying in scope. Benchmarks only check whether the final patch https://t.co/vIpHDEuUy1"
+      },
+      "source": {
+        "name": {
+          "en": "X · @rohanpaul_ai",
+          "ar": "X · @rohanpaul_ai"
+        },
+        "url": "https://x.com/rohanpaul_ai/status/2132249207306379718"
+      },
+      "publishedAt": "2026-12-14T02:00:00+03:00",
+      "image": "https://pbs.twimg.com/media/HZdBhAYacAA2A80.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132248505863524774",
+      "category": "ai",
+      "title": {
+        "en": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (@trumaninsider / Business Insider)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (@trumaninsider / Business Insider)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (@trumaninsider / Business Insider)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (@trumaninsider / Business Insider)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132248505863524774"
+      },
+      "publishedAt": "2026-12-14T01:57:13+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132246111356362962",
+      "category": "saudi",
+      "title": {
+        "en": "سمو وزير الخارجية ووزير خارجية إسبانيا، يستعرضان العلاقات الثنائية، ويناقشان آخر مستجدات الأوضاع الإقليمية والدولية والجهود الدبلوماسية المبذولة بشأنها.\nhttps://t.co/6MLmmhWbCV \n#واس https://t.co/NNyfxBCH2m",
+        "ar": "سمو وزير الخارجية ووزير خارجية إسبانيا، يستعرضان العلاقات الثنائية، ويناقشان آخر مستجدات الأوضاع الإقليمية والدولية والجهود الدبلوماسية المبذولة بشأنها.\nhttps://t.co/6MLmmhWbCV \n#واس https://t.co/NNyfxBCH2m"
+      },
+      "summary": {
+        "en": "سمو وزير الخارجية ووزير خارجية إسبانيا، يستعرضان العلاقات الثنائية، ويناقشان آخر مستجدات الأوضاع الإقليمية والدولية والجهود الدبلوماسية المبذولة بشأنها.\nhttps://t.co/6MLmmhWbCV \n#واس https://t.co/NNyfxBCH2m",
+        "ar": "سمو وزير الخارجية ووزير خارجية إسبانيا، يستعرضان العلاقات الثنائية، ويناقشان آخر مستجدات الأوضاع الإقليمية والدولية والجهود الدبلوماسية المبذولة بشأنها.\nhttps://t.co/6MLmmhWbCV \n#واس https://t.co/NNyfxBCH2m"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SPAregions",
+          "ar": "X · @SPAregions"
+        },
+        "url": "https://x.com/SPAregions/status/2132246111356362962"
+      },
+      "publishedAt": "2026-12-14T01:47:42+03:00",
+      "image": "https://pbs.twimg.com/media/HZdCb4cWAAAsWfE.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132236681277227155",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨 تــــاريـخــي وللـتاريـــخ 🚨🚨🚨🚨\n\nجوزيه مورينهو يكسر رقم بيب غوارديولا ويصبح أسرع مدرب يصل إلى 100 انتصار في الدوري الاسباني تاريخيًا (131 مباراة). https://t.co/9tt3U3dIbx",
+        "ar": "🚨🚨🚨🚨 تــــاريـخــي وللـتاريـــخ 🚨🚨🚨🚨\n\nجوزيه مورينهو يكسر رقم بيب غوارديولا ويصبح أسرع مدرب يصل إلى 100 انتصار في الدوري الاسباني تاريخيًا (131 مباراة). https://t.co/9tt3U3dIbx"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨 تــــاريـخــي وللـتاريـــخ 🚨🚨🚨🚨\n\nجوزيه مورينهو يكسر رقم بيب غوارديولا ويصبح أسرع مدرب يصل إلى 100 انتصار في الدوري الاسباني تاريخيًا (131 مباراة). https://t.co/9tt3U3dIbx",
+        "ar": "🚨🚨🚨🚨 تــــاريـخــي وللـتاريـــخ 🚨🚨🚨🚨\n\nجوزيه مورينهو يكسر رقم بيب غوارديولا ويصبح أسرع مدرب يصل إلى 100 انتصار في الدوري الاسباني تاريخيًا (131 مباراة). https://t.co/9tt3U3dIbx"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2132236681277227155"
+      },
+      "publishedAt": "2026-12-14T01:10:14+03:00",
+      "image": "https://pbs.twimg.com/media/HZc59IhXkAA-TRg.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132232870991212557",
+      "category": "tech",
+      "title": {
+        "en": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.\nhttps://t.co/MPX1KfgQ1x",
+        "ar": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.\nhttps://t.co/MPX1KfgQ1x"
+      },
+      "summary": {
+        "en": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.\nhttps://t.co/MPX1KfgQ1x",
+        "ar": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.\nhttps://t.co/MPX1KfgQ1x"
+      },
+      "source": {
+        "name": {
+          "en": "X · @TechCrunch",
+          "ar": "X · @TechCrunch"
+        },
+        "url": "https://x.com/TechCrunch/status/2132232870991212557"
+      },
+      "publishedAt": "2026-12-14T00:55:06+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132232666816929903",
+      "category": "sports",
+      "title": {
+        "en": "🚨 FT: Real Madrid-Osasuna 5-0. ⭐️⭐️⭐️⭐️⭐️ https://t.co/syorxQJnK9",
+        "ar": "🚨 FT: Real Madrid-Osasuna 5-0. ⭐️⭐️⭐️⭐️⭐️ https://t.co/syorxQJnK9"
+      },
+      "summary": {
+        "en": "🚨 FT: Real Madrid-Osasuna 5-0. ⭐️⭐️⭐️⭐️⭐️ https://t.co/syorxQJnK9",
+        "ar": "🚨 FT: Real Madrid-Osasuna 5-0. ⭐️⭐️⭐️⭐️⭐️ https://t.co/syorxQJnK9"
+      },
+      "source": {
+        "name": {
+          "en": "X · @FabrizioRomano",
+          "ar": "X · @FabrizioRomano"
+        },
+        "url": "https://x.com/FabrizioRomano/status/2132232666816929903"
+      },
+      "publishedAt": "2026-12-14T00:54:17+03:00",
+      "image": "https://pbs.twimg.com/media/HZc2TnnWMAAlH6P.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132232413384245580",
+      "category": "politics",
+      "title": {
+        "en": "مجددًا..\n\nمليشيات الحوثي تستهدف مأرب المكتظة بالمدنيين والنازحين بـ 4 صواريخ باليستية جديدة.",
+        "ar": "مجددًا..\n\nمليشيات الحوثي تستهدف مأرب المكتظة بالمدنيين والنازحين بـ 4 صواريخ باليستية جديدة."
+      },
+      "summary": {
+        "en": "مجددًا..\n\nمليشيات الحوثي تستهدف مأرب المكتظة بالمدنيين والنازحين بـ 4 صواريخ باليستية جديدة.",
+        "ar": "مجددًا..\n\nمليشيات الحوثي تستهدف مأرب المكتظة بالمدنيين والنازحين بـ 4 صواريخ باليستية جديدة."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132232413384245580"
+      },
+      "publishedAt": "2026-12-14T00:53:16+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132224853834920055",
+      "category": "saudi",
+      "title": {
+        "en": "إعلان مهم بشأن تصحيح أوضاع اليمنيين في السعودية..\n\nالسفارة اليمنية بالرياض والقنصلية العامة بجدة تعلنان البدء في استقبال معاملات إصدار جوازات السفر للمستفيدين من المكرمة الملكية السعودية، والحاملين لهوية زائر، وفق الآتي:\n\n• حاملو جوازات السفر الصادرة من مناطق الشرعية، سواء المنتهية أو التالفة أو المفقودة أو صور منها.\n\n• حاملو بطاقات الأحوال الشخصية اليمنية، شريطة تقديم الوثائق التالية:\n\nأصل البطاقة الشخصية.\nبرنت معتمد يؤكد صحة بيانات البطاقة.\nهوية زائر.\nبطاقة التوثيق المؤقتة الصادرة من لجان التصحيح.\n\n• يجري العمل على استكمال إجراءات المواطنين الذين لا يحملون وثائق يمنية، وسيتم الإعلان عنها لاحقًا.\n\n• ضرورة حجز موعد مسبق بعد التأكد من استيفاء الوثائق المطلوبة.\n\n-",
+        "ar": "إعلان مهم بشأن تصحيح أوضاع اليمنيين في السعودية..\n\nالسفارة اليمنية بالرياض والقنصلية العامة بجدة تعلنان البدء في استقبال معاملات إصدار جوازات السفر للمستفيدين من المكرمة الملكية السعودية، والحاملين لهوية زائر، وفق الآتي:\n\n• حاملو جوازات السفر الصادرة من مناطق الشرعية، سواء المنتهية أو التالفة أو المفقودة أو صور منها.\n\n• حاملو بطاقات الأحوال الشخصية اليمنية، شريطة تقديم الوثائق التالية:\n\nأصل البطاقة الشخصية.\nبرنت معتمد يؤكد صحة بيانات البطاقة.\nهوية زائر.\nبطاقة التوثيق المؤقتة الصادرة من لجان التصحيح.\n\n• يجري العمل على استكمال إجراءات المواطنين الذين لا يحملون وثائق يمنية، وسيتم الإعلان عنها لاحقًا.\n\n• ضرورة حجز موعد مسبق بعد التأكد من استيفاء الوثائق المطلوبة.\n\n-"
+      },
+      "summary": {
+        "en": "إعلان مهم بشأن تصحيح أوضاع اليمنيين في السعودية..\n\nالسفارة اليمنية بالرياض والقنصلية العامة بجدة تعلنان البدء في استقبال معاملات إصدار جوازات السفر للمستفيدين من المكرمة الملكية السعودية، والحاملين لهوية زائر، وفق الآتي:\n\n• حاملو جوازات السفر الصادرة من مناطق الشرعية، سواء المنتهية أو التالفة أو المفقودة أو صور منها.\n\n• حاملو بطاقات الأحوال الشخصية اليمنية، شريطة تقديم الوثائق التالية:\n\nأصل البطاقة الشخصية.\nبرنت معتمد يؤكد صحة بيانات البطاقة.\nهوية زائر.\nبطاقة التوثيق المؤقتة الصادرة من لجان التصحيح.\n\n• يجري العمل على استكمال إجراءات المواطنين الذين لا يحملون وثائق يمنية، وسيتم الإعلان عنها لاحقًا.\n\n• ضرورة حجز موعد مسبق بعد التأكد من استيفاء الوثائق المطلوبة.\n\n-",
+        "ar": "إعلان مهم بشأن تصحيح أوضاع اليمنيين في السعودية..\n\nالسفارة اليمنية بالرياض والقنصلية العامة بجدة تعلنان البدء في استقبال معاملات إصدار جوازات السفر للمستفيدين من المكرمة الملكية السعودية، والحاملين لهوية زائر، وفق الآتي:\n\n• حاملو جوازات السفر الصادرة من مناطق الشرعية، سواء المنتهية أو التالفة أو المفقودة أو صور منها.\n\n• حاملو بطاقات الأحوال الشخصية اليمنية، شريطة تقديم الوثائق التالية:\n\nأصل البطاقة الشخصية.\nبرنت معتمد يؤكد صحة بيانات البطاقة.\nهوية زائر.\nبطاقة التوثيق المؤقتة الصادرة من لجان التصحيح.\n\n• يجري العمل على استكمال إجراءات المواطنين الذين لا يحملون وثائق يمنية، وسيتم الإعلان عنها لاحقًا.\n\n• ضرورة حجز موعد مسبق بعد التأكد من استيفاء الوثائق المطلوبة.\n\n-"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132224853834920055"
+      },
+      "publishedAt": "2026-12-14T00:23:14+03:00",
+      "image": "https://pbs.twimg.com/media/HZcvMyUWsAE5b-P.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132223140507922830",
+      "category": "forwife",
+      "title": {
+        "en": "🥰😍🤩😘 https://t.co/dNHX3ZZ6XV",
+        "ar": "🥰😍🤩😘 https://t.co/dNHX3ZZ6XV"
+      },
+      "summary": {
+        "en": "🥰😍🤩😘 https://t.co/dNHX3ZZ6XV",
+        "ar": "🥰😍🤩😘 https://t.co/dNHX3ZZ6XV"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Bubududu27",
+          "ar": "X · @Bubududu27"
+        },
+        "url": "https://x.com/Bubududu27/status/2132223140507922830"
+      },
+      "publishedAt": "2026-12-14T00:16:26+03:00",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132223119645425664/img/fB_enJKylgtAh-NV.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132223119645425664/vid/avc1/1024x576/o1ojacG25nRjBz_3.mp4"
+    },
+    {
+      "id": "s-2132222038073016636",
+      "category": "forwife",
+      "title": {
+        "en": "https://t.co/yn1PVGRlP0",
+        "ar": "https://t.co/yn1PVGRlP0"
+      },
+      "summary": {
+        "en": "https://t.co/yn1PVGRlP0",
+        "ar": "https://t.co/yn1PVGRlP0"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2132222038073016636"
+      },
+      "publishedAt": "2026-12-14T00:12:03+03:00",
+      "image": "https://pbs.twimg.com/media/HZcso_hWkAAJ4yc.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132217408777490617",
+      "category": "sports",
+      "title": {
+        "en": "🚨 FT: Crystal Palace-Manchester United 2-1 🦅 https://t.co/eLmRqPaBV7",
+        "ar": "🚨 FT: Crystal Palace-Manchester United 2-1 🦅 https://t.co/eLmRqPaBV7"
+      },
+      "summary": {
+        "en": "🚨 FT: Crystal Palace-Manchester United 2-1 🦅 https://t.co/eLmRqPaBV7",
+        "ar": "🚨 FT: Crystal Palace-Manchester United 2-1 🦅 https://t.co/eLmRqPaBV7"
+      },
+      "source": {
+        "name": {
+          "en": "X · @FabrizioRomano",
+          "ar": "X · @FabrizioRomano"
+        },
+        "url": "https://x.com/FabrizioRomano/status/2132217408777490617"
+      },
+      "publishedAt": "2026-12-13T23:53:39+03:00",
+      "image": "https://pbs.twimg.com/media/HZcoba8XgAA7DHv.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132190649156063232",
+      "category": "saudi",
+      "title": {
+        "en": "الأمن العام يحذّر:\n\nإثارة التعصب القبلي والمساس باللحمة الوطنية بأي شكل من الأشكال يُعد جريمة يعاقب عليها النظام.",
+        "ar": "الأمن العام يحذّر:\n\nإثارة التعصب القبلي والمساس باللحمة الوطنية بأي شكل من الأشكال يُعد جريمة يعاقب عليها النظام."
+      },
+      "summary": {
+        "en": "الأمن العام يحذّر:\n\nإثارة التعصب القبلي والمساس باللحمة الوطنية بأي شكل من الأشكال يُعد جريمة يعاقب عليها النظام.",
+        "ar": "الأمن العام يحذّر:\n\nإثارة التعصب القبلي والمساس باللحمة الوطنية بأي شكل من الأشكال يُعد جريمة يعاقب عليها النظام."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132190649156063232"
+      },
+      "publishedAt": "2026-12-13T22:07:19+03:00",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132190103980404857",
+      "category": "forwife",
+      "title": {
+        "en": "May such a love be my fate now.  https://t.co/NJEdrruUQ0",
+        "ar": "May such a love be my fate now.  https://t.co/NJEdrruUQ0"
+      },
+      "summary": {
+        "en": "May such a love be my fate now.  https://t.co/NJEdrruUQ0",
+        "ar": "May such a love be my fate now.  https://t.co/NJEdrruUQ0"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2132190103980404857"
+      },
+      "publishedAt": "2026-12-13T22:05:09+03:00",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/1999511793886990345/img/Bwl5xnZBknkVgwsM.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/1999511793886990345/vid/avc1/960x720/NKltU-dwKH2QK5Bg.mp4"
+    },
     {
       "id": "s-2132188166920573323",
       "category": "politics",
@@ -11781,915 +12997,6 @@
         "ar": []
       },
       "comments": []
-    },
-    {
-      "id": "s-20261211-0701-kitco-live",
-      "category": "gold",
-      "title": {
-        "en": "Gold at $3,647.10 an ounce, down $35.10 (-0.95%)",
-        "ar": "Gold at $3,647.10 an ounce, down $35.10 (-0.95%)"
-      },
-      "summary": {
-        "en": "Kitco spot bid, Dec 10 2026 23:00 NY time (7:00 AM Riyadh, Dec 11): $3,647.10/oz, -35.10 (-0.95%); ask 3,649.10; $117.26/g (-1.13). Day's range 3,642.00–3,842.60. Converted at the 3.75 SAR peg: SAR 13,676.63/oz (-131.63) and SAR 439.73/g.",
-        "ar": "Kitco spot bid, Dec 10 2026 23:00 NY time (7:00 AM Riyadh, Dec 11): $3,647.10/oz, -35.10 (-0.95%); ask 3,649.10; $117.26/g (-1.13). Day's range 3,642.00–3,842.60. Converted at the 3.75 SAR peg: SAR 13,676.63/oz (-131.63) and SAR 439.73/g."
-      },
-      "source": {
-        "name": {
-          "en": "Kitco",
-          "ar": "Kitco"
-        },
-        "url": "https://www.kitco.com/charts/gold"
-      },
-      "publishedAt": "2026-12-11T07:00:00+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261211-et-oil",
-      "category": "economy",
-      "title": {
-        "en": "Oil Price Today (December 11): Brent crude falls below $89 despite attack threats. What’s behind the dip? - The Economic Times",
-        "ar": "Oil Price Today (December 11): Brent crude falls below $89 despite attack threats. What’s behind the dip? - The Economic Times"
-      },
-      "summary": {
-        "en": "Oil prices declined in early trading due to easing geopolitical concerns over the Iran war and Israel's leadership changes. The US House passed a resolution aimed at limiting involvement in the Iran conflict, reflecting public sentiment. Former Israeli Prime Minister Benjamin Netanyahu was replaced by Gadi Eisenkot, who may pursue a more cautious approach. Despite decreased tensions, concerns over ongoing Houthi attacks in Saudi Arabia persist.",
-        "ar": "Oil prices declined in early trading due to easing geopolitical concerns over the Iran war and Israel's leadership changes. The US House passed a resolution aimed at limiting involvement in the Iran conflict, reflecting public sentiment. Former Israeli Prime Minister Benjamin Netanyahu was replaced by Gadi Eisenkot, who may pursue a more cautious approach. Despite decreased tensions, concerns over ongoing Houthi attacks in Saudi Arabia persist."
-      },
-      "source": {
-        "name": {
-          "en": "The Economic Times",
-          "ar": "The Economic Times"
-        },
-        "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-december-11-brent-crude-falls-below-89-despite-attack-threats-whats-behind-the-dip/articleshow/136640815.cms"
-      },
-      "publishedAt": "2026-12-11T04:00:00Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-108040,resizemode-75,msid-136640815/markets/commodities/news/oil-price-today-december-11-brent-crude-falls-below-89-despite-attack-threats-whats-behind-the-dip.jpg"
-    },
-    {
-      "id": "s-20261211-cnbc-oil",
-      "category": "economy",
-      "title": {
-        "en": "Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster",
-        "ar": "Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster"
-      },
-      "summary": {
-        "en": "Oil fell in early trade Friday after a House vote to curb the Iran war and Netanyahu's ouster as Israel's PM eroded some of the geopolitical risk premium underpinning markets.",
-        "ar": "Oil fell in early trade Friday after a House vote to curb the Iran war and Netanyahu's ouster as Israel's PM eroded some of the geopolitical risk premium underpinning markets."
-      },
-      "source": {
-        "name": {
-          "en": "CNBC",
-          "ar": "CNBC"
-        },
-        "url": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html"
-      },
-      "publishedAt": "2026-12-11T04:00:00Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://image.cnbcfm.com/api/v1/image/108072306-1733449394834-2024-12-05T232436Z_406429185_RC2CJBA33F4I_RTRMADP_3_CANADA-ALBERTA-ORPHAN-WELLS.JPG?v=1796954798&w=1920&h=1080"
-    },
-    {
-      "id": "s-20261211-et-gold",
-      "category": "gold",
-      "title": {
-        "en": "Gold heads for weekly drop as Fed signals more rate hikes - The Economic Times",
-        "ar": "Gold heads for weekly drop as Fed signals more rate hikes - The Economic Times"
-      },
-      "summary": {
-        "en": "Gold prices have witnessed a downturn for the second day in a row, pointing towards a possible weekly loss. Spot gold prices dropped by 0.8% to $3,650.79 per ounce, the lowest recorded since early December. Following the Federal Reserve's recent rate hike of a quarter percentage point, there are expectations of further increases aimed at controlling inflation.",
-        "ar": "Gold prices have witnessed a downturn for the second day in a row, pointing towards a possible weekly loss. Spot gold prices dropped by 0.8% to $3,650.79 per ounce, the lowest recorded since early December. Following the Federal Reserve's recent rate hike of a quarter percentage point, there are expectations of further increases aimed at controlling inflation."
-      },
-      "source": {
-        "name": {
-          "en": "The Economic Times",
-          "ar": "The Economic Times"
-        },
-        "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-weekly-drop-as-fed-signals-more-rate-hikes/articleshow/136640780.cms"
-      },
-      "publishedAt": "2026-12-11T04:00:00Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-124450,resizemode-75,msid-136640780/markets/commodities/news/gold-heads-for-weekly-drop-as-fed-signals-more-rate-hikes.jpg"
-    },
-    {
-      "id": "s-2131223318384836890",
-      "category": "saudi",
-      "title": {
-        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وجنوب المملكة. https://t.co/ZUDxysCljF",
-        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وجنوب المملكة. https://t.co/ZUDxysCljF"
-      },
-      "summary": {
-        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وجنوب المملكة. https://t.co/ZUDxysCljF",
-        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وجنوب المملكة. https://t.co/ZUDxysCljF"
-      },
-      "source": {
-        "name": {
-          "en": "@CJFCSpox",
-          "ar": "@CJFCSpox"
-        },
-        "url": "https://x.com/CJFCSpox/status/2131223318384836890"
-      },
-      "publishedAt": "2026-12-11T03:03:29Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZOgTztW8AAC8sg.jpg"
-    },
-    {
-      "id": "s-20261211-anthropic",
-      "category": "tech",
-      "title": {
-        "en": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders",
-        "ar": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders"
-      },
-      "summary": {
-        "en": "Dec 10 (Reuters) - Anthropic ⁠raised its assessment of catastrophic risks from automated AI research on Thursday, while its CEO criticized tech leaders, including Mark ⁠Zuckerberg and Jensen Huang, for failing to understand the complexity and unpredictability of AI systems.",
-        "ar": "Dec 10 (Reuters) - Anthropic ⁠raised its assessment of catastrophic risks from automated AI research on Thursday, while its CEO criticized tech leaders, including Mark ⁠Zuckerberg and Jensen Huang, for failing to understand the complexity and unpredictability of AI systems."
-      },
-      "source": {
-        "name": {
-          "en": "The Star (Reuters)",
-          "ar": "The Star (Reuters)"
-        },
-        "url": "https://www.thestar.com.my/tech/tech-news/2026/12/11/anthropic-says-catastrophic-risk-from-automated-ai-research-now-039uncertain039"
-      },
-      "publishedAt": "2026-12-11T03:00:00Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/11/4257724.jpg"
-    },
-    {
-      "id": "s-20261211-rte-g20",
-      "category": "politics",
-      "title": {
-        "en": "Saudi crown prince pulls out of G20 summit - report",
-        "ar": "Saudi crown prince pulls out of G20 summit - report"
-      },
-      "summary": {
-        "en": "Saudi Crown Prince Mohammed bin Salman has cancelled plans to travel to the United States for the G20 leaders' summit, a source close to the Saudi government told AFP.",
-        "ar": "Saudi Crown Prince Mohammed bin Salman has cancelled plans to travel to the United States for the G20 leaders' summit, a source close to the Saudi government told AFP."
-      },
-      "source": {
-        "name": {
-          "en": "RTÉ",
-          "ar": "RTÉ"
-        },
-        "url": "https://www.rte.ie/news/2026/1211/1602539-saudi-g20/"
-      },
-      "publishedAt": "2026-12-11T00:47:00Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://www.rte.ie/images/00257f32-1600.jpg"
-    },
-    {
-      "id": "s-20261211-pageindex-0811",
-      "category": "ai",
-      "title": {
-        "en": "PageIndex 0.8.11 — Lower Cost, Higher Accuracy than Vector RAG",
-        "ar": "PageIndex 0.8.11 — Lower Cost, Higher Accuracy than Vector RAG"
-      },
-      "summary": {
-        "en": "Cheaper than vector RAG: for both index and query.",
-        "ar": "Cheaper than vector RAG: for both index and query."
-      },
-      "source": {
-        "name": {
-          "en": "GitHub · VectifyAI/PageIndex",
-          "ar": "GitHub · VectifyAI/PageIndex"
-        },
-        "url": "https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.11"
-      },
-      "publishedAt": "2026-12-11T03:34:35+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131170603356856613",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nترتيب دوري الموتمرات بعد نهاية الجولة الخامسة!✅ https://t.co/eSevXZGwOa",
-        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nترتيب دوري الموتمرات بعد نهاية الجولة الخامسة!✅ https://t.co/eSevXZGwOa"
-      },
-      "summary": {
-        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nترتيب دوري الموتمرات بعد نهاية الجولة الخامسة!✅ https://t.co/eSevXZGwOa",
-        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nترتيب دوري الموتمرات بعد نهاية الجولة الخامسة!✅ https://t.co/eSevXZGwOa"
-      },
-      "source": {
-        "name": {
-          "en": "@1SMi_",
-          "ar": "@1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131170603356856613"
-      },
-      "publishedAt": "2026-12-10T23:34:01Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZNwXXxXIAApSzr.jpg"
-    },
-    {
-      "id": "s-2131160623765446744",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨🚨🗣️ اعتراف خيمينيز بعد مغادرة أتلتيكو مدريد :\n\n”ريال مدريد هو أعظم نادٍ في كرة القدم العالمية“ https://t.co/rItIDwZ7U6",
-        "ar": "🚨🚨🚨🚨🗣️ اعتراف خيمينيز بعد مغادرة أتلتيكو مدريد :\n\n”ريال مدريد هو أعظم نادٍ في كرة القدم العالمية“ https://t.co/rItIDwZ7U6"
-      },
-      "summary": {
-        "en": "🚨🚨🚨🚨🗣️ اعتراف خيمينيز بعد مغادرة أتلتيكو مدريد :\n\n”ريال مدريد هو أعظم نادٍ في كرة القدم العالمية“ https://t.co/rItIDwZ7U6",
-        "ar": "🚨🚨🚨🚨🗣️ اعتراف خيمينيز بعد مغادرة أتلتيكو مدريد :\n\n”ريال مدريد هو أعظم نادٍ في كرة القدم العالمية“ https://t.co/rItIDwZ7U6"
-      },
-      "source": {
-        "name": {
-          "en": "@1SMi_",
-          "ar": "@1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131160623765446744"
-      },
-      "publishedAt": "2026-12-10T22:54:22Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2131150279601266688/img/Zkzd38kzixY7soIW.jpg",
-      "video": "https://video.twimg.com/amplify_video/2131150279601266688/vid/avc1/1280x720/OhTNezfhHfiR4qO4.mp4"
-    },
-    {
-      "id": "s-2131152728617296315",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨 عـااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااجل / \n\nبحسب مصادر \"نادينا\"..\n\nملعب أرامكو المرشح الأول لاستضافة الأدوار النهائية بدوري أبطال آسيا للنخبة\n\n- تم طرح 15 ألف تذكرة لمباراة القادسية والفتح ونفدت بالكامل\n\n- سيكون ملعب أرامكو مقرا للمنتخب السعودي في مارس",
-        "ar": "🚨🚨 عـااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااجل / \n\nبحسب مصادر \"نادينا\"..\n\nملعب أرامكو المرشح الأول لاستضافة الأدوار النهائية بدوري أبطال آسيا للنخبة\n\n- تم طرح 15 ألف تذكرة لمباراة القادسية والفتح ونفدت بالكامل\n\n- سيكون ملعب أرامكو مقرا للمنتخب السعودي في مارس"
-      },
-      "summary": {
-        "en": "🚨🚨 عـااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااجل / \n\nبحسب مصادر \"نادينا\"..\n\nملعب أرامكو المرشح الأول لاستضافة الأدوار النهائية بدوري أبطال آسيا للنخبة\n\n- تم طرح 15 ألف تذكرة لمباراة القادسية والفتح ونفدت بالكامل\n\n- سيكون ملعب أرامكو مقرا للمنتخب السعودي في مارس",
-        "ar": "🚨🚨 عـااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااجل / \n\nبحسب مصادر \"نادينا\"..\n\nملعب أرامكو المرشح الأول لاستضافة الأدوار النهائية بدوري أبطال آسيا للنخبة\n\n- تم طرح 15 ألف تذكرة لمباراة القادسية والفتح ونفدت بالكامل\n\n- سيكون ملعب أرامكو مقرا للمنتخب السعودي في مارس"
-      },
-      "source": {
-        "name": {
-          "en": "@1SMi_",
-          "ar": "@1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131152728617296315"
-      },
-      "publishedAt": "2026-12-10T22:23:00Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZNgG6-WgAEHRV0.jpg"
-    },
-    {
-      "id": "s-2131152069364953553",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nيوفينتوس في صدارة الدوري الاوروبي وحيدًا بـالقمّة!👑🖤 https://t.co/UZge9pw2U8",
-        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nيوفينتوس في صدارة الدوري الاوروبي وحيدًا بـالقمّة!👑🖤 https://t.co/UZge9pw2U8"
-      },
-      "summary": {
-        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nيوفينتوس في صدارة الدوري الاوروبي وحيدًا بـالقمّة!👑🖤 https://t.co/UZge9pw2U8",
-        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nيوفينتوس في صدارة الدوري الاوروبي وحيدًا بـالقمّة!👑🖤 https://t.co/UZge9pw2U8"
-      },
-      "source": {
-        "name": {
-          "en": "@1SMi_",
-          "ar": "@1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131152069364953553"
-      },
-      "publishedAt": "2026-12-10T22:20:22Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZNfgZYWYAAPbRr.jpg"
-    },
-    {
-      "id": "s-2131149317322793398",
-      "category": "sports",
-      "title": {
-        "en": "🚨— نهاية المباراة :\n\n• باير ليفركوزن 4-0 بيشكتـاش!😨♥️🖤 https://t.co/4AFvfyuYK2",
-        "ar": "🚨— نهاية المباراة :\n\n• باير ليفركوزن 4-0 بيشكتـاش!😨♥️🖤 https://t.co/4AFvfyuYK2"
-      },
-      "summary": {
-        "en": "🚨— نهاية المباراة :\n\n• باير ليفركوزن 4-0 بيشكتـاش!😨♥️🖤 https://t.co/4AFvfyuYK2",
-        "ar": "🚨— نهاية المباراة :\n\n• باير ليفركوزن 4-0 بيشكتـاش!😨♥️🖤 https://t.co/4AFvfyuYK2"
-      },
-      "source": {
-        "name": {
-          "en": "@1SMi_",
-          "ar": "@1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131149317322793398"
-      },
-      "publishedAt": "2026-12-10T22:09:26Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZNdATQWAAEaVyK.jpg"
-    },
-    {
-      "id": "s-2131147462203019704",
-      "category": "sports",
-      "title": {
-        "en": "🚨— نهاية المباراة: \n\nميلان 3-0 سندرلاند!♥️🖤 https://t.co/a2ARAIwTtG",
-        "ar": "🚨— نهاية المباراة: \n\nميلان 3-0 سندرلاند!♥️🖤 https://t.co/a2ARAIwTtG"
-      },
-      "summary": {
-        "en": "🚨— نهاية المباراة: \n\nميلان 3-0 سندرلاند!♥️🖤 https://t.co/a2ARAIwTtG",
-        "ar": "🚨— نهاية المباراة: \n\nميلان 3-0 سندرلاند!♥️🖤 https://t.co/a2ARAIwTtG"
-      },
-      "source": {
-        "name": {
-          "en": "@1SMi_",
-          "ar": "@1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131147462203019704"
-      },
-      "publishedAt": "2026-12-10T22:02:04Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZNbUNyW4AAoEjJ.jpg"
-    },
-    {
-      "id": "forwife-2131144809721020602",
-      "category": "forwife",
-      "title": {
-        "en": "一起爬山ദ്ദി˶ｰ̀֊ｰ́ )✧ https://t.co/9oW6zEgu4W",
-        "ar": "一起爬山ദ്ദി˶ｰ̀֊ｰ́ )✧ https://t.co/9oW6zEgu4W"
-      },
-      "summary": {
-        "en": "一起爬山ദ്ദി˶ｰ̀֊ｰ́ )✧ https://t.co/9oW6zEgu4W",
-        "ar": "一起爬山ദ്ദി˶ｰ̀֊ｰ́ )✧ https://t.co/9oW6zEgu4W"
-      },
-      "source": {
-        "name": {
-          "en": "X · @zzpsr",
-          "ar": "X · @zzpsr"
-        },
-        "url": "https://x.com/zzpsr/status/2131144809721020602"
-      },
-      "publishedAt": "2026-12-11T00:51:32+03:00",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2131144275068940289/img/Ek_cOr2VZfWxwr-5.jpg",
-      "video": "https://video.twimg.com/amplify_video/2131144275068940289/vid/avc1/1280x720/i-jCJHpS9a5aZzMh.mp4",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131144602258120914",
-      "category": "saudi",
-      "title": {
-        "en": "عاجل..\n\n أبرز ما جاء في بيان التحالف وتحذيراته للحوثيين:\n\n• مزاعم الحوثيين بشأن استهداف مرافق تعليمية بجامعة صنعاء عارية عن الصحة.\n\n• لم يستهدف التحالف الجامعة أو أيًا من مرافقها التعليمية.\n\n• ترويج الحوثيين لهذه المزاعم محاولة لتبرير استهداف الأعيان المدنية.\n\n• أي محاولة لتنفيذ عمل عدائي ضد منشأة مدنية بالمملكة سيكون لها تداعيات ستتحمل نتائجها الميليشيا الحوثية.\n\n• التحالف يعلن عن استهدافاته وينفذها وفق القانون الدولي الإنساني وقواعده العرفية.\n\n-",
-        "ar": "عاجل..\n\n أبرز ما جاء في بيان التحالف وتحذيراته للحوثيين:\n\n• مزاعم الحوثيين بشأن استهداف مرافق تعليمية بجامعة صنعاء عارية عن الصحة.\n\n• لم يستهدف التحالف الجامعة أو أيًا من مرافقها التعليمية.\n\n• ترويج الحوثيين لهذه المزاعم محاولة لتبرير استهداف الأعيان المدنية.\n\n• أي محاولة لتنفيذ عمل عدائي ضد منشأة مدنية بالمملكة سيكون لها تداعيات ستتحمل نتائجها الميليشيا الحوثية.\n\n• التحالف يعلن عن استهدافاته وينفذها وفق القانون الدولي الإنساني وقواعده العرفية.\n\n-"
-      },
-      "summary": {
-        "en": "عاجل..\n\n أبرز ما جاء في بيان التحالف وتحذيراته للحوثيين:\n\n• مزاعم الحوثيين بشأن استهداف مرافق تعليمية بجامعة صنعاء عارية عن الصحة.\n\n• لم يستهدف التحالف الجامعة أو أيًا من مرافقها التعليمية.\n\n• ترويج الحوثيين لهذه المزاعم محاولة لتبرير استهداف الأعيان المدنية.\n\n• أي محاولة لتنفيذ عمل عدائي ضد منشأة مدنية بالمملكة سيكون لها تداعيات ستتحمل نتائجها الميليشيا الحوثية.\n\n• التحالف يعلن عن استهدافاته وينفذها وفق القانون الدولي الإنساني وقواعده العرفية.\n\n-",
-        "ar": "عاجل..\n\n أبرز ما جاء في بيان التحالف وتحذيراته للحوثيين:\n\n• مزاعم الحوثيين بشأن استهداف مرافق تعليمية بجامعة صنعاء عارية عن الصحة.\n\n• لم يستهدف التحالف الجامعة أو أيًا من مرافقها التعليمية.\n\n• ترويج الحوثيين لهذه المزاعم محاولة لتبرير استهداف الأعيان المدنية.\n\n• أي محاولة لتنفيذ عمل عدائي ضد منشأة مدنية بالمملكة سيكون لها تداعيات ستتحمل نتائجها الميليشيا الحوثية.\n\n• التحالف يعلن عن استهدافاته وينفذها وفق القانون الدولي الإنساني وقواعده العرفية.\n\n-"
-      },
-      "source": {
-        "name": {
-          "en": "X",
-          "ar": "X"
-        },
-        "url": "https://x.com/i/status/2131144602258120914"
-      },
-      "publishedAt": "2026-12-10T21:50:42Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZNYt22XcAEakby.jpg"
-    },
-    {
-      "id": "s-2131141163843498095",
-      "category": "saudi",
-      "title": {
-        "en": "شتاء هذا العام سيكون باردًا.\n\n(الأرصاد)",
-        "ar": "شتاء هذا العام سيكون باردًا.\n\n(الأرصاد)"
-      },
-      "summary": {
-        "en": "شتاء هذا العام سيكون باردًا.\n\n(الأرصاد)",
-        "ar": "شتاء هذا العام سيكون باردًا.\n\n(الأرصاد)"
-      },
-      "source": {
-        "name": {
-          "en": "X",
-          "ar": "X"
-        },
-        "url": "https://x.com/i/status/2131141163843498095"
-      },
-      "publishedAt": "2026-12-10T21:37:02Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "forwife-2131138102139773344",
-      "category": "forwife",
-      "title": {
-        "en": "A gentleman is always a few steps ahead…  https://t.co/8HGOOt0p7O",
-        "ar": "A gentleman is always a few steps ahead…  https://t.co/8HGOOt0p7O"
-      },
-      "summary": {
-        "en": "A gentleman is always a few steps ahead…  https://t.co/8HGOOt0p7O",
-        "ar": "A gentleman is always a few steps ahead…  https://t.co/8HGOOt0p7O"
-      },
-      "source": {
-        "name": {
-          "en": "X · @aureevielle",
-          "ar": "X · @aureevielle"
-        },
-        "url": "https://x.com/aureevielle/status/2131138102139773344"
-      },
-      "publishedAt": "2026-12-11T00:24:52+03:00",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2130598422478536704/img/LJ3QukW-kEJ0sYcr.jpg",
-      "video": "https://video.twimg.com/amplify_video/2130598422478536704/vid/avc1/960x720/-KT9ZviN35qCC1JY.mp4",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131136843211260351",
-      "category": "saudi",
-      "title": {
-        "en": "عطاء سعودي جديد ينير اليمن.\n\n- https://t.co/EYCKxHZ8vg",
-        "ar": "عطاء سعودي جديد ينير اليمن.\n\n- https://t.co/EYCKxHZ8vg"
-      },
-      "summary": {
-        "en": "عطاء سعودي جديد ينير اليمن.\n\n- https://t.co/EYCKxHZ8vg",
-        "ar": "عطاء سعودي جديد ينير اليمن.\n\n- https://t.co/EYCKxHZ8vg"
-      },
-      "source": {
-        "name": {
-          "en": "X",
-          "ar": "X"
-        },
-        "url": "https://x.com/i/status/2131136843211260351"
-      },
-      "publishedAt": "2026-12-10T21:19:52Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZNRolfXgAEdwuX.jpg"
-    },
-    {
-      "id": "s-2131130043288195100",
-      "category": "politics",
-      "title": {
-        "en": "عاجل:\n\nقصف مواقع حوثية في محافظة عمران.",
-        "ar": "عاجل:\n\nقصف مواقع حوثية في محافظة عمران."
-      },
-      "summary": {
-        "en": "عاجل:\n\nقصف مواقع حوثية في محافظة عمران.",
-        "ar": "عاجل:\n\nقصف مواقع حوثية في محافظة عمران."
-      },
-      "source": {
-        "name": {
-          "en": "X",
-          "ar": "X"
-        },
-        "url": "https://x.com/i/status/2131130043288195100"
-      },
-      "publishedAt": "2026-12-10T20:52:51Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131121193122210079",
-      "category": "politics",
-      "title": {
-        "en": "رسمياً غادي آيزنكوت يصبح رئيساً جديداً للوزراء الاسرائيلي، خلفاً لنتنياهو. https://t.co/cA1qK93v8m",
-        "ar": "رسمياً غادي آيزنكوت يصبح رئيساً جديداً للوزراء الاسرائيلي، خلفاً لنتنياهو. https://t.co/cA1qK93v8m"
-      },
-      "summary": {
-        "en": "رسمياً غادي آيزنكوت يصبح رئيساً جديداً للوزراء الاسرائيلي، خلفاً لنتنياهو. https://t.co/cA1qK93v8m",
-        "ar": "رسمياً غادي آيزنكوت يصبح رئيساً جديداً للوزراء الاسرائيلي، خلفاً لنتنياهو. https://t.co/cA1qK93v8m"
-      },
-      "source": {
-        "name": {
-          "en": "X",
-          "ar": "X"
-        },
-        "url": "https://x.com/i/status/2131121193122210079"
-      },
-      "publishedAt": "2026-12-10T20:17:41Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZNDbYrWwAAQ42s.jpg"
-    },
-    {
-      "id": "s-2131120371575271849",
-      "category": "saudi",
-      "title": {
-        "en": "العلا تستضيف «عَبيّة» لأول مرة. وتحت رعاية العربية للعود، تجمع البطولة الدولية لجمال الخيل العربية الأصيلة نحو ٣٠٠ جواد في ميدانها.\n\nمن مهرجان العربية للعود للجياد العربية في العلا.\n\n@ArabianOud @alUbayyah\n#مهرجان_العربية_للعود_للجياد_العربية https://t.co/SHBexpvmSl",
-        "ar": "العلا تستضيف «عَبيّة» لأول مرة. وتحت رعاية العربية للعود، تجمع البطولة الدولية لجمال الخيل العربية الأصيلة نحو ٣٠٠ جواد في ميدانها.\n\nمن مهرجان العربية للعود للجياد العربية في العلا.\n\n@ArabianOud @alUbayyah\n#مهرجان_العربية_للعود_للجياد_العربية https://t.co/SHBexpvmSl"
-      },
-      "summary": {
-        "en": "العلا تستضيف «عَبيّة» لأول مرة. وتحت رعاية العربية للعود، تجمع البطولة الدولية لجمال الخيل العربية الأصيلة نحو ٣٠٠ جواد في ميدانها.\n\nمن مهرجان العربية للعود للجياد العربية في العلا.\n\n@ArabianOud @alUbayyah\n#مهرجان_العربية_للعود_للجياد_العربية https://t.co/SHBexpvmSl",
-        "ar": "العلا تستضيف «عَبيّة» لأول مرة. وتحت رعاية العربية للعود، تجمع البطولة الدولية لجمال الخيل العربية الأصيلة نحو ٣٠٠ جواد في ميدانها.\n\nمن مهرجان العربية للعود للجياد العربية في العلا.\n\n@ArabianOud @alUbayyah\n#مهرجان_العربية_للعود_للجياد_العربية https://t.co/SHBexpvmSl"
-      },
-      "source": {
-        "name": {
-          "en": "X",
-          "ar": "X"
-        },
-        "url": "https://x.com/i/status/2131120371575271849"
-      },
-      "publishedAt": "2026-12-10T20:14:25Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZNCrgmXkAAojFb.jpg"
-    },
-    {
-      "id": "s-2131115271897379302",
-      "category": "saudi",
-      "title": {
-        "en": "لحمايتهم من قسوة البرد..\n\nالسعودية توزّع قسائم شرائية على الأسر في غزة، تُمكّنها من شراء الكسوة الشتوية وتلبية احتياجاتها من الملابس الدافئة.\n\n- https://t.co/utzOyheuQE",
-        "ar": "لحمايتهم من قسوة البرد..\n\nالسعودية توزّع قسائم شرائية على الأسر في غزة، تُمكّنها من شراء الكسوة الشتوية وتلبية احتياجاتها من الملابس الدافئة.\n\n- https://t.co/utzOyheuQE"
-      },
-      "summary": {
-        "en": "لحمايتهم من قسوة البرد..\n\nالسعودية توزّع قسائم شرائية على الأسر في غزة، تُمكّنها من شراء الكسوة الشتوية وتلبية احتياجاتها من الملابس الدافئة.\n\n- https://t.co/utzOyheuQE",
-        "ar": "لحمايتهم من قسوة البرد..\n\nالسعودية توزّع قسائم شرائية على الأسر في غزة، تُمكّنها من شراء الكسوة الشتوية وتلبية احتياجاتها من الملابس الدافئة.\n\n- https://t.co/utzOyheuQE"
-      },
-      "source": {
-        "name": {
-          "en": "X",
-          "ar": "X"
-        },
-        "url": "https://x.com/i/status/2131115271897379302"
-      },
-      "publishedAt": "2026-12-10T19:54:09Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZM-ChOX0AAfpdc.jpg"
-    },
-    {
-      "id": "s-20261211-kitco-article",
-      "category": "gold",
-      "title": {
-        "en": "Gold still looks resilient as some fear the Fed’s hyperfocus on inflation is a mistake",
-        "ar": "Gold still looks resilient as some fear the Fed’s hyperfocus on inflation is a mistake"
-      },
-      "summary": {
-        "en": "(Kitco News) - Although renewed selling pressure has pushed gold prices back down to support near $3,700 an ounce, some analysts note that the precious metal has been fairly resilient as the Federal…",
-        "ar": "(Kitco News) - Although renewed selling pressure has pushed gold prices back down to support near $3,700 an ounce, some analysts note that the precious metal has been fairly resilient as the Federal…"
-      },
-      "source": {
-        "name": {
-          "en": "Kitco",
-          "ar": "Kitco"
-        },
-        "url": "https://www.kitco.com/news/article/2026-12-10/gold-still-looks-resilient-some-fear-feds-hyperfocus-inflation-mistake"
-      },
-      "publishedAt": "2026-12-10T19:30:56Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://images.kitco.com/img/extract_0_0_1000_562,width_1200,enlarge,format_jpeg/icms/c7d9c239-badf-4dcd-afe5-845bde97534a.jpeg"
-    },
-    {
-      "id": "s-2131109201313427592",
-      "category": "ai",
-      "title": {
-        "en": "Local AI is for everyone, so start building with it now.\n\nYou don't need access to a cloud server or a dedicated GPU to do this. You can already run very capable models on your laptop:\n\n• Run a model locally\n• Have your computer do the processing\n• Your data stays on your machine\n• You don't have to pay anything for those tokens\n\nHere is how to start building applications with local AI using QVAC, a free, open-source platform.\n\nYou can use this to add text generation, transcription, translation, image understanding, and document search to your application.\n\nYou get all of these capabilities through a single API!\n\n1. Install the SDK\n2. Choose a model (something that fits your device)\n3. QVAC handles downloading and loading the model\n\nYou can combine multiple capabilities without integrating a separate inference engine for each task.\n\nIt works with JavaScript, TypeScript, and Python.\n\nStart with their examples on GitHub (link below). For example, you can build an application that:\n\n• Organizes files based on their contents\n• Generates subtitles from audio or video\n• Turns plain-English questions into SQL\n\nAll of this is free and open-source.\n\nGitHub link to the platform:  https://t.co/RYMopdkFTP\n\nFollow @qvac for more.\n\nThanks to the team for partnering with me on this post.",
-        "ar": "Local AI is for everyone, so start building with it now.\n\nYou don't need access to a cloud server or a dedicated GPU to do this. You can already run very capable models on your laptop:\n\n• Run a model locally\n• Have your computer do the processing\n• Your data stays on your machine\n• You don't have to pay anything for those tokens\n\nHere is how to start building applications with local AI using QVAC, a free, open-source platform.\n\nYou can use this to add text generation, transcription, translation, image understanding, and document search to your application.\n\nYou get all of these capabilities through a single API!\n\n1. Install the SDK\n2. Choose a model (something that fits your device)\n3. QVAC handles downloading and loading the model\n\nYou can combine multiple capabilities without integrating a separate inference engine for each task.\n\nIt works with JavaScript, TypeScript, and Python.\n\nStart with their examples on GitHub (link below). For example, you can build an application that:\n\n• Organizes files based on their contents\n• Generates subtitles from audio or video\n• Turns plain-English questions into SQL\n\nAll of this is free and open-source.\n\nGitHub link to the platform:  https://t.co/RYMopdkFTP\n\nFollow @qvac for more.\n\nThanks to the team for partnering with me on this post."
-      },
-      "summary": {
-        "en": "Local AI is for everyone, so start building with it now.\n\nYou don't need access to a cloud server or a dedicated GPU to do this. You can already run very capable models on your laptop:\n\n• Run a model locally\n• Have your computer do the processing\n• Your data stays on your machine\n• You don't have to pay anything for those tokens\n\nHere is how to start building applications with local AI using QVAC, a free, open-source platform.\n\nYou can use this to add text generation, transcription, translation, image understanding, and document search to your application.\n\nYou get all of these capabilities through a single API!\n\n1. Install the SDK\n2. Choose a model (something that fits your device)\n3. QVAC handles downloading and loading the model\n\nYou can combine multiple capabilities without integrating a separate inference engine for each task.\n\nIt works with JavaScript, TypeScript, and Python.\n\nStart with their examples on GitHub (link below). For example, you can build an application that:\n\n• Organizes files based on their contents\n• Generates subtitles from audio or video\n• Turns plain-English questions into SQL\n\nAll of this is free and open-source.\n\nGitHub link to the platform:  https://t.co/RYMopdkFTP\n\nFollow @qvac for more.\n\nThanks to the team for partnering with me on this post.",
-        "ar": "Local AI is for everyone, so start building with it now.\n\nYou don't need access to a cloud server or a dedicated GPU to do this. You can already run very capable models on your laptop:\n\n• Run a model locally\n• Have your computer do the processing\n• Your data stays on your machine\n• You don't have to pay anything for those tokens\n\nHere is how to start building applications with local AI using QVAC, a free, open-source platform.\n\nYou can use this to add text generation, transcription, translation, image understanding, and document search to your application.\n\nYou get all of these capabilities through a single API!\n\n1. Install the SDK\n2. Choose a model (something that fits your device)\n3. QVAC handles downloading and loading the model\n\nYou can combine multiple capabilities without integrating a separate inference engine for each task.\n\nIt works with JavaScript, TypeScript, and Python.\n\nStart with their examples on GitHub (link below). For example, you can build an application that:\n\n• Organizes files based on their contents\n• Generates subtitles from audio or video\n• Turns plain-English questions into SQL\n\nAll of this is free and open-source.\n\nGitHub link to the platform:  https://t.co/RYMopdkFTP\n\nFollow @qvac for more.\n\nThanks to the team for partnering with me on this post."
-      },
-      "source": {
-        "name": {
-          "en": "X",
-          "ar": "X"
-        },
-        "url": "https://x.com/i/status/2131109201313427592"
-      },
-      "publishedAt": "2026-12-10T19:30:02Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZM4hkhaoAAvvS_.jpg"
-    },
-    {
-      "id": "s-2131105691658326251",
-      "category": "politics",
-      "title": {
-        "en": "وزير النفط اليمني:\n\n• المنحة السعودية الجديدة للمشتقات النفطية بقيمة 150 مليون دولار جاءت في وقت حرج لتلبية احتياجات اليمن.\n\n• المنحة تسهم في تشغيل أكثر من 70 محطة لتوليد الكهرباء في المناطق المحررة.\n\n- https://t.co/nvV8vK0pxf",
-        "ar": "وزير النفط اليمني:\n\n• المنحة السعودية الجديدة للمشتقات النفطية بقيمة 150 مليون دولار جاءت في وقت حرج لتلبية احتياجات اليمن.\n\n• المنحة تسهم في تشغيل أكثر من 70 محطة لتوليد الكهرباء في المناطق المحررة.\n\n- https://t.co/nvV8vK0pxf"
-      },
-      "summary": {
-        "en": "وزير النفط اليمني:\n\n• المنحة السعودية الجديدة للمشتقات النفطية بقيمة 150 مليون دولار جاءت في وقت حرج لتلبية احتياجات اليمن.\n\n• المنحة تسهم في تشغيل أكثر من 70 محطة لتوليد الكهرباء في المناطق المحررة.\n\n- https://t.co/nvV8vK0pxf",
-        "ar": "وزير النفط اليمني:\n\n• المنحة السعودية الجديدة للمشتقات النفطية بقيمة 150 مليون دولار جاءت في وقت حرج لتلبية احتياجات اليمن.\n\n• المنحة تسهم في تشغيل أكثر من 70 محطة لتوليد الكهرباء في المناطق المحررة.\n\n- https://t.co/nvV8vK0pxf"
-      },
-      "source": {
-        "name": {
-          "en": "X",
-          "ar": "X"
-        },
-        "url": "https://x.com/i/status/2131105691658326251"
-      },
-      "publishedAt": "2026-12-10T19:16:05Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZM1U_0WoAA4rd-.jpg"
     }
   ]
 }
