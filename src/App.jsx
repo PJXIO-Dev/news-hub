@@ -1,7 +1,8 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Bell, CalendarDays, CheckCheck, ChevronDown, Clock3, LayoutGrid, Moon, Newspaper, Sun, X } from 'lucide-react';
 import { CATEGORIES, UI_COPY, tField, topicFor } from './data/newsData.js';
-import { formatDateTime, formatRelative, isVideoStory, loadNews } from './lib/news.js';
+import { withoutLinks } from './lib/links.js';
+import { formatDateTime, formatRelative, isVideoStory, loadNews, loadPreviewImages } from './lib/news.js';
 import NewsCard from './components/NewsCard.jsx';
 import ArticleSheet from './components/ArticleSheet.jsx';
 import BottomDock from './components/BottomDock.jsx';
@@ -34,6 +35,7 @@ export default function App() {
   const [panel, setPanel] = useState('');
   const [story, setStory] = useState(null);
   const [data, setData] = useState({ stories: [], alerts: [], lastUpdated: null });
+  const [previews, setPreviews] = useState({});
   const [status, setStatus] = useState('loading');
   const [retry, setRetry] = useState(0);
   const [read, setRead] = useState(() => storedIds('read-alerts'));
@@ -62,6 +64,13 @@ export default function App() {
     }).catch((error) => { if (error.name !== 'AbortError') setStatus('error'); });
     return () => controller.abort();
   }, [retry]);
+  useEffect(() => {
+    const controller = new AbortController();
+    loadPreviewImages(controller.signal).then((images) => {
+      if (!controller.signal.aborted && images) setPreviews(images);
+    }).catch(() => { /* Feed images are available independently of the preview index. */ });
+    return () => controller.abort();
+  }, []);
 
   const visibleAlerts = useMemo(() => alerts.filter((a) => !cleared.includes(a.id))
     .sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt)), [alerts, cleared]);
@@ -132,7 +141,7 @@ export default function App() {
             {status === 'loading' && <p className="state" role="status">{copy.loading}</p>}
             {status === 'error' && <div className="state" role="alert">{copy.loadError}<button onClick={() => setRetry(retry + 1)}>{copy.retry}</button></div>}
             {status === 'ready' && (listed.length ? <div className="story-list">{listed.map((article) =>
-              <NewsCard key={article.id} article={article} lang={lang} onOpen={openArticle}/>)}</div> :
+              <NewsCard key={article.id} article={article} previews={previews} lang={lang} onOpen={openArticle}/>)}</div> :
               <div className="state">{dock === 'video' ? copy.noVideos : copy.noStories}</div>)}
           </section>
         </div>
@@ -152,10 +161,10 @@ export default function App() {
             const ids = [...new Set([...cleared, ...visibleAlerts.map((a) => a.id)])];
             setCleared(ids); persist('cleared-alerts', JSON.stringify(ids));
           }}><CheckCheck size={17}/>{copy.clearAlerts}</button>
-          <ul>{visibleAlerts.map((a) => <li key={a.id}><time>{formatRelative(a.publishedAt, lang)}</time><p dir="auto">{tField(a.title, lang)}</p></li>)}</ul>
+          <ul>{visibleAlerts.map((a) => <li key={a.id}><time>{formatRelative(a.publishedAt, lang)}</time><p dir="auto">{withoutLinks(tField(a.title, lang))}</p></li>)}</ul>
         </> : <p className="empty-alerts"><CheckCheck/>{copy.noAlerts}</p>}
       </div>}
     </Dialog>}
-    {story && <ArticleSheet article={story} copy={copy} lang={lang} dark={theme === 'dark'} onClose={() => setStory(null)}/>}
+    {story && <ArticleSheet article={story} previews={previews} copy={copy} lang={lang} onClose={() => setStory(null)}/>}
   </>;
 }

@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Check, Share2 } from 'lucide-react';
 import { UI_COPY, tField, topicFor } from '../data/newsData.js';
-import { cardPostText, copyText, sourceLink } from '../lib/news.js';
+import { cardPostText, copyText, sourceLink, storyImages } from '../lib/news.js';
 import PublisherBadge from './PublisherBadge.jsx';
 import StoryImage from './StoryImage.jsx';
 
@@ -18,9 +18,10 @@ function previewOf(text) {
   return cut.trimEnd();
 }
 
-export default function NewsCard({ article, lang, onOpen }) {
+export default function NewsCard({ article, previews, lang, onOpen }) {
   const [expanded, setExpanded] = useState(false);
   const [status, setStatus] = useState('');
+  const [failedImage, setFailedImage] = useState('');
   const timer = useRef(null);
   const topic = topicFor(article.category);
   const post = cardPostText(article, lang);
@@ -28,6 +29,8 @@ export default function NewsCard({ article, lang, onOpen }) {
   const copy = UI_COPY[lang];
   const open = () => onOpen(article.id);
   const link = sourceLink(article);
+  const [image] = storyImages(article, previews);
+  const showImage = image && failedImage !== image.url;
 
   useEffect(() => () => clearTimeout(timer.current), []);
 
@@ -81,11 +84,12 @@ export default function NewsCard({ article, lang, onOpen }) {
           {expanded ? copy.readLess : copy.readMore}
         </button>
       )}
-      {article.image && (
-        <span className="card-photo-hit" onClick={open} role="presentation">
-          <StoryImage image={article.image} alt="" frameClassName="card-photo" />
-        </span>
+      {showImage && (
+        <button type="button" className="card-photo-hit" onClick={open} aria-label={copy.readStory}>
+          <StoryImage image={image.url} alt={image.alt || ''} frameClassName="card-photo" onFail={() => setFailedImage(image.url)}/>
+        </button>
       )}
+      {!post && !showImage && <button type="button" className="card-more" onClick={open}>{copy.readStory}</button>}
     </article>
   );
 }

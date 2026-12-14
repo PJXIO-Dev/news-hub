@@ -1,4 +1,5 @@
 import { tField } from '../data/newsData.js';
+import { previewKey, storyLinks, webUrl, withoutLinks } from './links.js';
 
 const BASE = import.meta.env.BASE_URL;
 const TIME_ZONE = 'Asia/Riyadh';
@@ -36,12 +37,6 @@ export function isVideoStory(article) {
   return Boolean(videoSource(article)) || VIDEO_IMAGE.test(article?.image || '');
 }
 
-// X post id from a status URL, for the official embed player. Empty when the URL is not a status link.
-export function xPostId(url) {
-  const match = /(?:x|twitter)\.com\/[^/]+\/status(?:es)?\/(\d+)/i.exec(url || '');
-  return match ? match[1] : '';
-}
-
 // True when publishedAt is more than 72 hours before now. Missing or invalid dates stay visible.
 export function isExpired(iso, now = Date.now()) {
   const t = new Date(iso).getTime();
@@ -49,17 +44,10 @@ export function isExpired(iso, now = Date.now()) {
   return now - t > MAX_AGE_MS;
 }
 
-export function previewTitle(article, lang) {
-  const full = tField(article.title, lang) || tField(article.summary, lang);
-  return full.replace(/(?:https?:\/\/t\.co\/\S+\s*)+$/gu, '')
-    .replace(/^[\s🚨🗣️]+/u, '').trim() || full;
-}
-
-// Verbatim card text. The summary is the post body; show it once when it
-// already includes the title, and keep a distinct title only when it adds words.
+// The summary is the post body. Keep a distinct title when it adds words.
 export function cardPostText(article, lang) {
-  const title = tField(article?.title, lang).trim();
-  const summary = tField(article?.summary, lang).trim();
+  const title = withoutLinks(tField(article?.title, lang));
+  const summary = withoutLinks(tField(article?.summary, lang));
   if (!summary) return title;
   if (!title || summary === title || summary.includes(title)) return summary;
   if (title.includes(summary)) return title;
@@ -68,7 +56,29 @@ export function cardPostText(article, lang) {
 
 // The story's own source link, never this site's address.
 export function sourceLink(article) {
-  return article?.source?.url || '';
+  const link = article?.source?.url;
+  return typeof link === 'string' && webUrl(link.trim()) ? link.trim() : '';
+}
+
+export function storyImages(article, previews) {
+  const images = new Map();
+  const links = storyLinks(article);
+  links.add(previewKey(sourceLink(article)));
+  const media = Array.from(links, (url) => previews[url]);
+  if (typeof article.image === 'string' && article.image.trim()) media.unshift({ url: article.image.trim() });
+  for (const entry of media) {
+    if (!entry?.url) continue;
+    const image = webUrl(entry.url);
+    const key = image?.hostname === 'pbs.twimg.com' ? `${image.hostname}${image.pathname}` : entry.url;
+    const previous = images.get(key);
+    if (!previous || (!previous.alt && entry.alt)) images.set(key, previous ? { ...previous, alt: entry.alt } : entry);
+  }
+  return Array.from(images.values());
+}
+
+export async function loadPreviewImages(signal) {
+  const response = await fetch(`${BASE}link-previews.json`, { signal });
+  return response.ok ? response.json() : {};
 }
 
 // Copy text to the clipboard. Falls back to a hidden field when the async
@@ -82,18 +92,22 @@ export async function copyText(text) {
   } catch {
     // Fall through to the legacy path.
   }
+  const field = document.createElement('textarea');
+  const focused = document.activeElement;
   try {
-    const field = document.createElement('textarea');
     field.value = text;
     field.setAttribute('readonly', '');
-    field.style.cssText = 'position:fixed;top:0;opacity:0';
-    document.body.appendChild(field);
+    field.style.cssText = 'position:fixed;top:0;left:0;opacity:0;pointer-events:none';
+    (focused?.closest('dialog[open]') || document.body).appendChild(field);
+    field.focus({ preventScroll: true });
     field.select();
-    const copied = document.execCommand('copy');
-    field.remove();
-    return copied;
+    field.setSelectionRange(0, text.length);
+    return document.execCommand('copy');
   } catch {
     return false;
+  } finally {
+    field.remove();
+    focused?.focus({ preventScroll: true });
   }
 }
 

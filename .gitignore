@@ -1,3 +1,4 @@
 node_modules
 dist
+public/link-previews.json
 .DS_Store

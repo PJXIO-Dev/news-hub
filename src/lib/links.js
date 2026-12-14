@@ -1,0 +1,66 @@
+export function webUrl(value) {
+  if (typeof value !== 'string' || !/^https?:\/\//i.test(value)) return null;
+  try {
+    const url = new URL(value);
+    return url.username || url.password ? null : url;
+  } catch {
+    return null;
+  }
+}
+
+const X_HOSTS = new Set(['x.com', 'twitter.com', 'mobile.twitter.com', 'mobile.x.com']);
+
+export function xPostId(value) {
+  const url = webUrl(value);
+  if (!url || !X_HOSTS.has(url.hostname.replace(/^www\./, ''))) return '';
+  return /^\/(?:[\w]+|i\/web)\/status(?:es)?\/(\d+)(?:\/|$)/i.exec(url.pathname)?.[1] || '';
+}
+
+export function previewKey(value) {
+  const url = webUrl(typeof value === 'string' ? value.trim() : value);
+  if (!url) return '';
+  url.hash = '';
+  return url.href;
+}
+
+function webLinks(text) {
+  if (typeof text !== 'string') return [];
+  const links = [];
+  for (const match of text.matchAll(/(?:https?:\/\/|\bwww\.)[^\s<>"'“”‘’،؛؟。！，\p{Cf}]+/giu)) {
+    let label = match[0].replace(/[.,!?;:،؛؟。！？，]+$/u, '');
+    for (const [open, close] of [['(', ')'], ['[', ']'], ['{', '}']]) {
+      while (label.endsWith(close) && label.split(close).length > label.split(open).length) {
+        label = label.slice(0, -1);
+      }
+    }
+    const url = previewKey(/^www\./i.test(label) ? `https://${label}` : label);
+    if (url) links.push({ start: match.index, end: match.index + label.length, url });
+  }
+  return links;
+}
+
+export function withoutLinks(text) {
+  if (typeof text !== 'string') return '';
+  const links = webLinks(text);
+  if (!links.length) return text.trim();
+  let result = '';
+  let end = 0;
+  for (const link of links) {
+    result += text.slice(end, link.start);
+    end = link.end;
+  }
+  result += text.slice(end);
+  result = result.replace(/\(\s*\)|\[\s*\]|\{\s*\}|[ \t]+(?=[.,;!?،؛؟])/gu, '').trim();
+  return /[\p{L}\p{N}\p{S}]/u.test(result) ? result : '';
+}
+
+export function storyLinks(article) {
+  const fields = [article.title, article.summary];
+  const paragraphs = Array.isArray(article.paragraphs) ? article.paragraphs : Object.values(article.paragraphs || {}).flat();
+  const text = fields.flatMap((field) => typeof field === 'string' ? [field] : Object.values(field || {}));
+  for (const paragraph of paragraphs) {
+    if (typeof paragraph === 'string') text.push(paragraph);
+    else text.push(paragraph?.lead, paragraph?.body);
+  }
+  return new Set(text.flatMap((value) => webLinks(value).map(({ url }) => url)));
+}

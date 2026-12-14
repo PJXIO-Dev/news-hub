@@ -66,7 +66,6 @@ h1 { font-size: clamp(34px,4.2vw,53px); line-height: 1.22; letter-spacing: -.035
 .desk-layout { display: grid; grid-template-columns: minmax(0,1fr) minmax(220px,26%); gap: clamp(20px,2.8vw,38px); align-items: start; }
 .feed-column { min-width: 0; }
 .story-title { display: block; margin: 0; overflow: visible; overflow-wrap: anywhere; white-space: pre-line; font-size: 15px; font-weight: 400; line-height: 1.75; letter-spacing: 0; text-align: start; }
-[dir=rtl] .reader-actions svg { transform: scaleX(-1); }
 .feed-section { margin-top: 0; }
 .section-heading { gap: 9px; margin-bottom: 15px; }
 .section-icon { display: grid; place-items: center; color: var(--accent); }
@@ -95,7 +94,7 @@ h1 { font-size: clamp(34px,4.2vw,53px); line-height: 1.22; letter-spacing: -.035
 .story-card > .topic-tag { margin-top: 10px; }
 .card-text { display: block; width: 100%; margin-top: 10px; padding: 0; text-align: start; background: transparent; }
 .card-more { display: inline-flex; align-items: center; min-height: 40px; margin-top: 2px; color: var(--accent); font-size: 13.5px; font-weight: 650; }
-.card-photo-hit { display: block; cursor: pointer; }
+.card-photo-hit { display: block; width: 100%; }
 .card-photo { display: block; margin-top: 12px; }
 /* Card media fills the card width like X: tall pictures are cropped, never shrunk. Tap opens the article. */
 .card-photo img { display: block; width: 100%; height: auto; max-height: 440px; object-fit: cover; object-position: center; border-radius: 12px; }
@@ -143,11 +142,12 @@ h1 { font-size: clamp(34px,4.2vw,53px); line-height: 1.22; letter-spacing: -.035
 .reader-body p { font-size: 17px; line-height: 1.8; margin-block: 14px; white-space: pre-line; }
 .reader-player { width: fit-content; max-width: 100%; margin: 0 auto 18px; border-radius: 12px; overflow: hidden; background: #0c0a09; }
 .reader-player-video { display: block; width: auto; height: auto; max-width: 100%; max-height: 70dvh; margin-inline: auto; background: #0c0a09; }
-.reader-video { display: block; width: 100%; max-width: 550px; min-height: 420px; margin: 0 auto 18px; border: 0; border-radius: 12px; background: #0c0a09; }
 .reader-photo { display: block; margin-block: 18px; }
-.reader-photo img { display: block; width: 100%; height: auto; max-height: 70dvh; object-fit: cover; object-position: center; border-radius: 10px; }
+.reader-photo img { display: block; max-width: 100%; max-height: 70dvh; width: auto; height: auto; margin-inline: auto; border-radius: 10px; }
 .reader-actions { gap: 10px; flex-wrap: wrap; border-top: 1px solid var(--line); margin-top: 24px; padding-top: 14px; }
-.reader-actions :is(a,button) { display: flex; align-items: center; gap: 8px; min-height: 44px; color: var(--accent); background: var(--tint); border-radius: 9px; padding-inline: 14px; font-size: 14px; font-weight: 650; }
+.reader-actions :is(a, button) { display: flex; align-items: center; gap: 8px; min-height: 44px; color: var(--accent); background: var(--tint); border-radius: 9px; padding-inline: 14px; font-size: 14px; font-weight: 650; }
+[dir=rtl] .reader-actions a svg { transform: scaleX(-1); }
+.reader-share-status { color: var(--muted); font-size: 13px; }
 @media(max-width: 760px) {
   .mast-inner { gap: 8px; min-height: 62px; }
   .brand { font-size: 20px; gap: 7px; }

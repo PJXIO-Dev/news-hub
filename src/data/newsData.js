@@ -22,7 +22,7 @@ export const UI_COPY = {
     unread: 'Unread', close: 'Close', noStories: 'No recent stories in this topic.',
     updated: 'Last updated', loading: 'Loading the latest stories…', loadError: 'Could not load the news.',
     retry: 'Try again', readAtSource: 'Read at source', share: 'Share', copyLink: 'Copy source link', copied: 'Link copied',
-    shareError: 'Could not share this story.', dark: 'Dark theme', light: 'Light theme', by: 'By',
+    shareError: 'Could not copy the link.', dark: 'Dark theme', light: 'Light theme', by: 'By',
     dockHome: 'Home', dockVideo: 'Video', noVideos: 'No video stories right now.',
   },
   ar: {
@@ -34,7 +34,7 @@ export const UI_COPY = {
     unread: 'غير مقروءة', close: 'إغلاق', noStories: 'لا توجد أخبار حديثة في هذا التصنيف.',
     updated: 'آخر تحديث', loading: 'جارٍ تحميل أحدث الأخبار…', loadError: 'تعذّر تحميل الأخبار.',
     retry: 'إعادة المحاولة', readAtSource: 'قراءة الخبر من المصدر', share: 'مشاركة', copyLink: 'نسخ رابط المصدر', copied: 'تم نسخ الرابط',
-    shareError: 'تعذّرت مشاركة الخبر.', dark: 'الوضع الداكن', light: 'الوضع الفاتح', by: 'بقلم',
+    shareError: 'تعذّر نسخ الرابط.', dark: 'الوضع الداكن', light: 'الوضع الفاتح', by: 'بقلم',
     dockHome: 'الرئيسية', dockVideo: 'فيديو', noVideos: 'لا توجد أخبار فيديو الآن.',
   },
 };
