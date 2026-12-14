@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T18:58:44+03:00",
+  "lastUpdated": "2026-12-14T21:58:11+03:00",
   "alerts": [
     {
       "id": "a-2132493770096861270",
@@ -131,6 +131,1329 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-20261214-2200-kitco-live",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,668.30 an ounce, down $61.50 (-1.65%)",
+        "ar": "Gold at $3,668.30 an ounce, down $61.50 (-1.65%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 14 2026 13:55 NY time (last updated 1:55 p.m. EST = 9:55 PM Riyadh): $3,668.30/oz, -61.50 (-1.65%); ask 3,670.30; $117.94/g (-1.98). Day's range 3,653.70–3,748.60. Converted at the 3.75 SAR peg: SAR 13,756.13/oz (-230.63) and SAR 442.28/g.",
+        "ar": "Kitco spot bid, Dec 14 2026 13:55 NY time (last updated 1:55 p.m. EST = 9:55 PM Riyadh): $3,668.30/oz, -61.50 (-1.65%); ask 3,670.30; $117.94/g (-1.98). Day's range 3,653.70–3,748.60. Converted at the 3.75 SAR peg: SAR 13,756.13/oz (-230.63) and SAR 442.28/g."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "Kitco"
+        },
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-14T18:55:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132549720614817819",
+      "category": "politics",
+      "title": {
+        "en": "سماع دوي 6 انفجارات على الأقل في صنعاء و5 في ذمار.. ومراسل العربية: غارات مستمرة على تجمعات لمليشيات الحوثي في جبهة صبر بتعز\n\n🔴 مصادر من صنعاء قالت إنه تم سماع دوي انفجارات\n\n🔴 مصادر العربية أكدت سماع دوي 6 انفجارات على الأقل في أنحاء متفرقة من صنعاء\n\n🔴 مراسل العربية يقول إن غارات مستمرة على تجمعات لمليشيات الحوثي في جبهة صبر بتعز\n\n🔴 سكان في ذمار باليمن قالوا إنه تم سماع دوي 5 انفجارات بالتزامن مع تحليق للطيران الحربي\n\n#العربية",
+        "ar": "سماع دوي 6 انفجارات على الأقل في صنعاء و5 في ذمار.. ومراسل العربية: غارات مستمرة على تجمعات لمليشيات الحوثي في جبهة صبر بتعز\n\n🔴 مصادر من صنعاء قالت إنه تم سماع دوي انفجارات\n\n🔴 مصادر العربية أكدت سماع دوي 6 انفجارات على الأقل في أنحاء متفرقة من صنعاء\n\n🔴 مراسل العربية يقول إن غارات مستمرة على تجمعات لمليشيات الحوثي في جبهة صبر بتعز\n\n🔴 سكان في ذمار باليمن قالوا إنه تم سماع دوي 5 انفجارات بالتزامن مع تحليق للطيران الحربي\n\n#العربية"
+      },
+      "summary": {
+        "en": "سماع دوي 6 انفجارات على الأقل في صنعاء و5 في ذمار.. ومراسل العربية: غارات مستمرة على تجمعات لمليشيات الحوثي في جبهة صبر بتعز\n\n🔴 مصادر من صنعاء قالت إنه تم سماع دوي انفجارات\n\n🔴 مصادر العربية أكدت سماع دوي 6 انفجارات على الأقل في أنحاء متفرقة من صنعاء\n\n🔴 مراسل العربية يقول إن غارات مستمرة على تجمعات لمليشيات الحوثي في جبهة صبر بتعز\n\n🔴 سكان في ذمار باليمن قالوا إنه تم سماع دوي 5 انفجارات بالتزامن مع تحليق للطيران الحربي\n\n#العربية",
+        "ar": "سماع دوي 6 انفجارات على الأقل في صنعاء و5 في ذمار.. ومراسل العربية: غارات مستمرة على تجمعات لمليشيات الحوثي في جبهة صبر بتعز\n\n🔴 مصادر من صنعاء قالت إنه تم سماع دوي انفجارات\n\n🔴 مصادر العربية أكدت سماع دوي 6 انفجارات على الأقل في أنحاء متفرقة من صنعاء\n\n🔴 مراسل العربية يقول إن غارات مستمرة على تجمعات لمليشيات الحوثي في جبهة صبر بتعز\n\n🔴 سكان في ذمار باليمن قالوا إنه تم سماع دوي 5 انفجارات بالتزامن مع تحليق للطيران الحربي\n\n#العربية"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya",
+          "ar": "X · @AlArabiya"
+        },
+        "url": "https://x.com/AlArabiya/status/2132549720614817819"
+      },
+      "publishedAt": "2026-12-14T18:54:08Z",
+      "image": "https://pbs.twimg.com/media/HZhWnMkWwAAoeeS.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132549311473025400",
+      "category": "tech",
+      "title": {
+        "en": "عمالقة Wide Fold 🔥\n\n🔴Pura X Max\n📏11.2mm-229g\n📱5.4_7.7 120Hz\n⚙️Kirin 9030 Pro\n📷50MP-12MP\n🔭50MP 3.5x\n🔋5300-66W\n🔝Pen-IP59-Kunlun2\n✨HUAWEI AI\n\n🟢 Fold8\n📏9.7mm-201g\n📱5.5_7.6 120Hz\n⚙️8 Elite Gen 5\n📷50MP-50MP\n🔋4800-45W\n🔝IP48 \n✨Galaxy AI\n\n#HUAWEIPuraXMax 🆚 #GalaxyZFold8 https://t.co/k8w8Iz9xBe",
+        "ar": "عمالقة Wide Fold 🔥\n\n🔴Pura X Max\n📏11.2mm-229g\n📱5.4_7.7 120Hz\n⚙️Kirin 9030 Pro\n📷50MP-12MP\n🔭50MP 3.5x\n🔋5300-66W\n🔝Pen-IP59-Kunlun2\n✨HUAWEI AI\n\n🟢 Fold8\n📏9.7mm-201g\n📱5.5_7.6 120Hz\n⚙️8 Elite Gen 5\n📷50MP-50MP\n🔋4800-45W\n🔝IP48 \n✨Galaxy AI\n\n#HUAWEIPuraXMax 🆚 #GalaxyZFold8 https://t.co/k8w8Iz9xBe"
+      },
+      "summary": {
+        "en": "عمالقة Wide Fold 🔥\n\n🔴Pura X Max\n📏11.2mm-229g\n📱5.4_7.7 120Hz\n⚙️Kirin 9030 Pro\n📷50MP-12MP\n🔭50MP 3.5x\n🔋5300-66W\n🔝Pen-IP59-Kunlun2\n✨HUAWEI AI\n\n🟢 Fold8\n📏9.7mm-201g\n📱5.5_7.6 120Hz\n⚙️8 Elite Gen 5\n📷50MP-50MP\n🔋4800-45W\n🔝IP48 \n✨Galaxy AI\n\n#HUAWEIPuraXMax 🆚 #GalaxyZFold8 https://t.co/k8w8Iz9xBe",
+        "ar": "عمالقة Wide Fold 🔥\n\n🔴Pura X Max\n📏11.2mm-229g\n📱5.4_7.7 120Hz\n⚙️Kirin 9030 Pro\n📷50MP-12MP\n🔭50MP 3.5x\n🔋5300-66W\n🔝Pen-IP59-Kunlun2\n✨HUAWEI AI\n\n🟢 Fold8\n📏9.7mm-201g\n📱5.5_7.6 120Hz\n⚙️8 Elite Gen 5\n📷50MP-50MP\n🔋4800-45W\n🔝IP48 \n✨Galaxy AI\n\n#HUAWEIPuraXMax 🆚 #GalaxyZFold8 https://t.co/k8w8Iz9xBe"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiAndroid",
+          "ar": "X · @SaudiAndroid"
+        },
+        "url": "https://x.com/SaudiAndroid/status/2132549311473025400"
+      },
+      "publishedAt": "2026-12-14T18:52:31Z",
+      "image": "https://pbs.twimg.com/media/HZhVhbCXQAAmcPL.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132548854658871587",
+      "category": "tech",
+      "title": {
+        "en": "The UK CMA imposes an interim order requiring Meta to keep rival AI agents on WhatsApp as it probes whether the company is favouring its own AI tools on the app (Unnamalai L / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "The UK CMA imposes an interim order requiring Meta to keep rival AI agents on WhatsApp as it probes whether the company is favouring its own AI tools on the app (Unnamalai L / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "The UK CMA imposes an interim order requiring Meta to keep rival AI agents on WhatsApp as it probes whether the company is favouring its own AI tools on the app (Unnamalai L / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "The UK CMA imposes an interim order requiring Meta to keep rival AI agents on WhatsApp as it probes whether the company is favouring its own AI tools on the app (Unnamalai L / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132548854658871587"
+      },
+      "publishedAt": "2026-12-14T18:50:42Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132548735767036077",
+      "category": "ai",
+      "title": {
+        "en": "Use your computer at the speed of thought.\n\nhttps://t.co/qKmToHng49",
+        "ar": "Use your computer at the speed of thought.\n\nhttps://t.co/qKmToHng49"
+      },
+      "summary": {
+        "en": "Use your computer at the speed of thought.\n\nhttps://t.co/qKmToHng49",
+        "ar": "Use your computer at the speed of thought.\n\nhttps://t.co/qKmToHng49"
+      },
+      "source": {
+        "name": {
+          "en": "X · @OpenAI",
+          "ar": "X · @OpenAI"
+        },
+        "url": "https://x.com/OpenAI/status/2132548735767036077"
+      },
+      "publishedAt": "2026-12-14T18:50:14Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132548701281309136",
+      "category": "economy",
+      "title": {
+        "en": "The European Central Bank endorsed the appointment of Pablo Hernandez de Cos as its next president, the Governing Council said. https://t.co/9z1wwYKkH4",
+        "ar": "The European Central Bank endorsed the appointment of Pablo Hernandez de Cos as its next president, the Governing Council said. https://t.co/9z1wwYKkH4"
+      },
+      "summary": {
+        "en": "The European Central Bank endorsed the appointment of Pablo Hernandez de Cos as its next president, the Governing Council said. https://t.co/9z1wwYKkH4",
+        "ar": "The European Central Bank endorsed the appointment of Pablo Hernandez de Cos as its next president, the Governing Council said. https://t.co/9z1wwYKkH4"
+      },
+      "source": {
+        "name": {
+          "en": "X · @business",
+          "ar": "X · @business"
+        },
+        "url": "https://x.com/business/status/2132548701281309136"
+      },
+      "publishedAt": "2026-12-14T18:50:05Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132548643102011546",
+      "category": "politics",
+      "title": {
+        "en": "الشارع الإيراني يتحرك مدفوعا بضغط الحصار.. وترمب يلمح بضربة جديدة على إيران\n#الحدث https://t.co/9TMKvrSpkh",
+        "ar": "الشارع الإيراني يتحرك مدفوعا بضغط الحصار.. وترمب يلمح بضربة جديدة على إيران\n#الحدث https://t.co/9TMKvrSpkh"
+      },
+      "summary": {
+        "en": "الشارع الإيراني يتحرك مدفوعا بضغط الحصار.. وترمب يلمح بضربة جديدة على إيران\n#الحدث https://t.co/9TMKvrSpkh",
+        "ar": "الشارع الإيراني يتحرك مدفوعا بضغط الحصار.. وترمب يلمح بضربة جديدة على إيران\n#الحدث https://t.co/9TMKvrSpkh"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlHadath",
+          "ar": "X · @AlHadath"
+        },
+        "url": "https://x.com/AlHadath/status/2132548643102011546"
+      },
+      "publishedAt": "2026-12-14T18:49:52Z",
+      "image": "https://pbs.twimg.com/media/HZhVr9MWkAAqpPH.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132547597873058298",
+      "category": "politics",
+      "title": {
+        "en": "عاجل | المستشار الألماني: نحن مستعدون لمفاوضات جادة وننتظر الآن أن تجلس روسيا إلى طاولة المفاوضات",
+        "ar": "عاجل | المستشار الألماني: نحن مستعدون لمفاوضات جادة وننتظر الآن أن تجلس روسيا إلى طاولة المفاوضات"
+      },
+      "summary": {
+        "en": "عاجل | المستشار الألماني: نحن مستعدون لمفاوضات جادة وننتظر الآن أن تجلس روسيا إلى طاولة المفاوضات",
+        "ar": "عاجل | المستشار الألماني: نحن مستعدون لمفاوضات جادة وننتظر الآن أن تجلس روسيا إلى طاولة المفاوضات"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AJABreaking",
+          "ar": "X · @AJABreaking"
+        },
+        "url": "https://x.com/AJABreaking/status/2132547597873058298"
+      },
+      "publishedAt": "2026-12-14T18:45:42Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132547540184715741",
+      "category": "saudi",
+      "title": {
+        "en": "بعد ختام كلمته عبر الفيديو..\nالرئيس الأميركي ترمب لـ #ولي_العهد: محمد، كن بخير. نحن معك https://t.co/jowDwTuxMj",
+        "ar": "بعد ختام كلمته عبر الفيديو..\nالرئيس الأميركي ترمب لـ #ولي_العهد: محمد، كن بخير. نحن معك https://t.co/jowDwTuxMj"
+      },
+      "summary": {
+        "en": "بعد ختام كلمته عبر الفيديو..\nالرئيس الأميركي ترمب لـ #ولي_العهد: محمد، كن بخير. نحن معك https://t.co/jowDwTuxMj",
+        "ar": "بعد ختام كلمته عبر الفيديو..\nالرئيس الأميركي ترمب لـ #ولي_العهد: محمد، كن بخير. نحن معك https://t.co/jowDwTuxMj"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya_KSA",
+          "ar": "X · @AlArabiya_KSA"
+        },
+        "url": "https://x.com/AlArabiya_KSA/status/2132547540184715741"
+      },
+      "publishedAt": "2026-12-14T18:45:29Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132547512749694977/img/icELGPqzS9pp9xuY.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132547512749694977/vid/avc1/720x1280/maX49zF92oEHTDvY.mp4?tag=16"
+    },
+    {
+      "id": "s-2132547515358531637",
+      "category": "economy",
+      "title": {
+        "en": "رويترز: العراق يوقف تدفق النفط الخام عبر خط كركوك - جيهان إلى تركيا بسبب تسرب\n\n🔴 وكالة رويترز للأنباء تقول إن العراق يوقف تدفق النفط الخام عبر خط كركوك - جيهان إلى تركيا بسبب تسرب\n\n🔴الخطوة جاءت بشكل مؤقت بسبب تسرب في الأنبوب بمنطقة الفتحة في صلاح الدين وفق تقارير صحفية\n\n🔴 وزارة النفط العراقية كانت أعادت تشغيل خط الأنابيب القديم لتصدير النفط إلى تركيا عقب توقف دام 12 عاماً\n\n#العربية",
+        "ar": "رويترز: العراق يوقف تدفق النفط الخام عبر خط كركوك - جيهان إلى تركيا بسبب تسرب\n\n🔴 وكالة رويترز للأنباء تقول إن العراق يوقف تدفق النفط الخام عبر خط كركوك - جيهان إلى تركيا بسبب تسرب\n\n🔴الخطوة جاءت بشكل مؤقت بسبب تسرب في الأنبوب بمنطقة الفتحة في صلاح الدين وفق تقارير صحفية\n\n🔴 وزارة النفط العراقية كانت أعادت تشغيل خط الأنابيب القديم لتصدير النفط إلى تركيا عقب توقف دام 12 عاماً\n\n#العربية"
+      },
+      "summary": {
+        "en": "رويترز: العراق يوقف تدفق النفط الخام عبر خط كركوك - جيهان إلى تركيا بسبب تسرب\n\n🔴 وكالة رويترز للأنباء تقول إن العراق يوقف تدفق النفط الخام عبر خط كركوك - جيهان إلى تركيا بسبب تسرب\n\n🔴الخطوة جاءت بشكل مؤقت بسبب تسرب في الأنبوب بمنطقة الفتحة في صلاح الدين وفق تقارير صحفية\n\n🔴 وزارة النفط العراقية كانت أعادت تشغيل خط الأنابيب القديم لتصدير النفط إلى تركيا عقب توقف دام 12 عاماً\n\n#العربية",
+        "ar": "رويترز: العراق يوقف تدفق النفط الخام عبر خط كركوك - جيهان إلى تركيا بسبب تسرب\n\n🔴 وكالة رويترز للأنباء تقول إن العراق يوقف تدفق النفط الخام عبر خط كركوك - جيهان إلى تركيا بسبب تسرب\n\n🔴الخطوة جاءت بشكل مؤقت بسبب تسرب في الأنبوب بمنطقة الفتحة في صلاح الدين وفق تقارير صحفية\n\n🔴 وزارة النفط العراقية كانت أعادت تشغيل خط الأنابيب القديم لتصدير النفط إلى تركيا عقب توقف دام 12 عاماً\n\n#العربية"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya",
+          "ar": "X · @AlArabiya"
+        },
+        "url": "https://x.com/AlArabiya/status/2132547515358531637"
+      },
+      "publishedAt": "2026-12-14T18:45:23Z",
+      "image": "https://pbs.twimg.com/media/HZhUo7cW0AAkkUM.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132547443803795552",
+      "category": "economy",
+      "title": {
+        "en": "An oil tanker was struck in the Middle East for the second time since early October, a sign of Tehran’s repeated attacks on shipping that are seeking to disrupt energy flows in the region. https://t.co/CLSZzEcbLX",
+        "ar": "An oil tanker was struck in the Middle East for the second time since early October, a sign of Tehran’s repeated attacks on shipping that are seeking to disrupt energy flows in the region. https://t.co/CLSZzEcbLX"
+      },
+      "summary": {
+        "en": "An oil tanker was struck in the Middle East for the second time since early October, a sign of Tehran’s repeated attacks on shipping that are seeking to disrupt energy flows in the region. https://t.co/CLSZzEcbLX",
+        "ar": "An oil tanker was struck in the Middle East for the second time since early October, a sign of Tehran’s repeated attacks on shipping that are seeking to disrupt energy flows in the region. https://t.co/CLSZzEcbLX"
+      },
+      "source": {
+        "name": {
+          "en": "X · @business",
+          "ar": "X · @business"
+        },
+        "url": "https://x.com/business/status/2132547443803795552"
+      },
+      "publishedAt": "2026-12-14T18:45:06Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132547046670262732",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🚨🚨 عاجل — التلغراف :\n\nيزداد الشعور بأن عائلة غلايزر أقرب من أي وقت مضى إلى بيع مانشستر يونايتد بالكامل!!!!!\n\n😱😱😱😱😱😱😱😱😱😱❌❌❌❌❌❌ https://t.co/eF7G1Myiwp",
+        "ar": "🚨🚨🚨🚨🚨🚨 عاجل — التلغراف :\n\nيزداد الشعور بأن عائلة غلايزر أقرب من أي وقت مضى إلى بيع مانشستر يونايتد بالكامل!!!!!\n\n😱😱😱😱😱😱😱😱😱😱❌❌❌❌❌❌ https://t.co/eF7G1Myiwp"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🚨🚨 عاجل — التلغراف :\n\nيزداد الشعور بأن عائلة غلايزر أقرب من أي وقت مضى إلى بيع مانشستر يونايتد بالكامل!!!!!\n\n😱😱😱😱😱😱😱😱😱😱❌❌❌❌❌❌ https://t.co/eF7G1Myiwp",
+        "ar": "🚨🚨🚨🚨🚨🚨 عاجل — التلغراف :\n\nيزداد الشعور بأن عائلة غلايزر أقرب من أي وقت مضى إلى بيع مانشستر يونايتد بالكامل!!!!!\n\n😱😱😱😱😱😱😱😱😱😱❌❌❌❌❌❌ https://t.co/eF7G1Myiwp"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2132547046670262732"
+      },
+      "publishedAt": "2026-12-14T18:43:31Z",
+      "image": "https://pbs.twimg.com/media/HZhUO4DWwAAyTLp.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132545525346107408",
+      "category": "saudi",
+      "title": {
+        "en": "سمو #ولي_العهد يشارك -عبر الاتصال المرئي- في الجلسة الافتتاحية لأعمال قمة قادة دول مجموعة العشرين (G20) المنعقدة بمدينة ميامي في الولايات المتحدة الأمريكية.\n#واس https://t.co/udFN106pji",
+        "ar": "سمو #ولي_العهد يشارك -عبر الاتصال المرئي- في الجلسة الافتتاحية لأعمال قمة قادة دول مجموعة العشرين (G20) المنعقدة بمدينة ميامي في الولايات المتحدة الأمريكية.\n#واس https://t.co/udFN106pji"
+      },
+      "summary": {
+        "en": "سمو #ولي_العهد يشارك -عبر الاتصال المرئي- في الجلسة الافتتاحية لأعمال قمة قادة دول مجموعة العشرين (G20) المنعقدة بمدينة ميامي في الولايات المتحدة الأمريكية.\n#واس https://t.co/udFN106pji",
+        "ar": "سمو #ولي_العهد يشارك -عبر الاتصال المرئي- في الجلسة الافتتاحية لأعمال قمة قادة دول مجموعة العشرين (G20) المنعقدة بمدينة ميامي في الولايات المتحدة الأمريكية.\n#واس https://t.co/udFN106pji"
+      },
+      "source": {
+        "name": {
+          "en": "X · @spagov",
+          "ar": "X · @spagov"
+        },
+        "url": "https://x.com/spagov/status/2132545525346107408"
+      },
+      "publishedAt": "2026-12-14T18:37:28Z",
+      "image": "https://pbs.twimg.com/media/HZhSussXMAAN-YZ.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132545164745023812",
+      "category": "tech",
+      "title": {
+        "en": "Apple delays the public release of Siri Recap and Live Rewind to \"refine them and address feedback\" following privacy concerns about the features (@vicmsong / The Verge)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Apple delays the public release of Siri Recap and Live Rewind to \"refine them and address feedback\" following privacy concerns about the features (@vicmsong / The Verge)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Apple delays the public release of Siri Recap and Live Rewind to \"refine them and address feedback\" following privacy concerns about the features (@vicmsong / The Verge)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Apple delays the public release of Siri Recap and Live Rewind to \"refine them and address feedback\" following privacy concerns about the features (@vicmsong / The Verge)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132545164745023812"
+      },
+      "publishedAt": "2026-12-14T18:36:02Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132543996010348708",
+      "category": "saudi",
+      "title": {
+        "en": "الهيئة الملكية لمدينة الرياض تكشف تفاصيل القرعة الإلكترونية للسنة الثانية من برنامج التوازن العقاري:\n\n• إعلان النتائج غدًا الثلاثاء 15 ديسمبر، عند الساعة السادسة مساءً.\n\n• القرعة تشمل المتقدمين المستوفين لشروط الأهلية والضوابط المعتمدة.\n\n• تكافؤ الفرص بين جميع المؤهلين، بصرف النظر عن أسبقية التسجيل.\n\n• إشراف لجنة تضم ممثلين عن 5 جهات حكومية لضمان حوكمة الإجراءات وموثوقيتها.\n\n• إتاحة الاطلاع على تفاصيل الأراضي المخصصة ومواقعها ومساحاتها عبر المنصة بعد إعلان النتائج.\n\n• إتاحة الموافقة على العقود حتى نهاية يوم الأحد 20 ديسمبر 2026.\n\n• رفض العقد أو انتهاء مهلة قبوله دون استكمال الإجراء يؤدي إلى إلغاء تخصيص الأرض، وعدم استفادة المتقدم من البرنامج مرة أخرى.\n\n-",
+        "ar": "الهيئة الملكية لمدينة الرياض تكشف تفاصيل القرعة الإلكترونية للسنة الثانية من برنامج التوازن العقاري:\n\n• إعلان النتائج غدًا الثلاثاء 15 ديسمبر، عند الساعة السادسة مساءً.\n\n• القرعة تشمل المتقدمين المستوفين لشروط الأهلية والضوابط المعتمدة.\n\n• تكافؤ الفرص بين جميع المؤهلين، بصرف النظر عن أسبقية التسجيل.\n\n• إشراف لجنة تضم ممثلين عن 5 جهات حكومية لضمان حوكمة الإجراءات وموثوقيتها.\n\n• إتاحة الاطلاع على تفاصيل الأراضي المخصصة ومواقعها ومساحاتها عبر المنصة بعد إعلان النتائج.\n\n• إتاحة الموافقة على العقود حتى نهاية يوم الأحد 20 ديسمبر 2026.\n\n• رفض العقد أو انتهاء مهلة قبوله دون استكمال الإجراء يؤدي إلى إلغاء تخصيص الأرض، وعدم استفادة المتقدم من البرنامج مرة أخرى.\n\n-"
+      },
+      "summary": {
+        "en": "الهيئة الملكية لمدينة الرياض تكشف تفاصيل القرعة الإلكترونية للسنة الثانية من برنامج التوازن العقاري:\n\n• إعلان النتائج غدًا الثلاثاء 15 ديسمبر، عند الساعة السادسة مساءً.\n\n• القرعة تشمل المتقدمين المستوفين لشروط الأهلية والضوابط المعتمدة.\n\n• تكافؤ الفرص بين جميع المؤهلين، بصرف النظر عن أسبقية التسجيل.\n\n• إشراف لجنة تضم ممثلين عن 5 جهات حكومية لضمان حوكمة الإجراءات وموثوقيتها.\n\n• إتاحة الاطلاع على تفاصيل الأراضي المخصصة ومواقعها ومساحاتها عبر المنصة بعد إعلان النتائج.\n\n• إتاحة الموافقة على العقود حتى نهاية يوم الأحد 20 ديسمبر 2026.\n\n• رفض العقد أو انتهاء مهلة قبوله دون استكمال الإجراء يؤدي إلى إلغاء تخصيص الأرض، وعدم استفادة المتقدم من البرنامج مرة أخرى.\n\n-",
+        "ar": "الهيئة الملكية لمدينة الرياض تكشف تفاصيل القرعة الإلكترونية للسنة الثانية من برنامج التوازن العقاري:\n\n• إعلان النتائج غدًا الثلاثاء 15 ديسمبر، عند الساعة السادسة مساءً.\n\n• القرعة تشمل المتقدمين المستوفين لشروط الأهلية والضوابط المعتمدة.\n\n• تكافؤ الفرص بين جميع المؤهلين، بصرف النظر عن أسبقية التسجيل.\n\n• إشراف لجنة تضم ممثلين عن 5 جهات حكومية لضمان حوكمة الإجراءات وموثوقيتها.\n\n• إتاحة الاطلاع على تفاصيل الأراضي المخصصة ومواقعها ومساحاتها عبر المنصة بعد إعلان النتائج.\n\n• إتاحة الموافقة على العقود حتى نهاية يوم الأحد 20 ديسمبر 2026.\n\n• رفض العقد أو انتهاء مهلة قبوله دون استكمال الإجراء يؤدي إلى إلغاء تخصيص الأرض، وعدم استفادة المتقدم من البرنامج مرة أخرى.\n\n-"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132543996010348708"
+      },
+      "publishedAt": "2026-12-14T18:31:24Z",
+      "image": "https://pbs.twimg.com/media/HZhKl3jW0AAXj6_.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132543826766221725",
+      "category": "tech",
+      "title": {
+        "en": "Apple releases iOS 27.3, featuring a redesigned Health app, expanded Siri AI capabilities, face unlock for iPhone Duo, Adaptive Dark Mode for Safari, and more (@apollozac / 9to5Mac)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Apple releases iOS 27.3, featuring a redesigned Health app, expanded Siri AI capabilities, face unlock for iPhone Duo, Adaptive Dark Mode for Safari, and more (@apollozac / 9to5Mac)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Apple releases iOS 27.3, featuring a redesigned Health app, expanded Siri AI capabilities, face unlock for iPhone Duo, Adaptive Dark Mode for Safari, and more (@apollozac / 9to5Mac)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Apple releases iOS 27.3, featuring a redesigned Health app, expanded Siri AI capabilities, face unlock for iPhone Duo, Adaptive Dark Mode for Safari, and more (@apollozac / 9to5Mac)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132543826766221725"
+      },
+      "publishedAt": "2026-12-14T18:30:43Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132539872615563614",
+      "category": "saudi",
+      "title": {
+        "en": "وزير الطاقة:\n\nأتحدى أن تكون هناك دولة في العالم استطاعت كما فعلت السعودية ربط 10.5 مليون مستهلك بالعدادات الذكية خلال 13 عامًا.\n\n- https://t.co/2MQLKjyyhF",
+        "ar": "وزير الطاقة:\n\nأتحدى أن تكون هناك دولة في العالم استطاعت كما فعلت السعودية ربط 10.5 مليون مستهلك بالعدادات الذكية خلال 13 عامًا.\n\n- https://t.co/2MQLKjyyhF"
+      },
+      "summary": {
+        "en": "وزير الطاقة:\n\nأتحدى أن تكون هناك دولة في العالم استطاعت كما فعلت السعودية ربط 10.5 مليون مستهلك بالعدادات الذكية خلال 13 عامًا.\n\n- https://t.co/2MQLKjyyhF",
+        "ar": "وزير الطاقة:\n\nأتحدى أن تكون هناك دولة في العالم استطاعت كما فعلت السعودية ربط 10.5 مليون مستهلك بالعدادات الذكية خلال 13 عامًا.\n\n- https://t.co/2MQLKjyyhF"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132539872615563614"
+      },
+      "publishedAt": "2026-12-14T18:15:00Z",
+      "image": "https://pbs.twimg.com/media/HZhNtScXsAALJB5.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132539521547772195",
+      "category": "sports",
+      "title": {
+        "en": "🚨🇮🇹 Italian centre back Francesco Acerbi retires from professional football with immediate effect. https://t.co/iN1M0lpn5p",
+        "ar": "🚨🇮🇹 Italian centre back Francesco Acerbi retires from professional football with immediate effect. https://t.co/iN1M0lpn5p"
+      },
+      "summary": {
+        "en": "🚨🇮🇹 Italian centre back Francesco Acerbi retires from professional football with immediate effect. https://t.co/iN1M0lpn5p",
+        "ar": "🚨🇮🇹 Italian centre back Francesco Acerbi retires from professional football with immediate effect. https://t.co/iN1M0lpn5p"
+      },
+      "source": {
+        "name": {
+          "en": "X · @FabrizioRomano",
+          "ar": "X · @FabrizioRomano"
+        },
+        "url": "https://x.com/FabrizioRomano/status/2132539521547772195"
+      },
+      "publishedAt": "2026-12-14T18:13:37Z",
+      "image": "https://pbs.twimg.com/media/HZhNYtCWsAAX2QF.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132538632330240487",
+      "category": "gold",
+      "title": {
+        "en": "Kazakhstan’s central bank will slow the pace of gold sales, with policymakers wary of offloading too much of the precious metal ahead of a potential price recovery. https://t.co/WHPIZtwKM4",
+        "ar": "Kazakhstan’s central bank will slow the pace of gold sales, with policymakers wary of offloading too much of the precious metal ahead of a potential price recovery. https://t.co/WHPIZtwKM4"
+      },
+      "summary": {
+        "en": "Kazakhstan’s central bank will slow the pace of gold sales, with policymakers wary of offloading too much of the precious metal ahead of a potential price recovery. https://t.co/WHPIZtwKM4",
+        "ar": "Kazakhstan’s central bank will slow the pace of gold sales, with policymakers wary of offloading too much of the precious metal ahead of a potential price recovery. https://t.co/WHPIZtwKM4"
+      },
+      "source": {
+        "name": {
+          "en": "X · @business",
+          "ar": "X · @business"
+        },
+        "url": "https://x.com/business/status/2132538632330240487"
+      },
+      "publishedAt": "2026-12-14T18:10:05Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132538083912392832",
+      "category": "forwife",
+      "title": {
+        "en": "Exploring the whole world with my wife.. my dream. https://t.co/LlSHOv7Dmt",
+        "ar": "Exploring the whole world with my wife.. my dream. https://t.co/LlSHOv7Dmt"
+      },
+      "summary": {
+        "en": "Exploring the whole world with my wife.. my dream. https://t.co/LlSHOv7Dmt",
+        "ar": "Exploring the whole world with my wife.. my dream. https://t.co/LlSHOv7Dmt"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2132538083912392832"
+      },
+      "publishedAt": "2026-12-14T18:07:54Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2131795853551476737/img/x9V0OA4am0_KQfgS.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2131795853551476737/vid/avc1/1078x720/EYVDKn3hl4YuFM5T.mp4"
+    },
+    {
+      "id": "s-2132537301125538196",
+      "category": "sports",
+      "title": {
+        "en": "تعديل مواعيد انطلاق 20 مباراة في الدوري السعودي للمحترفين، ضمن الجولات من 16 إلى 21، ومباراة مؤجلة من الجولة التاسعة.\n\n- https://t.co/VisQQKCcxz",
+        "ar": "تعديل مواعيد انطلاق 20 مباراة في الدوري السعودي للمحترفين، ضمن الجولات من 16 إلى 21، ومباراة مؤجلة من الجولة التاسعة.\n\n- https://t.co/VisQQKCcxz"
+      },
+      "summary": {
+        "en": "تعديل مواعيد انطلاق 20 مباراة في الدوري السعودي للمحترفين، ضمن الجولات من 16 إلى 21، ومباراة مؤجلة من الجولة التاسعة.\n\n- https://t.co/VisQQKCcxz",
+        "ar": "تعديل مواعيد انطلاق 20 مباراة في الدوري السعودي للمحترفين، ضمن الجولات من 16 إلى 21، ومباراة مؤجلة من الجولة التاسعة.\n\n- https://t.co/VisQQKCcxz"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132537301125538196"
+      },
+      "publishedAt": "2026-12-14T18:04:47Z",
+      "image": "https://pbs.twimg.com/media/HZhLXfaXIAAiQv-.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132537083780825269",
+      "category": "ai",
+      "title": {
+        "en": "It’s time: Chat and Work are now one simplified experience.\n\nYou can now go from a quick question to building a site, creating slides, or getting things done on the web, all in the same conversation.\n\nOn Instant, ChatGPT can use higher reasoning automatically for more complex tasks. You can use the slider to choose how deeply ChatGPT thinks through a task, and switch back to Instant for a follow-up.\n\nWith higher reasoning, any model can now use ChatGPT’s built-in browser and create or edit files in the cloud.\n\nRolling out starting today to ChatGPT Pro users, followed by Plus and Business users later this week, across mobile, web, and desktop.",
+        "ar": "It’s time: Chat and Work are now one simplified experience.\n\nYou can now go from a quick question to building a site, creating slides, or getting things done on the web, all in the same conversation.\n\nOn Instant, ChatGPT can use higher reasoning automatically for more complex tasks. You can use the slider to choose how deeply ChatGPT thinks through a task, and switch back to Instant for a follow-up.\n\nWith higher reasoning, any model can now use ChatGPT’s built-in browser and create or edit files in the cloud.\n\nRolling out starting today to ChatGPT Pro users, followed by Plus and Business users later this week, across mobile, web, and desktop."
+      },
+      "summary": {
+        "en": "It’s time: Chat and Work are now one simplified experience.\n\nYou can now go from a quick question to building a site, creating slides, or getting things done on the web, all in the same conversation.\n\nOn Instant, ChatGPT can use higher reasoning automatically for more complex tasks. You can use the slider to choose how deeply ChatGPT thinks through a task, and switch back to Instant for a follow-up.\n\nWith higher reasoning, any model can now use ChatGPT’s built-in browser and create or edit files in the cloud.\n\nRolling out starting today to ChatGPT Pro users, followed by Plus and Business users later this week, across mobile, web, and desktop.",
+        "ar": "It’s time: Chat and Work are now one simplified experience.\n\nYou can now go from a quick question to building a site, creating slides, or getting things done on the web, all in the same conversation.\n\nOn Instant, ChatGPT can use higher reasoning automatically for more complex tasks. You can use the slider to choose how deeply ChatGPT thinks through a task, and switch back to Instant for a follow-up.\n\nWith higher reasoning, any model can now use ChatGPT’s built-in browser and create or edit files in the cloud.\n\nRolling out starting today to ChatGPT Pro users, followed by Plus and Business users later this week, across mobile, web, and desktop."
+      },
+      "source": {
+        "name": {
+          "en": "X · @ChatGPT",
+          "ar": "X · @ChatGPT"
+        },
+        "url": "https://x.com/ChatGPT/status/2132537083780825269"
+      },
+      "publishedAt": "2026-12-14T18:03:56Z",
+      "image": "https://pbs.twimg.com/media/HZhLTYVbwAAlJFD.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132535943089242191",
+      "category": "economy",
+      "title": {
+        "en": "ثلاثية تعزز موقع السعودية في G20.. أسرع نمو وتضخم ودين بين الأقل\n\n- أعلى نمو بين دول مجموعة العشرين، عند 7.9%\n\n-  ثاني أقل معدل تضخم، عند 2.2% بالمناصفة مع فرنسا\n\n- ثالث أقل نسبة دين حكومي إلى الناتج المحلي، عند 37.3%\n\nالمؤشرات تعكس مزيجاً من تسارع النمو واستقرار الأسعار وانخفاض المديونية نسبياً مقارنة بمعظم الاقتصادات الكبرى\n\n@ekramy20 \n\nمزيد من التفاصيل في التعليقات👇",
+        "ar": "ثلاثية تعزز موقع السعودية في G20.. أسرع نمو وتضخم ودين بين الأقل\n\n- أعلى نمو بين دول مجموعة العشرين، عند 7.9%\n\n-  ثاني أقل معدل تضخم، عند 2.2% بالمناصفة مع فرنسا\n\n- ثالث أقل نسبة دين حكومي إلى الناتج المحلي، عند 37.3%\n\nالمؤشرات تعكس مزيجاً من تسارع النمو واستقرار الأسعار وانخفاض المديونية نسبياً مقارنة بمعظم الاقتصادات الكبرى\n\n@ekramy20 \n\nمزيد من التفاصيل في التعليقات👇"
+      },
+      "summary": {
+        "en": "ثلاثية تعزز موقع السعودية في G20.. أسرع نمو وتضخم ودين بين الأقل\n\n- أعلى نمو بين دول مجموعة العشرين، عند 7.9%\n\n-  ثاني أقل معدل تضخم، عند 2.2% بالمناصفة مع فرنسا\n\n- ثالث أقل نسبة دين حكومي إلى الناتج المحلي، عند 37.3%\n\nالمؤشرات تعكس مزيجاً من تسارع النمو واستقرار الأسعار وانخفاض المديونية نسبياً مقارنة بمعظم الاقتصادات الكبرى\n\n@ekramy20 \n\nمزيد من التفاصيل في التعليقات👇",
+        "ar": "ثلاثية تعزز موقع السعودية في G20.. أسرع نمو وتضخم ودين بين الأقل\n\n- أعلى نمو بين دول مجموعة العشرين، عند 7.9%\n\n-  ثاني أقل معدل تضخم، عند 2.2% بالمناصفة مع فرنسا\n\n- ثالث أقل نسبة دين حكومي إلى الناتج المحلي، عند 37.3%\n\nالمؤشرات تعكس مزيجاً من تسارع النمو واستقرار الأسعار وانخفاض المديونية نسبياً مقارنة بمعظم الاقتصادات الكبرى\n\n@ekramy20 \n\nمزيد من التفاصيل في التعليقات👇"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aleqtisadiah",
+          "ar": "X · @aleqtisadiah"
+        },
+        "url": "https://x.com/aleqtisadiah/status/2132535943089242191"
+      },
+      "publishedAt": "2026-12-14T17:59:24Z",
+      "image": "https://pbs.twimg.com/media/HZhJ227asAAFnNV.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132535904199651558",
+      "category": "economy",
+      "title": {
+        "en": "ترمب يدرس شحن النفط الأميركي إلى الصين لتكريره https://t.co/mrpLhs3bhV",
+        "ar": "ترمب يدرس شحن النفط الأميركي إلى الصين لتكريره https://t.co/mrpLhs3bhV"
+      },
+      "summary": {
+        "en": "ترمب يدرس شحن النفط الأميركي إلى الصين لتكريره https://t.co/mrpLhs3bhV",
+        "ar": "ترمب يدرس شحن النفط الأميركي إلى الصين لتكريره https://t.co/mrpLhs3bhV"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2132535904199651558"
+      },
+      "publishedAt": "2026-12-14T17:59:14Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132534213522149429",
+      "category": "ai",
+      "title": {
+        "en": "Make your own Home Screen widgets with Claude.\n\nDescribe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date.\n\nNow in beta on iOS and Android. https://t.co/4WcUa8cwRC",
+        "ar": "Make your own Home Screen widgets with Claude.\n\nDescribe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date.\n\nNow in beta on iOS and Android. https://t.co/4WcUa8cwRC"
+      },
+      "summary": {
+        "en": "Make your own Home Screen widgets with Claude.\n\nDescribe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date.\n\nNow in beta on iOS and Android. https://t.co/4WcUa8cwRC",
+        "ar": "Make your own Home Screen widgets with Claude.\n\nDescribe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date.\n\nNow in beta on iOS and Android. https://t.co/4WcUa8cwRC"
+      },
+      "source": {
+        "name": {
+          "en": "X · @claudeai",
+          "ar": "X · @claudeai"
+        },
+        "url": "https://x.com/claudeai/status/2132534213522149429"
+      },
+      "publishedAt": "2026-12-14T17:52:31Z",
+      "image": "https://pbs.twimg.com/media/HZhJMW5W0AAMiv2.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132533358060028391",
+      "category": "tech",
+      "title": {
+        "en": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive and other services.\nhttps://t.co/WgcWgOPz83",
+        "ar": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive and other services.\nhttps://t.co/WgcWgOPz83"
+      },
+      "summary": {
+        "en": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive and other services.\nhttps://t.co/WgcWgOPz83",
+        "ar": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive and other services.\nhttps://t.co/WgcWgOPz83"
+      },
+      "source": {
+        "name": {
+          "en": "X · @TechCrunch",
+          "ar": "X · @TechCrunch"
+        },
+        "url": "https://x.com/TechCrunch/status/2132533358060028391"
+      },
+      "publishedAt": "2026-12-14T17:49:07Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132532933902905847",
+      "category": "politics",
+      "title": {
+        "en": "سوريا:\n\nالقبض على القيادي في تنظيم داعش \"سليمان العقال\"، المقرب من أبو بكر البغدادي.\n\n• ارتبط بجرائم التنظيم، أبرزها إحراق الطيار الأردني معاذ الكساسبة.\n\n- https://t.co/InXKFokOCU",
+        "ar": "سوريا:\n\nالقبض على القيادي في تنظيم داعش \"سليمان العقال\"، المقرب من أبو بكر البغدادي.\n\n• ارتبط بجرائم التنظيم، أبرزها إحراق الطيار الأردني معاذ الكساسبة.\n\n- https://t.co/InXKFokOCU"
+      },
+      "summary": {
+        "en": "سوريا:\n\nالقبض على القيادي في تنظيم داعش \"سليمان العقال\"، المقرب من أبو بكر البغدادي.\n\n• ارتبط بجرائم التنظيم، أبرزها إحراق الطيار الأردني معاذ الكساسبة.\n\n- https://t.co/InXKFokOCU",
+        "ar": "سوريا:\n\nالقبض على القيادي في تنظيم داعش \"سليمان العقال\"، المقرب من أبو بكر البغدادي.\n\n• ارتبط بجرائم التنظيم، أبرزها إحراق الطيار الأردني معاذ الكساسبة.\n\n- https://t.co/InXKFokOCU"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132532933902905847"
+      },
+      "publishedAt": "2026-12-14T17:47:26Z",
+      "image": "https://pbs.twimg.com/media/HZhHHnSWoAAoyaF.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132530146477556102",
+      "category": "ai",
+      "title": {
+        "en": "New Amazon paper finds that AI coding agents write far more code than tasks need, and telling a coding agent to make the minimal change and skip unrequested tests shrinks its patch size by 40%.\n\nAgents often fix the bug, then add unrequested tests and documentation on top. https://t.co/sf5FwxZCT1",
+        "ar": "New Amazon paper finds that AI coding agents write far more code than tasks need, and telling a coding agent to make the minimal change and skip unrequested tests shrinks its patch size by 40%.\n\nAgents often fix the bug, then add unrequested tests and documentation on top. https://t.co/sf5FwxZCT1"
+      },
+      "summary": {
+        "en": "New Amazon paper finds that AI coding agents write far more code than tasks need, and telling a coding agent to make the minimal change and skip unrequested tests shrinks its patch size by 40%.\n\nAgents often fix the bug, then add unrequested tests and documentation on top. https://t.co/sf5FwxZCT1",
+        "ar": "New Amazon paper finds that AI coding agents write far more code than tasks need, and telling a coding agent to make the minimal change and skip unrequested tests shrinks its patch size by 40%.\n\nAgents often fix the bug, then add unrequested tests and documentation on top. https://t.co/sf5FwxZCT1"
+      },
+      "source": {
+        "name": {
+          "en": "X · @rohanpaul_ai",
+          "ar": "X · @rohanpaul_ai"
+        },
+        "url": "https://x.com/rohanpaul_ai/status/2132530146477556102"
+      },
+      "publishedAt": "2026-12-14T17:36:22Z",
+      "image": "https://pbs.twimg.com/media/HZhE1sxa8AA3vzG.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132529988117369126",
+      "category": "ai",
+      "title": {
+        "en": "Google announces new agentic capabilities for Gemini Live on Android and iOS, powered by its new Gemini 4 Live model, rolling out globally in 70+ languages (@technacity / 9to5Google)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Google announces new agentic capabilities for Gemini Live on Android and iOS, powered by its new Gemini 4 Live model, rolling out globally in 70+ languages (@technacity / 9to5Google)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Google announces new agentic capabilities for Gemini Live on Android and iOS, powered by its new Gemini 4 Live model, rolling out globally in 70+ languages (@technacity / 9to5Google)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Google announces new agentic capabilities for Gemini Live on Android and iOS, powered by its new Gemini 4 Live model, rolling out globally in 70+ languages (@technacity / 9to5Google)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132529988117369126"
+      },
+      "publishedAt": "2026-12-14T17:35:44Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132529680271937610",
+      "category": "forwife",
+      "title": {
+        "en": "老婆饼没有老婆，牛粪饼没有饼🍪 https://t.co/hbcPWafb9E",
+        "ar": "老婆饼没有老婆，牛粪饼没有饼🍪 https://t.co/hbcPWafb9E"
+      },
+      "summary": {
+        "en": "老婆饼没有老婆，牛粪饼没有饼🍪 https://t.co/hbcPWafb9E",
+        "ar": "老婆饼没有老婆，牛粪饼没有饼🍪 https://t.co/hbcPWafb9E"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2132529680271937610"
+      },
+      "publishedAt": "2026-12-14T17:34:30Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132529601670791168/img/84jUMWEdfL_lNNEr.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132529601670791168/vid/avc1/720x720/RnV1b7WOlLkImdd-.mp4"
+    },
+    {
+      "id": "s-2132527226063389031",
+      "category": "ai",
+      "title": {
+        "en": "🎉 Day-0 support for @FishAudio's Realtime1-Mini in vLLM-Omni!\n\nFull-duplex conversation separates turn control from speech generation. A 4.86B ATD model checks a rolling 3-second audio window every 320 ms, using playback state to decide when to interrupt, backchannel, or start https://t.co/bksUT7uOsa https://t.co/HMk9M8l0nG",
+        "ar": "🎉 Day-0 support for @FishAudio's Realtime1-Mini in vLLM-Omni!\n\nFull-duplex conversation separates turn control from speech generation. A 4.86B ATD model checks a rolling 3-second audio window every 320 ms, using playback state to decide when to interrupt, backchannel, or start https://t.co/bksUT7uOsa https://t.co/HMk9M8l0nG"
+      },
+      "summary": {
+        "en": "🎉 Day-0 support for @FishAudio's Realtime1-Mini in vLLM-Omni!\n\nFull-duplex conversation separates turn control from speech generation. A 4.86B ATD model checks a rolling 3-second audio window every 320 ms, using playback state to decide when to interrupt, backchannel, or start https://t.co/bksUT7uOsa https://t.co/HMk9M8l0nG",
+        "ar": "🎉 Day-0 support for @FishAudio's Realtime1-Mini in vLLM-Omni!\n\nFull-duplex conversation separates turn control from speech generation. A 4.86B ATD model checks a rolling 3-second audio window every 320 ms, using playback state to decide when to interrupt, backchannel, or start https://t.co/bksUT7uOsa https://t.co/HMk9M8l0nG"
+      },
+      "source": {
+        "name": {
+          "en": "X · @vllm_project",
+          "ar": "X · @vllm_project"
+        },
+        "url": "https://x.com/vllm_project/status/2132527226063389031"
+      },
+      "publishedAt": "2026-12-14T17:24:45Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132527150762999808/img/H2MyBXE3jBQK9jww.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132527150762999808/vid/avc1/1280x720/qpS95wnY_yABw_Vg.mp4?tag=16"
+    },
+    {
+      "id": "s-2132521994969055337",
+      "category": "saudi",
+      "title": {
+        "en": "اجتماع عسكري خليجي استثنائي..\n\n• رئيس هيئة الأركان العامة الفريق الأول الركن فياض الرويلي، يرأس وفد المملكة في الاجتماع الاستثنائي للجنة العسكرية العليا لرؤساء أركان القوات المسلحة بدول مجلس التعاون الخليجي، حيث تم:\n\n• بحث سبل تعزيز التكامل العسكري الخليجي.\n\n• تطوير آليات العمل العسكري المشترك بين القوات المسلحة بدول المجلس.\n\n• مواكبة تطلعات دول المجلس وتلبية متطلباتها العسكرية.\n\n-",
+        "ar": "اجتماع عسكري خليجي استثنائي..\n\n• رئيس هيئة الأركان العامة الفريق الأول الركن فياض الرويلي، يرأس وفد المملكة في الاجتماع الاستثنائي للجنة العسكرية العليا لرؤساء أركان القوات المسلحة بدول مجلس التعاون الخليجي، حيث تم:\n\n• بحث سبل تعزيز التكامل العسكري الخليجي.\n\n• تطوير آليات العمل العسكري المشترك بين القوات المسلحة بدول المجلس.\n\n• مواكبة تطلعات دول المجلس وتلبية متطلباتها العسكرية.\n\n-"
+      },
+      "summary": {
+        "en": "اجتماع عسكري خليجي استثنائي..\n\n• رئيس هيئة الأركان العامة الفريق الأول الركن فياض الرويلي، يرأس وفد المملكة في الاجتماع الاستثنائي للجنة العسكرية العليا لرؤساء أركان القوات المسلحة بدول مجلس التعاون الخليجي، حيث تم:\n\n• بحث سبل تعزيز التكامل العسكري الخليجي.\n\n• تطوير آليات العمل العسكري المشترك بين القوات المسلحة بدول المجلس.\n\n• مواكبة تطلعات دول المجلس وتلبية متطلباتها العسكرية.\n\n-",
+        "ar": "اجتماع عسكري خليجي استثنائي..\n\n• رئيس هيئة الأركان العامة الفريق الأول الركن فياض الرويلي، يرأس وفد المملكة في الاجتماع الاستثنائي للجنة العسكرية العليا لرؤساء أركان القوات المسلحة بدول مجلس التعاون الخليجي، حيث تم:\n\n• بحث سبل تعزيز التكامل العسكري الخليجي.\n\n• تطوير آليات العمل العسكري المشترك بين القوات المسلحة بدول المجلس.\n\n• مواكبة تطلعات دول المجلس وتلبية متطلباتها العسكرية.\n\n-"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132521994969055337"
+      },
+      "publishedAt": "2026-12-14T17:03:58Z",
+      "image": "https://pbs.twimg.com/media/HZg9cGUWoAACx1N.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132521556450701476",
+      "category": "ai",
+      "title": {
+        "en": "Introducing the new Gemini agent: personal, proactive & powerful, now in one continuous conversation, whether you’re typing or talking.\n\nRolling out starting today, it’s a big step towards our vision of making Gemini a universal AI assistant.\n\nWhat's new & what’s not changing 👇 https://t.co/cDhwPBCrYx",
+        "ar": "Introducing the new Gemini agent: personal, proactive & powerful, now in one continuous conversation, whether you’re typing or talking.\n\nRolling out starting today, it’s a big step towards our vision of making Gemini a universal AI assistant.\n\nWhat's new & what’s not changing 👇 https://t.co/cDhwPBCrYx"
+      },
+      "summary": {
+        "en": "Introducing the new Gemini agent: personal, proactive & powerful, now in one continuous conversation, whether you’re typing or talking.\n\nRolling out starting today, it’s a big step towards our vision of making Gemini a universal AI assistant.\n\nWhat's new & what’s not changing 👇 https://t.co/cDhwPBCrYx",
+        "ar": "Introducing the new Gemini agent: personal, proactive & powerful, now in one continuous conversation, whether you’re typing or talking.\n\nRolling out starting today, it’s a big step towards our vision of making Gemini a universal AI assistant.\n\nWhat's new & what’s not changing 👇 https://t.co/cDhwPBCrYx"
+      },
+      "source": {
+        "name": {
+          "en": "X · @GeminiApp",
+          "ar": "X · @GeminiApp"
+        },
+        "url": "https://x.com/GeminiApp/status/2132521556450701476"
+      },
+      "publishedAt": "2026-12-14T17:02:14Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132512545579884544/img/QNITD9eUpXvZHo6S.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132512545579884544/vid/avc1/720x720/UV0SDfi2jjiseXbd.mp4"
+    },
+    {
+      "id": "s-2132517717005463577",
+      "category": "forwife",
+      "title": {
+        "en": "https://t.co/OEE1TdKbeo",
+        "ar": "https://t.co/OEE1TdKbeo"
+      },
+      "summary": {
+        "en": "https://t.co/OEE1TdKbeo",
+        "ar": "https://t.co/OEE1TdKbeo"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2132517717005463577"
+      },
+      "publishedAt": "2026-12-14T16:46:58Z",
+      "image": "https://pbs.twimg.com/media/HZg5jl0W8AAs3tU.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132516286768857088",
+      "category": "forwife",
+      "title": {
+        "en": "🤣🤣🥰🥰🥰😍😍😍 https://t.co/H5zVF28qfC",
+        "ar": "🤣🤣🥰🥰🥰😍😍😍 https://t.co/H5zVF28qfC"
+      },
+      "summary": {
+        "en": "🤣🤣🥰🥰🥰😍😍😍 https://t.co/H5zVF28qfC",
+        "ar": "🤣🤣🥰🥰🥰😍😍😍 https://t.co/H5zVF28qfC"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Bubududu27",
+          "ar": "X · @Bubududu27"
+        },
+        "url": "https://x.com/Bubududu27/status/2132516286768857088"
+      },
+      "publishedAt": "2026-12-14T16:41:17Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132516267340734465/img/ORp3FcEkWrlN5h-o.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132516267340734465/vid/avc1/576x1024/emJefwPd-f3Ip4qf.mp4"
+    },
+    {
+      "id": "s-2132516083605373201",
+      "category": "saudi",
+      "title": {
+        "en": "عاجل..\n\nولي العهد:\n\nنؤكد على ضرورة عودة الملاحة البحرية في مضيق هرمز لطبيعتها.",
+        "ar": "عاجل..\n\nولي العهد:\n\nنؤكد على ضرورة عودة الملاحة البحرية في مضيق هرمز لطبيعتها."
+      },
+      "summary": {
+        "en": "عاجل..\n\nولي العهد:\n\nنؤكد على ضرورة عودة الملاحة البحرية في مضيق هرمز لطبيعتها.",
+        "ar": "عاجل..\n\nولي العهد:\n\nنؤكد على ضرورة عودة الملاحة البحرية في مضيق هرمز لطبيعتها."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132516083605373201"
+      },
+      "publishedAt": "2026-12-14T16:40:29Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132514286173823330",
+      "category": "politics",
+      "title": {
+        "en": "ترمب: \n\nلن نسمح لإيران بحيازة سلاح نووي.",
+        "ar": "ترمب: \n\nلن نسمح لإيران بحيازة سلاح نووي."
+      },
+      "summary": {
+        "en": "ترمب: \n\nلن نسمح لإيران بحيازة سلاح نووي.",
+        "ar": "ترمب: \n\nلن نسمح لإيران بحيازة سلاح نووي."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132514286173823330"
+      },
+      "publishedAt": "2026-12-14T16:33:20Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132509371292963090",
+      "category": "forwife",
+      "title": {
+        "en": "that can make flowers bloom when you kiss it..  https://t.co/KeRCQednju",
+        "ar": "that can make flowers bloom when you kiss it..  https://t.co/KeRCQednju"
+      },
+      "summary": {
+        "en": "that can make flowers bloom when you kiss it..  https://t.co/KeRCQednju",
+        "ar": "that can make flowers bloom when you kiss it..  https://t.co/KeRCQednju"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2132509371292963090"
+      },
+      "publishedAt": "2026-12-14T16:13:48Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129592542089867264/img/lL4loS-6zsRcjKKU.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2129592542089867264/vid/avc1/952x718/dpqZ9mKrBxCXDOEA.mp4"
+    },
     {
       "id": "s-2132504995429773795",
       "category": "economy",
@@ -13610,144 +14933,6 @@
       "comments": []
     },
     {
-      "id": "s-2131462883490066759",
-      "category": "ai",
-      "title": {
-        "en": "If you haven't tried Kimi K3.1, I assure you it's the best open model I've used. Period.\n\nIt's a 2.8-trillion-parameter monster, with 104 billion active parameters per token.\n\nIt's hosted in several places, but I've been using it from Nebius Token Factory. https://t.co/JkClDD0eGg",
-        "ar": "If you haven't tried Kimi K3.1, I assure you it's the best open model I've used. Period.\n\nIt's a 2.8-trillion-parameter monster, with 104 billion active parameters per token.\n\nIt's hosted in several places, but I've been using it from Nebius Token Factory. https://t.co/JkClDD0eGg"
-      },
-      "summary": {
-        "en": "If you haven't tried Kimi K3.1, I assure you it's the best open model I've used. Period.\n\nIt's a 2.8-trillion-parameter monster, with 104 billion active parameters per token.\n\nIt's hosted in several places, but I've been using it from Nebius Token Factory. https://t.co/JkClDD0eGg",
-        "ar": "If you haven't tried Kimi K3.1, I assure you it's the best open model I've used. Period.\n\nIt's a 2.8-trillion-parameter monster, with 104 billion active parameters per token.\n\nIt's hosted in several places, but I've been using it from Nebius Token Factory. https://t.co/JkClDD0eGg"
-      },
-      "source": {
-        "name": {
-          "en": "X · @svpino",
-          "ar": "X · @svpino"
-        },
-        "url": "https://x.com/svpino/status/2131462883490066759"
-      },
-      "publishedAt": "2026-12-11T21:55:26+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131461356310135030",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nهوغو لوريس يعلن اعتزاله كرة القدم بعمر 39 عامًا ❌ https://t.co/XdyUMDXkJc",
-        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nهوغو لوريس يعلن اعتزاله كرة القدم بعمر 39 عامًا ❌ https://t.co/XdyUMDXkJc"
-      },
-      "summary": {
-        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nهوغو لوريس يعلن اعتزاله كرة القدم بعمر 39 عامًا ❌ https://t.co/XdyUMDXkJc",
-        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nهوغو لوريس يعلن اعتزاله كرة القدم بعمر 39 عامًا ❌ https://t.co/XdyUMDXkJc"
-      },
-      "source": {
-        "name": {
-          "en": "X · @1SMi_",
-          "ar": "X · @1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131461356310135030"
-      },
-      "publishedAt": "2026-12-11T21:49:22+03:00",
-      "image": "https://pbs.twimg.com/media/HZR4zZQWAAANMux.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131458617232748754",
-      "category": "sports",
-      "title": {
-        "en": "🚨 — بداية الشوط الثاني:\n\nالاهلي 1-0 الاتحاد",
-        "ar": "🚨 — بداية الشوط الثاني:\n\nالاهلي 1-0 الاتحاد"
-      },
-      "summary": {
-        "en": "🚨 — بداية الشوط الثاني:\n\nالاهلي 1-0 الاتحاد",
-        "ar": "🚨 — بداية الشوط الثاني:\n\nالاهلي 1-0 الاتحاد"
-      },
-      "source": {
-        "name": {
-          "en": "X · @1SMi_",
-          "ar": "X · @1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131458617232748754"
-      },
-      "publishedAt": "2026-12-11T21:38:29+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131457917115359369",
-      "category": "saudi",
-      "title": {
-        "en": "المربعانية ترفع وتيرة البرد..\n\nموجة قطبية جديدة تؤثر على معظم مناطق السعودية منتصف ونهاية الأسبوع المقبل.\n\n(مركز وسم)\n\n- https://t.co/SfIgWcpqSn",
-        "ar": "المربعانية ترفع وتيرة البرد..\n\nموجة قطبية جديدة تؤثر على معظم مناطق السعودية منتصف ونهاية الأسبوع المقبل.\n\n(مركز وسم)\n\n- https://t.co/SfIgWcpqSn"
-      },
-      "summary": {
-        "en": "المربعانية ترفع وتيرة البرد..\n\nموجة قطبية جديدة تؤثر على معظم مناطق السعودية منتصف ونهاية الأسبوع المقبل.\n\n(مركز وسم)\n\n- https://t.co/SfIgWcpqSn",
-        "ar": "المربعانية ترفع وتيرة البرد..\n\nموجة قطبية جديدة تؤثر على معظم مناطق السعودية منتصف ونهاية الأسبوع المقبل.\n\n(مركز وسم)\n\n- https://t.co/SfIgWcpqSn"
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiNews50",
-          "ar": "X · @SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2131457917115359369"
-      },
-      "publishedAt": "2026-12-11T21:35:42+03:00",
-      "image": "https://pbs.twimg.com/media/HZR1rOdXAAEe_We.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
       "id": "s-2131502187712831609",
       "category": "forwife",
       "title": {
@@ -13784,42 +14969,6 @@
       "video": "https://video.twimg.com/amplify_video/2108578243804827648/vid/avc1/548x360/4z1xauvZY29MCQAs.mp4"
     },
     {
-      "id": "s-2131453877480538214",
-      "category": "sports",
-      "title": {
-        "en": "جنوووووووووووووون!!!! حماس ديميرال 🤯🔥 https://t.co/7ImxspCRPB",
-        "ar": "جنوووووووووووووون!!!! حماس ديميرال 🤯🔥 https://t.co/7ImxspCRPB"
-      },
-      "summary": {
-        "en": "جنوووووووووووووون!!!! حماس ديميرال 🤯🔥 https://t.co/7ImxspCRPB",
-        "ar": "جنوووووووووووووون!!!! حماس ديميرال 🤯🔥 https://t.co/7ImxspCRPB"
-      },
-      "source": {
-        "name": {
-          "en": "X · @1SMi_",
-          "ar": "X · @1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131453877480538214"
-      },
-      "publishedAt": "2026-12-11T21:19:39+03:00",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2131453679362330625/img/Yxut_vLYJgrjv6a4.jpg",
-      "video": "https://video.twimg.com/amplify_video/2131453679362330625/vid/avc1/720x1280/AX1xy3Yq5KS8ZUoQ.mp4",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
       "id": "s-2131494706949627936",
       "category": "saudi",
       "title": {
@@ -13854,110 +15003,6 @@
       "comments": []
     },
     {
-      "id": "s-2131447853201674642",
-      "category": "politics",
-      "title": {
-        "en": "عاجل:\n\nقصف تعزيزات حوثية في المسراخ جنوبي تعز.",
-        "ar": "عاجل:\n\nقصف تعزيزات حوثية في المسراخ جنوبي تعز."
-      },
-      "summary": {
-        "en": "عاجل:\n\nقصف تعزيزات حوثية في المسراخ جنوبي تعز.",
-        "ar": "عاجل:\n\nقصف تعزيزات حوثية في المسراخ جنوبي تعز."
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiNews50",
-          "ar": "X · @SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2131447853201674642"
-      },
-      "publishedAt": "2026-12-11T20:55:43+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131446158862033147",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨🚨 معلومـة!!!!!\n\nايفان توني وصل للهدف رقم 19 في الدوري في الجولة 15 فقط!!!\n\nيحتاج إلى 16 هدف لمعادلة رقم كريستيانو رونالدو التاريخي\n\n [ أكثر من سجل في موسم واحد في تاريخ دوري المحترفين السعودي 35 هدف ]\n\n— هل يستطيع كسر الرقم 😳😳😳🟢؟؟ https://t.co/c5IHyCwrFQ",
-        "ar": "🚨🚨🚨🚨 معلومـة!!!!!\n\nايفان توني وصل للهدف رقم 19 في الدوري في الجولة 15 فقط!!!\n\nيحتاج إلى 16 هدف لمعادلة رقم كريستيانو رونالدو التاريخي\n\n [ أكثر من سجل في موسم واحد في تاريخ دوري المحترفين السعودي 35 هدف ]\n\n— هل يستطيع كسر الرقم 😳😳😳🟢؟؟ https://t.co/c5IHyCwrFQ"
-      },
-      "summary": {
-        "en": "🚨🚨🚨🚨 معلومـة!!!!!\n\nايفان توني وصل للهدف رقم 19 في الدوري في الجولة 15 فقط!!!\n\nيحتاج إلى 16 هدف لمعادلة رقم كريستيانو رونالدو التاريخي\n\n [ أكثر من سجل في موسم واحد في تاريخ دوري المحترفين السعودي 35 هدف ]\n\n— هل يستطيع كسر الرقم 😳😳😳🟢؟؟ https://t.co/c5IHyCwrFQ",
-        "ar": "🚨🚨🚨🚨 معلومـة!!!!!\n\nايفان توني وصل للهدف رقم 19 في الدوري في الجولة 15 فقط!!!\n\nيحتاج إلى 16 هدف لمعادلة رقم كريستيانو رونالدو التاريخي\n\n [ أكثر من سجل في موسم واحد في تاريخ دوري المحترفين السعودي 35 هدف ]\n\n— هل يستطيع كسر الرقم 😳😳😳🟢؟؟ https://t.co/c5IHyCwrFQ"
-      },
-      "source": {
-        "name": {
-          "en": "X · @1SMi_",
-          "ar": "X · @1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131446158862033147"
-      },
-      "publishedAt": "2026-12-11T20:48:59+03:00",
-      "image": "https://pbs.twimg.com/media/HZRqhVNWEAAKAxM.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131444149589332122",
-      "category": "economy",
-      "title": {
-        "en": "عبر البحر الأحمر بدلًا من مضيق هرمز..\n\nالسعودية تتجه إلى تدشين مسار جديد لتصدير الألمنيوم إلى الأسواق العالمية.\n\n- https://t.co/TdQf9TinIn",
-        "ar": "عبر البحر الأحمر بدلًا من مضيق هرمز..\n\nالسعودية تتجه إلى تدشين مسار جديد لتصدير الألمنيوم إلى الأسواق العالمية.\n\n- https://t.co/TdQf9TinIn"
-      },
-      "summary": {
-        "en": "عبر البحر الأحمر بدلًا من مضيق هرمز..\n\nالسعودية تتجه إلى تدشين مسار جديد لتصدير الألمنيوم إلى الأسواق العالمية.\n\n- https://t.co/TdQf9TinIn",
-        "ar": "عبر البحر الأحمر بدلًا من مضيق هرمز..\n\nالسعودية تتجه إلى تدشين مسار جديد لتصدير الألمنيوم إلى الأسواق العالمية.\n\n- https://t.co/TdQf9TinIn"
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiNews50",
-          "ar": "X · @SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2131444149589332122"
-      },
-      "publishedAt": "2026-12-11T20:41:00+03:00",
-      "image": "https://pbs.twimg.com/media/HZRpJrvXUAEi3fK.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
       "id": "s-2131486368966783145",
       "category": "saudi",
       "title": {
@@ -13976,110 +15021,6 @@
         "url": "https://x.com/SaudiNews50/status/2131486368966783145"
       },
       "publishedAt": "2026-12-11T20:28:46Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131440989021815254",
-      "category": "ai",
-      "title": {
-        "en": "A strong reason we need open-weight models, and every conversation about banning them is just crazy:\n\nThis is a security tool for developers that uses open-weight models to probe your infrastructure and implement fixes.\n\nWithout open models, this wouldn't be possible because proprietary models are all nerfed and they refuse to do any of this.",
-        "ar": "A strong reason we need open-weight models, and every conversation about banning them is just crazy:\n\nThis is a security tool for developers that uses open-weight models to probe your infrastructure and implement fixes.\n\nWithout open models, this wouldn't be possible because proprietary models are all nerfed and they refuse to do any of this."
-      },
-      "summary": {
-        "en": "A strong reason we need open-weight models, and every conversation about banning them is just crazy:\n\nThis is a security tool for developers that uses open-weight models to probe your infrastructure and implement fixes.\n\nWithout open models, this wouldn't be possible because proprietary models are all nerfed and they refuse to do any of this.",
-        "ar": "A strong reason we need open-weight models, and every conversation about banning them is just crazy:\n\nThis is a security tool for developers that uses open-weight models to probe your infrastructure and implement fixes.\n\nWithout open models, this wouldn't be possible because proprietary models are all nerfed and they refuse to do any of this."
-      },
-      "source": {
-        "name": {
-          "en": "X · @svpino",
-          "ar": "X · @svpino"
-        },
-        "url": "https://x.com/svpino/status/2131440989021815254"
-      },
-      "publishedAt": "2026-12-11T20:28:26+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131437675429482838",
-      "category": "politics",
-      "title": {
-        "en": "ترامب عن انتهاء حكم نتنياهو لاسرائيل :\n\n\"لقد حان الوقت، هذا تحول كبير للحكومة في إسرائيل، أعتقد أن الرجل الجديد سيكون أفضل بكثير بالتعامل مع العالم الخارجي، سنرى\". https://t.co/3mvmbcCH2d",
-        "ar": "ترامب عن انتهاء حكم نتنياهو لاسرائيل :\n\n\"لقد حان الوقت، هذا تحول كبير للحكومة في إسرائيل، أعتقد أن الرجل الجديد سيكون أفضل بكثير بالتعامل مع العالم الخارجي، سنرى\". https://t.co/3mvmbcCH2d"
-      },
-      "summary": {
-        "en": "ترامب عن انتهاء حكم نتنياهو لاسرائيل :\n\n\"لقد حان الوقت، هذا تحول كبير للحكومة في إسرائيل، أعتقد أن الرجل الجديد سيكون أفضل بكثير بالتعامل مع العالم الخارجي، سنرى\". https://t.co/3mvmbcCH2d",
-        "ar": "ترامب عن انتهاء حكم نتنياهو لاسرائيل :\n\n\"لقد حان الوقت، هذا تحول كبير للحكومة في إسرائيل، أعتقد أن الرجل الجديد سيكون أفضل بكثير بالتعامل مع العالم الخارجي، سنرى\". https://t.co/3mvmbcCH2d"
-      },
-      "source": {
-        "name": {
-          "en": "X · @mfu46",
-          "ar": "X · @mfu46"
-        },
-        "url": "https://x.com/mfu46/status/2131437675429482838"
-      },
-      "publishedAt": "2026-12-11T20:15:16+03:00",
-      "image": "https://pbs.twimg.com/media/HZRjQoWbEAArw9-.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131436456765698367",
-      "category": "politics",
-      "title": {
-        "en": "ترامب : أجريت محادثة مثمرة للغاية مع الرئيس الروسي بوتين، وافق خلالها على هدنة بمناسبة الأعياد، تبدأ الأولى من 31 ديسمبر وحتى 2 يناير، وتليها ثانية من 6 يناير وحتى 8 يناير، على أن تبدأ كل هدنةٍ في الدقيقة الأولى بعد منتصف الليل. آمل أن يتمكن شعبا روسيا وأوكرانيا من استقبال العام الجديد والاحتفال بعيد الميلاد الأرثوذكسي في ظل السلام. كما طلبنا شمول أيام 24 و25 و26 ديسمبر في هذه الهدنة، وهو أمرٌ قيد النظر من قِبل الطرفين.\n\nوقد وضعنا اللمسات الأخيرة على اتفاق تبادل الأسرى الذي تم التوصل إليه خلال مفاوضاتنا في أبوظبي.\n\nآمل أن نتمكن من البناء على هذا الزخم في العام الجديد، وأن نستهلَّ حقبةً جديدةً من السلام والاستقرار والازدهار لروسيا وأوكرانيا وأوروبا والعالم بأسره.",
-        "ar": "ترامب : أجريت محادثة مثمرة للغاية مع الرئيس الروسي بوتين، وافق خلالها على هدنة بمناسبة الأعياد، تبدأ الأولى من 31 ديسمبر وحتى 2 يناير، وتليها ثانية من 6 يناير وحتى 8 يناير، على أن تبدأ كل هدنةٍ في الدقيقة الأولى بعد منتصف الليل. آمل أن يتمكن شعبا روسيا وأوكرانيا من استقبال العام الجديد والاحتفال بعيد الميلاد الأرثوذكسي في ظل السلام. كما طلبنا شمول أيام 24 و25 و26 ديسمبر في هذه الهدنة، وهو أمرٌ قيد النظر من قِبل الطرفين.\n\nوقد وضعنا اللمسات الأخيرة على اتفاق تبادل الأسرى الذي تم التوصل إليه خلال مفاوضاتنا في أبوظبي.\n\nآمل أن نتمكن من البناء على هذا الزخم في العام الجديد، وأن نستهلَّ حقبةً جديدةً من السلام والاستقرار والازدهار لروسيا وأوكرانيا وأوروبا والعالم بأسره."
-      },
-      "summary": {
-        "en": "ترامب : أجريت محادثة مثمرة للغاية مع الرئيس الروسي بوتين، وافق خلالها على هدنة بمناسبة الأعياد، تبدأ الأولى من 31 ديسمبر وحتى 2 يناير، وتليها ثانية من 6 يناير وحتى 8 يناير، على أن تبدأ كل هدنةٍ في الدقيقة الأولى بعد منتصف الليل. آمل أن يتمكن شعبا روسيا وأوكرانيا من استقبال العام الجديد والاحتفال بعيد الميلاد الأرثوذكسي في ظل السلام. كما طلبنا شمول أيام 24 و25 و26 ديسمبر في هذه الهدنة، وهو أمرٌ قيد النظر من قِبل الطرفين.\n\nوقد وضعنا اللمسات الأخيرة على اتفاق تبادل الأسرى الذي تم التوصل إليه خلال مفاوضاتنا في أبوظبي.\n\nآمل أن نتمكن من البناء على هذا الزخم في العام الجديد، وأن نستهلَّ حقبةً جديدةً من السلام والاستقرار والازدهار لروسيا وأوكرانيا وأوروبا والعالم بأسره.",
-        "ar": "ترامب : أجريت محادثة مثمرة للغاية مع الرئيس الروسي بوتين، وافق خلالها على هدنة بمناسبة الأعياد، تبدأ الأولى من 31 ديسمبر وحتى 2 يناير، وتليها ثانية من 6 يناير وحتى 8 يناير، على أن تبدأ كل هدنةٍ في الدقيقة الأولى بعد منتصف الليل. آمل أن يتمكن شعبا روسيا وأوكرانيا من استقبال العام الجديد والاحتفال بعيد الميلاد الأرثوذكسي في ظل السلام. كما طلبنا شمول أيام 24 و25 و26 ديسمبر في هذه الهدنة، وهو أمرٌ قيد النظر من قِبل الطرفين.\n\nوقد وضعنا اللمسات الأخيرة على اتفاق تبادل الأسرى الذي تم التوصل إليه خلال مفاوضاتنا في أبوظبي.\n\nآمل أن نتمكن من البناء على هذا الزخم في العام الجديد، وأن نستهلَّ حقبةً جديدةً من السلام والاستقرار والازدهار لروسيا وأوكرانيا وأوروبا والعالم بأسره."
-      },
-      "source": {
-        "name": {
-          "en": "X · @mfu46",
-          "ar": "X · @mfu46"
-        },
-        "url": "https://x.com/mfu46/status/2131436456765698367"
-      },
-      "publishedAt": "2026-12-11T20:10:26+03:00",
-      "image": "https://pbs.twimg.com/media/HZRiKGOWwAAi2lA.jpg",
       "author": {
         "en": "",
         "ar": ""
@@ -14163,286 +15104,6 @@
         "ar": []
       },
       "comments": []
-    },
-    {
-      "id": "s-2131420745234546823",
-      "category": "tech",
-      "title": {
-        "en": "قوقل تطلق نماذج Gemini جديدة لتحويل الصوت إلى نص .. تدعم 93 لغة وتسجيلات تصل إلى 8 ساعات ⬇️\nhttps://t.co/sUIHlyYHDd https://t.co/Uv7fENKyNN",
-        "ar": "قوقل تطلق نماذج Gemini جديدة لتحويل الصوت إلى نص .. تدعم 93 لغة وتسجيلات تصل إلى 8 ساعات ⬇️\nhttps://t.co/sUIHlyYHDd https://t.co/Uv7fENKyNN"
-      },
-      "summary": {
-        "en": "قوقل تطلق نماذج Gemini جديدة لتحويل الصوت إلى نص .. تدعم 93 لغة وتسجيلات تصل إلى 8 ساعات ⬇️\nhttps://t.co/sUIHlyYHDd https://t.co/Uv7fENKyNN",
-        "ar": "قوقل تطلق نماذج Gemini جديدة لتحويل الصوت إلى نص .. تدعم 93 لغة وتسجيلات تصل إلى 8 ساعات ⬇️\nhttps://t.co/sUIHlyYHDd https://t.co/Uv7fENKyNN"
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiAndroid",
-          "ar": "X · @SaudiAndroid"
-        },
-        "url": "https://x.com/SaudiAndroid/status/2131420745234546823"
-      },
-      "publishedAt": "2026-12-11T19:08:00+03:00",
-      "image": "https://pbs.twimg.com/media/HZQ4npEWMAE8nOn.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131450730183860314",
-      "category": "sports",
-      "title": {
-        "en": "- نتفلكس تفوز بحقوق نقل بطولة كأس العالم 2030 و 2034 بالولايات المتحدة الأمريكية. https://t.co/dqKHNKpaOc",
-        "ar": "- نتفلكس تفوز بحقوق نقل بطولة كأس العالم 2030 و 2034 بالولايات المتحدة الأمريكية. https://t.co/dqKHNKpaOc"
-      },
-      "summary": {
-        "en": "- نتفلكس تفوز بحقوق نقل بطولة كأس العالم 2030 و 2034 بالولايات المتحدة الأمريكية. https://t.co/dqKHNKpaOc",
-        "ar": "- نتفلكس تفوز بحقوق نقل بطولة كأس العالم 2030 و 2034 بالولايات المتحدة الأمريكية. https://t.co/dqKHNKpaOc"
-      },
-      "source": {
-        "name": {
-          "en": "X · @mfu46",
-          "ar": "X · @mfu46"
-        },
-        "url": "https://x.com/mfu46/status/2131450730183860314"
-      },
-      "publishedAt": "2026-12-11T18:07:09Z",
-      "image": "https://pbs.twimg.com/media/HZRvJBwXAAEqvDe.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261211-axios-iran-aid",
-      "category": "politics",
-      "title": {
-        "en": "Scoop: Iran rejects U.S. offer of humanitarian aid amid health crisis",
-        "ar": "Scoop: Iran rejects U.S. offer of humanitarian aid amid health crisis"
-      },
-      "summary": {
-        "en": "The Trump administration in recent days made a surprise offer to Iran: It would facilitate the delivery of hundreds of millions of dollars' worth of medicine — funded by Gulf countries — to help alleviate a critical shortage amid a flu outbreak.",
-        "ar": "The Trump administration in recent days made a surprise offer to Iran: It would facilitate the delivery of hundreds of millions of dollars' worth of medicine — funded by Gulf countries — to help alleviate a critical shortage amid a flu outbreak."
-      },
-      "source": {
-        "name": {
-          "en": "Axios",
-          "ar": "Axios"
-        },
-        "url": "https://www.axios.com/2026/12/11/iran-rejects-us-humanitarian-aid"
-      },
-      "publishedAt": "2026-12-11T18:00:00Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://images.axios.com/zN1ICfzfjEMy9fpxWhXFheZ1us8=/0x0:8256x4644/1366x768/2026/12/11/1797017157051.jpeg"
-    },
-    {
-      "id": "s-20261211-openai-gpt63-astra",
-      "category": "ai",
-      "title": {
-        "en": "Introducing GPT‑6.3 Astra",
-        "ar": "Introducing GPT‑6.3 Astra"
-      },
-      "summary": {
-        "en": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator.",
-        "ar": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator."
-      },
-      "source": {
-        "name": {
-          "en": "OpenAI",
-          "ar": "OpenAI"
-        },
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra"
-      },
-      "publishedAt": "2026-12-11T18:00:00Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg"
-    },
-    {
-      "id": "s-2131440311008182758",
-      "category": "saudi",
-      "title": {
-        "en": "طيران ناس يعلن إطلاق مسارين جديدين، بواقع رحلة مباشرة أسبوعياً على كل مسار..\n\n16 ديسمبر:\nتيرانا وجدة \n\n20 ديسمبر:\nتيرانا والمدينة المنورة .",
-        "ar": "طيران ناس يعلن إطلاق مسارين جديدين، بواقع رحلة مباشرة أسبوعياً على كل مسار..\n\n16 ديسمبر:\nتيرانا وجدة \n\n20 ديسمبر:\nتيرانا والمدينة المنورة ."
-      },
-      "summary": {
-        "en": "طيران ناس يعلن إطلاق مسارين جديدين، بواقع رحلة مباشرة أسبوعياً على كل مسار..\n\n16 ديسمبر:\nتيرانا وجدة \n\n20 ديسمبر:\nتيرانا والمدينة المنورة .",
-        "ar": "طيران ناس يعلن إطلاق مسارين جديدين، بواقع رحلة مباشرة أسبوعياً على كل مسار..\n\n16 ديسمبر:\nتيرانا وجدة \n\n20 ديسمبر:\nتيرانا والمدينة المنورة ."
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiNews50",
-          "ar": "X · @SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2131440311008182758"
-      },
-      "publishedAt": "2026-12-11T17:25:45Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131439374017712365",
-      "category": "forwife",
-      "title": {
-        "en": "Stuck in a late meeting? Nothing a virtual pet and 4 pounds of fried chicken from Dudu can’t fix 🍗🐻🐼\nWatch till the end 😂\n🎥 @bubududues #BubuAndDudu #CuteAnimation #Cartoons https://t.co/q5ifFohXZi",
-        "ar": "Stuck in a late meeting? Nothing a virtual pet and 4 pounds of fried chicken from Dudu can’t fix 🍗🐻🐼\nWatch till the end 😂\n🎥 @bubududues #BubuAndDudu #CuteAnimation #Cartoons https://t.co/q5ifFohXZi"
-      },
-      "summary": {
-        "en": "Stuck in a late meeting? Nothing a virtual pet and 4 pounds of fried chicken from Dudu can’t fix 🍗🐻🐼\nWatch till the end 😂\n🎥 @bubududues #BubuAndDudu #CuteAnimation #Cartoons https://t.co/q5ifFohXZi",
-        "ar": "Stuck in a late meeting? Nothing a virtual pet and 4 pounds of fried chicken from Dudu can’t fix 🍗🐻🐼\nWatch till the end 😂\n🎥 @bubududues #BubuAndDudu #CuteAnimation #Cartoons https://t.co/q5ifFohXZi"
-      },
-      "source": {
-        "name": {
-          "en": "X · @bubududues",
-          "ar": "X · @bubududues"
-        },
-        "url": "https://x.com/bubududues/status/2131439374017712365"
-      },
-      "publishedAt": "2026-12-11T17:22:01Z",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2131439305956769792/img/BHIIfQbpkpTgee5O.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "video": "https://video.twimg.com/amplify_video/2131439305956769792/vid/avc1/796x720/K1LYbSOy-tM1Z3v3.mp4"
-    },
-    {
-      "id": "s-2131435222059147300",
-      "category": "saudi",
-      "title": {
-        "en": "عقوبات مخالفات مرافق الضيافة السياحية في مكة والمدينة خلال الحج:\n\n• 50 ألف ريال وإلغاء الترخيص للعقود غير الموثقة.\n\n• 30 ألف ريال كحد أقصى لمخالفات الرصد السياحي.\n\n• 20 ألف ريال والإغلاق المؤقت لمخالفات توفير الكهرباء.\n\n• 20 ألف ريال كحد أقصى لعرقلة مهام المفتش.\n\n• 10 آلاف ريال كحد أقصى لكل مخالفة تتعلق بالنظافة أو الصيانة.\n\n• مضاعفة الغرامات عند تكرار المخالفة.\n\n• الإغلاق أو إلغاء الترخيص عند تكرار بعض المخالفات.\n\n(أم القرى)",
-        "ar": "عقوبات مخالفات مرافق الضيافة السياحية في مكة والمدينة خلال الحج:\n\n• 50 ألف ريال وإلغاء الترخيص للعقود غير الموثقة.\n\n• 30 ألف ريال كحد أقصى لمخالفات الرصد السياحي.\n\n• 20 ألف ريال والإغلاق المؤقت لمخالفات توفير الكهرباء.\n\n• 20 ألف ريال كحد أقصى لعرقلة مهام المفتش.\n\n• 10 آلاف ريال كحد أقصى لكل مخالفة تتعلق بالنظافة أو الصيانة.\n\n• مضاعفة الغرامات عند تكرار المخالفة.\n\n• الإغلاق أو إلغاء الترخيص عند تكرار بعض المخالفات.\n\n(أم القرى)"
-      },
-      "summary": {
-        "en": "عقوبات مخالفات مرافق الضيافة السياحية في مكة والمدينة خلال الحج:\n\n• 50 ألف ريال وإلغاء الترخيص للعقود غير الموثقة.\n\n• 30 ألف ريال كحد أقصى لمخالفات الرصد السياحي.\n\n• 20 ألف ريال والإغلاق المؤقت لمخالفات توفير الكهرباء.\n\n• 20 ألف ريال كحد أقصى لعرقلة مهام المفتش.\n\n• 10 آلاف ريال كحد أقصى لكل مخالفة تتعلق بالنظافة أو الصيانة.\n\n• مضاعفة الغرامات عند تكرار المخالفة.\n\n• الإغلاق أو إلغاء الترخيص عند تكرار بعض المخالفات.\n\n(أم القرى)",
-        "ar": "عقوبات مخالفات مرافق الضيافة السياحية في مكة والمدينة خلال الحج:\n\n• 50 ألف ريال وإلغاء الترخيص للعقود غير الموثقة.\n\n• 30 ألف ريال كحد أقصى لمخالفات الرصد السياحي.\n\n• 20 ألف ريال والإغلاق المؤقت لمخالفات توفير الكهرباء.\n\n• 20 ألف ريال كحد أقصى لعرقلة مهام المفتش.\n\n• 10 آلاف ريال كحد أقصى لكل مخالفة تتعلق بالنظافة أو الصيانة.\n\n• مضاعفة الغرامات عند تكرار المخالفة.\n\n• الإغلاق أو إلغاء الترخيص عند تكرار بعض المخالفات.\n\n(أم القرى)"
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiNews50",
-          "ar": "X · @SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2131435222059147300"
-      },
-      "publishedAt": "2026-12-11T17:05:31Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131418649839755651",
-      "category": "forwife",
-      "title": {
-        "en": "🥰😍🤩😘😍 https://t.co/EmNxeeu2KH",
-        "ar": "🥰😍🤩😘😍 https://t.co/EmNxeeu2KH"
-      },
-      "summary": {
-        "en": "🥰😍🤩😘😍 https://t.co/EmNxeeu2KH",
-        "ar": "🥰😍🤩😘😍 https://t.co/EmNxeeu2KH"
-      },
-      "source": {
-        "name": {
-          "en": "X · @Bubududu27",
-          "ar": "X · @Bubududu27"
-        },
-        "url": "https://x.com/Bubududu27/status/2131418649839755651"
-      },
-      "publishedAt": "2026-12-11T15:59:40Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2131418630508154880/img/lDkJFSXC4-V8F_tm.jpg",
-      "video": "https://video.twimg.com/amplify_video/2131418630508154880/vid/avc1/576x764/cIc-9UyusCXlYOAd.mp4"
     }
   ]
 }
