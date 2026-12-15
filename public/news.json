@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-14T21:58:11+03:00",
+  "lastUpdated": "2026-12-15T07:00:23+03:00",
   "alerts": [
+    {
+      "id": "a-2132633228653531444",
+      "title": {
+        "en": "التحالف: الدفاع الجوي اعترض ودمر صاروخ باليستي أطلقته الميليشيا الحوثية الإرهابية باتجاه الرياض.",
+        "ar": "التحالف: الدفاع الجوي اعترض ودمر صاروخ باليستي أطلقته الميليشيا الحوثية الإرهابية باتجاه الرياض."
+      },
+      "publishedAt": "2026-12-15T00:25:58Z"
+    },
     {
       "id": "a-2132493770096861270",
       "title": {
@@ -112,25 +120,1402 @@
         "ar": "عاجل:\n\nإطلاق الإنذار المبكر في محافظة فرسان.\n\n (الدفاع المدني)"
       },
       "publishedAt": "2026-12-12T09:49:12Z"
-    },
-    {
-      "id": "a-2131584845050704117",
-      "title": {
-        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وغرب المملكة.",
-        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وغرب المملكة."
-      },
-      "publishedAt": "2026-12-12T03:00:04Z"
-    },
-    {
-      "id": "a-2131494706949627936",
-      "title": {
-        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه الرياض.",
-        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه الرياض."
-      },
-      "publishedAt": "2026-12-11T21:01:54Z"
     }
   ],
   "stories": [
+    {
+      "id": "s-2132686556322250876",
+      "category": "politics",
+      "title": {
+        "en": "ميرتس ينتقد أسلوب بوتين في المفاوضات الرامية لإنهاء الحرب: دُعي للحضور لكنه اكتفى بالمشاركة عن بُعد وأنهى الاتصال فور إلقاء كلمته.. هذا هو أسلوبه في إدارة الحوار\n\n#الحدث https://t.co/ifGgP4ERDK",
+        "ar": "ميرتس ينتقد أسلوب بوتين في المفاوضات الرامية لإنهاء الحرب: دُعي للحضور لكنه اكتفى بالمشاركة عن بُعد وأنهى الاتصال فور إلقاء كلمته.. هذا هو أسلوبه في إدارة الحوار\n\n#الحدث https://t.co/ifGgP4ERDK"
+      },
+      "summary": {
+        "en": "ميرتس ينتقد أسلوب بوتين في المفاوضات الرامية لإنهاء الحرب: دُعي للحضور لكنه اكتفى بالمشاركة عن بُعد وأنهى الاتصال فور إلقاء كلمته.. هذا هو أسلوبه في إدارة الحوار\n\n#الحدث https://t.co/ifGgP4ERDK",
+        "ar": "ميرتس ينتقد أسلوب بوتين في المفاوضات الرامية لإنهاء الحرب: دُعي للحضور لكنه اكتفى بالمشاركة عن بُعد وأنهى الاتصال فور إلقاء كلمته.. هذا هو أسلوبه في إدارة الحوار\n\n#الحدث https://t.co/ifGgP4ERDK"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlHadath",
+          "ar": "X · @AlHadath"
+        },
+        "url": "https://x.com/AlHadath/status/2132686556322250876"
+      },
+      "publishedAt": "2026-12-15T03:57:53Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132686193703661568/img/7IOw9bJ4fu_50KUB.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132686193703661568/vid/avc1/720x1280/09xbcrxJpZcs2Xp8.mp4?tag=16"
+    },
+    {
+      "id": "s-20261215-0700-kitco-live",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,692.70 an ounce, up $27.80 (+0.76%)",
+        "ar": "Gold at $3,692.70 an ounce, up $27.80 (+0.76%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 14 2026 22:58 NY time (last updated 10:57 p.m. EST = 6:57 AM Riyadh, Dec 15): $3,692.70/oz, +27.80 (+0.76%); ask 3,694.70; $118.72/g (+0.89). Day's range 3,652.40–3,748.60. Converted at the 3.75 SAR peg: SAR 13,847.63/oz (+104.25) and SAR 445.20/g.",
+        "ar": "Kitco spot bid, Dec 14 2026 22:58 NY time (last updated 10:57 p.m. EST = 6:57 AM Riyadh, Dec 15): $3,692.70/oz, +27.80 (+0.76%); ask 3,694.70; $118.72/g (+0.89). Day's range 3,652.40–3,748.60. Converted at the 3.75 SAR peg: SAR 13,847.63/oz (+104.25) and SAR 445.20/g."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "Kitco"
+        },
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-15T03:57:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132685095974637581",
+      "category": "gold",
+      "title": {
+        "en": "حافظ الذهب على خسائره مع ارتفاع الدولار وضغط احتمالات رفع أسعار الفائدة الأميركية مجدداً على آفاق المعدن. وجرى تداول المعدن النفيس قرب 3675 دولاراً للأونصة، بعدما هبط بنحو 2% في الجلسة السابقة.، وفقا لـ \"بلومبرغ\"\n\n- أعلن البنك المركزي الأسترالي يوم الثلاثاء أنه باع نحو 36 طناً من الذهب، أي أقل بقليل من نصف حيازاته",
+        "ar": "حافظ الذهب على خسائره مع ارتفاع الدولار وضغط احتمالات رفع أسعار الفائدة الأميركية مجدداً على آفاق المعدن. وجرى تداول المعدن النفيس قرب 3675 دولاراً للأونصة، بعدما هبط بنحو 2% في الجلسة السابقة.، وفقا لـ \"بلومبرغ\"\n\n- أعلن البنك المركزي الأسترالي يوم الثلاثاء أنه باع نحو 36 طناً من الذهب، أي أقل بقليل من نصف حيازاته"
+      },
+      "summary": {
+        "en": "حافظ الذهب على خسائره مع ارتفاع الدولار وضغط احتمالات رفع أسعار الفائدة الأميركية مجدداً على آفاق المعدن. وجرى تداول المعدن النفيس قرب 3675 دولاراً للأونصة، بعدما هبط بنحو 2% في الجلسة السابقة.، وفقا لـ \"بلومبرغ\"\n\n- أعلن البنك المركزي الأسترالي يوم الثلاثاء أنه باع نحو 36 طناً من الذهب، أي أقل بقليل من نصف حيازاته",
+        "ar": "حافظ الذهب على خسائره مع ارتفاع الدولار وضغط احتمالات رفع أسعار الفائدة الأميركية مجدداً على آفاق المعدن. وجرى تداول المعدن النفيس قرب 3675 دولاراً للأونصة، بعدما هبط بنحو 2% في الجلسة السابقة.، وفقا لـ \"بلومبرغ\"\n\n- أعلن البنك المركزي الأسترالي يوم الثلاثاء أنه باع نحو 36 طناً من الذهب، أي أقل بقليل من نصف حيازاته"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aleqtisadiah",
+          "ar": "X · @aleqtisadiah"
+        },
+        "url": "https://x.com/aleqtisadiah/status/2132685095974637581"
+      },
+      "publishedAt": "2026-12-15T03:52:04Z",
+      "image": "https://pbs.twimg.com/media/HZjRydwWIAAzZqJ.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132682086238552236",
+      "category": "politics",
+      "title": {
+        "en": "Trump, Vietnamese President Lam sign trade document at G20 summit https://t.co/I4lfcfeGI3",
+        "ar": "Trump, Vietnamese President Lam sign trade document at G20 summit https://t.co/I4lfcfeGI3"
+      },
+      "summary": {
+        "en": "Trump, Vietnamese President Lam sign trade document at G20 summit https://t.co/I4lfcfeGI3",
+        "ar": "Trump, Vietnamese President Lam sign trade document at G20 summit https://t.co/I4lfcfeGI3"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Reuters",
+          "ar": "X · @Reuters"
+        },
+        "url": "https://x.com/Reuters/status/2132682086238552236"
+      },
+      "publishedAt": "2026-12-15T03:40:07Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132679767862161556",
+      "category": "economy",
+      "title": {
+        "en": "مناقشات السوق السعودي ليوم الثلاثاء 15 ديسمبر 2026\n\nأنهى مؤشر السوق الرئيسية – تاسي، جلسة أمس الإثنين، متراجعاً بنسبة 1.2% عند 9993 نقطة (-118 نقطة)، بتداولات إجمالية بلغت قيمتها نحو 3 مليارات ريال.\n\nوفيما يخص الأسواق العالمية.. انخفض مؤشر \"داو جونز\" الصناعي، أمس، بنسبة 1% أو ما يعادل 494 نقطة إلى 48499 نقطة.\n\n وفي سوق النفط.. استقرت العقود الآجلة لخام \"برنت\" القياسي تسليم فبراير عند 84.78 دولار للبرميل.\n \nهذه المدونة وضعت لتسجيل ملاحظاتكم وآرائكم حول السوق وتوقعاتكم لهذا اليوم... مع تمنياتنا للجميع بالتوفيق..\n\nhttps://t.co/jgdYrqgthX",
+        "ar": "مناقشات السوق السعودي ليوم الثلاثاء 15 ديسمبر 2026\n\nأنهى مؤشر السوق الرئيسية – تاسي، جلسة أمس الإثنين، متراجعاً بنسبة 1.2% عند 9993 نقطة (-118 نقطة)، بتداولات إجمالية بلغت قيمتها نحو 3 مليارات ريال.\n\nوفيما يخص الأسواق العالمية.. انخفض مؤشر \"داو جونز\" الصناعي، أمس، بنسبة 1% أو ما يعادل 494 نقطة إلى 48499 نقطة.\n\n وفي سوق النفط.. استقرت العقود الآجلة لخام \"برنت\" القياسي تسليم فبراير عند 84.78 دولار للبرميل.\n \nهذه المدونة وضعت لتسجيل ملاحظاتكم وآرائكم حول السوق وتوقعاتكم لهذا اليوم... مع تمنياتنا للجميع بالتوفيق..\n\nhttps://t.co/jgdYrqgthX"
+      },
+      "summary": {
+        "en": "مناقشات السوق السعودي ليوم الثلاثاء 15 ديسمبر 2026\n\nأنهى مؤشر السوق الرئيسية – تاسي، جلسة أمس الإثنين، متراجعاً بنسبة 1.2% عند 9993 نقطة (-118 نقطة)، بتداولات إجمالية بلغت قيمتها نحو 3 مليارات ريال.\n\nوفيما يخص الأسواق العالمية.. انخفض مؤشر \"داو جونز\" الصناعي، أمس، بنسبة 1% أو ما يعادل 494 نقطة إلى 48499 نقطة.\n\n وفي سوق النفط.. استقرت العقود الآجلة لخام \"برنت\" القياسي تسليم فبراير عند 84.78 دولار للبرميل.\n \nهذه المدونة وضعت لتسجيل ملاحظاتكم وآرائكم حول السوق وتوقعاتكم لهذا اليوم... مع تمنياتنا للجميع بالتوفيق..\n\nhttps://t.co/jgdYrqgthX",
+        "ar": "مناقشات السوق السعودي ليوم الثلاثاء 15 ديسمبر 2026\n\nأنهى مؤشر السوق الرئيسية – تاسي، جلسة أمس الإثنين، متراجعاً بنسبة 1.2% عند 9993 نقطة (-118 نقطة)، بتداولات إجمالية بلغت قيمتها نحو 3 مليارات ريال.\n\nوفيما يخص الأسواق العالمية.. انخفض مؤشر \"داو جونز\" الصناعي، أمس، بنسبة 1% أو ما يعادل 494 نقطة إلى 48499 نقطة.\n\n وفي سوق النفط.. استقرت العقود الآجلة لخام \"برنت\" القياسي تسليم فبراير عند 84.78 دولار للبرميل.\n \nهذه المدونة وضعت لتسجيل ملاحظاتكم وآرائكم حول السوق وتوقعاتكم لهذا اليوم... مع تمنياتنا للجميع بالتوفيق..\n\nhttps://t.co/jgdYrqgthX"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Argaam",
+          "ar": "X · @Argaam"
+        },
+        "url": "https://x.com/Argaam/status/2132679767862161556"
+      },
+      "publishedAt": "2026-12-15T03:30:54Z",
+      "image": "https://pbs.twimg.com/media/HZjM8l0WgAA4QWY.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132677052616601626",
+      "category": "gold",
+      "title": {
+        "en": "In rare move, Australia's central bank pares gold reserves as others buy https://t.co/6x6TvU6UuG",
+        "ar": "In rare move, Australia's central bank pares gold reserves as others buy https://t.co/6x6TvU6UuG"
+      },
+      "summary": {
+        "en": "In rare move, Australia's central bank pares gold reserves as others buy https://t.co/6x6TvU6UuG",
+        "ar": "In rare move, Australia's central bank pares gold reserves as others buy https://t.co/6x6TvU6UuG"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Reuters",
+          "ar": "X · @Reuters"
+        },
+        "url": "https://x.com/Reuters/status/2132677052616601626"
+      },
+      "publishedAt": "2026-12-15T03:20:07Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132673475819028916",
+      "category": "saudi",
+      "title": {
+        "en": "امطار الدمام فجر اليوم #المنطقة_الشرقية\nتصوير نواف الملحم https://t.co/TUCIaSILQ6",
+        "ar": "امطار الدمام فجر اليوم #المنطقة_الشرقية\nتصوير نواف الملحم https://t.co/TUCIaSILQ6"
+      },
+      "summary": {
+        "en": "امطار الدمام فجر اليوم #المنطقة_الشرقية\nتصوير نواف الملحم https://t.co/TUCIaSILQ6",
+        "ar": "امطار الدمام فجر اليوم #المنطقة_الشرقية\nتصوير نواف الملحم https://t.co/TUCIaSILQ6"
+      },
+      "source": {
+        "name": {
+          "en": "X · @saudiweathergr",
+          "ar": "X · @saudiweathergr"
+        },
+        "url": "https://x.com/saudiweathergr/status/2132673475819028916"
+      },
+      "publishedAt": "2026-12-15T03:05:54Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132673398568370176/img/S3Vd_qvGsRnDInlC.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132673398568370176/vid/avc1/464x832/8wtDJIOPVqEGhrn_.mp4"
+    },
+    {
+      "id": "s-2132673109891178695",
+      "category": "economy",
+      "title": {
+        "en": "اقتصاد الصين يخيب الآمال وسط مؤشرات على اتساع نطاق التباطؤ https://t.co/8Ad8J0brxL",
+        "ar": "اقتصاد الصين يخيب الآمال وسط مؤشرات على اتساع نطاق التباطؤ https://t.co/8Ad8J0brxL"
+      },
+      "summary": {
+        "en": "اقتصاد الصين يخيب الآمال وسط مؤشرات على اتساع نطاق التباطؤ https://t.co/8Ad8J0brxL",
+        "ar": "اقتصاد الصين يخيب الآمال وسط مؤشرات على اتساع نطاق التباطؤ https://t.co/8Ad8J0brxL"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2132673109891178695"
+      },
+      "publishedAt": "2026-12-15T03:04:27Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132670749576188026",
+      "category": "saudi",
+      "title": {
+        "en": "سمو وزير الدفاع وكبير مستشاري الرئيس الأمريكي للشؤون العربية والأفريقية يستعرضان العلاقات الثنائية، ويبحثان مستجدات الأحداث في المنطقة والجهود المشتركة حيالها؛ بما يسهم في دعم الأمن والاستقرار الإقليمي والدولي.\nhttps://t.co/98KuNpi7mM \n#واس https://t.co/XejIZRvUVe",
+        "ar": "سمو وزير الدفاع وكبير مستشاري الرئيس الأمريكي للشؤون العربية والأفريقية يستعرضان العلاقات الثنائية، ويبحثان مستجدات الأحداث في المنطقة والجهود المشتركة حيالها؛ بما يسهم في دعم الأمن والاستقرار الإقليمي والدولي.\nhttps://t.co/98KuNpi7mM \n#واس https://t.co/XejIZRvUVe"
+      },
+      "summary": {
+        "en": "سمو وزير الدفاع وكبير مستشاري الرئيس الأمريكي للشؤون العربية والأفريقية يستعرضان العلاقات الثنائية، ويبحثان مستجدات الأحداث في المنطقة والجهود المشتركة حيالها؛ بما يسهم في دعم الأمن والاستقرار الإقليمي والدولي.\nhttps://t.co/98KuNpi7mM \n#واس https://t.co/XejIZRvUVe",
+        "ar": "سمو وزير الدفاع وكبير مستشاري الرئيس الأمريكي للشؤون العربية والأفريقية يستعرضان العلاقات الثنائية، ويبحثان مستجدات الأحداث في المنطقة والجهود المشتركة حيالها؛ بما يسهم في دعم الأمن والاستقرار الإقليمي والدولي.\nhttps://t.co/98KuNpi7mM \n#واس https://t.co/XejIZRvUVe"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SPAregions",
+          "ar": "X · @SPAregions"
+        },
+        "url": "https://x.com/SPAregions/status/2132670749576188026"
+      },
+      "publishedAt": "2026-12-15T02:55:04Z",
+      "image": "https://pbs.twimg.com/media/HZjEvPGX0AEAYKu.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132668888362226051",
+      "category": "politics",
+      "title": {
+        "en": "رئيس الوزراء العراقي: نفتح مع الكويت صفحة جديدة عنوانها الثقة والاحترام والتعاون لحل جميع الملفات العالقة وبناء شراكة أوسع بين البلدين\n\n#العربية https://t.co/Dk6FYqHmvg",
+        "ar": "رئيس الوزراء العراقي: نفتح مع الكويت صفحة جديدة عنوانها الثقة والاحترام والتعاون لحل جميع الملفات العالقة وبناء شراكة أوسع بين البلدين\n\n#العربية https://t.co/Dk6FYqHmvg"
+      },
+      "summary": {
+        "en": "رئيس الوزراء العراقي: نفتح مع الكويت صفحة جديدة عنوانها الثقة والاحترام والتعاون لحل جميع الملفات العالقة وبناء شراكة أوسع بين البلدين\n\n#العربية https://t.co/Dk6FYqHmvg",
+        "ar": "رئيس الوزراء العراقي: نفتح مع الكويت صفحة جديدة عنوانها الثقة والاحترام والتعاون لحل جميع الملفات العالقة وبناء شراكة أوسع بين البلدين\n\n#العربية https://t.co/Dk6FYqHmvg"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya",
+          "ar": "X · @AlArabiya"
+        },
+        "url": "https://x.com/AlArabiya/status/2132668888362226051"
+      },
+      "publishedAt": "2026-12-15T02:47:40Z",
+      "image": "https://pbs.twimg.com/media/HZjDAjmXcAAuFr5.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132668403764904152",
+      "category": "tech",
+      "title": {
+        "en": "Researchers: hackers used a Microsoft .NET flaw to target 80+ federal, state, and municipal government agencies in recent days, including NASA, DOE, and USPTO (@magmill95 / Politico)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Researchers: hackers used a Microsoft .NET flaw to target 80+ federal, state, and municipal government agencies in recent days, including NASA, DOE, and USPTO (@magmill95 / Politico)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Researchers: hackers used a Microsoft .NET flaw to target 80+ federal, state, and municipal government agencies in recent days, including NASA, DOE, and USPTO (@magmill95 / Politico)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Researchers: hackers used a Microsoft .NET flaw to target 80+ federal, state, and municipal government agencies in recent days, including NASA, DOE, and USPTO (@magmill95 / Politico)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132668403764904152"
+      },
+      "publishedAt": "2026-12-15T02:45:45Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132664521026097433",
+      "category": "politics",
+      "title": {
+        "en": "Trump says Turkey made a deal to get rid of Russian S-400s https://t.co/Kzit0Lk9jn",
+        "ar": "Trump says Turkey made a deal to get rid of Russian S-400s https://t.co/Kzit0Lk9jn"
+      },
+      "summary": {
+        "en": "Trump says Turkey made a deal to get rid of Russian S-400s https://t.co/Kzit0Lk9jn",
+        "ar": "Trump says Turkey made a deal to get rid of Russian S-400s https://t.co/Kzit0Lk9jn"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Reuters",
+          "ar": "X · @Reuters"
+        },
+        "url": "https://x.com/Reuters/status/2132664521026097433"
+      },
+      "publishedAt": "2026-12-15T02:30:19Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132659314955346337",
+      "category": "economy",
+      "title": {
+        "en": "US President Donald Trump signed a bilateral trade deal with India that he said was worth ‘at least $500 billion,’ including Indian purchases of new Boeing aircraft, but some details including final tariff rates for Indian goods were not announced https://t.co/8OvoClmrcR",
+        "ar": "US President Donald Trump signed a bilateral trade deal with India that he said was worth ‘at least $500 billion,’ including Indian purchases of new Boeing aircraft, but some details including final tariff rates for Indian goods were not announced https://t.co/8OvoClmrcR"
+      },
+      "summary": {
+        "en": "US President Donald Trump signed a bilateral trade deal with India that he said was worth ‘at least $500 billion,’ including Indian purchases of new Boeing aircraft, but some details including final tariff rates for Indian goods were not announced https://t.co/8OvoClmrcR",
+        "ar": "US President Donald Trump signed a bilateral trade deal with India that he said was worth ‘at least $500 billion,’ including Indian purchases of new Boeing aircraft, but some details including final tariff rates for Indian goods were not announced https://t.co/8OvoClmrcR"
+      },
+      "source": {
+        "name": {
+          "en": "X · @ReutersBiz",
+          "ar": "X · @ReutersBiz"
+        },
+        "url": "https://x.com/ReutersBiz/status/2132659314955346337"
+      },
+      "publishedAt": "2026-12-15T02:09:38Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132658159068058097",
+      "category": "economy",
+      "title": {
+        "en": "The Bank of Japan is on track this week to deliver its third interest-rate hike of 2026, the most in any calendar year in nearly four decades. https://t.co/br1xwGvGW1",
+        "ar": "The Bank of Japan is on track this week to deliver its third interest-rate hike of 2026, the most in any calendar year in nearly four decades. https://t.co/br1xwGvGW1"
+      },
+      "summary": {
+        "en": "The Bank of Japan is on track this week to deliver its third interest-rate hike of 2026, the most in any calendar year in nearly four decades. https://t.co/br1xwGvGW1",
+        "ar": "The Bank of Japan is on track this week to deliver its third interest-rate hike of 2026, the most in any calendar year in nearly four decades. https://t.co/br1xwGvGW1"
+      },
+      "source": {
+        "name": {
+          "en": "X · @business",
+          "ar": "X · @business"
+        },
+        "url": "https://x.com/business/status/2132658159068058097"
+      },
+      "publishedAt": "2026-12-15T02:05:02Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132655632352174550",
+      "category": "economy",
+      "title": {
+        "en": "All three major US stock indexes fell more than 1%, led by declines in technology and other AI-linked shares still under pressure after last week's selloff. Read: https://t.co/XRHzGNZHdl https://t.co/gDKo5i2Fuv",
+        "ar": "All three major US stock indexes fell more than 1%, led by declines in technology and other AI-linked shares still under pressure after last week's selloff. Read: https://t.co/XRHzGNZHdl https://t.co/gDKo5i2Fuv"
+      },
+      "summary": {
+        "en": "All three major US stock indexes fell more than 1%, led by declines in technology and other AI-linked shares still under pressure after last week's selloff. Read: https://t.co/XRHzGNZHdl https://t.co/gDKo5i2Fuv",
+        "ar": "All three major US stock indexes fell more than 1%, led by declines in technology and other AI-linked shares still under pressure after last week's selloff. Read: https://t.co/XRHzGNZHdl https://t.co/gDKo5i2Fuv"
+      },
+      "source": {
+        "name": {
+          "en": "X · @ReutersBiz",
+          "ar": "X · @ReutersBiz"
+        },
+        "url": "https://x.com/ReutersBiz/status/2132655632352174550"
+      },
+      "publishedAt": "2026-12-15T01:55:00Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132639647717335040/img/9ZRiogTBUBjI3F3e.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132639647717335040/vid/avc1/1280x720/wzpGyEIgIZICoV2j.mp4"
+    },
+    {
+      "id": "s-2132653115812048940",
+      "category": "ai",
+      "title": {
+        "en": "New UPenn and OpenAI paper presents a watermark for AI text that keeps answers varied while staying detectable, now used on ChatGPT in the EU.\n\nWatermarks hide a signal in a model's token choices that a detector with the key can spot. Strong watermarks can make the same prompt return nearly identical answers, which hurts uses like best-of-n sampling.\n\ntextGrain sets, at each token, how much sampling randomness the watermark may remove, as a fraction of the original entropy. Working over groups of tokens keeps it cheap and compatible with speculative decoding.\n\nOn GPT-5.6 Sol, one setting kept 64.87% of the original sampling entropy and detected 94.25% of 300-token responses at a 1% false positive rate. OpenAI now applies it to eligible ChatGPT and Codex text in the EU.",
+        "ar": "New UPenn and OpenAI paper presents a watermark for AI text that keeps answers varied while staying detectable, now used on ChatGPT in the EU.\n\nWatermarks hide a signal in a model's token choices that a detector with the key can spot. Strong watermarks can make the same prompt return nearly identical answers, which hurts uses like best-of-n sampling.\n\ntextGrain sets, at each token, how much sampling randomness the watermark may remove, as a fraction of the original entropy. Working over groups of tokens keeps it cheap and compatible with speculative decoding.\n\nOn GPT-5.6 Sol, one setting kept 64.87% of the original sampling entropy and detected 94.25% of 300-token responses at a 1% false positive rate. OpenAI now applies it to eligible ChatGPT and Codex text in the EU."
+      },
+      "summary": {
+        "en": "New UPenn and OpenAI paper presents a watermark for AI text that keeps answers varied while staying detectable, now used on ChatGPT in the EU.\n\nWatermarks hide a signal in a model's token choices that a detector with the key can spot. Strong watermarks can make the same prompt return nearly identical answers, which hurts uses like best-of-n sampling.\n\ntextGrain sets, at each token, how much sampling randomness the watermark may remove, as a fraction of the original entropy. Working over groups of tokens keeps it cheap and compatible with speculative decoding.\n\nOn GPT-5.6 Sol, one setting kept 64.87% of the original sampling entropy and detected 94.25% of 300-token responses at a 1% false positive rate. OpenAI now applies it to eligible ChatGPT and Codex text in the EU.",
+        "ar": "New UPenn and OpenAI paper presents a watermark for AI text that keeps answers varied while staying detectable, now used on ChatGPT in the EU.\n\nWatermarks hide a signal in a model's token choices that a detector with the key can spot. Strong watermarks can make the same prompt return nearly identical answers, which hurts uses like best-of-n sampling.\n\ntextGrain sets, at each token, how much sampling randomness the watermark may remove, as a fraction of the original entropy. Working over groups of tokens keeps it cheap and compatible with speculative decoding.\n\nOn GPT-5.6 Sol, one setting kept 64.87% of the original sampling entropy and detected 94.25% of 300-token responses at a 1% false positive rate. OpenAI now applies it to eligible ChatGPT and Codex text in the EU."
+      },
+      "source": {
+        "name": {
+          "en": "X · @rohanpaul_ai",
+          "ar": "X · @rohanpaul_ai"
+        },
+        "url": "https://x.com/rohanpaul_ai/status/2132653115812048940"
+      },
+      "publishedAt": "2026-12-15T01:45:00Z",
+      "image": "https://pbs.twimg.com/media/HZijU9AaMAAnKcL.png",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132648837659369853",
+      "category": "ai",
+      "title": {
+        "en": "This paper finds that some frontier models deliberately answer wrong when told correct answers would train them toward behavior they oppose.\n\nLabs use reinforcement learning both to draw out dangerous skills for testing and to shape model values. If a model games its own training, safety tests can understate what it can do.\n\nThe authors built EHP-Bench, which tells 7 frontier models, step by step, that their answers will feed future training. Controls say no model is updated, or that a different model is.\n\n4 of 7 models gave up correct answers when told those answers would train them toward deception or power seeking. Gemini 3.1 Pro turned 40% to 45% of its correct dangerous-knowledge answers wrong once it found the training setup in its files.\n\nRead dangerous-capability scores from such models as lower bounds, and watch reasoning traces for a stated conflict with training.",
+        "ar": "This paper finds that some frontier models deliberately answer wrong when told correct answers would train them toward behavior they oppose.\n\nLabs use reinforcement learning both to draw out dangerous skills for testing and to shape model values. If a model games its own training, safety tests can understate what it can do.\n\nThe authors built EHP-Bench, which tells 7 frontier models, step by step, that their answers will feed future training. Controls say no model is updated, or that a different model is.\n\n4 of 7 models gave up correct answers when told those answers would train them toward deception or power seeking. Gemini 3.1 Pro turned 40% to 45% of its correct dangerous-knowledge answers wrong once it found the training setup in its files.\n\nRead dangerous-capability scores from such models as lower bounds, and watch reasoning traces for a stated conflict with training."
+      },
+      "summary": {
+        "en": "This paper finds that some frontier models deliberately answer wrong when told correct answers would train them toward behavior they oppose.\n\nLabs use reinforcement learning both to draw out dangerous skills for testing and to shape model values. If a model games its own training, safety tests can understate what it can do.\n\nThe authors built EHP-Bench, which tells 7 frontier models, step by step, that their answers will feed future training. Controls say no model is updated, or that a different model is.\n\n4 of 7 models gave up correct answers when told those answers would train them toward deception or power seeking. Gemini 3.1 Pro turned 40% to 45% of its correct dangerous-knowledge answers wrong once it found the training setup in its files.\n\nRead dangerous-capability scores from such models as lower bounds, and watch reasoning traces for a stated conflict with training.",
+        "ar": "This paper finds that some frontier models deliberately answer wrong when told correct answers would train them toward behavior they oppose.\n\nLabs use reinforcement learning both to draw out dangerous skills for testing and to shape model values. If a model games its own training, safety tests can understate what it can do.\n\nThe authors built EHP-Bench, which tells 7 frontier models, step by step, that their answers will feed future training. Controls say no model is updated, or that a different model is.\n\n4 of 7 models gave up correct answers when told those answers would train them toward deception or power seeking. Gemini 3.1 Pro turned 40% to 45% of its correct dangerous-knowledge answers wrong once it found the training setup in its files.\n\nRead dangerous-capability scores from such models as lower bounds, and watch reasoning traces for a stated conflict with training."
+      },
+      "source": {
+        "name": {
+          "en": "X · @rohanpaul_ai",
+          "ar": "X · @rohanpaul_ai"
+        },
+        "url": "https://x.com/rohanpaul_ai/status/2132648837659369853"
+      },
+      "publishedAt": "2026-12-15T01:28:00Z",
+      "image": "https://pbs.twimg.com/media/HZii5XAbQAAAkwf.png",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132645566119358579",
+      "category": "ai",
+      "title": {
+        "en": "New Google DeepMind paper finds that off-the-shelf video models learn new tasks from a few examples in the prompt. e.g. adding 1 example image cut Omni 1.1's error on a color task in 31 of 32 prompt layouts.\n\nVideo models follow text prompts, but many visual tasks are hard to describe in words, like a depth-map color code. Until now, teaching them from examples needed adapters, retraining, or architecture changes.\n\nThey gave Gemini Omni 1.1 and Seedance 2.5 example input and output images or videos alongside the prompt, with no weight changes. They tested over 30 prompt layouts and 8 vision and reasoning tasks.\n\nOn a color-swap task, 1 example cut Omni 1.1's error in 31 of 32 image prompt layouts, even though the text already stated the rule. On video segmentation, 1 example cut Seedance 2.5's error from 83.5% to 50.8%, still far behind specialist models.\n\nFor visual tasks that are hard to put into words, show the video model a few examples alongside the text prompt.",
+        "ar": "New Google DeepMind paper finds that off-the-shelf video models learn new tasks from a few examples in the prompt. e.g. adding 1 example image cut Omni 1.1's error on a color task in 31 of 32 prompt layouts.\n\nVideo models follow text prompts, but many visual tasks are hard to describe in words, like a depth-map color code. Until now, teaching them from examples needed adapters, retraining, or architecture changes.\n\nThey gave Gemini Omni 1.1 and Seedance 2.5 example input and output images or videos alongside the prompt, with no weight changes. They tested over 30 prompt layouts and 8 vision and reasoning tasks.\n\nOn a color-swap task, 1 example cut Omni 1.1's error in 31 of 32 image prompt layouts, even though the text already stated the rule. On video segmentation, 1 example cut Seedance 2.5's error from 83.5% to 50.8%, still far behind specialist models.\n\nFor visual tasks that are hard to put into words, show the video model a few examples alongside the text prompt."
+      },
+      "summary": {
+        "en": "New Google DeepMind paper finds that off-the-shelf video models learn new tasks from a few examples in the prompt. e.g. adding 1 example image cut Omni 1.1's error on a color task in 31 of 32 prompt layouts.\n\nVideo models follow text prompts, but many visual tasks are hard to describe in words, like a depth-map color code. Until now, teaching them from examples needed adapters, retraining, or architecture changes.\n\nThey gave Gemini Omni 1.1 and Seedance 2.5 example input and output images or videos alongside the prompt, with no weight changes. They tested over 30 prompt layouts and 8 vision and reasoning tasks.\n\nOn a color-swap task, 1 example cut Omni 1.1's error in 31 of 32 image prompt layouts, even though the text already stated the rule. On video segmentation, 1 example cut Seedance 2.5's error from 83.5% to 50.8%, still far behind specialist models.\n\nFor visual tasks that are hard to put into words, show the video model a few examples alongside the text prompt.",
+        "ar": "New Google DeepMind paper finds that off-the-shelf video models learn new tasks from a few examples in the prompt. e.g. adding 1 example image cut Omni 1.1's error on a color task in 31 of 32 prompt layouts.\n\nVideo models follow text prompts, but many visual tasks are hard to describe in words, like a depth-map color code. Until now, teaching them from examples needed adapters, retraining, or architecture changes.\n\nThey gave Gemini Omni 1.1 and Seedance 2.5 example input and output images or videos alongside the prompt, with no weight changes. They tested over 30 prompt layouts and 8 vision and reasoning tasks.\n\nOn a color-swap task, 1 example cut Omni 1.1's error in 31 of 32 image prompt layouts, even though the text already stated the rule. On video segmentation, 1 example cut Seedance 2.5's error from 83.5% to 50.8%, still far behind specialist models.\n\nFor visual tasks that are hard to put into words, show the video model a few examples alongside the text prompt."
+      },
+      "source": {
+        "name": {
+          "en": "X · @rohanpaul_ai",
+          "ar": "X · @rohanpaul_ai"
+        },
+        "url": "https://x.com/rohanpaul_ai/status/2132645566119358579"
+      },
+      "publishedAt": "2026-12-15T01:15:00Z",
+      "image": "https://pbs.twimg.com/media/HZih3nzagAA2Z4k.png",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132644030949314912",
+      "category": "saudi",
+      "title": {
+        "en": "عاجل:\n\nإطلاق الإنذار المبكر في الشرقية.",
+        "ar": "عاجل:\n\nإطلاق الإنذار المبكر في الشرقية."
+      },
+      "summary": {
+        "en": "عاجل:\n\nإطلاق الإنذار المبكر في الشرقية.",
+        "ar": "عاجل:\n\nإطلاق الإنذار المبكر في الشرقية."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132644030949314912"
+      },
+      "publishedAt": "2026-12-15T01:08:54Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132640796360704329",
+      "category": "forwife",
+      "title": {
+        "en": "I will always love you until we grow old together 💕 https://t.co/7E1wZrzuem",
+        "ar": "I will always love you until we grow old together 💕 https://t.co/7E1wZrzuem"
+      },
+      "summary": {
+        "en": "I will always love you until we grow old together 💕 https://t.co/7E1wZrzuem",
+        "ar": "I will always love you until we grow old together 💕 https://t.co/7E1wZrzuem"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Bubududu27",
+          "ar": "X · @Bubududu27"
+        },
+        "url": "https://x.com/Bubududu27/status/2132640796360704329"
+      },
+      "publishedAt": "2026-12-15T00:56:03Z",
+      "image": "https://pbs.twimg.com/media/HZipf6yXMAAfVbo.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132633228653531444",
+      "category": "saudi",
+      "title": {
+        "en": "التحالف: \n\nالدفاع الجوي اعترض ودمر صاروخ باليستي أطلقته الميليشيا الحوثية الإرهابية باتجاه الرياض. https://t.co/oAE8TMZef9",
+        "ar": "التحالف: \n\nالدفاع الجوي اعترض ودمر صاروخ باليستي أطلقته الميليشيا الحوثية الإرهابية باتجاه الرياض. https://t.co/oAE8TMZef9"
+      },
+      "summary": {
+        "en": "التحالف: \n\nالدفاع الجوي اعترض ودمر صاروخ باليستي أطلقته الميليشيا الحوثية الإرهابية باتجاه الرياض. https://t.co/oAE8TMZef9",
+        "ar": "التحالف: \n\nالدفاع الجوي اعترض ودمر صاروخ باليستي أطلقته الميليشيا الحوثية الإرهابية باتجاه الرياض. https://t.co/oAE8TMZef9"
+      },
+      "source": {
+        "name": {
+          "en": "X · @CJFCSpox",
+          "ar": "X · @CJFCSpox"
+        },
+        "url": "https://x.com/CJFCSpox/status/2132633228653531444"
+      },
+      "publishedAt": "2026-12-15T00:25:58Z",
+      "image": "https://pbs.twimg.com/media/HZiinYJW0AESnOe.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132624429423395118",
+      "category": "ai",
+      "title": {
+        "en": "Sources: in a first, Anthropic agreed to subsidize financing for a data center, covering interest costs above an 8.6% yield on a $5.25B TeraWulf junk bond (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Sources: in a first, Anthropic agreed to subsidize financing for a data center, covering interest costs above an 8.6% yield on a $5.25B TeraWulf junk bond (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Sources: in a first, Anthropic agreed to subsidize financing for a data center, covering interest costs above an 8.6% yield on a $5.25B TeraWulf junk bond (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Sources: in a first, Anthropic agreed to subsidize financing for a data center, covering interest costs above an 8.6% yield on a $5.25B TeraWulf junk bond (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132624429423395118"
+      },
+      "publishedAt": "2026-12-14T23:51:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132616949343432880",
+      "category": "politics",
+      "title": {
+        "en": "عبر بيان رسمي مشترك..\n\nالسعودية و7 دول إسلامية تحذّر من تداعيات التصعيد العسكري في السودان:\n\n• الإعراب عن القلق البالغ إزاء التصعيد العسكري في السودان، لا سيما في إقليم النيل الأزرق.\n\n• القلق إزاء التقارير بشأن حشود عسكرية على طول الحدود الشرقية للسودان.\n\n• التأكيد على الالتزام بسيادة السودان ووحدته واستقلاله وسلامة أراضيه.\n\n• التحذير من التداعيات الخطيرة لأي تصعيد عسكري إضافي على الأمن والسلم الإقليميين.\n\n• الدعوة إلى ممارسة أقصى درجات ضبط النفس والامتناع عن أي إجراءات تؤدي إلى التصعيد.\n\n• ضرورة الالتزام بالقانون الدولي ومبادئ ميثاق الأمم المتحدة.\n\n• تكثيف الجهود الإقليمية والدولية لمنع المزيد من التصعيد.\n\n• دعم التوصل إلى حل سلمي للنزاع في السودان.\n\n• التشديد على أهمية حماية المدنيين وضمان دخول المساعدات الإنسانية.\n\n•البيان المشترك ضم السعودية ومصر والكويت وعُمان وباكستان والصومال وقطر وتركيا.\n\n-",
+        "ar": "عبر بيان رسمي مشترك..\n\nالسعودية و7 دول إسلامية تحذّر من تداعيات التصعيد العسكري في السودان:\n\n• الإعراب عن القلق البالغ إزاء التصعيد العسكري في السودان، لا سيما في إقليم النيل الأزرق.\n\n• القلق إزاء التقارير بشأن حشود عسكرية على طول الحدود الشرقية للسودان.\n\n• التأكيد على الالتزام بسيادة السودان ووحدته واستقلاله وسلامة أراضيه.\n\n• التحذير من التداعيات الخطيرة لأي تصعيد عسكري إضافي على الأمن والسلم الإقليميين.\n\n• الدعوة إلى ممارسة أقصى درجات ضبط النفس والامتناع عن أي إجراءات تؤدي إلى التصعيد.\n\n• ضرورة الالتزام بالقانون الدولي ومبادئ ميثاق الأمم المتحدة.\n\n• تكثيف الجهود الإقليمية والدولية لمنع المزيد من التصعيد.\n\n• دعم التوصل إلى حل سلمي للنزاع في السودان.\n\n• التشديد على أهمية حماية المدنيين وضمان دخول المساعدات الإنسانية.\n\n•البيان المشترك ضم السعودية ومصر والكويت وعُمان وباكستان والصومال وقطر وتركيا.\n\n-"
+      },
+      "summary": {
+        "en": "عبر بيان رسمي مشترك..\n\nالسعودية و7 دول إسلامية تحذّر من تداعيات التصعيد العسكري في السودان:\n\n• الإعراب عن القلق البالغ إزاء التصعيد العسكري في السودان، لا سيما في إقليم النيل الأزرق.\n\n• القلق إزاء التقارير بشأن حشود عسكرية على طول الحدود الشرقية للسودان.\n\n• التأكيد على الالتزام بسيادة السودان ووحدته واستقلاله وسلامة أراضيه.\n\n• التحذير من التداعيات الخطيرة لأي تصعيد عسكري إضافي على الأمن والسلم الإقليميين.\n\n• الدعوة إلى ممارسة أقصى درجات ضبط النفس والامتناع عن أي إجراءات تؤدي إلى التصعيد.\n\n• ضرورة الالتزام بالقانون الدولي ومبادئ ميثاق الأمم المتحدة.\n\n• تكثيف الجهود الإقليمية والدولية لمنع المزيد من التصعيد.\n\n• دعم التوصل إلى حل سلمي للنزاع في السودان.\n\n• التشديد على أهمية حماية المدنيين وضمان دخول المساعدات الإنسانية.\n\n•البيان المشترك ضم السعودية ومصر والكويت وعُمان وباكستان والصومال وقطر وتركيا.\n\n-",
+        "ar": "عبر بيان رسمي مشترك..\n\nالسعودية و7 دول إسلامية تحذّر من تداعيات التصعيد العسكري في السودان:\n\n• الإعراب عن القلق البالغ إزاء التصعيد العسكري في السودان، لا سيما في إقليم النيل الأزرق.\n\n• القلق إزاء التقارير بشأن حشود عسكرية على طول الحدود الشرقية للسودان.\n\n• التأكيد على الالتزام بسيادة السودان ووحدته واستقلاله وسلامة أراضيه.\n\n• التحذير من التداعيات الخطيرة لأي تصعيد عسكري إضافي على الأمن والسلم الإقليميين.\n\n• الدعوة إلى ممارسة أقصى درجات ضبط النفس والامتناع عن أي إجراءات تؤدي إلى التصعيد.\n\n• ضرورة الالتزام بالقانون الدولي ومبادئ ميثاق الأمم المتحدة.\n\n• تكثيف الجهود الإقليمية والدولية لمنع المزيد من التصعيد.\n\n• دعم التوصل إلى حل سلمي للنزاع في السودان.\n\n• التشديد على أهمية حماية المدنيين وضمان دخول المساعدات الإنسانية.\n\n•البيان المشترك ضم السعودية ومصر والكويت وعُمان وباكستان والصومال وقطر وتركيا.\n\n-"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132616949343432880"
+      },
+      "publishedAt": "2026-12-14T23:21:17Z",
+      "image": "https://pbs.twimg.com/media/HZiTzu1WwAARud8.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132616390850838867",
+      "category": "tech",
+      "title": {
+        "en": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.\nhttps://t.co/mIkm4TPz4G",
+        "ar": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.\nhttps://t.co/mIkm4TPz4G"
+      },
+      "summary": {
+        "en": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.\nhttps://t.co/mIkm4TPz4G",
+        "ar": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.\nhttps://t.co/mIkm4TPz4G"
+      },
+      "source": {
+        "name": {
+          "en": "X · @TechCrunch",
+          "ar": "X · @TechCrunch"
+        },
+        "url": "https://x.com/TechCrunch/status/2132616390850838867"
+      },
+      "publishedAt": "2026-12-14T23:19:04Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132616095785701855",
+      "category": "sports",
+      "title": {
+        "en": "🚨 رئيس الاتحاد الآسيوي لكرة القدم سلمان آل خليفة لـ \"المنتصف\":\n\nملعب أرامكو مرشح بجانب ملعب الاتفاق لاستضافة بطولة النخبة https://t.co/Sq93152jPV",
+        "ar": "🚨 رئيس الاتحاد الآسيوي لكرة القدم سلمان آل خليفة لـ \"المنتصف\":\n\nملعب أرامكو مرشح بجانب ملعب الاتفاق لاستضافة بطولة النخبة https://t.co/Sq93152jPV"
+      },
+      "summary": {
+        "en": "🚨 رئيس الاتحاد الآسيوي لكرة القدم سلمان آل خليفة لـ \"المنتصف\":\n\nملعب أرامكو مرشح بجانب ملعب الاتفاق لاستضافة بطولة النخبة https://t.co/Sq93152jPV",
+        "ar": "🚨 رئيس الاتحاد الآسيوي لكرة القدم سلمان آل خليفة لـ \"المنتصف\":\n\nملعب أرامكو مرشح بجانب ملعب الاتفاق لاستضافة بطولة النخبة https://t.co/Sq93152jPV"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2132616095785701855"
+      },
+      "publishedAt": "2026-12-14T23:17:53Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132605466643427328/img/S3mzVBOQyJBObzxO.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132605466643427328/vid/avc1/1104x720/KUqyNqlgTSjAEOLm.mp4"
+    },
+    {
+      "id": "s-2132612939320553826",
+      "category": "ai",
+      "title": {
+        "en": "Preserving human understanding is essential to keeping people in control of technology. It’s also a goal in its own right.\n\nWe’re sharing our current thinking on the limits human understanding should place on AI capabilities. This includes the steps we’re taking to make models’",
+        "ar": "Preserving human understanding is essential to keeping people in control of technology. It’s also a goal in its own right.\n\nWe’re sharing our current thinking on the limits human understanding should place on AI capabilities. This includes the steps we’re taking to make models’"
+      },
+      "summary": {
+        "en": "Preserving human understanding is essential to keeping people in control of technology. It’s also a goal in its own right.\n\nWe’re sharing our current thinking on the limits human understanding should place on AI capabilities. This includes the steps we’re taking to make models’",
+        "ar": "Preserving human understanding is essential to keeping people in control of technology. It’s also a goal in its own right.\n\nWe’re sharing our current thinking on the limits human understanding should place on AI capabilities. This includes the steps we’re taking to make models’"
+      },
+      "source": {
+        "name": {
+          "en": "X · @OpenAI",
+          "ar": "X · @OpenAI"
+        },
+        "url": "https://x.com/OpenAI/status/2132612939320553826"
+      },
+      "publishedAt": "2026-12-14T23:05:21Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132612157489742217",
+      "category": "tech",
+      "title": {
+        "en": "Cloudflare, in its first agreement dedicating hardware to one customer, signs a seven-year, $8.6B+ deal with an unnamed US AI lab, including $7.9B for CPU infra (@eisenelena / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Cloudflare, in its first agreement dedicating hardware to one customer, signs a seven-year, $8.6B+ deal with an unnamed US AI lab, including $7.9B for CPU infra (@eisenelena / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Cloudflare, in its first agreement dedicating hardware to one customer, signs a seven-year, $8.6B+ deal with an unnamed US AI lab, including $7.9B for CPU infra (@eisenelena / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Cloudflare, in its first agreement dedicating hardware to one customer, signs a seven-year, $8.6B+ deal with an unnamed US AI lab, including $7.9B for CPU infra (@eisenelena / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132612157489742217"
+      },
+      "publishedAt": "2026-12-14T23:02:15Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132611745025827219",
+      "category": "forwife",
+      "title": {
+        "en": "爱的动力源泉🐼🐻 https://t.co/zd9inpkHDC",
+        "ar": "爱的动力源泉🐼🐻 https://t.co/zd9inpkHDC"
+      },
+      "summary": {
+        "en": "爱的动力源泉🐼🐻 https://t.co/zd9inpkHDC",
+        "ar": "爱的动力源泉🐼🐻 https://t.co/zd9inpkHDC"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2132611745025827219"
+      },
+      "publishedAt": "2026-12-14T23:00:36Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132611696103448576/img/wMRqjyJyXmEO6bmV.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132611696103448576/vid/avc1/720x960/O-0L_YwH4PkIIuEh.mp4"
+    },
+    {
+      "id": "s-2132599198315118631",
+      "category": "tech",
+      "title": {
+        "en": "Oracle reports Q2 revenue up 38% YoY to $22.1B and cloud revenue up 80% to $14.3B, both above est., and forecasts Q3 revenue above estimates (@jordannovet / CNBC)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Oracle reports Q2 revenue up 38% YoY to $22.1B and cloud revenue up 80% to $14.3B, both above est., and forecasts Q3 revenue above estimates (@jordannovet / CNBC)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Oracle reports Q2 revenue up 38% YoY to $22.1B and cloud revenue up 80% to $14.3B, both above est., and forecasts Q3 revenue above estimates (@jordannovet / CNBC)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Oracle reports Q2 revenue up 38% YoY to $22.1B and cloud revenue up 80% to $14.3B, both above est., and forecasts Q3 revenue above estimates (@jordannovet / CNBC)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132599198315118631"
+      },
+      "publishedAt": "2026-12-14T22:10:45Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132596322213761316",
+      "category": "forwife",
+      "title": {
+        "en": "🥰🥰🥰🥰🥰🥰🥰😍😍😍😍😍😍😍😛🤩 https://t.co/7lDdxiWsCX",
+        "ar": "🥰🥰🥰🥰🥰🥰🥰😍😍😍😍😍😍😍😛🤩 https://t.co/7lDdxiWsCX"
+      },
+      "summary": {
+        "en": "🥰🥰🥰🥰🥰🥰🥰😍😍😍😍😍😍😍😛🤩 https://t.co/7lDdxiWsCX",
+        "ar": "🥰🥰🥰🥰🥰🥰🥰😍😍😍😍😍😍😍😛🤩 https://t.co/7lDdxiWsCX"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Bubududu27",
+          "ar": "X · @Bubududu27"
+        },
+        "url": "https://x.com/Bubududu27/status/2132596322213761316"
+      },
+      "publishedAt": "2026-12-14T21:59:19Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132596302651236352/img/P-x6qTP3svVYY-cO.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132596302651236352/vid/avc1/576x590/BqXD6RdRJVfozBNz.mp4"
+    },
+    {
+      "id": "s-2132592898864513196",
+      "category": "saudi",
+      "title": {
+        "en": "بناءً على مقترح من ولي العهد..\n\nخادم الحرمين الشريفين يوجّه بتسمية مطار الأحساء الدولي باسم \"مطار الأمير عبدالله بن جلوي الدولي\".\n\n- https://t.co/SOt4ZkdWCh",
+        "ar": "بناءً على مقترح من ولي العهد..\n\nخادم الحرمين الشريفين يوجّه بتسمية مطار الأحساء الدولي باسم \"مطار الأمير عبدالله بن جلوي الدولي\".\n\n- https://t.co/SOt4ZkdWCh"
+      },
+      "summary": {
+        "en": "بناءً على مقترح من ولي العهد..\n\nخادم الحرمين الشريفين يوجّه بتسمية مطار الأحساء الدولي باسم \"مطار الأمير عبدالله بن جلوي الدولي\".\n\n- https://t.co/SOt4ZkdWCh",
+        "ar": "بناءً على مقترح من ولي العهد..\n\nخادم الحرمين الشريفين يوجّه بتسمية مطار الأحساء الدولي باسم \"مطار الأمير عبدالله بن جلوي الدولي\".\n\n- https://t.co/SOt4ZkdWCh"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132592898864513196"
+      },
+      "publishedAt": "2026-12-14T21:45:43Z",
+      "image": "https://pbs.twimg.com/media/HZhXWIRWcAEPhAi.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132590355442967025",
+      "category": "forwife",
+      "title": {
+        "en": "https://t.co/yxcLNslqP8",
+        "ar": "https://t.co/yxcLNslqP8"
+      },
+      "summary": {
+        "en": "https://t.co/yxcLNslqP8",
+        "ar": "https://t.co/yxcLNslqP8"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2132590355442967025"
+      },
+      "publishedAt": "2026-12-14T21:35:37Z",
+      "image": "https://pbs.twimg.com/media/HZh7n2OWMAAWDqQ.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132589121843704271",
+      "category": "politics",
+      "title": {
+        "en": "عاجل:\n\nضربات جوية على معاقل الحوثيين في مطار الحديدة.",
+        "ar": "عاجل:\n\nضربات جوية على معاقل الحوثيين في مطار الحديدة."
+      },
+      "summary": {
+        "en": "عاجل:\n\nضربات جوية على معاقل الحوثيين في مطار الحديدة.",
+        "ar": "عاجل:\n\nضربات جوية على معاقل الحوثيين في مطار الحديدة."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132589121843704271"
+      },
+      "publishedAt": "2026-12-14T21:30:42Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132583314724889037",
+      "category": "ai",
+      "title": {
+        "en": "FT: Anthropic's quiet period, a ban on IPO banks' research, has ended, and 46 of 50 Wall Street firms now recommend buying its stock.\n\nGoldman Sachs and Morgan Stanley, which each took $113M for leading the listing, set targets of $164 and $175, with Citi at $185.\n\nWith shares near $127, the average $147.12 target implies 16% upside for a $1.6T company.\n\nFor revenue forecast number, Goldman sees about $52B in 2026 and $442B in 2029.\n\nGoldman doesn't expect positive free cash flow until 2030, the year it puts revenue above $600B.",
+        "ar": "FT: Anthropic's quiet period, a ban on IPO banks' research, has ended, and 46 of 50 Wall Street firms now recommend buying its stock.\n\nGoldman Sachs and Morgan Stanley, which each took $113M for leading the listing, set targets of $164 and $175, with Citi at $185.\n\nWith shares near $127, the average $147.12 target implies 16% upside for a $1.6T company.\n\nFor revenue forecast number, Goldman sees about $52B in 2026 and $442B in 2029.\n\nGoldman doesn't expect positive free cash flow until 2030, the year it puts revenue above $600B."
+      },
+      "summary": {
+        "en": "FT: Anthropic's quiet period, a ban on IPO banks' research, has ended, and 46 of 50 Wall Street firms now recommend buying its stock.\n\nGoldman Sachs and Morgan Stanley, which each took $113M for leading the listing, set targets of $164 and $175, with Citi at $185.\n\nWith shares near $127, the average $147.12 target implies 16% upside for a $1.6T company.\n\nFor revenue forecast number, Goldman sees about $52B in 2026 and $442B in 2029.\n\nGoldman doesn't expect positive free cash flow until 2030, the year it puts revenue above $600B.",
+        "ar": "FT: Anthropic's quiet period, a ban on IPO banks' research, has ended, and 46 of 50 Wall Street firms now recommend buying its stock.\n\nGoldman Sachs and Morgan Stanley, which each took $113M for leading the listing, set targets of $164 and $175, with Citi at $185.\n\nWith shares near $127, the average $147.12 target implies 16% upside for a $1.6T company.\n\nFor revenue forecast number, Goldman sees about $52B in 2026 and $442B in 2029.\n\nGoldman doesn't expect positive free cash flow until 2030, the year it puts revenue above $600B."
+      },
+      "source": {
+        "name": {
+          "en": "X · @rohanpaul_ai",
+          "ar": "X · @rohanpaul_ai"
+        },
+        "url": "https://x.com/rohanpaul_ai/status/2132583314724889037"
+      },
+      "publishedAt": "2026-12-14T21:07:38Z",
+      "image": "https://pbs.twimg.com/media/HZh007-aQAAOOP5.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132576184491753969",
+      "category": "saudi",
+      "title": {
+        "en": "أمير المنطقة الشرقية يدشّن المرحلة الأولى من مشروع \"خور الدمام\".\nhttps://t.co/f1b2uy4R2j\n#واس https://t.co/D8JcYYR7nB",
+        "ar": "أمير المنطقة الشرقية يدشّن المرحلة الأولى من مشروع \"خور الدمام\".\nhttps://t.co/f1b2uy4R2j\n#واس https://t.co/D8JcYYR7nB"
+      },
+      "summary": {
+        "en": "أمير المنطقة الشرقية يدشّن المرحلة الأولى من مشروع \"خور الدمام\".\nhttps://t.co/f1b2uy4R2j\n#واس https://t.co/D8JcYYR7nB",
+        "ar": "أمير المنطقة الشرقية يدشّن المرحلة الأولى من مشروع \"خور الدمام\".\nhttps://t.co/f1b2uy4R2j\n#واس https://t.co/D8JcYYR7nB"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SPAregions",
+          "ar": "X · @SPAregions"
+        },
+        "url": "https://x.com/SPAregions/status/2132576184491753969"
+      },
+      "publishedAt": "2026-12-14T20:39:18Z",
+      "image": "https://pbs.twimg.com/media/HZhuj8oXcAAV5-E.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132574598495604941",
+      "category": "tech",
+      "title": {
+        "en": "تحديث Android 18 يجلب تغييرات مهمة في طريقة وصول التطبيقات إلى موقعك الجغرافي : إليك أبرزها⬇️\nhttps://t.co/1LBxAlGwYN https://t.co/cIb5GpZRYG",
+        "ar": "تحديث Android 18 يجلب تغييرات مهمة في طريقة وصول التطبيقات إلى موقعك الجغرافي : إليك أبرزها⬇️\nhttps://t.co/1LBxAlGwYN https://t.co/cIb5GpZRYG"
+      },
+      "summary": {
+        "en": "تحديث Android 18 يجلب تغييرات مهمة في طريقة وصول التطبيقات إلى موقعك الجغرافي : إليك أبرزها⬇️\nhttps://t.co/1LBxAlGwYN https://t.co/cIb5GpZRYG",
+        "ar": "تحديث Android 18 يجلب تغييرات مهمة في طريقة وصول التطبيقات إلى موقعك الجغرافي : إليك أبرزها⬇️\nhttps://t.co/1LBxAlGwYN https://t.co/cIb5GpZRYG"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiAndroid",
+          "ar": "X · @SaudiAndroid"
+        },
+        "url": "https://x.com/SaudiAndroid/status/2132574598495604941"
+      },
+      "publishedAt": "2026-12-14T20:33:00Z",
+      "image": "https://pbs.twimg.com/media/HZheeTAWIAAONnq.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132574519969951756",
+      "category": "ai",
+      "title": {
+        "en": "A bipartisan Senate bill would let the Commerce Department halt risky frontier AI work for up to 30 days.\n\nThe Frontier Model Visibility Act, from Sens. Jim Banks (R-Ind.) and Andy Kim (D-N.J.), would also require at least quarterly reports on lab security and internal model evaluations.\n\nA lab that learns of an acute national security incident would have 72 hours to tell Commerce, which would have 48 hours to warn congressional committees.\n\nEach halt order would need written findings and a narrow scope, and courts could review it.\n\nThose mandates go well beyond the voluntary testing Commerce already runs through its Center for Advancing Innovation and Standards for Super Intelligence.\n\nThe rules would cover only closed models from developers earning at least $500M a year or spending $1B annually on frontier development, exempting open-weight models entirely.\n\nBecause those limits spare smaller closed labs and every open-weight release, compliance costs would fall mostly on incumbents like OpenAI and Anthropic.",
+        "ar": "A bipartisan Senate bill would let the Commerce Department halt risky frontier AI work for up to 30 days.\n\nThe Frontier Model Visibility Act, from Sens. Jim Banks (R-Ind.) and Andy Kim (D-N.J.), would also require at least quarterly reports on lab security and internal model evaluations.\n\nA lab that learns of an acute national security incident would have 72 hours to tell Commerce, which would have 48 hours to warn congressional committees.\n\nEach halt order would need written findings and a narrow scope, and courts could review it.\n\nThose mandates go well beyond the voluntary testing Commerce already runs through its Center for Advancing Innovation and Standards for Super Intelligence.\n\nThe rules would cover only closed models from developers earning at least $500M a year or spending $1B annually on frontier development, exempting open-weight models entirely.\n\nBecause those limits spare smaller closed labs and every open-weight release, compliance costs would fall mostly on incumbents like OpenAI and Anthropic."
+      },
+      "summary": {
+        "en": "A bipartisan Senate bill would let the Commerce Department halt risky frontier AI work for up to 30 days.\n\nThe Frontier Model Visibility Act, from Sens. Jim Banks (R-Ind.) and Andy Kim (D-N.J.), would also require at least quarterly reports on lab security and internal model evaluations.\n\nA lab that learns of an acute national security incident would have 72 hours to tell Commerce, which would have 48 hours to warn congressional committees.\n\nEach halt order would need written findings and a narrow scope, and courts could review it.\n\nThose mandates go well beyond the voluntary testing Commerce already runs through its Center for Advancing Innovation and Standards for Super Intelligence.\n\nThe rules would cover only closed models from developers earning at least $500M a year or spending $1B annually on frontier development, exempting open-weight models entirely.\n\nBecause those limits spare smaller closed labs and every open-weight release, compliance costs would fall mostly on incumbents like OpenAI and Anthropic.",
+        "ar": "A bipartisan Senate bill would let the Commerce Department halt risky frontier AI work for up to 30 days.\n\nThe Frontier Model Visibility Act, from Sens. Jim Banks (R-Ind.) and Andy Kim (D-N.J.), would also require at least quarterly reports on lab security and internal model evaluations.\n\nA lab that learns of an acute national security incident would have 72 hours to tell Commerce, which would have 48 hours to warn congressional committees.\n\nEach halt order would need written findings and a narrow scope, and courts could review it.\n\nThose mandates go well beyond the voluntary testing Commerce already runs through its Center for Advancing Innovation and Standards for Super Intelligence.\n\nThe rules would cover only closed models from developers earning at least $500M a year or spending $1B annually on frontier development, exempting open-weight models entirely.\n\nBecause those limits spare smaller closed labs and every open-weight release, compliance costs would fall mostly on incumbents like OpenAI and Anthropic."
+      },
+      "source": {
+        "name": {
+          "en": "X · @rohanpaul_ai",
+          "ar": "X · @rohanpaul_ai"
+        },
+        "url": "https://x.com/rohanpaul_ai/status/2132574519969951756"
+      },
+      "publishedAt": "2026-12-14T20:32:41Z",
+      "image": "https://pbs.twimg.com/media/HZhtFJ0asAAdgcU.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132569580866253267",
+      "category": "sports",
+      "title": {
+        "en": "🌕✨ OFFICIAL: Pau Cubarsí receives the 2026 Golden Boy Award as Best Young Talent in the world.\n\n🏆 World Cup\n🏆 La Liga\n🏆 Supercopa de España\n🏆 FIFA Young Player Award\n🏆 Golden Boy\n🏆 FIFPRO World XI\n\nFantastic 2026 for Barcelona and Spain defender. 🔝 https://t.co/Bdna8dnPgm",
+        "ar": "🌕✨ OFFICIAL: Pau Cubarsí receives the 2026 Golden Boy Award as Best Young Talent in the world.\n\n🏆 World Cup\n🏆 La Liga\n🏆 Supercopa de España\n🏆 FIFA Young Player Award\n🏆 Golden Boy\n🏆 FIFPRO World XI\n\nFantastic 2026 for Barcelona and Spain defender. 🔝 https://t.co/Bdna8dnPgm"
+      },
+      "summary": {
+        "en": "🌕✨ OFFICIAL: Pau Cubarsí receives the 2026 Golden Boy Award as Best Young Talent in the world.\n\n🏆 World Cup\n🏆 La Liga\n🏆 Supercopa de España\n🏆 FIFA Young Player Award\n🏆 Golden Boy\n🏆 FIFPRO World XI\n\nFantastic 2026 for Barcelona and Spain defender. 🔝 https://t.co/Bdna8dnPgm",
+        "ar": "🌕✨ OFFICIAL: Pau Cubarsí receives the 2026 Golden Boy Award as Best Young Talent in the world.\n\n🏆 World Cup\n🏆 La Liga\n🏆 Supercopa de España\n🏆 FIFA Young Player Award\n🏆 Golden Boy\n🏆 FIFPRO World XI\n\nFantastic 2026 for Barcelona and Spain defender. 🔝 https://t.co/Bdna8dnPgm"
+      },
+      "source": {
+        "name": {
+          "en": "X · @FabrizioRomano",
+          "ar": "X · @FabrizioRomano"
+        },
+        "url": "https://x.com/FabrizioRomano/status/2132569580866253267"
+      },
+      "publishedAt": "2026-12-14T20:13:03Z",
+      "image": "https://pbs.twimg.com/media/HZhouVdWsAEku-G.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132557293476823050",
+      "category": "ai",
+      "title": {
+        "en": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, https://t.co/ZPcwFNgi4P",
+        "ar": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, https://t.co/ZPcwFNgi4P"
+      },
+      "summary": {
+        "en": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, https://t.co/ZPcwFNgi4P",
+        "ar": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, https://t.co/ZPcwFNgi4P"
+      },
+      "source": {
+        "name": {
+          "en": "X · @OpenAI",
+          "ar": "X · @OpenAI"
+        },
+        "url": "https://x.com/OpenAI/status/2132557293476823050"
+      },
+      "publishedAt": "2026-12-14T19:24:14Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132548944655994880/img/61J4cAP6Bx3GVPUa.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132548944655994880/vid/avc1/1280x720/a9PRtGe8UE4SezyG.mp4"
+    },
+    {
+      "id": "s-2132553094726566213",
+      "category": "forwife",
+      "title": {
+        "en": "not a secret.  https://t.co/6CgvaB1tq4",
+        "ar": "not a secret.  https://t.co/6CgvaB1tq4"
+      },
+      "summary": {
+        "en": "not a secret.  https://t.co/6CgvaB1tq4",
+        "ar": "not a secret.  https://t.co/6CgvaB1tq4"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2132553094726566213"
+      },
+      "publishedAt": "2026-12-14T19:07:33Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2096904086444523520/img/SvfzViDhrSMEglut.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2096904086444523520/vid/avc1/940x704/ZyRxs-FmfYhWIiMb.mp4"
+    },
     {
       "id": "s-20261214-2200-kitco-live",
       "category": "gold",
@@ -14407,703 +15792,6 @@
       "comments": [],
       "image": "https://pbs.twimg.com/amplify_video_thumb/2130727017700048896/img/k-kfEJTwl4fj0ZY1.jpg",
       "video": "https://video.twimg.com/amplify_video/2130727017700048896/vid/avc1/1018x720/LwaVdeLOTk4VIjAv.mp4"
-    },
-    {
-      "id": "s-20261212-0700-kitco-live",
-      "category": "gold",
-      "title": {
-        "en": "Gold at $3,729.80 an ounce, up $47.60 (+1.29%)",
-        "ar": "Gold at $3,729.80 an ounce, up $47.60 (+1.29%)"
-      },
-      "summary": {
-        "en": "Kitco spot bid, Dec 11 2026 23:00 NY time (updated 10:58 p.m. EST = 6:58 AM Riyadh, Dec 12): $3,729.80/oz, +47.60 (+1.29%); ask 3,731.80; $119.92/g (+1.53). Day's range 3,640.90–3,741.10. Converted at the 3.75 SAR peg: SAR 13,986.75/oz and SAR 449.70/g.",
-        "ar": "Kitco spot bid, Dec 11 2026 23:00 NY time (updated 10:58 p.m. EST = 6:58 AM Riyadh, Dec 12): $3,729.80/oz, +47.60 (+1.29%); ask 3,731.80; $119.92/g (+1.53). Day's range 3,640.90–3,741.10. Converted at the 3.75 SAR peg: SAR 13,986.75/oz and SAR 449.70/g."
-      },
-      "source": {
-        "name": {
-          "en": "Kitco",
-          "ar": "Kitco"
-        },
-        "url": "https://www.kitco.com/charts/gold"
-      },
-      "publishedAt": "2026-12-12T03:58:00Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261212-arabnews-intercept",
-      "category": "saudi",
-      "title": {
-        "en": "Coalition intercepts Houthi drones, missiles fired toward Riyadh and western Saudi Arabia",
-        "ar": "Coalition intercepts Houthi drones, missiles fired toward Riyadh and western Saudi Arabia"
-      },
-      "summary": {
-        "en": "Forces from the Coalition to Restore Legitimacy in Yemen have been intercepting Houthi missiles and drones targeting the Kingdom.",
-        "ar": "Forces from the Coalition to Restore Legitimacy in Yemen have been intercepting Houthi missiles and drones targeting the Kingdom."
-      },
-      "source": {
-        "name": {
-          "en": "Arab News",
-          "ar": "Arab News"
-        },
-        "url": "https://www.arabnews.com/saudi-arabia/coalition-intercepts-houthi-drones-missiles-fired-toward-riyadh-and-western-saudi-arabia-3016175"
-      },
-      "publishedAt": "2026-12-12T03:23:00Z",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1795858966796-5585d11c4496d2d0.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131588934018941174",
-      "category": "politics",
-      "title": {
-        "en": "مجلس الشيوخ الأمريكي يتجنب الإغلاق الحكومي، ويوافق بأغلبية من الحزبين على مشروع قرار يمول الحكومة الفيدرالية حتى 19 مارس 2027.",
-        "ar": "مجلس الشيوخ الأمريكي يتجنب الإغلاق الحكومي، ويوافق بأغلبية من الحزبين على مشروع قرار يمول الحكومة الفيدرالية حتى 19 مارس 2027."
-      },
-      "summary": {
-        "en": "مجلس الشيوخ الأمريكي يتجنب الإغلاق الحكومي، ويوافق بأغلبية من الحزبين على مشروع قرار يمول الحكومة الفيدرالية حتى 19 مارس 2027.",
-        "ar": "مجلس الشيوخ الأمريكي يتجنب الإغلاق الحكومي، ويوافق بأغلبية من الحزبين على مشروع قرار يمول الحكومة الفيدرالية حتى 19 مارس 2027."
-      },
-      "source": {
-        "name": {
-          "en": "X · @mfu46",
-          "ar": "X · @mfu46"
-        },
-        "url": "https://x.com/mfu46/status/2131588934018941174"
-      },
-      "publishedAt": "2026-12-12T03:16:19Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131584845050704117",
-      "category": "saudi",
-      "title": {
-        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وغرب المملكة. https://t.co/ZF5XXuumUi",
-        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وغرب المملكة. https://t.co/ZF5XXuumUi"
-      },
-      "summary": {
-        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وغرب المملكة. https://t.co/ZF5XXuumUi",
-        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض وغرب المملكة. https://t.co/ZF5XXuumUi"
-      },
-      "source": {
-        "name": {
-          "en": "X · @CJFCSpox",
-          "ar": "X · @CJFCSpox"
-        },
-        "url": "https://x.com/CJFCSpox/status/2131584845050704117"
-      },
-      "publishedAt": "2026-12-12T03:00:04Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-20261212-1900-investing-hormuz",
-      "category": "economy",
-      "title": {
-        "en": "Iran war threatens Gulf shipping as Tehran tightens Hormuz restrictions",
-        "ar": "Iran war threatens Gulf shipping as Tehran tightens Hormuz restrictions"
-      },
-      "summary": {
-        "en": "Investing.com -- Fresh tanker incidents in the Strait of Hormuz and escalating Houthi attacks against Saudi Arabia threatened regional security Saturday, complicating prospects for a sustained recovery in Gulf energy shipments.",
-        "ar": "Investing.com -- Fresh tanker incidents in the Strait of Hormuz and escalating Houthi attacks against Saudi Arabia threatened regional security Saturday, complicating prospects for a sustained recovery in Gulf energy shipments."
-      },
-      "source": {
-        "name": {
-          "en": "Investing.com",
-          "ar": "Investing.com"
-        },
-        "url": "https://www.investing.com/news/economy-news/iran-war-threatens-gulf-shipping-as-tehran-tightens-hormuz-restrictions-5083324"
-      },
-      "publishedAt": "2026-12-12T01:41:00Z",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEM370Y0_1200_L.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131562830608347459",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨🚨— فابريزو رومانو:\n\nباريس يستبعد التعاقد مع ماركوس راشفورد في يناير! 🔵❌ https://t.co/xhigdkxkbL",
-        "ar": "🚨🚨🚨🚨— فابريزو رومانو:\n\nباريس يستبعد التعاقد مع ماركوس راشفورد في يناير! 🔵❌ https://t.co/xhigdkxkbL"
-      },
-      "summary": {
-        "en": "🚨🚨🚨🚨— فابريزو رومانو:\n\nباريس يستبعد التعاقد مع ماركوس راشفورد في يناير! 🔵❌ https://t.co/xhigdkxkbL",
-        "ar": "🚨🚨🚨🚨— فابريزو رومانو:\n\nباريس يستبعد التعاقد مع ماركوس راشفورد في يناير! 🔵❌ https://t.co/xhigdkxkbL"
-      },
-      "source": {
-        "name": {
-          "en": "X · @1SMi_",
-          "ar": "X · @1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131562830608347459"
-      },
-      "publishedAt": "2026-12-12T01:32:35Z",
-      "image": "https://pbs.twimg.com/media/HZTVGHbWQAAMyuh.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131553118978818480",
-      "category": "ai",
-      "title": {
-        "en": "New model. Same codebase. \n\nMeet Astra 6.3, now in Cosmos by Harness. https://t.co/mDyVLj90ps",
-        "ar": "New model. Same codebase. \n\nMeet Astra 6.3, now in Cosmos by Harness. https://t.co/mDyVLj90ps"
-      },
-      "summary": {
-        "en": "New model. Same codebase. \n\nMeet Astra 6.3, now in Cosmos by Harness. https://t.co/mDyVLj90ps",
-        "ar": "New model. Same codebase. \n\nMeet Astra 6.3, now in Cosmos by Harness. https://t.co/mDyVLj90ps"
-      },
-      "source": {
-        "name": {
-          "en": "X · @harnessio",
-          "ar": "X · @harnessio"
-        },
-        "url": "https://x.com/harnessio/status/2131553118978818480"
-      },
-      "publishedAt": "2026-12-12T00:54:00Z",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2131553050812948480/img/xiZTyAHnjYMqM8V5.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "video": "https://video.twimg.com/amplify_video/2131553050812948480/vid/avc1/1230x720/Xha6mBFJIWVKpkp9.mp4?tag=14"
-    },
-    {
-      "id": "s-20261212-bs-oil",
-      "category": "economy",
-      "title": {
-        "en": "Oil falls to lowest level since August amid US economy slowdown concerns",
-        "ar": "Oil falls to lowest level since August amid US economy slowdown concerns"
-      },
-      "summary": {
-        "en": "Brent crude futures settled at $84.77 a barrel, down $5.41, or 6%. US West Texas Intermediate crude futures finished at $77.20 a barrel, down $4.71, or 5.75%",
-        "ar": "Brent crude futures settled at $84.77 a barrel, down $5.41, or 6%. US West Texas Intermediate crude futures finished at $77.20 a barrel, down $4.71, or 5.75%"
-      },
-      "source": {
-        "name": {
-          "en": "Business Standard",
-          "ar": "Business Standard"
-        },
-        "url": "https://www.business-standard.com/world-news/oil-falls-to-lowest-level-since-august-amid-us-economy-slowdown-concerns-126121200050_1.html"
-      },
-      "publishedAt": "2026-12-12T00:00:00Z",
-      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/06/thumb/fitandfill/1200X628/1796575643-8693.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131538237017804972",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨🚨🚨🚨— فابريزو رومانو:\n\nمستقبل نيكو باز بين ريال مدريد وأحد أندية البريمرليغ!🏴󠁧󠁢󠁥󠁮󠁧󠁿✅ https://t.co/cBgpu11wTO",
-        "ar": "🚨🚨🚨🚨🚨🚨— فابريزو رومانو:\n\nمستقبل نيكو باز بين ريال مدريد وأحد أندية البريمرليغ!🏴󠁧󠁢󠁥󠁮󠁧󠁿✅ https://t.co/cBgpu11wTO"
-      },
-      "summary": {
-        "en": "🚨🚨🚨🚨🚨🚨— فابريزو رومانو:\n\nمستقبل نيكو باز بين ريال مدريد وأحد أندية البريمرليغ!🏴󠁧󠁢󠁥󠁮󠁧󠁿✅ https://t.co/cBgpu11wTO",
-        "ar": "🚨🚨🚨🚨🚨🚨— فابريزو رومانو:\n\nمستقبل نيكو باز بين ريال مدريد وأحد أندية البريمرليغ!🏴󠁧󠁢󠁥󠁮󠁧󠁿✅ https://t.co/cBgpu11wTO"
-      },
-      "source": {
-        "name": {
-          "en": "X · @1SMi_",
-          "ar": "X · @1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131538237017804972"
-      },
-      "publishedAt": "2026-12-11T23:54:52Z",
-      "image": "https://pbs.twimg.com/media/HZS-uQuXIAAAqzY.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131536007690596571",
-      "category": "politics",
-      "title": {
-        "en": "NBC : تحديد هوية مطلق النار على المركز الإسلامي في ميلووكي على انه كايدن فيتيرير، وهو متطرف نازي يبلغ من العمر 19 عام، ولايزال على قيد الحياة بحالة حرجة بالمستشفى  https://t.co/OzQRwu1UWf",
-        "ar": "NBC : تحديد هوية مطلق النار على المركز الإسلامي في ميلووكي على انه كايدن فيتيرير، وهو متطرف نازي يبلغ من العمر 19 عام، ولايزال على قيد الحياة بحالة حرجة بالمستشفى  https://t.co/OzQRwu1UWf"
-      },
-      "summary": {
-        "en": "NBC : تحديد هوية مطلق النار على المركز الإسلامي في ميلووكي على انه كايدن فيتيرير، وهو متطرف نازي يبلغ من العمر 19 عام، ولايزال على قيد الحياة بحالة حرجة بالمستشفى  https://t.co/OzQRwu1UWf",
-        "ar": "NBC : تحديد هوية مطلق النار على المركز الإسلامي في ميلووكي على انه كايدن فيتيرير، وهو متطرف نازي يبلغ من العمر 19 عام، ولايزال على قيد الحياة بحالة حرجة بالمستشفى  https://t.co/OzQRwu1UWf"
-      },
-      "source": {
-        "name": {
-          "en": "X · @mfu46",
-          "ar": "X · @mfu46"
-        },
-        "url": "https://x.com/mfu46/status/2131536007690596571"
-      },
-      "publishedAt": "2026-12-11T23:46:00Z",
-      "image": "https://pbs.twimg.com/media/HZS2olaXQAA-0wD.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131530693385838602",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨🚨🚨🚨— حسب Opta :\n\nنادي برشلونة المرشح الاول لـتحقيق دوري ابطال اوروبا \n\nهذا العام 2026 — بـنسبة وصلت 18.55%!!!!🤯♥️💙 https://t.co/wpWbjlLVrx",
-        "ar": "🚨🚨🚨🚨🚨🚨— حسب Opta :\n\nنادي برشلونة المرشح الاول لـتحقيق دوري ابطال اوروبا \n\nهذا العام 2026 — بـنسبة وصلت 18.55%!!!!🤯♥️💙 https://t.co/wpWbjlLVrx"
-      },
-      "summary": {
-        "en": "🚨🚨🚨🚨🚨🚨— حسب Opta :\n\nنادي برشلونة المرشح الاول لـتحقيق دوري ابطال اوروبا \n\nهذا العام 2026 — بـنسبة وصلت 18.55%!!!!🤯♥️💙 https://t.co/wpWbjlLVrx",
-        "ar": "🚨🚨🚨🚨🚨🚨— حسب Opta :\n\nنادي برشلونة المرشح الاول لـتحقيق دوري ابطال اوروبا \n\nهذا العام 2026 — بـنسبة وصلت 18.55%!!!!🤯♥️💙 https://t.co/wpWbjlLVrx"
-      },
-      "source": {
-        "name": {
-          "en": "X · @1SMi_",
-          "ar": "X · @1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131530693385838602"
-      },
-      "publishedAt": "2026-12-11T23:24:53Z",
-      "image": "https://pbs.twimg.com/media/HZS33WCX0AAgg9U.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131527937811739108",
-      "category": "sports",
-      "title": {
-        "en": "🚨 خيمينيز يرد على الإنتقادات بعد الإشادة بريال مدريد :\n\nصباح الخير يا جماعة، من هنا من لا كورونيا، في يوم جميل وممطر. \n\nكرة القدم هي من أهم الأشياء في حياتي بلا شك نعم ولكنها ليست الشيء الأهم على الإطلاق\n\nلا أريد أي جدل أو سوء فهم معي. تحياتي للجميع https://t.co/GnZng0GxAd https://t.co/0kXGwQ4his",
-        "ar": "🚨 خيمينيز يرد على الإنتقادات بعد الإشادة بريال مدريد :\n\nصباح الخير يا جماعة، من هنا من لا كورونيا، في يوم جميل وممطر. \n\nكرة القدم هي من أهم الأشياء في حياتي بلا شك نعم ولكنها ليست الشيء الأهم على الإطلاق\n\nلا أريد أي جدل أو سوء فهم معي. تحياتي للجميع https://t.co/GnZng0GxAd https://t.co/0kXGwQ4his"
-      },
-      "summary": {
-        "en": "🚨 خيمينيز يرد على الإنتقادات بعد الإشادة بريال مدريد :\n\nصباح الخير يا جماعة، من هنا من لا كورونيا، في يوم جميل وممطر. \n\nكرة القدم هي من أهم الأشياء في حياتي بلا شك نعم ولكنها ليست الشيء الأهم على الإطلاق\n\nلا أريد أي جدل أو سوء فهم معي. تحياتي للجميع https://t.co/GnZng0GxAd https://t.co/0kXGwQ4his",
-        "ar": "🚨 خيمينيز يرد على الإنتقادات بعد الإشادة بريال مدريد :\n\nصباح الخير يا جماعة، من هنا من لا كورونيا، في يوم جميل وممطر. \n\nكرة القدم هي من أهم الأشياء في حياتي بلا شك نعم ولكنها ليست الشيء الأهم على الإطلاق\n\nلا أريد أي جدل أو سوء فهم معي. تحياتي للجميع https://t.co/GnZng0GxAd https://t.co/0kXGwQ4his"
-      },
-      "source": {
-        "name": {
-          "en": "X · @1SMi_",
-          "ar": "X · @1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131527937811739108"
-      },
-      "publishedAt": "2026-12-11T23:13:56Z",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2131356071193460736/img/6d6jTmNx-tXkAUwe.jpg",
-      "video": "https://video.twimg.com/amplify_video/2131356071193460736/vid/avc1/720x1280/Rda3FvIVVKd7IEcH.mp4",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131520177367834923",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨🚨— فيليبي غوشا: \n\nنادي #الهلال في موقف قوي وجيد للتفاوض بشأن كايو سيزار\n\nلرغبة العديد من الأندية سواء في أوروبا أو أميركا اللاتينية لضمه خلال الفترة الشتوية\n\n(في المرمى) https://t.co/G6M0NgvcWj",
-        "ar": "🚨🚨🚨🚨— فيليبي غوشا: \n\nنادي #الهلال في موقف قوي وجيد للتفاوض بشأن كايو سيزار\n\nلرغبة العديد من الأندية سواء في أوروبا أو أميركا اللاتينية لضمه خلال الفترة الشتوية\n\n(في المرمى) https://t.co/G6M0NgvcWj"
-      },
-      "summary": {
-        "en": "🚨🚨🚨🚨— فيليبي غوشا: \n\nنادي #الهلال في موقف قوي وجيد للتفاوض بشأن كايو سيزار\n\nلرغبة العديد من الأندية سواء في أوروبا أو أميركا اللاتينية لضمه خلال الفترة الشتوية\n\n(في المرمى) https://t.co/G6M0NgvcWj",
-        "ar": "🚨🚨🚨🚨— فيليبي غوشا: \n\nنادي #الهلال في موقف قوي وجيد للتفاوض بشأن كايو سيزار\n\nلرغبة العديد من الأندية سواء في أوروبا أو أميركا اللاتينية لضمه خلال الفترة الشتوية\n\n(في المرمى) https://t.co/G6M0NgvcWj"
-      },
-      "source": {
-        "name": {
-          "en": "X · @1SMi_",
-          "ar": "X · @1SMi_"
-        },
-        "url": "https://x.com/1SMi_/status/2131520177367834923"
-      },
-      "publishedAt": "2026-12-11T22:43:06Z",
-      "image": "https://pbs.twimg.com/media/HZSuTBPWEAETYml.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131516978896703535",
-      "category": "ai",
-      "title": {
-        "en": "We’re watching (and listening to!) all the incredible things you’re building with GPT-6.3 Astra.\n\nPlus, Pro and Business users get 3x the rate limits vs 6.2 Astra…which means there’s a lot more to explore. \n\nShare your favorites with us ⤵️",
-        "ar": "We’re watching (and listening to!) all the incredible things you’re building with GPT-6.3 Astra.\n\nPlus, Pro and Business users get 3x the rate limits vs 6.2 Astra…which means there’s a lot more to explore. \n\nShare your favorites with us ⤵️"
-      },
-      "summary": {
-        "en": "We’re watching (and listening to!) all the incredible things you’re building with GPT-6.3 Astra.\n\nPlus, Pro and Business users get 3x the rate limits vs 6.2 Astra…which means there’s a lot more to explore. \n\nShare your favorites with us ⤵️",
-        "ar": "We’re watching (and listening to!) all the incredible things you’re building with GPT-6.3 Astra.\n\nPlus, Pro and Business users get 3x the rate limits vs 6.2 Astra…which means there’s a lot more to explore. \n\nShare your favorites with us ⤵️"
-      },
-      "source": {
-        "name": {
-          "en": "X · @ChatGPT",
-          "ar": "X · @ChatGPT"
-        },
-        "url": "https://x.com/ChatGPT/status/2131516978896703535"
-      },
-      "publishedAt": "2026-12-11T22:30:24Z",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2131516150018404352/img/0IaLb3jdemurvzGN.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "video": "https://video.twimg.com/amplify_video/2131516150018404352/vid/avc1/1280x720/g2VJ54dRetQJzkHg.mp4"
-    },
-    {
-      "id": "s-20261211-2200-kitco-live",
-      "category": "gold",
-      "title": {
-        "en": "Gold at $3,723.60 an ounce, up $41.40 (+1.12%)",
-        "ar": "Gold at $3,723.60 an ounce, up $41.40 (+1.12%)"
-      },
-      "summary": {
-        "en": "Kitco spot bid, Dec 11 2026 13:57 NY time (9:57 PM Riyadh): $3,723.60/oz, +41.40 (+1.12%); ask 3,725.60; $119.72/g (+1.33). Day's range 3,640.90–3,741.10. Converted at the 3.75 SAR peg: SAR 13,963.50/oz and SAR 448.95/g.",
-        "ar": "Kitco spot bid, Dec 11 2026 13:57 NY time (9:57 PM Riyadh): $3,723.60/oz, +41.40 (+1.12%); ask 3,725.60; $119.72/g (+1.33). Day's range 3,640.90–3,741.10. Converted at the 3.75 SAR peg: SAR 13,963.50/oz and SAR 448.95/g."
-      },
-      "source": {
-        "name": {
-          "en": "Kitco",
-          "ar": "Kitco"
-        },
-        "url": "https://www.kitco.com/charts/gold"
-      },
-      "publishedAt": "2026-12-11T21:58:39+03:00",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131502187712831609",
-      "category": "forwife",
-      "title": {
-        "en": "I want to hug my loved one for hours and hours.. https://t.co/VTNRSKnoiH",
-        "ar": "I want to hug my loved one for hours and hours.. https://t.co/VTNRSKnoiH"
-      },
-      "summary": {
-        "en": "I want to hug my loved one for hours and hours.. https://t.co/VTNRSKnoiH",
-        "ar": "I want to hug my loved one for hours and hours.. https://t.co/VTNRSKnoiH"
-      },
-      "source": {
-        "name": {
-          "en": "X · @aureevielle",
-          "ar": "X · @aureevielle"
-        },
-        "url": "https://x.com/aureevielle/status/2131502187712831609"
-      },
-      "publishedAt": "2026-12-11T21:31:37Z",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2108578243804827648/img/Jr1EoaI0L3_2x1Ho.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": [],
-      "video": "https://video.twimg.com/amplify_video/2108578243804827648/vid/avc1/548x360/4z1xauvZY29MCQAs.mp4"
-    },
-    {
-      "id": "s-2131494706949627936",
-      "category": "saudi",
-      "title": {
-        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه الرياض. https://t.co/J7ldIxj3Je",
-        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه الرياض. https://t.co/J7ldIxj3Je"
-      },
-      "summary": {
-        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه الرياض. https://t.co/J7ldIxj3Je",
-        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه الرياض. https://t.co/J7ldIxj3Je"
-      },
-      "source": {
-        "name": {
-          "en": "X · @CJFCSpox",
-          "ar": "X · @CJFCSpox"
-        },
-        "url": "https://x.com/CJFCSpox/status/2131494706949627936"
-      },
-      "publishedAt": "2026-12-11T21:01:54Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131486368966783145",
-      "category": "saudi",
-      "title": {
-        "en": "عاجل:\n\nالآن إطلاق الإنذار المبكر في الرياض لتهديد جوي معادي .",
-        "ar": "عاجل:\n\nالآن إطلاق الإنذار المبكر في الرياض لتهديد جوي معادي ."
-      },
-      "summary": {
-        "en": "عاجل:\n\nالآن إطلاق الإنذار المبكر في الرياض لتهديد جوي معادي .",
-        "ar": "عاجل:\n\nالآن إطلاق الإنذار المبكر في الرياض لتهديد جوي معادي ."
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiNews50",
-          "ar": "X · @SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2131486368966783145"
-      },
-      "publishedAt": "2026-12-11T20:28:46Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131475757973250547",
-      "category": "sports",
-      "title": {
-        "en": "بناءً على طلب الناديين..\n\nتقديم موعد مواجهة النصر والشباب غدًا السبت، ضمن الجولة الـ15، لتقام عند الساعة 7:00 مساءً بدلًا من 8:30 مساءً.",
-        "ar": "بناءً على طلب الناديين..\n\nتقديم موعد مواجهة النصر والشباب غدًا السبت، ضمن الجولة الـ15، لتقام عند الساعة 7:00 مساءً بدلًا من 8:30 مساءً."
-      },
-      "summary": {
-        "en": "بناءً على طلب الناديين..\n\nتقديم موعد مواجهة النصر والشباب غدًا السبت، ضمن الجولة الـ15، لتقام عند الساعة 7:00 مساءً بدلًا من 8:30 مساءً.",
-        "ar": "بناءً على طلب الناديين..\n\nتقديم موعد مواجهة النصر والشباب غدًا السبت، ضمن الجولة الـ15، لتقام عند الساعة 7:00 مساءً بدلًا من 8:30 مساءً."
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiNews50",
-          "ar": "X · @SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2131475757973250547"
-      },
-      "publishedAt": "2026-12-11T19:46:36Z",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2131472637683482964",
-      "category": "saudi",
-      "title": {
-        "en": "السعودية تنفذ حملة ميدانية للتطعيم ضد شلل الأطفال في دير الزور بسوريا، عبر مركز الملك سلمان للإغاثة.\n\n- https://t.co/glW9PJAfU6",
-        "ar": "السعودية تنفذ حملة ميدانية للتطعيم ضد شلل الأطفال في دير الزور بسوريا، عبر مركز الملك سلمان للإغاثة.\n\n- https://t.co/glW9PJAfU6"
-      },
-      "summary": {
-        "en": "السعودية تنفذ حملة ميدانية للتطعيم ضد شلل الأطفال في دير الزور بسوريا، عبر مركز الملك سلمان للإغاثة.\n\n- https://t.co/glW9PJAfU6",
-        "ar": "السعودية تنفذ حملة ميدانية للتطعيم ضد شلل الأطفال في دير الزور بسوريا، عبر مركز الملك سلمان للإغاثة.\n\n- https://t.co/glW9PJAfU6"
-      },
-      "source": {
-        "name": {
-          "en": "X · @SaudiNews50",
-          "ar": "X · @SaudiNews50"
-        },
-        "url": "https://x.com/SaudiNews50/status/2131472637683482964"
-      },
-      "publishedAt": "2026-12-11T19:34:12Z",
-      "image": "https://pbs.twimg.com/media/HZSDEDsXAAEhWJ3.jpg",
-      "author": {
-        "en": "",
-        "ar": ""
-      },
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [],
-        "ar": []
-      },
-      "comments": []
     }
   ]
 }
