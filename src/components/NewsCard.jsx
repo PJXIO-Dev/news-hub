@@ -18,7 +18,7 @@ function previewOf(text) {
   return cut.trimEnd();
 }
 
-export default function NewsCard({ article, previews, lang, onOpen }) {
+export default React.memo(function NewsCard({ article, previews, lang, onOpen }) {
   const [expanded, setExpanded] = useState(false);
   const [status, setStatus] = useState('');
   const [failedImage, setFailedImage] = useState('');
@@ -27,7 +27,7 @@ export default function NewsCard({ article, previews, lang, onOpen }) {
   const post = cardPostText(article, lang);
   const preview = previewOf(post);
   const copy = UI_COPY[lang];
-  const open = () => onOpen(article.id);
+  const open = () => onOpen(article);
   const link = sourceLink(article);
   const [image] = storyImages(article, previews);
   const showImage = image && failedImage !== image.url;
@@ -92,4 +92,4 @@ export default function NewsCard({ article, previews, lang, onOpen }) {
       {!post && !showImage && <button type="button" className="card-more" onClick={open}>{copy.readStory}</button>}
     </article>
   );
-}
+});

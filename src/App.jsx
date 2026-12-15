@@ -105,7 +105,6 @@ export default function App() {
   };
   const topicList = <Topics articles={stories} selected={category} lang={lang} onSelect={pickTopic}/>;
   const selectedLabel = tField(topicFor(category)?.label, lang);
-  const openArticle = (id) => setStory(stories.find((a) => a.id === id));
   const editionDate = new Intl.DateTimeFormat(lang === 'ar' ? 'ar-u-ca-gregory' : 'en-GB', {
     weekday: 'long', month: 'long', day: 'numeric', timeZone: 'Asia/Riyadh',
   }).format(new Date());
@@ -141,7 +140,7 @@ export default function App() {
             {status === 'loading' && <p className="state" role="status">{copy.loading}</p>}
             {status === 'error' && <div className="state" role="alert">{copy.loadError}<button onClick={() => setRetry(retry + 1)}>{copy.retry}</button></div>}
             {status === 'ready' && (listed.length ? <div className="story-list">{listed.map((article) =>
-              <NewsCard key={article.id} article={article} previews={previews} lang={lang} onOpen={openArticle}/>)}</div> :
+              <NewsCard key={article.id} article={article} previews={previews} lang={lang} onOpen={setStory}/>)}</div> :
               <div className="state">{dock === 'video' ? copy.noVideos : copy.noStories}</div>)}
           </section>
         </div>
