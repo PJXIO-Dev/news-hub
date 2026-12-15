@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-15T15:04:01+03:00",
+  "lastUpdated": "2026-12-15T19:03:59+03:00",
   "alerts": [
+    {
+      "id": "a-2132860968170328116",
+      "title": {
+        "en": "مصدر أمني عراقي: تعرض ناقلة نفط أجنبية لهجوم بمسيرات قرب ميناء البصرة #العربية_عاجل",
+        "ar": "مصدر أمني عراقي: تعرض ناقلة نفط أجنبية لهجوم بمسيرات قرب ميناء البصرة #العربية_عاجل"
+      },
+      "publishedAt": "2026-12-15T15:30:01Z"
+    },
     {
       "id": "a-2132775531313832276",
       "title": {
@@ -131,6 +139,1010 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-20261215-1900-kitco-live",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,700.20 an ounce, up $35.30 (+0.96%)",
+        "ar": "Gold at $3,700.20 an ounce, up $35.30 (+0.96%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 15 2026 10:59 NY time (last updated 10:57 a.m. EST = 6:57 PM Riyadh): $3,700.20/oz, +35.30 (+0.96%); ask 3,702.20; $118.96/g (+1.13). Day's range 3,652.40–3,713.30. Converted at the 3.75 SAR peg: SAR 13,875.75/oz (+132.38) and SAR 446.10/g.",
+        "ar": "Kitco spot bid, Dec 15 2026 10:59 NY time (last updated 10:57 a.m. EST = 6:57 PM Riyadh): $3,700.20/oz, +35.30 (+0.96%); ask 3,702.20; $118.96/g (+1.13). Day's range 3,652.40–3,713.30. Converted at the 3.75 SAR peg: SAR 13,875.75/oz (+132.38) and SAR 446.10/g."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "Kitco"
+        },
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-15T15:57:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132866360321450032",
+      "category": "economy",
+      "title": {
+        "en": "ترمب: ما لدى إيران من النفط يكفي لأقل من أسبوع.. ويُفترض أن ينفد هذا الأسبوع https://t.co/kFWR4pwiWX",
+        "ar": "ترمب: ما لدى إيران من النفط يكفي لأقل من أسبوع.. ويُفترض أن ينفد هذا الأسبوع https://t.co/kFWR4pwiWX"
+      },
+      "summary": {
+        "en": "ترمب: ما لدى إيران من النفط يكفي لأقل من أسبوع.. ويُفترض أن ينفد هذا الأسبوع https://t.co/kFWR4pwiWX",
+        "ar": "ترمب: ما لدى إيران من النفط يكفي لأقل من أسبوع.. ويُفترض أن ينفد هذا الأسبوع https://t.co/kFWR4pwiWX"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2132866360321450032"
+      },
+      "publishedAt": "2026-12-15T15:52:21Z",
+      "image": "https://pbs.twimg.com/media/HZl2ptvXYAAIP7M.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132865799593300453",
+      "category": "saudi",
+      "title": {
+        "en": "مساء الخير للجميع🤍\n\n بأمر الله متوقع بعد غداً الخميس تعمق لرياح الشمالية والشمالية الشرقية الباردة🥶على أغلب مناطق المملكة تنخفض معها درجات الحرارة وتستمر أغلب الأسبوع القادم ويرافقها حاله🌧️ليومين ١٧ و ١٨ ديسمبر \nوالله أعلم https://t.co/F7BpHU8Ocj",
+        "ar": "مساء الخير للجميع🤍\n\n بأمر الله متوقع بعد غداً الخميس تعمق لرياح الشمالية والشمالية الشرقية الباردة🥶على أغلب مناطق المملكة تنخفض معها درجات الحرارة وتستمر أغلب الأسبوع القادم ويرافقها حاله🌧️ليومين ١٧ و ١٨ ديسمبر \nوالله أعلم https://t.co/F7BpHU8Ocj"
+      },
+      "summary": {
+        "en": "مساء الخير للجميع🤍\n\n بأمر الله متوقع بعد غداً الخميس تعمق لرياح الشمالية والشمالية الشرقية الباردة🥶على أغلب مناطق المملكة تنخفض معها درجات الحرارة وتستمر أغلب الأسبوع القادم ويرافقها حاله🌧️ليومين ١٧ و ١٨ ديسمبر \nوالله أعلم https://t.co/F7BpHU8Ocj",
+        "ar": "مساء الخير للجميع🤍\n\n بأمر الله متوقع بعد غداً الخميس تعمق لرياح الشمالية والشمالية الشرقية الباردة🥶على أغلب مناطق المملكة تنخفض معها درجات الحرارة وتستمر أغلب الأسبوع القادم ويرافقها حاله🌧️ليومين ١٧ و ١٨ ديسمبر \nوالله أعلم https://t.co/F7BpHU8Ocj"
+      },
+      "source": {
+        "name": {
+          "en": "X · @saudiweathergr",
+          "ar": "X · @saudiweathergr"
+        },
+        "url": "https://x.com/saudiweathergr/status/2132865799593300453"
+      },
+      "publishedAt": "2026-12-15T15:50:08Z",
+      "image": "https://pbs.twimg.com/media/HZl2IauXQAAzYMb.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132865757402779986",
+      "category": "politics",
+      "title": {
+        "en": "عاجل | ترمب: الاتفاق بشأن الحرب الروسية الأوكرانية ليس معقدا لكن لا بد من تقديم بعض التنازلات",
+        "ar": "عاجل | ترمب: الاتفاق بشأن الحرب الروسية الأوكرانية ليس معقدا لكن لا بد من تقديم بعض التنازلات"
+      },
+      "summary": {
+        "en": "عاجل | ترمب: الاتفاق بشأن الحرب الروسية الأوكرانية ليس معقدا لكن لا بد من تقديم بعض التنازلات",
+        "ar": "عاجل | ترمب: الاتفاق بشأن الحرب الروسية الأوكرانية ليس معقدا لكن لا بد من تقديم بعض التنازلات"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AJABreaking",
+          "ar": "X · @AJABreaking"
+        },
+        "url": "https://x.com/AJABreaking/status/2132865757402779986"
+      },
+      "publishedAt": "2026-12-15T15:49:57Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132864546188443910",
+      "category": "economy",
+      "title": {
+        "en": "US liquefied natural gas exporter Venture Global has agreed to supply the fuel to PetroChina, underscoring the Asian nation’s push to diversify its sources of supply as the Iran war continues to roil global shipments https://t.co/Drsg8qWfjM",
+        "ar": "US liquefied natural gas exporter Venture Global has agreed to supply the fuel to PetroChina, underscoring the Asian nation’s push to diversify its sources of supply as the Iran war continues to roil global shipments https://t.co/Drsg8qWfjM"
+      },
+      "summary": {
+        "en": "US liquefied natural gas exporter Venture Global has agreed to supply the fuel to PetroChina, underscoring the Asian nation’s push to diversify its sources of supply as the Iran war continues to roil global shipments https://t.co/Drsg8qWfjM",
+        "ar": "US liquefied natural gas exporter Venture Global has agreed to supply the fuel to PetroChina, underscoring the Asian nation’s push to diversify its sources of supply as the Iran war continues to roil global shipments https://t.co/Drsg8qWfjM"
+      },
+      "source": {
+        "name": {
+          "en": "X · @business",
+          "ar": "X · @business"
+        },
+        "url": "https://x.com/business/status/2132864546188443910"
+      },
+      "publishedAt": "2026-12-15T15:45:09Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132864049398309178",
+      "category": "politics",
+      "title": {
+        "en": "الاتحاد الأوروبي: تأجيل السلطة الفلسطينية للانتخابات سيؤثر على مساعداتنا لها #العربية_عاجل",
+        "ar": "الاتحاد الأوروبي: تأجيل السلطة الفلسطينية للانتخابات سيؤثر على مساعداتنا لها #العربية_عاجل"
+      },
+      "summary": {
+        "en": "الاتحاد الأوروبي: تأجيل السلطة الفلسطينية للانتخابات سيؤثر على مساعداتنا لها #العربية_عاجل",
+        "ar": "الاتحاد الأوروبي: تأجيل السلطة الفلسطينية للانتخابات سيؤثر على مساعداتنا لها #العربية_عاجل"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya_Brk",
+          "ar": "X · @AlArabiya_Brk"
+        },
+        "url": "https://x.com/AlArabiya_Brk/status/2132864049398309178"
+      },
+      "publishedAt": "2026-12-15T15:43:10Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132863518185853213",
+      "category": "ai",
+      "title": {
+        "en": "The NYT strikes an AI licensing deal with Google; source: the multiyear deal lets Google train models on NYT text and show real-time summaries and excerpts (@ajkatztv / TheWrap)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "The NYT strikes an AI licensing deal with Google; source: the multiyear deal lets Google train models on NYT text and show real-time summaries and excerpts (@ajkatztv / TheWrap)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "The NYT strikes an AI licensing deal with Google; source: the multiyear deal lets Google train models on NYT text and show real-time summaries and excerpts (@ajkatztv / TheWrap)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "The NYT strikes an AI licensing deal with Google; source: the multiyear deal lets Google train models on NYT text and show real-time summaries and excerpts (@ajkatztv / TheWrap)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132863518185853213"
+      },
+      "publishedAt": "2026-12-15T15:41:04Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132862605605703977",
+      "category": "economy",
+      "title": {
+        "en": "إنفوغراف: من قاع يونيو إلى ذروة نوفمبر.. النفط السعودي يواصل التعافي https://t.co/27JpydW7B3",
+        "ar": "إنفوغراف: من قاع يونيو إلى ذروة نوفمبر.. النفط السعودي يواصل التعافي https://t.co/27JpydW7B3"
+      },
+      "summary": {
+        "en": "إنفوغراف: من قاع يونيو إلى ذروة نوفمبر.. النفط السعودي يواصل التعافي https://t.co/27JpydW7B3",
+        "ar": "إنفوغراف: من قاع يونيو إلى ذروة نوفمبر.. النفط السعودي يواصل التعافي https://t.co/27JpydW7B3"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2132862605605703977"
+      },
+      "publishedAt": "2026-12-15T15:37:26Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132860968170328116",
+      "category": "politics",
+      "title": {
+        "en": "مصدر أمني عراقي: تعرض ناقلة نفط أجنبية لهجوم بمسيرات قرب ميناء البصرة #العربية_عاجل",
+        "ar": "مصدر أمني عراقي: تعرض ناقلة نفط أجنبية لهجوم بمسيرات قرب ميناء البصرة #العربية_عاجل"
+      },
+      "summary": {
+        "en": "مصدر أمني عراقي: تعرض ناقلة نفط أجنبية لهجوم بمسيرات قرب ميناء البصرة #العربية_عاجل",
+        "ar": "مصدر أمني عراقي: تعرض ناقلة نفط أجنبية لهجوم بمسيرات قرب ميناء البصرة #العربية_عاجل"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya_Brk",
+          "ar": "X · @AlArabiya_Brk"
+        },
+        "url": "https://x.com/AlArabiya_Brk/status/2132860968170328116"
+      },
+      "publishedAt": "2026-12-15T15:30:56Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132860411967885517",
+      "category": "saudi",
+      "title": {
+        "en": "أمريكا:\n\nعلاقتنا قوية مع السعودية، وهي حليف مهم.\n\n- https://t.co/0O75EIvKFK",
+        "ar": "أمريكا:\n\nعلاقتنا قوية مع السعودية، وهي حليف مهم.\n\n- https://t.co/0O75EIvKFK"
+      },
+      "summary": {
+        "en": "أمريكا:\n\nعلاقتنا قوية مع السعودية، وهي حليف مهم.\n\n- https://t.co/0O75EIvKFK",
+        "ar": "أمريكا:\n\nعلاقتنا قوية مع السعودية، وهي حليف مهم.\n\n- https://t.co/0O75EIvKFK"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132860411967885517"
+      },
+      "publishedAt": "2026-12-15T15:28:43Z",
+      "image": "https://pbs.twimg.com/media/HZlxPDoWIAATim3.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132858628969201925",
+      "category": "forwife",
+      "title": {
+        "en": "布布也是硬气了一回😂 https://t.co/Tsszr9myQr",
+        "ar": "布布也是硬气了一回😂 https://t.co/Tsszr9myQr"
+      },
+      "summary": {
+        "en": "布布也是硬气了一回😂 https://t.co/Tsszr9myQr",
+        "ar": "布布也是硬气了一回😂 https://t.co/Tsszr9myQr"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2132858628969201925"
+      },
+      "publishedAt": "2026-12-15T15:21:38Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132858559146639360/img/7s8cxnxVwQ9d8qZm.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132858559146639360/vid/avc1/1280x720/c_X_9v6KNgzr2-5J.mp4"
+    },
+    {
+      "id": "s-2132858417840853058",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nالأسطورة ليونيل ميسي يحقق جائزة MVP لأفضل لاعب في الدوري الأمريكي للمرة الثالثة على التوالي ♥️ https://t.co/YC2TayOUIa",
+        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nالأسطورة ليونيل ميسي يحقق جائزة MVP لأفضل لاعب في الدوري الأمريكي للمرة الثالثة على التوالي ♥️ https://t.co/YC2TayOUIa"
+      },
+      "summary": {
+        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nالأسطورة ليونيل ميسي يحقق جائزة MVP لأفضل لاعب في الدوري الأمريكي للمرة الثالثة على التوالي ♥️ https://t.co/YC2TayOUIa",
+        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nالأسطورة ليونيل ميسي يحقق جائزة MVP لأفضل لاعب في الدوري الأمريكي للمرة الثالثة على التوالي ♥️ https://t.co/YC2TayOUIa"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2132858417840853058"
+      },
+      "publishedAt": "2026-12-15T15:20:48Z",
+      "image": "https://pbs.twimg.com/media/HZlvbCnWwAE4wJD.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132857894026559526",
+      "category": "saudi",
+      "title": {
+        "en": "عاجل:\n\nأراضٍ سكنية في الملقا والنرجس والقيروان والعارض بالعاصمة بسعر لا يتجاوز 1500 ريال للمتر..\n\nالتفاصيل الكاملة لنتائج السنة الثانية من برنامج التوازن العقاري في الرياض:\n\n• تخصيص 10,396 قطعة أرض سكنية.\n\n• إجمالي مساحات المواقع يتجاوز 7.5 ملايين متر مربع.\n\n• الأراضي موزعة على 13 حيًا في مدينة الرياض.\n\n• سعر المتر لا يتجاوز 1,500 ريال بحسب الحي.\n\n• الأحياء: الملك سلمان، النخيل، الملقا، القيروان، النرجس، العارض، الرمال، الجنادرية، النظيم، نمار، عريض، الدفاع، والعوالي.\n\n• إجراء القرعة إلكترونيًا وفق آلية مؤتمتة وبإشراف لجنة تضم ممثلين عن 5 جهات حكومية.\n\n• مهلة الموافقة على العقد 5 أيام، من 15 ديسمبر وحتى نهاية الأحد 20 ديسمبر.\n\n• طلبات استبدال الأراضي متاحة بعد الموافقة على العقد، من 21 حتى 24 ديسمبر.\n\n• إعلان نتائج طلبات الاستبدال يوم 28 ديسمبر.\n\n• من تُلبّى طلبات استبدالهم لديهم حتى 31 ديسمبر للموافقة على العقود الجديدة.\n\n• مهلة سداد الدفعة الأولى 30 يومًا من تاريخ الموافقة على العقد، مع رفع إيصال السداد عبر المنصة.\n\n• المنصة تتيح تفاصيل الأرض والعقد وقيمتها وجدول الدفعات والالتزامات المالية والتنظيمية.\n\n• رفض العقد أو انتهاء مهلة القبول دون استكمال الإجراء يؤدي إلى إلغاء التخصيص وعدم إتاحة الاستفادة من البرنامج مرة أخرى.\n\n-",
+        "ar": "عاجل:\n\nأراضٍ سكنية في الملقا والنرجس والقيروان والعارض بالعاصمة بسعر لا يتجاوز 1500 ريال للمتر..\n\nالتفاصيل الكاملة لنتائج السنة الثانية من برنامج التوازن العقاري في الرياض:\n\n• تخصيص 10,396 قطعة أرض سكنية.\n\n• إجمالي مساحات المواقع يتجاوز 7.5 ملايين متر مربع.\n\n• الأراضي موزعة على 13 حيًا في مدينة الرياض.\n\n• سعر المتر لا يتجاوز 1,500 ريال بحسب الحي.\n\n• الأحياء: الملك سلمان، النخيل، الملقا، القيروان، النرجس، العارض، الرمال، الجنادرية، النظيم، نمار، عريض، الدفاع، والعوالي.\n\n• إجراء القرعة إلكترونيًا وفق آلية مؤتمتة وبإشراف لجنة تضم ممثلين عن 5 جهات حكومية.\n\n• مهلة الموافقة على العقد 5 أيام، من 15 ديسمبر وحتى نهاية الأحد 20 ديسمبر.\n\n• طلبات استبدال الأراضي متاحة بعد الموافقة على العقد، من 21 حتى 24 ديسمبر.\n\n• إعلان نتائج طلبات الاستبدال يوم 28 ديسمبر.\n\n• من تُلبّى طلبات استبدالهم لديهم حتى 31 ديسمبر للموافقة على العقود الجديدة.\n\n• مهلة سداد الدفعة الأولى 30 يومًا من تاريخ الموافقة على العقد، مع رفع إيصال السداد عبر المنصة.\n\n• المنصة تتيح تفاصيل الأرض والعقد وقيمتها وجدول الدفعات والالتزامات المالية والتنظيمية.\n\n• رفض العقد أو انتهاء مهلة القبول دون استكمال الإجراء يؤدي إلى إلغاء التخصيص وعدم إتاحة الاستفادة من البرنامج مرة أخرى.\n\n-"
+      },
+      "summary": {
+        "en": "عاجل:\n\nأراضٍ سكنية في الملقا والنرجس والقيروان والعارض بالعاصمة بسعر لا يتجاوز 1500 ريال للمتر..\n\nالتفاصيل الكاملة لنتائج السنة الثانية من برنامج التوازن العقاري في الرياض:\n\n• تخصيص 10,396 قطعة أرض سكنية.\n\n• إجمالي مساحات المواقع يتجاوز 7.5 ملايين متر مربع.\n\n• الأراضي موزعة على 13 حيًا في مدينة الرياض.\n\n• سعر المتر لا يتجاوز 1,500 ريال بحسب الحي.\n\n• الأحياء: الملك سلمان، النخيل، الملقا، القيروان، النرجس، العارض، الرمال، الجنادرية، النظيم، نمار، عريض، الدفاع، والعوالي.\n\n• إجراء القرعة إلكترونيًا وفق آلية مؤتمتة وبإشراف لجنة تضم ممثلين عن 5 جهات حكومية.\n\n• مهلة الموافقة على العقد 5 أيام، من 15 ديسمبر وحتى نهاية الأحد 20 ديسمبر.\n\n• طلبات استبدال الأراضي متاحة بعد الموافقة على العقد، من 21 حتى 24 ديسمبر.\n\n• إعلان نتائج طلبات الاستبدال يوم 28 ديسمبر.\n\n• من تُلبّى طلبات استبدالهم لديهم حتى 31 ديسمبر للموافقة على العقود الجديدة.\n\n• مهلة سداد الدفعة الأولى 30 يومًا من تاريخ الموافقة على العقد، مع رفع إيصال السداد عبر المنصة.\n\n• المنصة تتيح تفاصيل الأرض والعقد وقيمتها وجدول الدفعات والالتزامات المالية والتنظيمية.\n\n• رفض العقد أو انتهاء مهلة القبول دون استكمال الإجراء يؤدي إلى إلغاء التخصيص وعدم إتاحة الاستفادة من البرنامج مرة أخرى.\n\n-",
+        "ar": "عاجل:\n\nأراضٍ سكنية في الملقا والنرجس والقيروان والعارض بالعاصمة بسعر لا يتجاوز 1500 ريال للمتر..\n\nالتفاصيل الكاملة لنتائج السنة الثانية من برنامج التوازن العقاري في الرياض:\n\n• تخصيص 10,396 قطعة أرض سكنية.\n\n• إجمالي مساحات المواقع يتجاوز 7.5 ملايين متر مربع.\n\n• الأراضي موزعة على 13 حيًا في مدينة الرياض.\n\n• سعر المتر لا يتجاوز 1,500 ريال بحسب الحي.\n\n• الأحياء: الملك سلمان، النخيل، الملقا، القيروان، النرجس، العارض، الرمال، الجنادرية، النظيم، نمار، عريض، الدفاع، والعوالي.\n\n• إجراء القرعة إلكترونيًا وفق آلية مؤتمتة وبإشراف لجنة تضم ممثلين عن 5 جهات حكومية.\n\n• مهلة الموافقة على العقد 5 أيام، من 15 ديسمبر وحتى نهاية الأحد 20 ديسمبر.\n\n• طلبات استبدال الأراضي متاحة بعد الموافقة على العقد، من 21 حتى 24 ديسمبر.\n\n• إعلان نتائج طلبات الاستبدال يوم 28 ديسمبر.\n\n• من تُلبّى طلبات استبدالهم لديهم حتى 31 ديسمبر للموافقة على العقود الجديدة.\n\n• مهلة سداد الدفعة الأولى 30 يومًا من تاريخ الموافقة على العقد، مع رفع إيصال السداد عبر المنصة.\n\n• المنصة تتيح تفاصيل الأرض والعقد وقيمتها وجدول الدفعات والالتزامات المالية والتنظيمية.\n\n• رفض العقد أو انتهاء مهلة القبول دون استكمال الإجراء يؤدي إلى إلغاء التخصيص وعدم إتاحة الاستفادة من البرنامج مرة أخرى.\n\n-"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132857894026559526"
+      },
+      "publishedAt": "2026-12-15T15:18:43Z",
+      "image": "https://pbs.twimg.com/media/HZlueLfWQAAW9xT.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132853689505481193",
+      "category": "tech",
+      "title": {
+        "en": "Pending final approval, Tesla's Assisted Driving tech will be available to more European ‌drivers. https://t.co/OTwmxsvAy4",
+        "ar": "Pending final approval, Tesla's Assisted Driving tech will be available to more European ‌drivers. https://t.co/OTwmxsvAy4"
+      },
+      "summary": {
+        "en": "Pending final approval, Tesla's Assisted Driving tech will be available to more European ‌drivers. https://t.co/OTwmxsvAy4",
+        "ar": "Pending final approval, Tesla's Assisted Driving tech will be available to more European ‌drivers. https://t.co/OTwmxsvAy4"
+      },
+      "source": {
+        "name": {
+          "en": "X · @verge",
+          "ar": "X · @verge"
+        },
+        "url": "https://x.com/verge/status/2132853689505481193"
+      },
+      "publishedAt": "2026-12-15T15:02:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132852126061822359",
+      "category": "ai",
+      "title": {
+        "en": "A draft G20 communique refers to AI as \"Super Intelligence\" in the text; a footnote says it adopted the terminology \"out of respect for the US presidency\" (@albertonardelli / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "A draft G20 communique refers to AI as \"Super Intelligence\" in the text; a footnote says it adopted the terminology \"out of respect for the US presidency\" (@albertonardelli / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "A draft G20 communique refers to AI as \"Super Intelligence\" in the text; a footnote says it adopted the terminology \"out of respect for the US presidency\" (@albertonardelli / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "A draft G20 communique refers to AI as \"Super Intelligence\" in the text; a footnote says it adopted the terminology \"out of respect for the US presidency\" (@albertonardelli / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132852126061822359"
+      },
+      "publishedAt": "2026-12-15T14:55:47Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132849732162851262",
+      "category": "politics",
+      "title": {
+        "en": "مأساة لا تنتهي..\n\nإصابة 6 مدنيين بينهم 5 أطفال جراء قصف حوثي على محافظة تعز.",
+        "ar": "مأساة لا تنتهي..\n\nإصابة 6 مدنيين بينهم 5 أطفال جراء قصف حوثي على محافظة تعز."
+      },
+      "summary": {
+        "en": "مأساة لا تنتهي..\n\nإصابة 6 مدنيين بينهم 5 أطفال جراء قصف حوثي على محافظة تعز.",
+        "ar": "مأساة لا تنتهي..\n\nإصابة 6 مدنيين بينهم 5 أطفال جراء قصف حوثي على محافظة تعز."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132849732162851262"
+      },
+      "publishedAt": "2026-12-15T14:46:17Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132844608455667896",
+      "category": "ai",
+      "title": {
+        "en": "Tel Aviv-based AI testing startup Irregular raised $200M led by Greenoaks at a $1.5B valuation to expand its ~60-person staff and upgrade testing environments (@samantha_subin / CNBC)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Tel Aviv-based AI testing startup Irregular raised $200M led by Greenoaks at a $1.5B valuation to expand its ~60-person staff and upgrade testing environments (@samantha_subin / CNBC)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Tel Aviv-based AI testing startup Irregular raised $200M led by Greenoaks at a $1.5B valuation to expand its ~60-person staff and upgrade testing environments (@samantha_subin / CNBC)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Tel Aviv-based AI testing startup Irregular raised $200M led by Greenoaks at a $1.5B valuation to expand its ~60-person staff and upgrade testing environments (@samantha_subin / CNBC)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132844608455667896"
+      },
+      "publishedAt": "2026-12-15T14:25:55Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132834010233471113",
+      "category": "forwife",
+      "title": {
+        "en": "鸡蛋、鸭蛋，你是我的小笨蛋🤫 https://t.co/yELwebtS0a",
+        "ar": "鸡蛋、鸭蛋，你是我的小笨蛋🤫 https://t.co/yELwebtS0a"
+      },
+      "summary": {
+        "en": "鸡蛋、鸭蛋，你是我的小笨蛋🤫 https://t.co/yELwebtS0a",
+        "ar": "鸡蛋、鸭蛋，你是我的小笨蛋🤫 https://t.co/yELwebtS0a"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2132834010233471113"
+      },
+      "publishedAt": "2026-12-15T13:43:48Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132833969188081665/img/q1wvvsbp0MCjGnO4.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132833969188081665/vid/avc1/960x720/PqWso2r6J1EXQDMl.mp4"
+    },
+    {
+      "id": "s-2132830643721519400",
+      "category": "forwife",
+      "title": {
+        "en": "🤩🤩🥰😍😍🥰🤩 https://t.co/1dPd6H5P2U",
+        "ar": "🤩🤩🥰😍😍🥰🤩 https://t.co/1dPd6H5P2U"
+      },
+      "summary": {
+        "en": "🤩🤩🥰😍😍🥰🤩 https://t.co/1dPd6H5P2U",
+        "ar": "🤩🤩🥰😍😍🥰🤩 https://t.co/1dPd6H5P2U"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Bubududu27",
+          "ar": "X · @Bubududu27"
+        },
+        "url": "https://x.com/Bubududu27/status/2132830643721519400"
+      },
+      "publishedAt": "2026-12-15T13:30:26Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132830620279582720/img/d-saL0BYjHaVHnWX.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132830620279582720/vid/avc1/576x768/MXT-tHc1Jd18SAS1.mp4"
+    },
+    {
+      "id": "s-2132824091501662263",
+      "category": "saudi",
+      "title": {
+        "en": "طيران ناس يدشن رحلاته المباشرة بين المدينة المنورة وبروكسل بواقع رحلتين أسبوعياً. https://t.co/wSiPpeZoFm",
+        "ar": "طيران ناس يدشن رحلاته المباشرة بين المدينة المنورة وبروكسل بواقع رحلتين أسبوعياً. https://t.co/wSiPpeZoFm"
+      },
+      "summary": {
+        "en": "طيران ناس يدشن رحلاته المباشرة بين المدينة المنورة وبروكسل بواقع رحلتين أسبوعياً. https://t.co/wSiPpeZoFm",
+        "ar": "طيران ناس يدشن رحلاته المباشرة بين المدينة المنورة وبروكسل بواقع رحلتين أسبوعياً. https://t.co/wSiPpeZoFm"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132824091501662263"
+      },
+      "publishedAt": "2026-12-15T13:04:24Z",
+      "image": "https://pbs.twimg.com/media/HZlQMJ8WwAASvt_.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132823874672709893",
+      "category": "tech",
+      "title": {
+        "en": "Michigan is suing Meta “for knowingly distributing, actively facilitating, and profiting billions of dollars from” scams and ads containing child sexually abusive material (CSAM), citing WIRED’s coverage.",
+        "ar": "Michigan is suing Meta “for knowingly distributing, actively facilitating, and profiting billions of dollars from” scams and ads containing child sexually abusive material (CSAM), citing WIRED’s coverage."
+      },
+      "summary": {
+        "en": "Michigan is suing Meta “for knowingly distributing, actively facilitating, and profiting billions of dollars from” scams and ads containing child sexually abusive material (CSAM), citing WIRED’s coverage.",
+        "ar": "Michigan is suing Meta “for knowingly distributing, actively facilitating, and profiting billions of dollars from” scams and ads containing child sexually abusive material (CSAM), citing WIRED’s coverage."
+      },
+      "source": {
+        "name": {
+          "en": "X · @WIRED",
+          "ar": "X · @WIRED"
+        },
+        "url": "https://x.com/WIRED/status/2132823874672709893"
+      },
+      "publishedAt": "2026-12-15T13:03:32Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132823452533113034",
+      "category": "ai",
+      "title": {
+        "en": "Source: Demis Hassabis privately urged the UK to expand its AI use in defense, arguing it will likely be more resilient in future wars than military hardware (The Guardian)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Source: Demis Hassabis privately urged the UK to expand its AI use in defense, arguing it will likely be more resilient in future wars than military hardware (The Guardian)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Source: Demis Hassabis privately urged the UK to expand its AI use in defense, arguing it will likely be more resilient in future wars than military hardware (The Guardian)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Source: Demis Hassabis privately urged the UK to expand its AI use in defense, arguing it will likely be more resilient in future wars than military hardware (The Guardian)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132823452533113034"
+      },
+      "publishedAt": "2026-12-15T13:01:51Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132820793285583229",
+      "category": "tech",
+      "title": {
+        "en": "Apple begins shipping its first US-assembled Mac minis from Houston, set to reach US customers next week; the site, which also makes AI servers, doubled in size (@kenziesigalos / CNBC)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Apple begins shipping its first US-assembled Mac minis from Houston, set to reach US customers next week; the site, which also makes AI servers, doubled in size (@kenziesigalos / CNBC)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Apple begins shipping its first US-assembled Mac minis from Houston, set to reach US customers next week; the site, which also makes AI servers, doubled in size (@kenziesigalos / CNBC)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Apple begins shipping its first US-assembled Mac minis from Houston, set to reach US customers next week; the site, which also makes AI servers, doubled in size (@kenziesigalos / CNBC)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132820793285583229"
+      },
+      "publishedAt": "2026-12-15T12:51:17Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132820527102517432",
+      "category": "gold",
+      "title": {
+        "en": "أسعار #الذهب في #السعودية ترتفع 1.17% اليوم، ليصل سعر الأونصة إلى 13,921 ريالا، فيما سجل عيار 24 نحو 447 ريالا للجرام الواحد\n\nhttps://t.co/yYHaTQ3fGW https://t.co/YUQl1Y49jf",
+        "ar": "أسعار #الذهب في #السعودية ترتفع 1.17% اليوم، ليصل سعر الأونصة إلى 13,921 ريالا، فيما سجل عيار 24 نحو 447 ريالا للجرام الواحد\n\nhttps://t.co/yYHaTQ3fGW https://t.co/YUQl1Y49jf"
+      },
+      "summary": {
+        "en": "أسعار #الذهب في #السعودية ترتفع 1.17% اليوم، ليصل سعر الأونصة إلى 13,921 ريالا، فيما سجل عيار 24 نحو 447 ريالا للجرام الواحد\n\nhttps://t.co/yYHaTQ3fGW https://t.co/YUQl1Y49jf",
+        "ar": "أسعار #الذهب في #السعودية ترتفع 1.17% اليوم، ليصل سعر الأونصة إلى 13,921 ريالا، فيما سجل عيار 24 نحو 447 ريالا للجرام الواحد\n\nhttps://t.co/yYHaTQ3fGW https://t.co/YUQl1Y49jf"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aleqtisadiah",
+          "ar": "X · @aleqtisadiah"
+        },
+        "url": "https://x.com/aleqtisadiah/status/2132820527102517432"
+      },
+      "publishedAt": "2026-12-15T12:50:14Z",
+      "image": "https://pbs.twimg.com/media/HZlMzpZWIAE8nHr.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132816615649739152",
+      "category": "saudi",
+      "title": {
+        "en": "الأحد القادم..\n\nانطلاق أعمال تنفيذ مشروع قطار الزلفي، بتكلفة تقارب 100 مليون ريال، ومدة تنفيذ تبلغ 26 شهرًا.\n\n- https://t.co/YODjhOExSI",
+        "ar": "الأحد القادم..\n\nانطلاق أعمال تنفيذ مشروع قطار الزلفي، بتكلفة تقارب 100 مليون ريال، ومدة تنفيذ تبلغ 26 شهرًا.\n\n- https://t.co/YODjhOExSI"
+      },
+      "summary": {
+        "en": "الأحد القادم..\n\nانطلاق أعمال تنفيذ مشروع قطار الزلفي، بتكلفة تقارب 100 مليون ريال، ومدة تنفيذ تبلغ 26 شهرًا.\n\n- https://t.co/YODjhOExSI",
+        "ar": "الأحد القادم..\n\nانطلاق أعمال تنفيذ مشروع قطار الزلفي، بتكلفة تقارب 100 مليون ريال، ومدة تنفيذ تبلغ 26 شهرًا.\n\n- https://t.co/YODjhOExSI"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132816615649739152"
+      },
+      "publishedAt": "2026-12-15T12:34:41Z",
+      "image": "https://pbs.twimg.com/media/HZlJZtCbsAAMSqD.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132814752061546730",
+      "category": "economy",
+      "title": {
+        "en": "أنهى مؤشر السوق الرئيسية (تاسي) جلسة الثلاثاء على تراجع بنسبة 0.9%، عند 9907 نقاط (-86 نقطة)، بقيمة تداولات إجمالية بلغت نحو 2.8 مليار ريال.\n\nلمزيد من التفاصيل: https://t.co/Yoo5y5MEi9 https://t.co/bw772l4X88",
+        "ar": "أنهى مؤشر السوق الرئيسية (تاسي) جلسة الثلاثاء على تراجع بنسبة 0.9%، عند 9907 نقاط (-86 نقطة)، بقيمة تداولات إجمالية بلغت نحو 2.8 مليار ريال.\n\nلمزيد من التفاصيل: https://t.co/Yoo5y5MEi9 https://t.co/bw772l4X88"
+      },
+      "summary": {
+        "en": "أنهى مؤشر السوق الرئيسية (تاسي) جلسة الثلاثاء على تراجع بنسبة 0.9%، عند 9907 نقاط (-86 نقطة)، بقيمة تداولات إجمالية بلغت نحو 2.8 مليار ريال.\n\nلمزيد من التفاصيل: https://t.co/Yoo5y5MEi9 https://t.co/bw772l4X88",
+        "ar": "أنهى مؤشر السوق الرئيسية (تاسي) جلسة الثلاثاء على تراجع بنسبة 0.9%، عند 9907 نقاط (-86 نقطة)، بقيمة تداولات إجمالية بلغت نحو 2.8 مليار ريال.\n\nلمزيد من التفاصيل: https://t.co/Yoo5y5MEi9 https://t.co/bw772l4X88"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Argaam",
+          "ar": "X · @Argaam"
+        },
+        "url": "https://x.com/Argaam/status/2132814752061546730"
+      },
+      "publishedAt": "2026-12-15T12:27:17Z",
+      "image": "https://pbs.twimg.com/media/HZlHtwJWkAAFmql.png",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132814413598163345",
+      "category": "ai",
+      "title": {
+        "en": "OpenAI says Sam Altman and Greg Brockman are pitching Congress and the Trump administration on a federal agency alongside an international body for AI safety (Axios)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "OpenAI says Sam Altman and Greg Brockman are pitching Congress and the Trump administration on a federal agency alongside an international body for AI safety (Axios)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "OpenAI says Sam Altman and Greg Brockman are pitching Congress and the Trump administration on a federal agency alongside an international body for AI safety (Axios)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "OpenAI says Sam Altman and Greg Brockman are pitching Congress and the Trump administration on a federal agency alongside an international body for AI safety (Axios)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132814413598163345"
+      },
+      "publishedAt": "2026-12-15T12:25:56Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132809163495415813",
+      "category": "sports",
+      "title": {
+        "en": "🚨 Official: Giovanni van Bronckhorst has stepped down as Feyenoord manager.\n\nHe’s leaving the club with immediate effect. https://t.co/crpv2MBpqA",
+        "ar": "🚨 Official: Giovanni van Bronckhorst has stepped down as Feyenoord manager.\n\nHe’s leaving the club with immediate effect. https://t.co/crpv2MBpqA"
+      },
+      "summary": {
+        "en": "🚨 Official: Giovanni van Bronckhorst has stepped down as Feyenoord manager.\n\nHe’s leaving the club with immediate effect. https://t.co/crpv2MBpqA",
+        "ar": "🚨 Official: Giovanni van Bronckhorst has stepped down as Feyenoord manager.\n\nHe’s leaving the club with immediate effect. https://t.co/crpv2MBpqA"
+      },
+      "source": {
+        "name": {
+          "en": "X · @FabrizioRomano",
+          "ar": "X · @FabrizioRomano"
+        },
+        "url": "https://x.com/FabrizioRomano/status/2132809163495415813"
+      },
+      "publishedAt": "2026-12-15T12:05:04Z",
+      "image": "https://pbs.twimg.com/media/HZlCoD7XYAA-Yu_.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132645923817664735",
+      "category": "forwife",
+      "title": {
+        "en": "你们喜欢哪一个？ https://t.co/BKxpUIOtxs",
+        "ar": "你们喜欢哪一个？ https://t.co/BKxpUIOtxs"
+      },
+      "summary": {
+        "en": "你们喜欢哪一个？ https://t.co/BKxpUIOtxs",
+        "ar": "你们喜欢哪一个？ https://t.co/BKxpUIOtxs"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2132645923817664735"
+      },
+      "publishedAt": "2026-12-15T01:16:25Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132645870755577856/img/B8UGFPN5gtRxTt07.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132645870755577856/vid/avc1/1280x720/EBI3XOhwtQ55YGVS.mp4"
+    },
     {
       "id": "s-2132808408038535376",
       "category": "sports",
