@@ -69,7 +69,10 @@ export function storyImages(article, previews) {
   for (const entry of media) {
     if (!entry?.url) continue;
     const image = webUrl(entry.url);
-    const key = image?.hostname === 'pbs.twimg.com' ? `${image.hostname}${image.pathname}` : entry.url;
+    // X serves the same photo or video poster as both /id.jpg and /id?format=webp.
+    const key = image?.hostname === 'pbs.twimg.com'
+      ? image.hostname + image.pathname.replace(/\.(?:jpe?g|png|webp|gif|avif)$/i, '')
+      : entry.url;
     const previous = images.get(key);
     if (!previous || (!previous.alt && entry.alt)) images.set(key, previous ? { ...previous, alt: entry.alt } : entry);
   }
