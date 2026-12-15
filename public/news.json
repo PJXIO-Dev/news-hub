@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T19:03:59+03:00",
+  "lastUpdated": "2026-12-15T21:57:41+03:00",
   "alerts": [
     {
       "id": "a-2132860968170328116",
@@ -139,6 +139,1082 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-2132912064121192859",
+      "category": "economy",
+      "title": {
+        "en": "مصر:\n\nشركة مصفاة الذهب السعودية تحصل على حقوق التنقيب عن الذهب والمعادن في 3 قطاعات بالصحراء المصرية.",
+        "ar": "مصر:\n\nشركة مصفاة الذهب السعودية تحصل على حقوق التنقيب عن الذهب والمعادن في 3 قطاعات بالصحراء المصرية."
+      },
+      "summary": {
+        "en": "مصر:\n\nشركة مصفاة الذهب السعودية تحصل على حقوق التنقيب عن الذهب والمعادن في 3 قطاعات بالصحراء المصرية.",
+        "ar": "مصر:\n\nشركة مصفاة الذهب السعودية تحصل على حقوق التنقيب عن الذهب والمعادن في 3 قطاعات بالصحراء المصرية."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132912064121192859"
+      },
+      "publishedAt": "2026-12-15T18:53:58Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261215-2200-kitco-live",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,718.30 an ounce, up $53.40 (+1.46%)",
+        "ar": "Gold at $3,718.30 an ounce, up $53.40 (+1.46%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 15 2026 13:54 NY time (last updated 1:53 p.m. EST = 9:53 PM Riyadh): $3,718.30/oz, +53.40 (+1.46%); ask 3,720.30; $119.55/g (+1.72). Day's range 3,652.40–3,727.50. Converted at the 3.75 SAR peg: SAR 13,943.63/oz (+200.25) and SAR 448.31/g.",
+        "ar": "Kitco spot bid, Dec 15 2026 13:54 NY time (last updated 1:53 p.m. EST = 9:53 PM Riyadh): $3,718.30/oz, +53.40 (+1.46%); ask 3,720.30; $119.55/g (+1.72). Day's range 3,652.40–3,727.50. Converted at the 3.75 SAR peg: SAR 13,943.63/oz (+200.25) and SAR 448.31/g."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "Kitco"
+        },
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-15T18:53:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132911099074810351",
+      "category": "economy",
+      "title": {
+        "en": "Global investors stay bullish in December despite AI fears, BofA survey shows https://t.co/IwIcmVHaN1",
+        "ar": "Global investors stay bullish in December despite AI fears, BofA survey shows https://t.co/IwIcmVHaN1"
+      },
+      "summary": {
+        "en": "Global investors stay bullish in December despite AI fears, BofA survey shows https://t.co/IwIcmVHaN1",
+        "ar": "Global investors stay bullish in December despite AI fears, BofA survey shows https://t.co/IwIcmVHaN1"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Reuters",
+          "ar": "X · @Reuters"
+        },
+        "url": "https://x.com/Reuters/status/2132911099074810351"
+      },
+      "publishedAt": "2026-12-15T18:50:08Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132910817951764871",
+      "category": "tech",
+      "title": {
+        "en": "Now Windows users can chat with Meta’s Muse agent from a desktop app. https://t.co/C5Q3joIubJ",
+        "ar": "Now Windows users can chat with Meta’s Muse agent from a desktop app. https://t.co/C5Q3joIubJ"
+      },
+      "summary": {
+        "en": "Now Windows users can chat with Meta’s Muse agent from a desktop app. https://t.co/C5Q3joIubJ",
+        "ar": "Now Windows users can chat with Meta’s Muse agent from a desktop app. https://t.co/C5Q3joIubJ"
+      },
+      "source": {
+        "name": {
+          "en": "X · @verge",
+          "ar": "X · @verge"
+        },
+        "url": "https://x.com/verge/status/2132910817951764871"
+      },
+      "publishedAt": "2026-12-15T18:49:01Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132910581250154663",
+      "category": "politics",
+      "title": {
+        "en": "لافروف: ويتكوف وفانس يؤكدان استمرار جهود التفاوض الأميركية بشأن أوكرانيا https://t.co/ym8ZrGxvGq",
+        "ar": "لافروف: ويتكوف وفانس يؤكدان استمرار جهود التفاوض الأميركية بشأن أوكرانيا https://t.co/ym8ZrGxvGq"
+      },
+      "summary": {
+        "en": "لافروف: ويتكوف وفانس يؤكدان استمرار جهود التفاوض الأميركية بشأن أوكرانيا https://t.co/ym8ZrGxvGq",
+        "ar": "لافروف: ويتكوف وفانس يؤكدان استمرار جهود التفاوض الأميركية بشأن أوكرانيا https://t.co/ym8ZrGxvGq"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2132910581250154663"
+      },
+      "publishedAt": "2026-12-15T18:48:04Z",
+      "image": "https://pbs.twimg.com/media/HZme3uaXcAAPhZd.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132909399660187933",
+      "category": "economy",
+      "title": {
+        "en": "تتجه هيئة التأمين السعودية إلى تحرير الاستثمار في المشتقات المالية والملكية الخاصة وتوسيع الخيارات الاستثمارية أمام شركات التأمين في المملكة، التي بلغت أصولها المدارة 72 مليار ريال بنهاية 2025 بما يعزز دور القطاع في تنمية السوق المالية وتمويل النمو الاقتصادي وفقا لوحدة التحليل المالي في \"الاقتصادية\"\n \n- توسيع أدوات التحوط بما يعزز الاستقرار المالي لشركات التأمين\n \n- تعزيز الطلب المؤسسي المحتمل على صكوك الشركات وتنويع مصادر التمويل\n \n- زيادة القوة التفاوضية لشركات التأمين أمام البنوك عند تسعير الودائع\n \n- الانتقال من القيود الاستثمارية التقليدية إلى الرقابة القائمة على المخاطر وكفاية رأس المال\n\n@ALRASHYD_",
+        "ar": "تتجه هيئة التأمين السعودية إلى تحرير الاستثمار في المشتقات المالية والملكية الخاصة وتوسيع الخيارات الاستثمارية أمام شركات التأمين في المملكة، التي بلغت أصولها المدارة 72 مليار ريال بنهاية 2025 بما يعزز دور القطاع في تنمية السوق المالية وتمويل النمو الاقتصادي وفقا لوحدة التحليل المالي في \"الاقتصادية\"\n \n- توسيع أدوات التحوط بما يعزز الاستقرار المالي لشركات التأمين\n \n- تعزيز الطلب المؤسسي المحتمل على صكوك الشركات وتنويع مصادر التمويل\n \n- زيادة القوة التفاوضية لشركات التأمين أمام البنوك عند تسعير الودائع\n \n- الانتقال من القيود الاستثمارية التقليدية إلى الرقابة القائمة على المخاطر وكفاية رأس المال\n\n@ALRASHYD_"
+      },
+      "summary": {
+        "en": "تتجه هيئة التأمين السعودية إلى تحرير الاستثمار في المشتقات المالية والملكية الخاصة وتوسيع الخيارات الاستثمارية أمام شركات التأمين في المملكة، التي بلغت أصولها المدارة 72 مليار ريال بنهاية 2025 بما يعزز دور القطاع في تنمية السوق المالية وتمويل النمو الاقتصادي وفقا لوحدة التحليل المالي في \"الاقتصادية\"\n \n- توسيع أدوات التحوط بما يعزز الاستقرار المالي لشركات التأمين\n \n- تعزيز الطلب المؤسسي المحتمل على صكوك الشركات وتنويع مصادر التمويل\n \n- زيادة القوة التفاوضية لشركات التأمين أمام البنوك عند تسعير الودائع\n \n- الانتقال من القيود الاستثمارية التقليدية إلى الرقابة القائمة على المخاطر وكفاية رأس المال\n\n@ALRASHYD_",
+        "ar": "تتجه هيئة التأمين السعودية إلى تحرير الاستثمار في المشتقات المالية والملكية الخاصة وتوسيع الخيارات الاستثمارية أمام شركات التأمين في المملكة، التي بلغت أصولها المدارة 72 مليار ريال بنهاية 2025 بما يعزز دور القطاع في تنمية السوق المالية وتمويل النمو الاقتصادي وفقا لوحدة التحليل المالي في \"الاقتصادية\"\n \n- توسيع أدوات التحوط بما يعزز الاستقرار المالي لشركات التأمين\n \n- تعزيز الطلب المؤسسي المحتمل على صكوك الشركات وتنويع مصادر التمويل\n \n- زيادة القوة التفاوضية لشركات التأمين أمام البنوك عند تسعير الودائع\n \n- الانتقال من القيود الاستثمارية التقليدية إلى الرقابة القائمة على المخاطر وكفاية رأس المال\n\n@ALRASHYD_"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aleqtisadiah",
+          "ar": "X · @aleqtisadiah"
+        },
+        "url": "https://x.com/aleqtisadiah/status/2132909399660187933"
+      },
+      "publishedAt": "2026-12-15T18:43:23Z",
+      "image": "https://pbs.twimg.com/media/HZmdy5rWUAAFQVh.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132909271457411300",
+      "category": "forwife",
+      "title": {
+        "en": "https://t.co/REH5XMZQZO",
+        "ar": "https://t.co/REH5XMZQZO"
+      },
+      "summary": {
+        "en": "https://t.co/REH5XMZQZO",
+        "ar": "https://t.co/REH5XMZQZO"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2132909271457411300"
+      },
+      "publishedAt": "2026-12-15T18:42:52Z",
+      "image": "https://pbs.twimg.com/media/HZmdrGZXMAAAiBJ.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132907661876142081",
+      "category": "ai",
+      "title": {
+        "en": "New from the Anthropic Institute: How teams of agents are changing the nature of research at Anthropic.\n\nSince late 2025, the number of hours worked by AI agents at Anthropic has increased around 500-fold. Our median researcher works with up to 10 agents at once; 38% of agents",
+        "ar": "New from the Anthropic Institute: How teams of agents are changing the nature of research at Anthropic.\n\nSince late 2025, the number of hours worked by AI agents at Anthropic has increased around 500-fold. Our median researcher works with up to 10 agents at once; 38% of agents"
+      },
+      "summary": {
+        "en": "New from the Anthropic Institute: How teams of agents are changing the nature of research at Anthropic.\n\nSince late 2025, the number of hours worked by AI agents at Anthropic has increased around 500-fold. Our median researcher works with up to 10 agents at once; 38% of agents",
+        "ar": "New from the Anthropic Institute: How teams of agents are changing the nature of research at Anthropic.\n\nSince late 2025, the number of hours worked by AI agents at Anthropic has increased around 500-fold. Our median researcher works with up to 10 agents at once; 38% of agents"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AnthropicAI",
+          "ar": "X · @AnthropicAI"
+        },
+        "url": "https://x.com/AnthropicAI/status/2132907661876142081"
+      },
+      "publishedAt": "2026-12-15T18:36:28Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132907406677905836",
+      "category": "saudi",
+      "title": {
+        "en": "فيديو ..\n\nولي العهد الأمير محمد بن سلمان يرأس جلسة مجلس الوزراء في الرياض.\n\n-\n\n https://t.co/phE5wDzTbn",
+        "ar": "فيديو ..\n\nولي العهد الأمير محمد بن سلمان يرأس جلسة مجلس الوزراء في الرياض.\n\n-\n\n https://t.co/phE5wDzTbn"
+      },
+      "summary": {
+        "en": "فيديو ..\n\nولي العهد الأمير محمد بن سلمان يرأس جلسة مجلس الوزراء في الرياض.\n\n-\n\n https://t.co/phE5wDzTbn",
+        "ar": "فيديو ..\n\nولي العهد الأمير محمد بن سلمان يرأس جلسة مجلس الوزراء في الرياض.\n\n-\n\n https://t.co/phE5wDzTbn"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132907406677905836"
+      },
+      "publishedAt": "2026-12-15T18:35:27Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132902157473005568/img/tN6UpAaUPTMnDkp_.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132902157473005568/vid/avc1/1280x720/IRR1GkTkc_loOdZl.mp4"
+    },
+    {
+      "id": "s-2132906143328678018",
+      "category": "saudi",
+      "title": {
+        "en": "ولي العهد يتسلم رسالة خطية من ملك البحرين، وذلك خلال استقباله وزير المالية والاقتصاد الوطني البحريني بالرياض.\n\n- https://t.co/ki7a12ByEA",
+        "ar": "ولي العهد يتسلم رسالة خطية من ملك البحرين، وذلك خلال استقباله وزير المالية والاقتصاد الوطني البحريني بالرياض.\n\n- https://t.co/ki7a12ByEA"
+      },
+      "summary": {
+        "en": "ولي العهد يتسلم رسالة خطية من ملك البحرين، وذلك خلال استقباله وزير المالية والاقتصاد الوطني البحريني بالرياض.\n\n- https://t.co/ki7a12ByEA",
+        "ar": "ولي العهد يتسلم رسالة خطية من ملك البحرين، وذلك خلال استقباله وزير المالية والاقتصاد الوطني البحريني بالرياض.\n\n- https://t.co/ki7a12ByEA"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132906143328678018"
+      },
+      "publishedAt": "2026-12-15T18:30:26Z",
+      "image": "https://pbs.twimg.com/media/HZma0oZbUAAKCEF.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132904076459545061",
+      "category": "forwife",
+      "title": {
+        "en": "https://t.co/h9f16wa4sZ",
+        "ar": "https://t.co/h9f16wa4sZ"
+      },
+      "summary": {
+        "en": "https://t.co/h9f16wa4sZ",
+        "ar": "https://t.co/h9f16wa4sZ"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2132904076459545061"
+      },
+      "publishedAt": "2026-12-15T18:22:13Z",
+      "image": "https://pbs.twimg.com/media/HZmY7L5WYAA_LXR.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132901997800239446",
+      "category": "ai",
+      "title": {
+        "en": "What sets frontier firms apart from others?\n\nTheir teams were 7× as likely as those at typical firms to regularly use AI agents for browser or computer use.\n\nOur latest Enterprise Signals report explores how leading companies are using AI and how businesses can prepare for 2027: https://t.co/OlwgHjo8ih",
+        "ar": "What sets frontier firms apart from others?\n\nTheir teams were 7× as likely as those at typical firms to regularly use AI agents for browser or computer use.\n\nOur latest Enterprise Signals report explores how leading companies are using AI and how businesses can prepare for 2027: https://t.co/OlwgHjo8ih"
+      },
+      "summary": {
+        "en": "What sets frontier firms apart from others?\n\nTheir teams were 7× as likely as those at typical firms to regularly use AI agents for browser or computer use.\n\nOur latest Enterprise Signals report explores how leading companies are using AI and how businesses can prepare for 2027: https://t.co/OlwgHjo8ih",
+        "ar": "What sets frontier firms apart from others?\n\nTheir teams were 7× as likely as those at typical firms to regularly use AI agents for browser or computer use.\n\nOur latest Enterprise Signals report explores how leading companies are using AI and how businesses can prepare for 2027: https://t.co/OlwgHjo8ih"
+      },
+      "source": {
+        "name": {
+          "en": "X · @OpenAI",
+          "ar": "X · @OpenAI"
+        },
+        "url": "https://x.com/OpenAI/status/2132901997800239446"
+      },
+      "publishedAt": "2026-12-15T18:13:58Z",
+      "image": "https://pbs.twimg.com/media/HZmRtQfa8AAr_KE.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132901567661748533",
+      "category": "saudi",
+      "title": {
+        "en": "عاجل:\n\nالموافقة على تقديم دعم للمصانع الوطنية المنتجة لحليب الأطفال.\n\n(مجلس الوزراء)",
+        "ar": "عاجل:\n\nالموافقة على تقديم دعم للمصانع الوطنية المنتجة لحليب الأطفال.\n\n(مجلس الوزراء)"
+      },
+      "summary": {
+        "en": "عاجل:\n\nالموافقة على تقديم دعم للمصانع الوطنية المنتجة لحليب الأطفال.\n\n(مجلس الوزراء)",
+        "ar": "عاجل:\n\nالموافقة على تقديم دعم للمصانع الوطنية المنتجة لحليب الأطفال.\n\n(مجلس الوزراء)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132901567661748533"
+      },
+      "publishedAt": "2026-12-15T18:12:15Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132900646999167297",
+      "category": "saudi",
+      "title": {
+        "en": "عاجل:\n\nالموافقة على اتفاق إنشاء مجلس التنسيق السعودي السوداني.\n\n(مجلس الوزراء)",
+        "ar": "عاجل:\n\nالموافقة على اتفاق إنشاء مجلس التنسيق السعودي السوداني.\n\n(مجلس الوزراء)"
+      },
+      "summary": {
+        "en": "عاجل:\n\nالموافقة على اتفاق إنشاء مجلس التنسيق السعودي السوداني.\n\n(مجلس الوزراء)",
+        "ar": "عاجل:\n\nالموافقة على اتفاق إنشاء مجلس التنسيق السعودي السوداني.\n\n(مجلس الوزراء)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132900646999167297"
+      },
+      "publishedAt": "2026-12-15T18:08:36Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132900563939360829",
+      "category": "economy",
+      "title": {
+        "en": "مجلس الوزراء: \n\nنمو الأنشطة غير النفطية بنسبة 2.8% في الربع الثالث من 2026، مع استمرار نمو استثمارات القطاع الخاص والتقدم في التنويع الاقتصادي.",
+        "ar": "مجلس الوزراء: \n\nنمو الأنشطة غير النفطية بنسبة 2.8% في الربع الثالث من 2026، مع استمرار نمو استثمارات القطاع الخاص والتقدم في التنويع الاقتصادي."
+      },
+      "summary": {
+        "en": "مجلس الوزراء: \n\nنمو الأنشطة غير النفطية بنسبة 2.8% في الربع الثالث من 2026، مع استمرار نمو استثمارات القطاع الخاص والتقدم في التنويع الاقتصادي.",
+        "ar": "مجلس الوزراء: \n\nنمو الأنشطة غير النفطية بنسبة 2.8% في الربع الثالث من 2026، مع استمرار نمو استثمارات القطاع الخاص والتقدم في التنويع الاقتصادي."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132900563939360829"
+      },
+      "publishedAt": "2026-12-15T18:08:16Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132898781733761348",
+      "category": "ai",
+      "title": {
+        "en": "Lyria 4 is our newest music model for creators and artists. \n\nIt maps out a song using your own recordings, so you can rework sections, genres, or stems without starting over. https://t.co/yuO4RmbUwH",
+        "ar": "Lyria 4 is our newest music model for creators and artists. \n\nIt maps out a song using your own recordings, so you can rework sections, genres, or stems without starting over. https://t.co/yuO4RmbUwH"
+      },
+      "summary": {
+        "en": "Lyria 4 is our newest music model for creators and artists. \n\nIt maps out a song using your own recordings, so you can rework sections, genres, or stems without starting over. https://t.co/yuO4RmbUwH",
+        "ar": "Lyria 4 is our newest music model for creators and artists. \n\nIt maps out a song using your own recordings, so you can rework sections, genres, or stems without starting over. https://t.co/yuO4RmbUwH"
+      },
+      "source": {
+        "name": {
+          "en": "X · @GoogleDeepMind",
+          "ar": "X · @GoogleDeepMind"
+        },
+        "url": "https://x.com/GoogleDeepMind/status/2132898781733761348"
+      },
+      "publishedAt": "2026-12-15T18:01:11Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132897894160064512/img/sKxELAJA-WLVZmeL.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132897894160064512/vid/avc1/1280x720/UFRVfInlNlObtM5T.mp4"
+    },
+    {
+      "id": "s-2132897275244622231",
+      "category": "tech",
+      "title": {
+        "en": "تحديث واتساب الجديد يتيح معرفة سبب اتصال الأرقام المجهولة قبل الرد : شرح طريقة تفعيل الميزة⬇️\nhttps://t.co/OtdwuxBJrJ https://t.co/irfl4pUhWp",
+        "ar": "تحديث واتساب الجديد يتيح معرفة سبب اتصال الأرقام المجهولة قبل الرد : شرح طريقة تفعيل الميزة⬇️\nhttps://t.co/OtdwuxBJrJ https://t.co/irfl4pUhWp"
+      },
+      "summary": {
+        "en": "تحديث واتساب الجديد يتيح معرفة سبب اتصال الأرقام المجهولة قبل الرد : شرح طريقة تفعيل الميزة⬇️\nhttps://t.co/OtdwuxBJrJ https://t.co/irfl4pUhWp",
+        "ar": "تحديث واتساب الجديد يتيح معرفة سبب اتصال الأرقام المجهولة قبل الرد : شرح طريقة تفعيل الميزة⬇️\nhttps://t.co/OtdwuxBJrJ https://t.co/irfl4pUhWp"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiAndroid",
+          "ar": "X · @SaudiAndroid"
+        },
+        "url": "https://x.com/SaudiAndroid/status/2132897275244622231"
+      },
+      "publishedAt": "2026-12-15T17:55:12Z",
+      "image": "https://pbs.twimg.com/media/HZmSwSrW0AAEeHP.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132894969060892708",
+      "category": "ai",
+      "title": {
+        "en": "The next big challenge for AI-generated code: testing it, securing it, and shipping it. \n\nHere is how Harness and @awscloud are tackling it together. https://t.co/CQvbuow3Fh https://t.co/QzzE25Dz63",
+        "ar": "The next big challenge for AI-generated code: testing it, securing it, and shipping it. \n\nHere is how Harness and @awscloud are tackling it together. https://t.co/CQvbuow3Fh https://t.co/QzzE25Dz63"
+      },
+      "summary": {
+        "en": "The next big challenge for AI-generated code: testing it, securing it, and shipping it. \n\nHere is how Harness and @awscloud are tackling it together. https://t.co/CQvbuow3Fh https://t.co/QzzE25Dz63",
+        "ar": "The next big challenge for AI-generated code: testing it, securing it, and shipping it. \n\nHere is how Harness and @awscloud are tackling it together. https://t.co/CQvbuow3Fh https://t.co/QzzE25Dz63"
+      },
+      "source": {
+        "name": {
+          "en": "X · @harnessio",
+          "ar": "X · @harnessio"
+        },
+        "url": "https://x.com/harnessio/status/2132894969060892708"
+      },
+      "publishedAt": "2026-12-15T17:46:02Z",
+      "image": "https://pbs.twimg.com/media/HZmQq8rWcAEhMSv.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132894524670095363",
+      "category": "forwife",
+      "title": {
+        "en": "https://t.co/cl8o3r47VJ",
+        "ar": "https://t.co/cl8o3r47VJ"
+      },
+      "summary": {
+        "en": "https://t.co/cl8o3r47VJ",
+        "ar": "https://t.co/cl8o3r47VJ"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Bubududu27",
+          "ar": "X · @Bubududu27"
+        },
+        "url": "https://x.com/Bubududu27/status/2132894524670095363"
+      },
+      "publishedAt": "2026-12-15T17:44:16Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132894505233772544/img/OTIbjHnPWLncqLuB.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132894505233772544/vid/avc1/576x798/Noh1gQVFk47iNCHR.mp4"
+    },
+    {
+      "id": "s-2132893312134893995",
+      "category": "saudi",
+      "title": {
+        "en": "الضمان الاجتماعي يكشف موعد استحقاق وصرف الـ500 ريال الإضافية للمستحقين:\n\n• بدء دراسة الاستحقاق: 1 يناير 2027م.\n\n• تُصرف ضمن معاش دفعة شهر يناير.\n\n• الصرف وفق الآلية المعتمدة بتاريخ 1 فبراير 2027م.\n\n- https://t.co/GVlNHeheTO",
+        "ar": "الضمان الاجتماعي يكشف موعد استحقاق وصرف الـ500 ريال الإضافية للمستحقين:\n\n• بدء دراسة الاستحقاق: 1 يناير 2027م.\n\n• تُصرف ضمن معاش دفعة شهر يناير.\n\n• الصرف وفق الآلية المعتمدة بتاريخ 1 فبراير 2027م.\n\n- https://t.co/GVlNHeheTO"
+      },
+      "summary": {
+        "en": "الضمان الاجتماعي يكشف موعد استحقاق وصرف الـ500 ريال الإضافية للمستحقين:\n\n• بدء دراسة الاستحقاق: 1 يناير 2027م.\n\n• تُصرف ضمن معاش دفعة شهر يناير.\n\n• الصرف وفق الآلية المعتمدة بتاريخ 1 فبراير 2027م.\n\n- https://t.co/GVlNHeheTO",
+        "ar": "الضمان الاجتماعي يكشف موعد استحقاق وصرف الـ500 ريال الإضافية للمستحقين:\n\n• بدء دراسة الاستحقاق: 1 يناير 2027م.\n\n• تُصرف ضمن معاش دفعة شهر يناير.\n\n• الصرف وفق الآلية المعتمدة بتاريخ 1 فبراير 2027م.\n\n- https://t.co/GVlNHeheTO"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132893312134893995"
+      },
+      "publishedAt": "2026-12-15T17:39:27Z",
+      "image": "https://pbs.twimg.com/media/HZmPKEgWYAAj0o1.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132890702438678980",
+      "category": "tech",
+      "title": {
+        "en": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.\nhttps://t.co/03Y73kyTgx",
+        "ar": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.\nhttps://t.co/03Y73kyTgx"
+      },
+      "summary": {
+        "en": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.\nhttps://t.co/03Y73kyTgx",
+        "ar": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.\nhttps://t.co/03Y73kyTgx"
+      },
+      "source": {
+        "name": {
+          "en": "X · @TechCrunch",
+          "ar": "X · @TechCrunch"
+        },
+        "url": "https://x.com/TechCrunch/status/2132890702438678980"
+      },
+      "publishedAt": "2026-12-15T17:29:05Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132889939092349207",
+      "category": "ai",
+      "title": {
+        "en": "Nvidia releases Nemotron 3.5 Decision, an open 8.5B-parameter decision model built on Mistral with a 128K context window and fast and accurate modes (@fredericl / The New Stack)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Nvidia releases Nemotron 3.5 Decision, an open 8.5B-parameter decision model built on Mistral with a 128K context window and fast and accurate modes (@fredericl / The New Stack)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Nvidia releases Nemotron 3.5 Decision, an open 8.5B-parameter decision model built on Mistral with a 128K context window and fast and accurate modes (@fredericl / The New Stack)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Nvidia releases Nemotron 3.5 Decision, an open 8.5B-parameter decision model built on Mistral with a 128K context window and fast and accurate modes (@fredericl / The New Stack)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132889939092349207"
+      },
+      "publishedAt": "2026-12-15T17:26:03Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132889190912213496",
+      "category": "sports",
+      "title": {
+        "en": "🚨🔵🔴 Hamza Abdelkarim’s agent Christian Emile: “There is considerable interest in Hamza, but reports suggesting he is close to a loan move at the moment are simply NOT true”.\n\n“Hamza remains fully focused on Barcelona and his recent contract renewal reflects the club’s belief in his potential”.",
+        "ar": "🚨🔵🔴 Hamza Abdelkarim’s agent Christian Emile: “There is considerable interest in Hamza, but reports suggesting he is close to a loan move at the moment are simply NOT true”.\n\n“Hamza remains fully focused on Barcelona and his recent contract renewal reflects the club’s belief in his potential”."
+      },
+      "summary": {
+        "en": "🚨🔵🔴 Hamza Abdelkarim’s agent Christian Emile: “There is considerable interest in Hamza, but reports suggesting he is close to a loan move at the moment are simply NOT true”.\n\n“Hamza remains fully focused on Barcelona and his recent contract renewal reflects the club’s belief in his potential”.",
+        "ar": "🚨🔵🔴 Hamza Abdelkarim’s agent Christian Emile: “There is considerable interest in Hamza, but reports suggesting he is close to a loan move at the moment are simply NOT true”.\n\n“Hamza remains fully focused on Barcelona and his recent contract renewal reflects the club’s belief in his potential”."
+      },
+      "source": {
+        "name": {
+          "en": "X · @FabrizioRomano",
+          "ar": "X · @FabrizioRomano"
+        },
+        "url": "https://x.com/FabrizioRomano/status/2132889190912213496"
+      },
+      "publishedAt": "2026-12-15T17:23:04Z",
+      "image": "https://pbs.twimg.com/media/HZlvbx-XQAAXbh7.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132887411441226038",
+      "category": "ai",
+      "title": {
+        "en": "AI interpretability startup Goodfire raised $200M led by NEA at a $2.1B post-money valuation and says it plans to spend $10M+ to reverse-engineer a Qwen model (@reedalbergotti / Semafor)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "AI interpretability startup Goodfire raised $200M led by NEA at a $2.1B post-money valuation and says it plans to spend $10M+ to reverse-engineer a Qwen model (@reedalbergotti / Semafor)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "AI interpretability startup Goodfire raised $200M led by NEA at a $2.1B post-money valuation and says it plans to spend $10M+ to reverse-engineer a Qwen model (@reedalbergotti / Semafor)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "AI interpretability startup Goodfire raised $200M led by NEA at a $2.1B post-money valuation and says it plans to spend $10M+ to reverse-engineer a Qwen model (@reedalbergotti / Semafor)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132887411441226038"
+      },
+      "publishedAt": "2026-12-15T17:16:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132886438249480559",
+      "category": "forwife",
+      "title": {
+        "en": "https://t.co/HcVIxgM2w5",
+        "ar": "https://t.co/HcVIxgM2w5"
+      },
+      "summary": {
+        "en": "https://t.co/HcVIxgM2w5",
+        "ar": "https://t.co/HcVIxgM2w5"
+      },
+      "source": {
+        "name": {
+          "en": "X · @bubududues",
+          "ar": "X · @bubududues"
+        },
+        "url": "https://x.com/bubududues/status/2132886438249480559"
+      },
+      "publishedAt": "2026-12-15T17:12:08Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132885674387034112/img/b75X3RYfn1GQgtKu.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132885674387034112/vid/avc1/720x720/_BkzEERgyuqnhg8Y.mp4"
+    },
+    {
+      "id": "s-2132884966761443695",
+      "category": "politics",
+      "title": {
+        "en": "ترامب يوقع اتفاقية سلام تاريخية مع دول آسيا الوسطى :\n\nأرحب رئيس أذربيجان، ورئيس وزراء أرمينيا، ورئيس كازاخستان، ورئيس أوزبكستان، والرئيس التركي، بينما نوقع إعلان اتفاقيات ممر ترامب، وهي اتفاقية سلام تاريخية تنهي 35 عاماً من الصراع في القوقاز وآسيا الوسطى. https://t.co/mEojOhiQUI",
+        "ar": "ترامب يوقع اتفاقية سلام تاريخية مع دول آسيا الوسطى :\n\nأرحب رئيس أذربيجان، ورئيس وزراء أرمينيا، ورئيس كازاخستان، ورئيس أوزبكستان، والرئيس التركي، بينما نوقع إعلان اتفاقيات ممر ترامب، وهي اتفاقية سلام تاريخية تنهي 35 عاماً من الصراع في القوقاز وآسيا الوسطى. https://t.co/mEojOhiQUI"
+      },
+      "summary": {
+        "en": "ترامب يوقع اتفاقية سلام تاريخية مع دول آسيا الوسطى :\n\nأرحب رئيس أذربيجان، ورئيس وزراء أرمينيا، ورئيس كازاخستان، ورئيس أوزبكستان، والرئيس التركي، بينما نوقع إعلان اتفاقيات ممر ترامب، وهي اتفاقية سلام تاريخية تنهي 35 عاماً من الصراع في القوقاز وآسيا الوسطى. https://t.co/mEojOhiQUI",
+        "ar": "ترامب يوقع اتفاقية سلام تاريخية مع دول آسيا الوسطى :\n\nأرحب رئيس أذربيجان، ورئيس وزراء أرمينيا، ورئيس كازاخستان، ورئيس أوزبكستان، والرئيس التركي، بينما نوقع إعلان اتفاقيات ممر ترامب، وهي اتفاقية سلام تاريخية تنهي 35 عاماً من الصراع في القوقاز وآسيا الوسطى. https://t.co/mEojOhiQUI"
+      },
+      "source": {
+        "name": {
+          "en": "X · @mfu46",
+          "ar": "X · @mfu46"
+        },
+        "url": "https://x.com/mfu46/status/2132884966761443695"
+      },
+      "publishedAt": "2026-12-15T17:06:17Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132860970351370240/img/EmiMgiNWJRLto31G.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132860970351370240/vid/avc1/1280x720/v-k4_fkfdO9tR2lx.mp4?tag=16"
+    },
+    {
+      "id": "s-2132884857047110024",
+      "category": "ai",
+      "title": {
+        "en": "At the G20, Trump says the US \"rejects any attempt to construct a globalist regime to restrict or overregulate SI\" and he will discuss guardrails with Xi (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "At the G20, Trump says the US \"rejects any attempt to construct a globalist regime to restrict or overregulate SI\" and he will discuss guardrails with Xi (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "At the G20, Trump says the US \"rejects any attempt to construct a globalist regime to restrict or overregulate SI\" and he will discuss guardrails with Xi (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "At the G20, Trump says the US \"rejects any attempt to construct a globalist regime to restrict or overregulate SI\" and he will discuss guardrails with Xi (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2132884857047110024"
+      },
+      "publishedAt": "2026-12-15T17:05:51Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132880214019752164",
+      "category": "politics",
+      "title": {
+        "en": "تطور لافت في العراق..\n\nالقوات المسلحة العراقية توجّه بإلغاء تشكيلات الألوية 45 و46 و47 في الحشد الشعبي.",
+        "ar": "تطور لافت في العراق..\n\nالقوات المسلحة العراقية توجّه بإلغاء تشكيلات الألوية 45 و46 و47 في الحشد الشعبي."
+      },
+      "summary": {
+        "en": "تطور لافت في العراق..\n\nالقوات المسلحة العراقية توجّه بإلغاء تشكيلات الألوية 45 و46 و47 في الحشد الشعبي.",
+        "ar": "تطور لافت في العراق..\n\nالقوات المسلحة العراقية توجّه بإلغاء تشكيلات الألوية 45 و46 و47 في الحشد الشعبي."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132880214019752164"
+      },
+      "publishedAt": "2026-12-15T16:47:24Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132870333648761146",
+      "category": "ai",
+      "title": {
+        "en": "Thanks @RedHat_AI for releasing two @Alibaba_Qwen Qwen4-35B-A3B checkpoints on @huggingface! Both run on vLLM.\n\nFor @nvidia Hopper, the MXFP4xFP8 checkpoint takes up 63.1 GB on disk, down from 113.7 GB for BF16. For Blackwell, use NVFP4. https://t.co/w4IVXxUpFe",
+        "ar": "Thanks @RedHat_AI for releasing two @Alibaba_Qwen Qwen4-35B-A3B checkpoints on @huggingface! Both run on vLLM.\n\nFor @nvidia Hopper, the MXFP4xFP8 checkpoint takes up 63.1 GB on disk, down from 113.7 GB for BF16. For Blackwell, use NVFP4. https://t.co/w4IVXxUpFe"
+      },
+      "summary": {
+        "en": "Thanks @RedHat_AI for releasing two @Alibaba_Qwen Qwen4-35B-A3B checkpoints on @huggingface! Both run on vLLM.\n\nFor @nvidia Hopper, the MXFP4xFP8 checkpoint takes up 63.1 GB on disk, down from 113.7 GB for BF16. For Blackwell, use NVFP4. https://t.co/w4IVXxUpFe",
+        "ar": "Thanks @RedHat_AI for releasing two @Alibaba_Qwen Qwen4-35B-A3B checkpoints on @huggingface! Both run on vLLM.\n\nFor @nvidia Hopper, the MXFP4xFP8 checkpoint takes up 63.1 GB on disk, down from 113.7 GB for BF16. For Blackwell, use NVFP4. https://t.co/w4IVXxUpFe"
+      },
+      "source": {
+        "name": {
+          "en": "X · @vllm_project",
+          "ar": "X · @vllm_project"
+        },
+        "url": "https://x.com/vllm_project/status/2132870333648761146"
+      },
+      "publishedAt": "2026-12-15T16:08:09Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132870188613632454",
+      "category": "politics",
+      "title": {
+        "en": "42 غارة جوية في تعز..\n\nالطيران الحربي يستهدف مواقع وتجمعات وتعزيزات للحوثيين في عدة جبهات غرب وشرق مدينة تعز، وفق بيان القوات المسلحة اليمنية.",
+        "ar": "42 غارة جوية في تعز..\n\nالطيران الحربي يستهدف مواقع وتجمعات وتعزيزات للحوثيين في عدة جبهات غرب وشرق مدينة تعز، وفق بيان القوات المسلحة اليمنية."
+      },
+      "summary": {
+        "en": "42 غارة جوية في تعز..\n\nالطيران الحربي يستهدف مواقع وتجمعات وتعزيزات للحوثيين في عدة جبهات غرب وشرق مدينة تعز، وفق بيان القوات المسلحة اليمنية.",
+        "ar": "42 غارة جوية في تعز..\n\nالطيران الحربي يستهدف مواقع وتجمعات وتعزيزات للحوثيين في عدة جبهات غرب وشرق مدينة تعز، وفق بيان القوات المسلحة اليمنية."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2132870188613632454"
+      },
+      "publishedAt": "2026-12-15T16:07:34Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2132728793689120943",
+      "category": "forwife",
+      "title": {
+        "en": "请你们吃一颗糖🍬让生活更甜～ https://t.co/6hf6s7fWx9",
+        "ar": "请你们吃一颗糖🍬让生活更甜～ https://t.co/6hf6s7fWx9"
+      },
+      "summary": {
+        "en": "请你们吃一颗糖🍬让生活更甜～ https://t.co/6hf6s7fWx9",
+        "ar": "请你们吃一颗糖🍬让生活更甜～ https://t.co/6hf6s7fWx9"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2132728793689120943"
+      },
+      "publishedAt": "2026-12-15T06:45:43Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132728745353945088/img/u3Vue6gK8BomqRu8.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132728745353945088/vid/avc1/1280x720/ZawbyXFkLN0k6CX6.mp4"
+    },
     {
       "id": "s-20261215-1900-kitco-live",
       "category": "gold",
