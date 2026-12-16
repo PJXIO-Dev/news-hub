@@ -41,7 +41,7 @@ export default function ArticleSheet({ article, previews, copy, lang, onClose })
   return (
     <Dialog label={copy.readStory} onClose={onClose} className="reader">
       <div className="panel-head"><span className="topic-tag">{tField(topic?.label, lang)}</span>
-        <button autoFocus className="icon-button" aria-label={copy.close} onClick={onClose}><X/></button></div>
+        <button type="button" autoFocus className="icon-button" aria-label={copy.close} onClick={onClose}><X/></button></div>
       <div className="reader-body">
         {showVideo && <VideoPlayer src={videoUrl} poster={images[0]?.url} title={copy.dockVideo} onFail={() => setVideoFailed(true)} />}
         {images.slice(showVideo ? 1 : 0).map(({ url, alt }) => (

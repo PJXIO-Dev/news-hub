@@ -153,7 +153,7 @@ export default function App() {
     </main>
     <BottomDock activeTab={dock} copy={copy} onChangeTab={changeDock}/>
     {panel && <Dialog label={panel === 'topics' ? copy.myTopics : copy.notifications} onClose={() => setPanel('')}>
-      <div className="panel-head"><h2>{panel === 'topics' ? copy.myTopics : copy.notifications}</h2><button autoFocus className="icon-button" aria-label={copy.close} onClick={() => setPanel('')}><X/></button></div>
+      <div className="panel-head"><h2>{panel === 'topics' ? copy.myTopics : copy.notifications}</h2><button type="button" autoFocus className="icon-button" aria-label={copy.close} onClick={() => setPanel('')}><X/></button></div>
       {panel === 'topics' ? topicList : <div className="alerts-content">
         {status === 'loading' ? <p role="status">{copy.loading}</p> : status === 'error' ? <div className="state">{copy.loadError}<button onClick={() => setRetry(retry + 1)}>{copy.retry}</button></div> : visibleAlerts.length ? <>
           <button className="clear-alerts" onClick={() => {
