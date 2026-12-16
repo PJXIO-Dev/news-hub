@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-16T15:01:45+03:00",
+  "lastUpdated": "2026-12-16T19:56:35+03:00",
   "alerts": [
+    {
+      "id": "a-2133228101492683216",
+      "title": {
+        "en": "عاجل: سقوط حطام مقذوفات على سفن قبالة سواحل الفجيرة بالإمارات. (هيئة بحرية بريطانية)",
+        "ar": "عاجل: سقوط حطام مقذوفات على سفن قبالة سواحل الفجيرة بالإمارات. (هيئة بحرية بريطانية)"
+      },
+      "publishedAt": "2026-12-16T15:49:47Z"
+    },
     {
       "id": "a-2133095070521815505",
       "title": {
@@ -115,6 +123,1122 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-20261216-2000-kitco-live",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,623.90 an ounce, down $78.90 (-2.13%)",
+        "ar": "Gold at $3,623.90 an ounce, down $78.90 (-2.13%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 16 2026 11:54 NY time (last updated 11:53 a.m. EST = 7:53 PM Riyadh): $3,623.90/oz, -78.90 (-2.13%); $116.51/g (-2.54). Day's range 3,612.80–3,706.80. Converted at the 3.75 SAR peg: SAR 13,589.63/oz (-295.88) and SAR 436.91/g.",
+        "ar": "Kitco spot bid, Dec 16 2026 11:54 NY time (last updated 11:53 a.m. EST = 7:53 PM Riyadh): $3,623.90/oz, -78.90 (-2.13%); $116.51/g (-2.54). Day's range 3,612.80–3,706.80. Converted at the 3.75 SAR peg: SAR 13,589.63/oz (-295.88) and SAR 436.91/g."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "Kitco"
+        },
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-16T16:53:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133243931584245911",
+      "category": "politics",
+      "title": {
+        "en": "زيلينسكي: الولايات المتحدة توقف إمدادات الصواريخ الاعتراضية لمنظومات باتريوت.. وبوتين وروسيا المستفيدان من ذلك\n#العربية https://t.co/CUZso58ltS",
+        "ar": "زيلينسكي: الولايات المتحدة توقف إمدادات الصواريخ الاعتراضية لمنظومات باتريوت.. وبوتين وروسيا المستفيدان من ذلك\n#العربية https://t.co/CUZso58ltS"
+      },
+      "summary": {
+        "en": "زيلينسكي: الولايات المتحدة توقف إمدادات الصواريخ الاعتراضية لمنظومات باتريوت.. وبوتين وروسيا المستفيدان من ذلك\n#العربية https://t.co/CUZso58ltS",
+        "ar": "زيلينسكي: الولايات المتحدة توقف إمدادات الصواريخ الاعتراضية لمنظومات باتريوت.. وبوتين وروسيا المستفيدان من ذلك\n#العربية https://t.co/CUZso58ltS"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya",
+          "ar": "X · @AlArabiya"
+        },
+        "url": "https://x.com/AlArabiya/status/2133243931584245911"
+      },
+      "publishedAt": "2026-12-16T16:52:41Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133243900894539776/img/5uSVv3Efek8oTc2o.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133243900894539776/vid/avc1/720x1280/slGZG5qbdN5yTZ24.mp4?tag=16"
+    },
+    {
+      "id": "s-2133242657497378825",
+      "category": "politics",
+      "title": {
+        "en": "حزب الله يقول إنه يرفض أي قوة عسكرية توفد إلى لبنان خارج القرار الأممي 1701 #العربية_عاجل",
+        "ar": "حزب الله يقول إنه يرفض أي قوة عسكرية توفد إلى لبنان خارج القرار الأممي 1701 #العربية_عاجل"
+      },
+      "summary": {
+        "en": "حزب الله يقول إنه يرفض أي قوة عسكرية توفد إلى لبنان خارج القرار الأممي 1701 #العربية_عاجل",
+        "ar": "حزب الله يقول إنه يرفض أي قوة عسكرية توفد إلى لبنان خارج القرار الأممي 1701 #العربية_عاجل"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya_Brk",
+          "ar": "X · @AlArabiya_Brk"
+        },
+        "url": "https://x.com/AlArabiya_Brk/status/2133242657497378825"
+      },
+      "publishedAt": "2026-12-16T16:47:37Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133242253686829401",
+      "category": "ai",
+      "title": {
+        "en": "Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026 (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026 (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026 (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026 (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133242253686829401"
+      },
+      "publishedAt": "2026-12-16T16:46:01Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133241882368954832",
+      "category": "tech",
+      "title": {
+        "en": "فيسبوك صار يطلب فلوس على الروابط !!\n\nموقعنا ينشر متوسط  5 اخبار يوميًا مع روابط \nصار ينشر لك 8 روابط فقط شهريًا\nإذا تبي تنشر روابط اكثر تدفع فلوس\nمسوين اشتراك اسمه Meta One \n\nجشع غير مبرر من زوكربيرج 👎 https://t.co/kX0EAI8iYe",
+        "ar": "فيسبوك صار يطلب فلوس على الروابط !!\n\nموقعنا ينشر متوسط  5 اخبار يوميًا مع روابط \nصار ينشر لك 8 روابط فقط شهريًا\nإذا تبي تنشر روابط اكثر تدفع فلوس\nمسوين اشتراك اسمه Meta One \n\nجشع غير مبرر من زوكربيرج 👎 https://t.co/kX0EAI8iYe"
+      },
+      "summary": {
+        "en": "فيسبوك صار يطلب فلوس على الروابط !!\n\nموقعنا ينشر متوسط  5 اخبار يوميًا مع روابط \nصار ينشر لك 8 روابط فقط شهريًا\nإذا تبي تنشر روابط اكثر تدفع فلوس\nمسوين اشتراك اسمه Meta One \n\nجشع غير مبرر من زوكربيرج 👎 https://t.co/kX0EAI8iYe",
+        "ar": "فيسبوك صار يطلب فلوس على الروابط !!\n\nموقعنا ينشر متوسط  5 اخبار يوميًا مع روابط \nصار ينشر لك 8 روابط فقط شهريًا\nإذا تبي تنشر روابط اكثر تدفع فلوس\nمسوين اشتراك اسمه Meta One \n\nجشع غير مبرر من زوكربيرج 👎 https://t.co/kX0EAI8iYe"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiAndroid",
+          "ar": "X · @SaudiAndroid"
+        },
+        "url": "https://x.com/SaudiAndroid/status/2133241882368954832"
+      },
+      "publishedAt": "2026-12-16T16:44:33Z",
+      "image": "https://pbs.twimg.com/media/HZrME6RWMAA_3Ix.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133240858526814632",
+      "category": "politics",
+      "title": {
+        "en": "غوتيريش: إسرائيل أقرت بأنها استهدفت المقر الأممي جنوب سوريا بالخطأ\n#العربية https://t.co/EL8TLTueCb",
+        "ar": "غوتيريش: إسرائيل أقرت بأنها استهدفت المقر الأممي جنوب سوريا بالخطأ\n#العربية https://t.co/EL8TLTueCb"
+      },
+      "summary": {
+        "en": "غوتيريش: إسرائيل أقرت بأنها استهدفت المقر الأممي جنوب سوريا بالخطأ\n#العربية https://t.co/EL8TLTueCb",
+        "ar": "غوتيريش: إسرائيل أقرت بأنها استهدفت المقر الأممي جنوب سوريا بالخطأ\n#العربية https://t.co/EL8TLTueCb"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya",
+          "ar": "X · @AlArabiya"
+        },
+        "url": "https://x.com/AlArabiya/status/2133240858526814632"
+      },
+      "publishedAt": "2026-12-16T16:40:29Z",
+      "image": "https://pbs.twimg.com/media/HZrLP_aXIAAqNL7.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133240792793624805",
+      "category": "economy",
+      "title": {
+        "en": "S&P 500, Nasdaq climb as rebound in chips leads tech higher https://t.co/PmPNet8Lab",
+        "ar": "S&P 500, Nasdaq climb as rebound in chips leads tech higher https://t.co/PmPNet8Lab"
+      },
+      "summary": {
+        "en": "S&P 500, Nasdaq climb as rebound in chips leads tech higher https://t.co/PmPNet8Lab",
+        "ar": "S&P 500, Nasdaq climb as rebound in chips leads tech higher https://t.co/PmPNet8Lab"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Reuters",
+          "ar": "X · @Reuters"
+        },
+        "url": "https://x.com/Reuters/status/2133240792793624805"
+      },
+      "publishedAt": "2026-12-16T16:40:13Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133239821736853623",
+      "category": "economy",
+      "title": {
+        "en": "📌 حركة الناقلات تشير إلى أن عمليات تحميل النفط السعودي في الخليج العربي ربما وصلت إلى أعلى مستوياتها في 3 أسابيع، وفق وكالة \"بلومبرغ\"\n\n📌 أظهرت صور الأقمار الصناعية التي جمعتها \"بلومبرغ\" رسو 4 ناقلات نفط عملاقة في مجمع رأس تنورة الضخم بالمملكة يوم الثلاثاء، وهو أكبر عدد منذ 22 نوفمبر\n\n📌تبلغ الطاقة الاستيعابية الإجمالية لهذه الناقلات ثمانية ملايين برميل من النفط الخام. كما رُصدت خمس ناقلات من الحجم نفسه في محطات التصدير السعودية بمدينة ينبع على البحر الأحمر\n\nالتفاصيل: https://t.co/NbT5mqU3mA\n\n🔴 تابعوا الشرق بلومبرغ للمزيد",
+        "ar": "📌 حركة الناقلات تشير إلى أن عمليات تحميل النفط السعودي في الخليج العربي ربما وصلت إلى أعلى مستوياتها في 3 أسابيع، وفق وكالة \"بلومبرغ\"\n\n📌 أظهرت صور الأقمار الصناعية التي جمعتها \"بلومبرغ\" رسو 4 ناقلات نفط عملاقة في مجمع رأس تنورة الضخم بالمملكة يوم الثلاثاء، وهو أكبر عدد منذ 22 نوفمبر\n\n📌تبلغ الطاقة الاستيعابية الإجمالية لهذه الناقلات ثمانية ملايين برميل من النفط الخام. كما رُصدت خمس ناقلات من الحجم نفسه في محطات التصدير السعودية بمدينة ينبع على البحر الأحمر\n\nالتفاصيل: https://t.co/NbT5mqU3mA\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
+      },
+      "summary": {
+        "en": "📌 حركة الناقلات تشير إلى أن عمليات تحميل النفط السعودي في الخليج العربي ربما وصلت إلى أعلى مستوياتها في 3 أسابيع، وفق وكالة \"بلومبرغ\"\n\n📌 أظهرت صور الأقمار الصناعية التي جمعتها \"بلومبرغ\" رسو 4 ناقلات نفط عملاقة في مجمع رأس تنورة الضخم بالمملكة يوم الثلاثاء، وهو أكبر عدد منذ 22 نوفمبر\n\n📌تبلغ الطاقة الاستيعابية الإجمالية لهذه الناقلات ثمانية ملايين برميل من النفط الخام. كما رُصدت خمس ناقلات من الحجم نفسه في محطات التصدير السعودية بمدينة ينبع على البحر الأحمر\n\nالتفاصيل: https://t.co/NbT5mqU3mA\n\n🔴 تابعوا الشرق بلومبرغ للمزيد",
+        "ar": "📌 حركة الناقلات تشير إلى أن عمليات تحميل النفط السعودي في الخليج العربي ربما وصلت إلى أعلى مستوياتها في 3 أسابيع، وفق وكالة \"بلومبرغ\"\n\n📌 أظهرت صور الأقمار الصناعية التي جمعتها \"بلومبرغ\" رسو 4 ناقلات نفط عملاقة في مجمع رأس تنورة الضخم بالمملكة يوم الثلاثاء، وهو أكبر عدد منذ 22 نوفمبر\n\n📌تبلغ الطاقة الاستيعابية الإجمالية لهذه الناقلات ثمانية ملايين برميل من النفط الخام. كما رُصدت خمس ناقلات من الحجم نفسه في محطات التصدير السعودية بمدينة ينبع على البحر الأحمر\n\nالتفاصيل: https://t.co/NbT5mqU3mA\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2133239821736853623"
+      },
+      "publishedAt": "2026-12-16T16:36:21Z",
+      "image": "https://pbs.twimg.com/media/HZrKT-FXgAA5z4j.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133239734575260029",
+      "category": "ai",
+      "title": {
+        "en": "Anthropic and Arm announce they have been co-developing the Model Hardware Standard, which gives AI agents a way to operate physical equipment safely (@shiringhaffary / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Anthropic and Arm announce they have been co-developing the Model Hardware Standard, which gives AI agents a way to operate physical equipment safely (@shiringhaffary / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Anthropic and Arm announce they have been co-developing the Model Hardware Standard, which gives AI agents a way to operate physical equipment safely (@shiringhaffary / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Anthropic and Arm announce they have been co-developing the Model Hardware Standard, which gives AI agents a way to operate physical equipment safely (@shiringhaffary / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133239734575260029"
+      },
+      "publishedAt": "2026-12-16T16:36:01Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133239100828479542",
+      "category": "saudi",
+      "title": {
+        "en": "إنسانية سعودية عابرة للحدود..\n\nالسعودية ترسل فريق طبي متخصص مكون من 25 متطوعًا لجراحة القلب المفتوح والقسطرة للأطفال في طنجة بالمغرب.\n\n - https://t.co/fnchs68Hsl",
+        "ar": "إنسانية سعودية عابرة للحدود..\n\nالسعودية ترسل فريق طبي متخصص مكون من 25 متطوعًا لجراحة القلب المفتوح والقسطرة للأطفال في طنجة بالمغرب.\n\n - https://t.co/fnchs68Hsl"
+      },
+      "summary": {
+        "en": "إنسانية سعودية عابرة للحدود..\n\nالسعودية ترسل فريق طبي متخصص مكون من 25 متطوعًا لجراحة القلب المفتوح والقسطرة للأطفال في طنجة بالمغرب.\n\n - https://t.co/fnchs68Hsl",
+        "ar": "إنسانية سعودية عابرة للحدود..\n\nالسعودية ترسل فريق طبي متخصص مكون من 25 متطوعًا لجراحة القلب المفتوح والقسطرة للأطفال في طنجة بالمغرب.\n\n - https://t.co/fnchs68Hsl"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133239100828479542"
+      },
+      "publishedAt": "2026-12-16T16:33:29Z",
+      "image": "https://pbs.twimg.com/media/HZrJpkpXgAAD9_v.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133238553631142090",
+      "category": "tech",
+      "title": {
+        "en": "The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date (@jodygodoy / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date (@jodygodoy / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date (@jodygodoy / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date (@jodygodoy / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133238553631142090"
+      },
+      "publishedAt": "2026-12-16T16:31:19Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133238511910396355",
+      "category": "ai",
+      "title": {
+        "en": "The Gemini app for Mac just got 3 new updates 🧵\n\n1) Computer use is now free of charge. Hand off clicking, typing, and form-filling across your files, apps, and the web, like prepping resale listings from a folder of photos. It runs in the background, so your screen stays free.",
+        "ar": "The Gemini app for Mac just got 3 new updates 🧵\n\n1) Computer use is now free of charge. Hand off clicking, typing, and form-filling across your files, apps, and the web, like prepping resale listings from a folder of photos. It runs in the background, so your screen stays free."
+      },
+      "summary": {
+        "en": "The Gemini app for Mac just got 3 new updates 🧵\n\n1) Computer use is now free of charge. Hand off clicking, typing, and form-filling across your files, apps, and the web, like prepping resale listings from a folder of photos. It runs in the background, so your screen stays free.",
+        "ar": "The Gemini app for Mac just got 3 new updates 🧵\n\n1) Computer use is now free of charge. Hand off clicking, typing, and form-filling across your files, apps, and the web, like prepping resale listings from a folder of photos. It runs in the background, so your screen stays free."
+      },
+      "source": {
+        "name": {
+          "en": "X · @GeminiApp",
+          "ar": "X · @GeminiApp"
+        },
+        "url": "https://x.com/GeminiApp/status/2133238511910396355"
+      },
+      "publishedAt": "2026-12-16T16:31:09Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133238223522386258",
+      "category": "economy",
+      "title": {
+        "en": "السمنة تلتهم 2.9% من الناتج المحلي السعودي، بتكلفة 107 مليارات ريال سنويا خلال الأعوام الماضية، وعلاج مريض السكري الواحد في #السعودية يكلف الدولة 16 ألف ريال سنويا\n\nترقبوا الحلقة الكاملة غدا الخميس مع الاستشاري الخبير في سوق إنقاص الوزن ومدير مركز جراحة السمنة في مدينة الملك سعود سابقا الدكتور إبراهيم العنزي\n\n@husain1397\n@Ibrahimalonazi2",
+        "ar": "السمنة تلتهم 2.9% من الناتج المحلي السعودي، بتكلفة 107 مليارات ريال سنويا خلال الأعوام الماضية، وعلاج مريض السكري الواحد في #السعودية يكلف الدولة 16 ألف ريال سنويا\n\nترقبوا الحلقة الكاملة غدا الخميس مع الاستشاري الخبير في سوق إنقاص الوزن ومدير مركز جراحة السمنة في مدينة الملك سعود سابقا الدكتور إبراهيم العنزي\n\n@husain1397\n@Ibrahimalonazi2"
+      },
+      "summary": {
+        "en": "السمنة تلتهم 2.9% من الناتج المحلي السعودي، بتكلفة 107 مليارات ريال سنويا خلال الأعوام الماضية، وعلاج مريض السكري الواحد في #السعودية يكلف الدولة 16 ألف ريال سنويا\n\nترقبوا الحلقة الكاملة غدا الخميس مع الاستشاري الخبير في سوق إنقاص الوزن ومدير مركز جراحة السمنة في مدينة الملك سعود سابقا الدكتور إبراهيم العنزي\n\n@husain1397\n@Ibrahimalonazi2",
+        "ar": "السمنة تلتهم 2.9% من الناتج المحلي السعودي، بتكلفة 107 مليارات ريال سنويا خلال الأعوام الماضية، وعلاج مريض السكري الواحد في #السعودية يكلف الدولة 16 ألف ريال سنويا\n\nترقبوا الحلقة الكاملة غدا الخميس مع الاستشاري الخبير في سوق إنقاص الوزن ومدير مركز جراحة السمنة في مدينة الملك سعود سابقا الدكتور إبراهيم العنزي\n\n@husain1397\n@Ibrahimalonazi2"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aleqtisadiah",
+          "ar": "X · @aleqtisadiah"
+        },
+        "url": "https://x.com/aleqtisadiah/status/2133238223522386258"
+      },
+      "publishedAt": "2026-12-16T16:30:00Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133220432937426944/img/l-lNIJ9y80-4P2g9.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133220432937426944/vid/avc1/1280x720/fC9tI9c7lcazdlW1.mp4?tag=16"
+    },
+    {
+      "id": "s-2133237995108995371",
+      "category": "saudi",
+      "title": {
+        "en": "ℹ️ \n\nبمشيئة الله فُرص طيبه على جدة يوم الغد مابعد الساعة 12:00 🕛 ☁️ غطاء سحابي بارد مع توقعات امطار خفيفه منعشه والله اعلم 🌊 ☔️ https://t.co/hiOL8UGIyK",
+        "ar": "ℹ️ \n\nبمشيئة الله فُرص طيبه على جدة يوم الغد مابعد الساعة 12:00 🕛 ☁️ غطاء سحابي بارد مع توقعات امطار خفيفه منعشه والله اعلم 🌊 ☔️ https://t.co/hiOL8UGIyK"
+      },
+      "summary": {
+        "en": "ℹ️ \n\nبمشيئة الله فُرص طيبه على جدة يوم الغد مابعد الساعة 12:00 🕛 ☁️ غطاء سحابي بارد مع توقعات امطار خفيفه منعشه والله اعلم 🌊 ☔️ https://t.co/hiOL8UGIyK",
+        "ar": "ℹ️ \n\nبمشيئة الله فُرص طيبه على جدة يوم الغد مابعد الساعة 12:00 🕛 ☁️ غطاء سحابي بارد مع توقعات امطار خفيفه منعشه والله اعلم 🌊 ☔️ https://t.co/hiOL8UGIyK"
+      },
+      "source": {
+        "name": {
+          "en": "X · @hem0o77",
+          "ar": "X · @hem0o77"
+        },
+        "url": "https://x.com/hem0o77/status/2133237995108995371"
+      },
+      "publishedAt": "2026-12-16T16:29:06Z",
+      "image": "https://pbs.twimg.com/media/HZrIpVWWcAAFzSt.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133235516682502498",
+      "category": "ai",
+      "title": {
+        "en": "Getting a hardened image is the easy part. Moving hundreds of services onto it, and repeating the work with every new CVE, is where rollouts stall.\n\nToday we’re releasing Harness Hardened Images in GA: https://t.co/7xQVBduImH https://t.co/BkWuh6zkvx",
+        "ar": "Getting a hardened image is the easy part. Moving hundreds of services onto it, and repeating the work with every new CVE, is where rollouts stall.\n\nToday we’re releasing Harness Hardened Images in GA: https://t.co/7xQVBduImH https://t.co/BkWuh6zkvx"
+      },
+      "summary": {
+        "en": "Getting a hardened image is the easy part. Moving hundreds of services onto it, and repeating the work with every new CVE, is where rollouts stall.\n\nToday we’re releasing Harness Hardened Images in GA: https://t.co/7xQVBduImH https://t.co/BkWuh6zkvx",
+        "ar": "Getting a hardened image is the easy part. Moving hundreds of services onto it, and repeating the work with every new CVE, is where rollouts stall.\n\nToday we’re releasing Harness Hardened Images in GA: https://t.co/7xQVBduImH https://t.co/BkWuh6zkvx"
+      },
+      "source": {
+        "name": {
+          "en": "X · @harnessio",
+          "ar": "X · @harnessio"
+        },
+        "url": "https://x.com/harnessio/status/2133235516682502498"
+      },
+      "publishedAt": "2026-12-16T16:19:15Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133234902518910976/img/ykH6wS4a4VhqbR4_.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133234902518910976/vid/avc1/720x720/Um6vh9Luy9lpfrjw.mp4?tag=14"
+    },
+    {
+      "id": "s-2133231268032651678",
+      "category": "ai",
+      "title": {
+        "en": "Today we’re introducing Gemini Titanium — our most advanced dedicated frontier cybersecurity model, built for the hardest dual-use and defensive security tasks.\n\nTitanium helps defenders find and fix critical vulnerabilities faster. We’re starting to roll out the model across select Google security and infrastructure teams to help protect billions of users, and we’re sharing early access with leading defenders.",
+        "ar": "Today we’re introducing Gemini Titanium — our most advanced dedicated frontier cybersecurity model, built for the hardest dual-use and defensive security tasks.\n\nTitanium helps defenders find and fix critical vulnerabilities faster. We’re starting to roll out the model across select Google security and infrastructure teams to help protect billions of users, and we’re sharing early access with leading defenders."
+      },
+      "summary": {
+        "en": "Today we’re introducing Gemini Titanium — our most advanced dedicated frontier cybersecurity model, built for the hardest dual-use and defensive security tasks.\n\nTitanium helps defenders find and fix critical vulnerabilities faster. We’re starting to roll out the model across select Google security and infrastructure teams to help protect billions of users, and we’re sharing early access with leading defenders.",
+        "ar": "Today we’re introducing Gemini Titanium — our most advanced dedicated frontier cybersecurity model, built for the hardest dual-use and defensive security tasks.\n\nTitanium helps defenders find and fix critical vulnerabilities faster. We’re starting to roll out the model across select Google security and infrastructure teams to help protect billions of users, and we’re sharing early access with leading defenders."
+      },
+      "source": {
+        "name": {
+          "en": "X · @GoogleAI",
+          "ar": "X · @GoogleAI"
+        },
+        "url": "https://x.com/GoogleAI/status/2133231268032651678"
+      },
+      "publishedAt": "2026-12-16T16:02:22Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133231090470895616/img/edtgwmttP-kiNo5s.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133231090470895616/vid/avc1/1280x720/tK0CiB5aK9S6TQJq.mp4"
+    },
+    {
+      "id": "s-2133228101492683216",
+      "category": "politics",
+      "title": {
+        "en": "عاجل:\n\nسقوط حطام مقذوفات على سفن قبالة سواحل الفجيرة بالإمارات.\n\n(هيئة بحرية بريطانية)",
+        "ar": "عاجل:\n\nسقوط حطام مقذوفات على سفن قبالة سواحل الفجيرة بالإمارات.\n\n(هيئة بحرية بريطانية)"
+      },
+      "summary": {
+        "en": "عاجل:\n\nسقوط حطام مقذوفات على سفن قبالة سواحل الفجيرة بالإمارات.\n\n(هيئة بحرية بريطانية)",
+        "ar": "عاجل:\n\nسقوط حطام مقذوفات على سفن قبالة سواحل الفجيرة بالإمارات.\n\n(هيئة بحرية بريطانية)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133228101492683216"
+      },
+      "publishedAt": "2026-12-16T15:49:47Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133226841204793475",
+      "category": "saudi",
+      "title": {
+        "en": "جميع ضوابط إبعاد المعلمين والمعلمات عن التدريس لأسباب صحية:\n\n•يُبعد شاغل الوظيفة التعليمية عن التدريس عند ثبوت عدم صلاحيته نفسيًا أو عقليًا بتقرير رسمي، أو امتناعه عن مراجعة الجهة المختصة خلال شهر من إبلاغه.\n\n• النقل إلى وظيفة غير تعليمية مناسبة.\n\n• التقاعد بموافقته عند استحقاق المعاش وتعذر النقل.\n\n• النقل إلى مرتبة أقل وفق الضوابط.\n\n• التكليف بعمل غير تعليمي لمدة 6 أشهر عند عدم توفر وظيفة مناسبة أو رفض النقل لمرتبة أقل.\n\n• طي قيده واعتباره في حكم المستقيل عند تعذر نقله بعد انتهاء المدة.\n\n-",
+        "ar": "جميع ضوابط إبعاد المعلمين والمعلمات عن التدريس لأسباب صحية:\n\n•يُبعد شاغل الوظيفة التعليمية عن التدريس عند ثبوت عدم صلاحيته نفسيًا أو عقليًا بتقرير رسمي، أو امتناعه عن مراجعة الجهة المختصة خلال شهر من إبلاغه.\n\n• النقل إلى وظيفة غير تعليمية مناسبة.\n\n• التقاعد بموافقته عند استحقاق المعاش وتعذر النقل.\n\n• النقل إلى مرتبة أقل وفق الضوابط.\n\n• التكليف بعمل غير تعليمي لمدة 6 أشهر عند عدم توفر وظيفة مناسبة أو رفض النقل لمرتبة أقل.\n\n• طي قيده واعتباره في حكم المستقيل عند تعذر نقله بعد انتهاء المدة.\n\n-"
+      },
+      "summary": {
+        "en": "جميع ضوابط إبعاد المعلمين والمعلمات عن التدريس لأسباب صحية:\n\n•يُبعد شاغل الوظيفة التعليمية عن التدريس عند ثبوت عدم صلاحيته نفسيًا أو عقليًا بتقرير رسمي، أو امتناعه عن مراجعة الجهة المختصة خلال شهر من إبلاغه.\n\n• النقل إلى وظيفة غير تعليمية مناسبة.\n\n• التقاعد بموافقته عند استحقاق المعاش وتعذر النقل.\n\n• النقل إلى مرتبة أقل وفق الضوابط.\n\n• التكليف بعمل غير تعليمي لمدة 6 أشهر عند عدم توفر وظيفة مناسبة أو رفض النقل لمرتبة أقل.\n\n• طي قيده واعتباره في حكم المستقيل عند تعذر نقله بعد انتهاء المدة.\n\n-",
+        "ar": "جميع ضوابط إبعاد المعلمين والمعلمات عن التدريس لأسباب صحية:\n\n•يُبعد شاغل الوظيفة التعليمية عن التدريس عند ثبوت عدم صلاحيته نفسيًا أو عقليًا بتقرير رسمي، أو امتناعه عن مراجعة الجهة المختصة خلال شهر من إبلاغه.\n\n• النقل إلى وظيفة غير تعليمية مناسبة.\n\n• التقاعد بموافقته عند استحقاق المعاش وتعذر النقل.\n\n• النقل إلى مرتبة أقل وفق الضوابط.\n\n• التكليف بعمل غير تعليمي لمدة 6 أشهر عند عدم توفر وظيفة مناسبة أو رفض النقل لمرتبة أقل.\n\n• طي قيده واعتباره في حكم المستقيل عند تعذر نقله بعد انتهاء المدة.\n\n-"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133226841204793475"
+      },
+      "publishedAt": "2026-12-16T15:44:47Z",
+      "image": "https://pbs.twimg.com/media/HZmcrOsbkAAif_l.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133225434405826721",
+      "category": "forwife",
+      "title": {
+        "en": "https://t.co/zUtIzFaPwB",
+        "ar": "https://t.co/zUtIzFaPwB"
+      },
+      "summary": {
+        "en": "https://t.co/zUtIzFaPwB",
+        "ar": "https://t.co/zUtIzFaPwB"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Bubududu27",
+          "ar": "X · @Bubududu27"
+        },
+        "url": "https://x.com/Bubududu27/status/2133225434405826721"
+      },
+      "publishedAt": "2026-12-16T15:39:11Z",
+      "image": "https://pbs.twimg.com/media/HZq9OL8XUAAHhUx.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133225403288334666",
+      "category": "tech",
+      "title": {
+        "en": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.\nhttps://t.co/PGEbSHyJvy",
+        "ar": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.\nhttps://t.co/PGEbSHyJvy"
+      },
+      "summary": {
+        "en": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.\nhttps://t.co/PGEbSHyJvy",
+        "ar": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.\nhttps://t.co/PGEbSHyJvy"
+      },
+      "source": {
+        "name": {
+          "en": "X · @TechCrunch",
+          "ar": "X · @TechCrunch"
+        },
+        "url": "https://x.com/TechCrunch/status/2133225403288334666"
+      },
+      "publishedAt": "2026-12-16T15:39:04Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133224627342332219",
+      "category": "tech",
+      "title": {
+        "en": "Samsung is expanding its Texas chip investment from $37B to $133B to build three new 2nm+ fabs, adding to its two facilities in Taylor, where Fab 1 is online (@katietarasov / CNBC)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Samsung is expanding its Texas chip investment from $37B to $133B to build three new 2nm+ fabs, adding to its two facilities in Taylor, where Fab 1 is online (@katietarasov / CNBC)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Samsung is expanding its Texas chip investment from $37B to $133B to build three new 2nm+ fabs, adding to its two facilities in Taylor, where Fab 1 is online (@katietarasov / CNBC)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Samsung is expanding its Texas chip investment from $37B to $133B to build three new 2nm+ fabs, adding to its two facilities in Taylor, where Fab 1 is online (@katietarasov / CNBC)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133224627342332219"
+      },
+      "publishedAt": "2026-12-16T15:35:59Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133221597083304340",
+      "category": "politics",
+      "title": {
+        "en": "رئيس البرلمان الإيراني يخرج عن صمته:\n\nنتكبد خسائر ونواجه صعوبات جراء الحرب.",
+        "ar": "رئيس البرلمان الإيراني يخرج عن صمته:\n\nنتكبد خسائر ونواجه صعوبات جراء الحرب."
+      },
+      "summary": {
+        "en": "رئيس البرلمان الإيراني يخرج عن صمته:\n\nنتكبد خسائر ونواجه صعوبات جراء الحرب.",
+        "ar": "رئيس البرلمان الإيراني يخرج عن صمته:\n\nنتكبد خسائر ونواجه صعوبات جراء الحرب."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133221597083304340"
+      },
+      "publishedAt": "2026-12-16T15:23:56Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133220197183914268",
+      "category": "forwife",
+      "title": {
+        "en": "🐻🐼玩猜字游戏 https://t.co/P6EtinPD8y",
+        "ar": "🐻🐼玩猜字游戏 https://t.co/P6EtinPD8y"
+      },
+      "summary": {
+        "en": "🐻🐼玩猜字游戏 https://t.co/P6EtinPD8y",
+        "ar": "🐻🐼玩猜字游戏 https://t.co/P6EtinPD8y"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2133220197183914268"
+      },
+      "publishedAt": "2026-12-16T15:18:22Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133220092754132993/img/YcEWQO1UWn3psJjA.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133220092754132993/vid/avc1/1280x720/qOqQah3Wj_f2TiPv.mp4"
+    },
+    {
+      "id": "s-2133218359441498212",
+      "category": "ai",
+      "title": {
+        "en": "Replit acquires open-source coding startup Cline, a source says for \"not too far\" from its $110M valuation, or ~$6.5M in stock per employee to hire 17 staffers (@steph_palazzolo / The Information)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Replit acquires open-source coding startup Cline, a source says for \"not too far\" from its $110M valuation, or ~$6.5M in stock per employee to hire 17 staffers (@steph_palazzolo / The Information)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Replit acquires open-source coding startup Cline, a source says for \"not too far\" from its $110M valuation, or ~$6.5M in stock per employee to hire 17 staffers (@steph_palazzolo / The Information)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Replit acquires open-source coding startup Cline, a source says for \"not too far\" from its $110M valuation, or ~$6.5M in stock per employee to hire 17 staffers (@steph_palazzolo / The Information)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133218359441498212"
+      },
+      "publishedAt": "2026-12-16T15:11:04Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133216984598814896",
+      "category": "sports",
+      "title": {
+        "en": "فيفا يعلن توزيع مقاعد كأس العالم 2030:\n\n• آسيا: 8 مقاعد + ملحق.\n\n• أفريقيا: 9 مقاعد + مقعدين بالملحق.\n\n• أوروبا: 16 مقعدًا + ملحق، بالإضافة لإسبانيا والبرتغال.\n\n• أمريكا الجنوبية: 6 مقاعد + مقعدين بالملحق، بالإضافة للأرجنتين والأوروغواي والباراغواي.\n\n• أوقيانوسيا: مقعد مباشر + ملحق.\n\n-",
+        "ar": "فيفا يعلن توزيع مقاعد كأس العالم 2030:\n\n• آسيا: 8 مقاعد + ملحق.\n\n• أفريقيا: 9 مقاعد + مقعدين بالملحق.\n\n• أوروبا: 16 مقعدًا + ملحق، بالإضافة لإسبانيا والبرتغال.\n\n• أمريكا الجنوبية: 6 مقاعد + مقعدين بالملحق، بالإضافة للأرجنتين والأوروغواي والباراغواي.\n\n• أوقيانوسيا: مقعد مباشر + ملحق.\n\n-"
+      },
+      "summary": {
+        "en": "فيفا يعلن توزيع مقاعد كأس العالم 2030:\n\n• آسيا: 8 مقاعد + ملحق.\n\n• أفريقيا: 9 مقاعد + مقعدين بالملحق.\n\n• أوروبا: 16 مقعدًا + ملحق، بالإضافة لإسبانيا والبرتغال.\n\n• أمريكا الجنوبية: 6 مقاعد + مقعدين بالملحق، بالإضافة للأرجنتين والأوروغواي والباراغواي.\n\n• أوقيانوسيا: مقعد مباشر + ملحق.\n\n-",
+        "ar": "فيفا يعلن توزيع مقاعد كأس العالم 2030:\n\n• آسيا: 8 مقاعد + ملحق.\n\n• أفريقيا: 9 مقاعد + مقعدين بالملحق.\n\n• أوروبا: 16 مقعدًا + ملحق، بالإضافة لإسبانيا والبرتغال.\n\n• أمريكا الجنوبية: 6 مقاعد + مقعدين بالملحق، بالإضافة للأرجنتين والأوروغواي والباراغواي.\n\n• أوقيانوسيا: مقعد مباشر + ملحق.\n\n-"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133216984598814896"
+      },
+      "publishedAt": "2026-12-16T15:05:37Z",
+      "image": "https://pbs.twimg.com/media/HZq1iglWwAAl_No.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133212262471225808",
+      "category": "forwife",
+      "title": {
+        "en": "A lost art lately.. these kinds of feelings that evoke love were missed…  https://t.co/a5UNwb5vdI",
+        "ar": "A lost art lately.. these kinds of feelings that evoke love were missed…  https://t.co/a5UNwb5vdI"
+      },
+      "summary": {
+        "en": "A lost art lately.. these kinds of feelings that evoke love were missed…  https://t.co/a5UNwb5vdI",
+        "ar": "A lost art lately.. these kinds of feelings that evoke love were missed…  https://t.co/a5UNwb5vdI"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2133212262471225808"
+      },
+      "publishedAt": "2026-12-16T14:46:51Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132660831137533952/img/XWfOshZY1G3IJFlm.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132660831137533952/vid/avc1/1280x720/I61ep8YiOsEkDuPX.mp4"
+    },
+    {
+      "id": "s-2133203043525259459",
+      "category": "ai",
+      "title": {
+        "en": "I spent my weekend trying Amazon Ergo, and this is a pretty good model!\n\nFirst, it's huge that we now have one of the best open-weight models on the market! Right now, Ergo is #1 among U.S. open-weight models on all seven coding benchmarks.\n\n• Ergo is a 1.1T-parameter model\n• It's a mixture-of-experts model, so 55B active parameters per token\n• 1M-token context window\n\nVery important:\n\nAmazon designed Ergo specifically to excel at software engineering tasks and agentic workflows.\n\nI ran the model on Bedrock, and I got up to 400 tokens per second. It's also pretty cheap when compared to other models (assuming you are running it on Bedrock):\n\n• $1 per million input tokens\n• $3 per million output tokens\n\nFor the intelligence you get, this price is really low!\n\nIf you want to fine-tune Ergo, you can do it using SageMaker AI. They have ready-made recipes for that.\n\nI read somewhere you can host the model on 4 DGX Sparks. I'd love to hear from someone doing this. How fast is it?\n\nI talked to several folks from AWS about Ergo. Obviously, it was one of the hottest things that came out of re:Invent this year.\n\nhttps://t.co/1WwPPZyFuB\n\nThanks to the @AWS team for inviting me to their conference and partnering with me on this post.",
+        "ar": "I spent my weekend trying Amazon Ergo, and this is a pretty good model!\n\nFirst, it's huge that we now have one of the best open-weight models on the market! Right now, Ergo is #1 among U.S. open-weight models on all seven coding benchmarks.\n\n• Ergo is a 1.1T-parameter model\n• It's a mixture-of-experts model, so 55B active parameters per token\n• 1M-token context window\n\nVery important:\n\nAmazon designed Ergo specifically to excel at software engineering tasks and agentic workflows.\n\nI ran the model on Bedrock, and I got up to 400 tokens per second. It's also pretty cheap when compared to other models (assuming you are running it on Bedrock):\n\n• $1 per million input tokens\n• $3 per million output tokens\n\nFor the intelligence you get, this price is really low!\n\nIf you want to fine-tune Ergo, you can do it using SageMaker AI. They have ready-made recipes for that.\n\nI read somewhere you can host the model on 4 DGX Sparks. I'd love to hear from someone doing this. How fast is it?\n\nI talked to several folks from AWS about Ergo. Obviously, it was one of the hottest things that came out of re:Invent this year.\n\nhttps://t.co/1WwPPZyFuB\n\nThanks to the @AWS team for inviting me to their conference and partnering with me on this post."
+      },
+      "summary": {
+        "en": "I spent my weekend trying Amazon Ergo, and this is a pretty good model!\n\nFirst, it's huge that we now have one of the best open-weight models on the market! Right now, Ergo is #1 among U.S. open-weight models on all seven coding benchmarks.\n\n• Ergo is a 1.1T-parameter model\n• It's a mixture-of-experts model, so 55B active parameters per token\n• 1M-token context window\n\nVery important:\n\nAmazon designed Ergo specifically to excel at software engineering tasks and agentic workflows.\n\nI ran the model on Bedrock, and I got up to 400 tokens per second. It's also pretty cheap when compared to other models (assuming you are running it on Bedrock):\n\n• $1 per million input tokens\n• $3 per million output tokens\n\nFor the intelligence you get, this price is really low!\n\nIf you want to fine-tune Ergo, you can do it using SageMaker AI. They have ready-made recipes for that.\n\nI read somewhere you can host the model on 4 DGX Sparks. I'd love to hear from someone doing this. How fast is it?\n\nI talked to several folks from AWS about Ergo. Obviously, it was one of the hottest things that came out of re:Invent this year.\n\nhttps://t.co/1WwPPZyFuB\n\nThanks to the @AWS team for inviting me to their conference and partnering with me on this post.",
+        "ar": "I spent my weekend trying Amazon Ergo, and this is a pretty good model!\n\nFirst, it's huge that we now have one of the best open-weight models on the market! Right now, Ergo is #1 among U.S. open-weight models on all seven coding benchmarks.\n\n• Ergo is a 1.1T-parameter model\n• It's a mixture-of-experts model, so 55B active parameters per token\n• 1M-token context window\n\nVery important:\n\nAmazon designed Ergo specifically to excel at software engineering tasks and agentic workflows.\n\nI ran the model on Bedrock, and I got up to 400 tokens per second. It's also pretty cheap when compared to other models (assuming you are running it on Bedrock):\n\n• $1 per million input tokens\n• $3 per million output tokens\n\nFor the intelligence you get, this price is really low!\n\nIf you want to fine-tune Ergo, you can do it using SageMaker AI. They have ready-made recipes for that.\n\nI read somewhere you can host the model on 4 DGX Sparks. I'd love to hear from someone doing this. How fast is it?\n\nI talked to several folks from AWS about Ergo. Obviously, it was one of the hottest things that came out of re:Invent this year.\n\nhttps://t.co/1WwPPZyFuB\n\nThanks to the @AWS team for inviting me to their conference and partnering with me on this post."
+      },
+      "source": {
+        "name": {
+          "en": "X · @svpino",
+          "ar": "X · @svpino"
+        },
+        "url": "https://x.com/svpino/status/2133203043525259459"
+      },
+      "publishedAt": "2026-12-16T14:10:13Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133202991717154816/img/3mV99V9zxbuTcgqk.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133202991717154816/vid/avc1/1280x720/ySzKqzEkD7Hq81hO.mp4?tag=16"
+    },
+    {
+      "id": "s-2133197396310098300",
+      "category": "sports",
+      "title": {
+        "en": "🚨🇵🇹 Al Nassr are preparing a first pro contract proposal to continue with Cristiano Ronaldo Jr.\n\nDiscussions ongoing but reports of €1m salary are wide of mark and false.\n\nThe eventual salary would be in line with other young players at the club, not even close to €1m net. https://t.co/QwMl4kpkue",
+        "ar": "🚨🇵🇹 Al Nassr are preparing a first pro contract proposal to continue with Cristiano Ronaldo Jr.\n\nDiscussions ongoing but reports of €1m salary are wide of mark and false.\n\nThe eventual salary would be in line with other young players at the club, not even close to €1m net. https://t.co/QwMl4kpkue"
+      },
+      "summary": {
+        "en": "🚨🇵🇹 Al Nassr are preparing a first pro contract proposal to continue with Cristiano Ronaldo Jr.\n\nDiscussions ongoing but reports of €1m salary are wide of mark and false.\n\nThe eventual salary would be in line with other young players at the club, not even close to €1m net. https://t.co/QwMl4kpkue",
+        "ar": "🚨🇵🇹 Al Nassr are preparing a first pro contract proposal to continue with Cristiano Ronaldo Jr.\n\nDiscussions ongoing but reports of €1m salary are wide of mark and false.\n\nThe eventual salary would be in line with other young players at the club, not even close to €1m net. https://t.co/QwMl4kpkue"
+      },
+      "source": {
+        "name": {
+          "en": "X · @FabrizioRomano",
+          "ar": "X · @FabrizioRomano"
+        },
+        "url": "https://x.com/FabrizioRomano/status/2133197396310098300"
+      },
+      "publishedAt": "2026-12-16T13:47:46Z",
+      "image": "https://pbs.twimg.com/media/HZqjuRJW8AANd-l.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133188313422991687",
+      "category": "economy",
+      "title": {
+        "en": "صندوق الاستثمارات العامة يعلن عن «سافي إنترتينمنت»، منصة عالمية تستهدف تشكيل مستقبل الترفيه التفاعلي.\n\n- https://t.co/SkOwvEv7s1",
+        "ar": "صندوق الاستثمارات العامة يعلن عن «سافي إنترتينمنت»، منصة عالمية تستهدف تشكيل مستقبل الترفيه التفاعلي.\n\n- https://t.co/SkOwvEv7s1"
+      },
+      "summary": {
+        "en": "صندوق الاستثمارات العامة يعلن عن «سافي إنترتينمنت»، منصة عالمية تستهدف تشكيل مستقبل الترفيه التفاعلي.\n\n- https://t.co/SkOwvEv7s1",
+        "ar": "صندوق الاستثمارات العامة يعلن عن «سافي إنترتينمنت»، منصة عالمية تستهدف تشكيل مستقبل الترفيه التفاعلي.\n\n- https://t.co/SkOwvEv7s1"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133188313422991687"
+      },
+      "publishedAt": "2026-12-16T13:11:41Z",
+      "image": "https://pbs.twimg.com/media/HZqbdgaXUAAd8W5.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133187971926954352",
+      "category": "forwife",
+      "title": {
+        "en": "we can say it's an ideal compatibility..  https://t.co/Ft0BYprxpy",
+        "ar": "we can say it's an ideal compatibility..  https://t.co/Ft0BYprxpy"
+      },
+      "summary": {
+        "en": "we can say it's an ideal compatibility..  https://t.co/Ft0BYprxpy",
+        "ar": "we can say it's an ideal compatibility..  https://t.co/Ft0BYprxpy"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2133187971926954352"
+      },
+      "publishedAt": "2026-12-16T13:10:19Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129678478740275200/img/QqFp7idedYaI9Tys.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2129678478740275200/vid/avc1/736x414/iNKyHT91H5dTegyS.mp4"
+    },
+    {
+      "id": "s-2133178923739430976",
+      "category": "saudi",
+      "title": {
+        "en": "الخطوط الحديدية السعودية \"سار\":\n\n• توقيع عقد لشراء 10 قطارات ركاب جديدة لتعزيز أسطول قطار الشمال.\n\n• رفع الطاقة الاستيعابية لشبكات القطارات إلى 41 مليون راكب سنويًا.\n\n- https://t.co/akX6pj3p4d",
+        "ar": "الخطوط الحديدية السعودية \"سار\":\n\n• توقيع عقد لشراء 10 قطارات ركاب جديدة لتعزيز أسطول قطار الشمال.\n\n• رفع الطاقة الاستيعابية لشبكات القطارات إلى 41 مليون راكب سنويًا.\n\n- https://t.co/akX6pj3p4d"
+      },
+      "summary": {
+        "en": "الخطوط الحديدية السعودية \"سار\":\n\n• توقيع عقد لشراء 10 قطارات ركاب جديدة لتعزيز أسطول قطار الشمال.\n\n• رفع الطاقة الاستيعابية لشبكات القطارات إلى 41 مليون راكب سنويًا.\n\n- https://t.co/akX6pj3p4d",
+        "ar": "الخطوط الحديدية السعودية \"سار\":\n\n• توقيع عقد لشراء 10 قطارات ركاب جديدة لتعزيز أسطول قطار الشمال.\n\n• رفع الطاقة الاستيعابية لشبكات القطارات إلى 41 مليون راكب سنويًا.\n\n- https://t.co/akX6pj3p4d"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133178923739430976"
+      },
+      "publishedAt": "2026-12-16T12:34:22Z",
+      "image": "https://pbs.twimg.com/media/HZqS60BW8AAK45K.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133172705801220493",
+      "category": "saudi",
+      "title": {
+        "en": "لمواكبة الطلب المتزايد في العاصمة..\n\n94 قطارًا جديدًا لتعزيز أسطول قطار الرياض ورفع الطاقة الاستيعابية.\n\n- https://t.co/fJEb54bBxC",
+        "ar": "لمواكبة الطلب المتزايد في العاصمة..\n\n94 قطارًا جديدًا لتعزيز أسطول قطار الرياض ورفع الطاقة الاستيعابية.\n\n- https://t.co/fJEb54bBxC"
+      },
+      "summary": {
+        "en": "لمواكبة الطلب المتزايد في العاصمة..\n\n94 قطارًا جديدًا لتعزيز أسطول قطار الرياض ورفع الطاقة الاستيعابية.\n\n- https://t.co/fJEb54bBxC",
+        "ar": "لمواكبة الطلب المتزايد في العاصمة..\n\n94 قطارًا جديدًا لتعزيز أسطول قطار الرياض ورفع الطاقة الاستيعابية.\n\n- https://t.co/fJEb54bBxC"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133172705801220493"
+      },
+      "publishedAt": "2026-12-16T12:09:40Z",
+      "image": "https://pbs.twimg.com/media/HZqNQ8SWsAA6FgU.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
     {
       "id": "s-20261216-1500-kitco-live",
       "category": "gold",
