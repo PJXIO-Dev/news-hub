@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-16T07:02:55+03:00",
+  "lastUpdated": "2026-12-16T11:04:43+03:00",
   "alerts": [
+    {
+      "id": "a-2133095070521815505",
+      "title": {
+        "en": "التحالف: \n\nالدفاعات الجوية اعترضت ودمرت صاروخ طواف (كروز) أطلقته الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/FZURr1GDaa",
+        "ar": "التحالف: \n\nالدفاعات الجوية اعترضت ودمرت صاروخ طواف (كروز) أطلقته الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/FZURr1GDaa"
+      },
+      "publishedAt": "2026-12-16T07:01:10Z"
+    },
     {
       "id": "a-2132938134824661126",
       "title": {
@@ -107,6 +115,1081 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-2133109877127987458",
+      "category": "ai",
+      "title": {
+        "en": "ترمب: نحتاج إلى قوانين لتنظيم الذكاء الخارق\n\n🔴تابعوا الشرق بلومبرغ للمزيد https://t.co/Q9FnUXsVUi",
+        "ar": "ترمب: نحتاج إلى قوانين لتنظيم الذكاء الخارق\n\n🔴تابعوا الشرق بلومبرغ للمزيد https://t.co/Q9FnUXsVUi"
+      },
+      "summary": {
+        "en": "ترمب: نحتاج إلى قوانين لتنظيم الذكاء الخارق\n\n🔴تابعوا الشرق بلومبرغ للمزيد https://t.co/Q9FnUXsVUi",
+        "ar": "ترمب: نحتاج إلى قوانين لتنظيم الذكاء الخارق\n\n🔴تابعوا الشرق بلومبرغ للمزيد https://t.co/Q9FnUXsVUi"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2133109877127987458"
+      },
+      "publishedAt": "2026-12-16T08:00:00Z",
+      "image": "https://pbs.twimg.com/media/HZo9WY6XYAA2c5W.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261216-1100-kitco-live",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,674.90 an ounce, down $27.90 (-0.75%)",
+        "ar": "Gold at $3,674.90 an ounce, down $27.90 (-0.75%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 16 2026 3:02 NY time (last updated 3:00 a.m. EST = 11:00 AM Riyadh): $3,674.90/oz, -27.90 (-0.75%); ask 3,676.90; $118.15/g (-0.90). Day's range 3,669.90–3,706.80. Converted at the 3.75 SAR peg: SAR 13,780.88/oz (-104.63) and SAR 443.06/g.",
+        "ar": "Kitco spot bid, Dec 16 2026 3:02 NY time (last updated 3:00 a.m. EST = 11:00 AM Riyadh): $3,674.90/oz, -27.90 (-0.75%); ask 3,676.90; $118.15/g (-0.90). Day's range 3,669.90–3,706.80. Converted at the 3.75 SAR peg: SAR 13,780.88/oz (-104.63) and SAR 443.06/g."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "Kitco"
+        },
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-16T08:00:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133109439435526377",
+      "category": "economy",
+      "title": {
+        "en": "الممثل التجاري الأميركي واثق من تمديد الهدنة التجارية مع الصين https://t.co/iaxIXRtceH",
+        "ar": "الممثل التجاري الأميركي واثق من تمديد الهدنة التجارية مع الصين https://t.co/iaxIXRtceH"
+      },
+      "summary": {
+        "en": "الممثل التجاري الأميركي واثق من تمديد الهدنة التجارية مع الصين https://t.co/iaxIXRtceH",
+        "ar": "الممثل التجاري الأميركي واثق من تمديد الهدنة التجارية مع الصين https://t.co/iaxIXRtceH"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2133109439435526377"
+      },
+      "publishedAt": "2026-12-16T07:58:16Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133108022058582402",
+      "category": "politics",
+      "title": {
+        "en": "عاجل | وزارة الدفاع الروسية: استهدفنا مصفاة لتكرير النفط في مقاطعة سومي تزود القوات الأوكرانية بالوقود",
+        "ar": "عاجل | وزارة الدفاع الروسية: استهدفنا مصفاة لتكرير النفط في مقاطعة سومي تزود القوات الأوكرانية بالوقود"
+      },
+      "summary": {
+        "en": "عاجل | وزارة الدفاع الروسية: استهدفنا مصفاة لتكرير النفط في مقاطعة سومي تزود القوات الأوكرانية بالوقود",
+        "ar": "عاجل | وزارة الدفاع الروسية: استهدفنا مصفاة لتكرير النفط في مقاطعة سومي تزود القوات الأوكرانية بالوقود"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AJABreaking",
+          "ar": "X · @AJABreaking"
+        },
+        "url": "https://x.com/AJABreaking/status/2133108022058582402"
+      },
+      "publishedAt": "2026-12-16T07:52:38Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133107921160413579",
+      "category": "economy",
+      "title": {
+        "en": "تراجع مؤشر السوق الرئيسية (تاسي) جلسة اليوم الأربعاء بأكثر من 100 نقطة وبنسبة 1.1 % دون مستوى 9800 نقطة، بتداولات بلغت نحو 600 مليون ريال بعد مرور نحو ساعة من الافتتاح. \n\nلمزيد من التفاصيل: https://t.co/FmPVAHT0dD https://t.co/yZwmTO55S0",
+        "ar": "تراجع مؤشر السوق الرئيسية (تاسي) جلسة اليوم الأربعاء بأكثر من 100 نقطة وبنسبة 1.1 % دون مستوى 9800 نقطة، بتداولات بلغت نحو 600 مليون ريال بعد مرور نحو ساعة من الافتتاح. \n\nلمزيد من التفاصيل: https://t.co/FmPVAHT0dD https://t.co/yZwmTO55S0"
+      },
+      "summary": {
+        "en": "تراجع مؤشر السوق الرئيسية (تاسي) جلسة اليوم الأربعاء بأكثر من 100 نقطة وبنسبة 1.1 % دون مستوى 9800 نقطة، بتداولات بلغت نحو 600 مليون ريال بعد مرور نحو ساعة من الافتتاح. \n\nلمزيد من التفاصيل: https://t.co/FmPVAHT0dD https://t.co/yZwmTO55S0",
+        "ar": "تراجع مؤشر السوق الرئيسية (تاسي) جلسة اليوم الأربعاء بأكثر من 100 نقطة وبنسبة 1.1 % دون مستوى 9800 نقطة، بتداولات بلغت نحو 600 مليون ريال بعد مرور نحو ساعة من الافتتاح. \n\nلمزيد من التفاصيل: https://t.co/FmPVAHT0dD https://t.co/yZwmTO55S0"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Argaam",
+          "ar": "X · @Argaam"
+        },
+        "url": "https://x.com/Argaam/status/2133107921160413579"
+      },
+      "publishedAt": "2026-12-16T07:52:14Z",
+      "image": "https://pbs.twimg.com/media/HZpSWWKXYAAflR9.png",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133107232925458887",
+      "category": "tech",
+      "title": {
+        "en": "شيكوا تحديث خدمات قوقل Google Play System \nصار فيه انميشن جديد \nوالتحديث وصل لشهر نوفمبر 🔄 https://t.co/3I03BPNHTr https://t.co/grfhCQltUF",
+        "ar": "شيكوا تحديث خدمات قوقل Google Play System \nصار فيه انميشن جديد \nوالتحديث وصل لشهر نوفمبر 🔄 https://t.co/3I03BPNHTr https://t.co/grfhCQltUF"
+      },
+      "summary": {
+        "en": "شيكوا تحديث خدمات قوقل Google Play System \nصار فيه انميشن جديد \nوالتحديث وصل لشهر نوفمبر 🔄 https://t.co/3I03BPNHTr https://t.co/grfhCQltUF",
+        "ar": "شيكوا تحديث خدمات قوقل Google Play System \nصار فيه انميشن جديد \nوالتحديث وصل لشهر نوفمبر 🔄 https://t.co/3I03BPNHTr https://t.co/grfhCQltUF"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiAndroid",
+          "ar": "X · @SaudiAndroid"
+        },
+        "url": "https://x.com/SaudiAndroid/status/2133107232925458887"
+      },
+      "publishedAt": "2026-12-16T07:49:30Z",
+      "image": "https://pbs.twimg.com/media/HZpRuLZXAAAlEdz.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133106385881632945",
+      "category": "politics",
+      "title": {
+        "en": "عاجل | القوات الحكومية اليمنية: طائراتنا الحربية شنت 58 غارة جوية على مواقع وتجمعات مليشيا الحوثي في #تعز",
+        "ar": "عاجل | القوات الحكومية اليمنية: طائراتنا الحربية شنت 58 غارة جوية على مواقع وتجمعات مليشيا الحوثي في #تعز"
+      },
+      "summary": {
+        "en": "عاجل | القوات الحكومية اليمنية: طائراتنا الحربية شنت 58 غارة جوية على مواقع وتجمعات مليشيا الحوثي في #تعز",
+        "ar": "عاجل | القوات الحكومية اليمنية: طائراتنا الحربية شنت 58 غارة جوية على مواقع وتجمعات مليشيا الحوثي في #تعز"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AJABreaking",
+          "ar": "X · @AJABreaking"
+        },
+        "url": "https://x.com/AJABreaking/status/2133106385881632945"
+      },
+      "publishedAt": "2026-12-16T07:46:08Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133106124010164618",
+      "category": "saudi",
+      "title": {
+        "en": "برد النجم الثاني من المربعانية https://t.co/Roixh4eUbM",
+        "ar": "برد النجم الثاني من المربعانية https://t.co/Roixh4eUbM"
+      },
+      "summary": {
+        "en": "برد النجم الثاني من المربعانية https://t.co/Roixh4eUbM",
+        "ar": "برد النجم الثاني من المربعانية https://t.co/Roixh4eUbM"
+      },
+      "source": {
+        "name": {
+          "en": "X · @dralzaaq",
+          "ar": "X · @dralzaaq"
+        },
+        "url": "https://x.com/dralzaaq/status/2133106124010164618"
+      },
+      "publishedAt": "2026-12-16T07:45:05Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133106027901882368/img/kFWLaqg2wJ_yG6rb.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133106027901882368/vid/avc1/720x1280/o3h-2G-sjdmsOi2w.mp4"
+    },
+    {
+      "id": "s-2133104865618301300",
+      "category": "saudi",
+      "title": {
+        "en": "بدأت منصة #إحكام في #السعودية إصدار صكوك تملك العقارات للمستفيدين الذين استكملوا طلبات الإجراءات النظامية، وفق ما أكده لـ #الاقتصادية إبراهيم الغنام المدير التنفيذي لشركة الغنام العقارية\n\n🟠 هذه الخطوة من شأنها إعادة أصول عقارية ظلت لسنوات تنتظر توثيق ملكيتها إلى دائرة التعاملات https://t.co/utmLq4VR3A",
+        "ar": "بدأت منصة #إحكام في #السعودية إصدار صكوك تملك العقارات للمستفيدين الذين استكملوا طلبات الإجراءات النظامية، وفق ما أكده لـ #الاقتصادية إبراهيم الغنام المدير التنفيذي لشركة الغنام العقارية\n\n🟠 هذه الخطوة من شأنها إعادة أصول عقارية ظلت لسنوات تنتظر توثيق ملكيتها إلى دائرة التعاملات https://t.co/utmLq4VR3A"
+      },
+      "summary": {
+        "en": "بدأت منصة #إحكام في #السعودية إصدار صكوك تملك العقارات للمستفيدين الذين استكملوا طلبات الإجراءات النظامية، وفق ما أكده لـ #الاقتصادية إبراهيم الغنام المدير التنفيذي لشركة الغنام العقارية\n\n🟠 هذه الخطوة من شأنها إعادة أصول عقارية ظلت لسنوات تنتظر توثيق ملكيتها إلى دائرة التعاملات https://t.co/utmLq4VR3A",
+        "ar": "بدأت منصة #إحكام في #السعودية إصدار صكوك تملك العقارات للمستفيدين الذين استكملوا طلبات الإجراءات النظامية، وفق ما أكده لـ #الاقتصادية إبراهيم الغنام المدير التنفيذي لشركة الغنام العقارية\n\n🟠 هذه الخطوة من شأنها إعادة أصول عقارية ظلت لسنوات تنتظر توثيق ملكيتها إلى دائرة التعاملات https://t.co/utmLq4VR3A"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aleqtisadiah",
+          "ar": "X · @aleqtisadiah"
+        },
+        "url": "https://x.com/aleqtisadiah/status/2133104865618301300"
+      },
+      "publishedAt": "2026-12-16T07:40:05Z",
+      "image": "https://pbs.twimg.com/media/HZpPkg2XEAAe1Ki.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133103363570966953",
+      "category": "politics",
+      "title": {
+        "en": "مصادر: آيزنكوت سيحدد موعد دخول \"قوة الاستقرار\" لغزة قبيل لقاء ترامب https://t.co/zpINw06x04",
+        "ar": "مصادر: آيزنكوت سيحدد موعد دخول \"قوة الاستقرار\" لغزة قبيل لقاء ترامب https://t.co/zpINw06x04"
+      },
+      "summary": {
+        "en": "مصادر: آيزنكوت سيحدد موعد دخول \"قوة الاستقرار\" لغزة قبيل لقاء ترامب https://t.co/zpINw06x04",
+        "ar": "مصادر: آيزنكوت سيحدد موعد دخول \"قوة الاستقرار\" لغزة قبيل لقاء ترامب https://t.co/zpINw06x04"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya",
+          "ar": "X · @AlArabiya"
+        },
+        "url": "https://x.com/AlArabiya/status/2133103363570966953"
+      },
+      "publishedAt": "2026-12-16T07:34:07Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133102047121571963",
+      "category": "forwife",
+      "title": {
+        "en": "i’m never free, but i make time. that’s my own way of saying you matter.",
+        "ar": "i’m never free, but i make time. that’s my own way of saying you matter."
+      },
+      "summary": {
+        "en": "i’m never free, but i make time. that’s my own way of saying you matter.",
+        "ar": "i’m never free, but i make time. that’s my own way of saying you matter."
+      },
+      "source": {
+        "name": {
+          "en": "X · @nayreeves70",
+          "ar": "X · @nayreeves70"
+        },
+        "url": "https://x.com/nayreeves70/status/2133102047121571963"
+      },
+      "publishedAt": "2026-12-16T07:28:53Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133101304780361763",
+      "category": "tech",
+      "title": {
+        "en": "Analysis: Nvidia has shed ~$2.9T of market value since peaking at $243/share in early October; NVDA ended Tuesday's regular trading session down 3.6% at $119.22 (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Analysis: Nvidia has shed ~$2.9T of market value since peaking at $243/share in early October; NVDA ended Tuesday's regular trading session down 3.6% at $119.22 (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Analysis: Nvidia has shed ~$2.9T of market value since peaking at $243/share in early October; NVDA ended Tuesday's regular trading session down 3.6% at $119.22 (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Analysis: Nvidia has shed ~$2.9T of market value since peaking at $243/share in early October; NVDA ended Tuesday's regular trading session down 3.6% at $119.22 (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133101304780361763"
+      },
+      "publishedAt": "2026-12-16T07:25:56Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133100726977232909",
+      "category": "ai",
+      "title": {
+        "en": "On 2× Radeon AI PRO R9700s from @nextifynow, @AMD and @EmbeddedLLM ran one 32K request on @Alibaba_Qwen’s Qwen3.8-27B-FP8.\n\nDecode time fell from 108.4 to 38.1 ms/token with ROCM_ATTN → ROCM_SEGMENTED_ATTN.\n\nRead our latest blog post for details 👇\nhttps://t.co/9PcACuyEDX",
+        "ar": "On 2× Radeon AI PRO R9700s from @nextifynow, @AMD and @EmbeddedLLM ran one 32K request on @Alibaba_Qwen’s Qwen3.8-27B-FP8.\n\nDecode time fell from 108.4 to 38.1 ms/token with ROCM_ATTN → ROCM_SEGMENTED_ATTN.\n\nRead our latest blog post for details 👇\nhttps://t.co/9PcACuyEDX"
+      },
+      "summary": {
+        "en": "On 2× Radeon AI PRO R9700s from @nextifynow, @AMD and @EmbeddedLLM ran one 32K request on @Alibaba_Qwen’s Qwen3.8-27B-FP8.\n\nDecode time fell from 108.4 to 38.1 ms/token with ROCM_ATTN → ROCM_SEGMENTED_ATTN.\n\nRead our latest blog post for details 👇\nhttps://t.co/9PcACuyEDX",
+        "ar": "On 2× Radeon AI PRO R9700s from @nextifynow, @AMD and @EmbeddedLLM ran one 32K request on @Alibaba_Qwen’s Qwen3.8-27B-FP8.\n\nDecode time fell from 108.4 to 38.1 ms/token with ROCM_ATTN → ROCM_SEGMENTED_ATTN.\n\nRead our latest blog post for details 👇\nhttps://t.co/9PcACuyEDX"
+      },
+      "source": {
+        "name": {
+          "en": "X · @vllm_project",
+          "ar": "X · @vllm_project"
+        },
+        "url": "https://x.com/vllm_project/status/2133100726977232909"
+      },
+      "publishedAt": "2026-12-16T07:23:39Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133100559489991032",
+      "category": "economy",
+      "title": {
+        "en": "📌شركة أكوا السعودية، توقع اتفاقية لشراء الطاقة لمدة 25 عاماً مع شركة الكهرباء الإندونيسية الحكومية \"بي إل إن\"، لمشروع محطة كيدونغومبو للطاقة الشمسية الكهروضوئية العائمة بقدرة 100 ميغاواط\n\n📌سيتم إنشاء المحطة على خزان مياه \"كيدونغومبو\" باستثمارات إجمالية تبلغ نحو 116 مليون دولار https://t.co/mufZms6JBh",
+        "ar": "📌شركة أكوا السعودية، توقع اتفاقية لشراء الطاقة لمدة 25 عاماً مع شركة الكهرباء الإندونيسية الحكومية \"بي إل إن\"، لمشروع محطة كيدونغومبو للطاقة الشمسية الكهروضوئية العائمة بقدرة 100 ميغاواط\n\n📌سيتم إنشاء المحطة على خزان مياه \"كيدونغومبو\" باستثمارات إجمالية تبلغ نحو 116 مليون دولار https://t.co/mufZms6JBh"
+      },
+      "summary": {
+        "en": "📌شركة أكوا السعودية، توقع اتفاقية لشراء الطاقة لمدة 25 عاماً مع شركة الكهرباء الإندونيسية الحكومية \"بي إل إن\"، لمشروع محطة كيدونغومبو للطاقة الشمسية الكهروضوئية العائمة بقدرة 100 ميغاواط\n\n📌سيتم إنشاء المحطة على خزان مياه \"كيدونغومبو\" باستثمارات إجمالية تبلغ نحو 116 مليون دولار https://t.co/mufZms6JBh",
+        "ar": "📌شركة أكوا السعودية، توقع اتفاقية لشراء الطاقة لمدة 25 عاماً مع شركة الكهرباء الإندونيسية الحكومية \"بي إل إن\"، لمشروع محطة كيدونغومبو للطاقة الشمسية الكهروضوئية العائمة بقدرة 100 ميغاواط\n\n📌سيتم إنشاء المحطة على خزان مياه \"كيدونغومبو\" باستثمارات إجمالية تبلغ نحو 116 مليون دولار https://t.co/mufZms6JBh"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2133100559489991032"
+      },
+      "publishedAt": "2026-12-16T07:22:59Z",
+      "image": "https://pbs.twimg.com/media/HZpLp5dXAAAxz8_.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133097526932984079",
+      "category": "ai",
+      "title": {
+        "en": "Sources: since Anthropic's crackdown, Chinese traders have enlisted intermediaries, many in Southeast Asia, to open and resell Claude accounts to Chinese buyers (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Sources: since Anthropic's crackdown, Chinese traders have enlisted intermediaries, many in Southeast Asia, to open and resell Claude accounts to Chinese buyers (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Sources: since Anthropic's crackdown, Chinese traders have enlisted intermediaries, many in Southeast Asia, to open and resell Claude accounts to Chinese buyers (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Sources: since Anthropic's crackdown, Chinese traders have enlisted intermediaries, many in Southeast Asia, to open and resell Claude accounts to Chinese buyers (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133097526932984079"
+      },
+      "publishedAt": "2026-12-16T07:10:56Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133095279532642329",
+      "category": "sports",
+      "title": {
+        "en": "🚨🇧🇷 Endrick’s agent Fred Pena: “If only they let him play…”.\n\nReal Madrid insist to keep Endrick, decision shared with Jose Mourinho.\n\nAC Milan remain keen and ready to sign him if there will be changes from now to January. https://t.co/bspVBCaJVf",
+        "ar": "🚨🇧🇷 Endrick’s agent Fred Pena: “If only they let him play…”.\n\nReal Madrid insist to keep Endrick, decision shared with Jose Mourinho.\n\nAC Milan remain keen and ready to sign him if there will be changes from now to January. https://t.co/bspVBCaJVf"
+      },
+      "summary": {
+        "en": "🚨🇧🇷 Endrick’s agent Fred Pena: “If only they let him play…”.\n\nReal Madrid insist to keep Endrick, decision shared with Jose Mourinho.\n\nAC Milan remain keen and ready to sign him if there will be changes from now to January. https://t.co/bspVBCaJVf",
+        "ar": "🚨🇧🇷 Endrick’s agent Fred Pena: “If only they let him play…”.\n\nReal Madrid insist to keep Endrick, decision shared with Jose Mourinho.\n\nAC Milan remain keen and ready to sign him if there will be changes from now to January. https://t.co/bspVBCaJVf"
+      },
+      "source": {
+        "name": {
+          "en": "X · @FabrizioRomano",
+          "ar": "X · @FabrizioRomano"
+        },
+        "url": "https://x.com/FabrizioRomano/status/2133095279532642329"
+      },
+      "publishedAt": "2026-12-16T07:02:00Z",
+      "image": "https://pbs.twimg.com/media/HZoCau0XoAEJTm8.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133095070521815505",
+      "category": "saudi",
+      "title": {
+        "en": "التحالف: \n\nالدفاعات الجوية اعترضت ودمرت صاروخ طواف (كروز) أطلقته الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/FZURr1GDaa",
+        "ar": "التحالف: \n\nالدفاعات الجوية اعترضت ودمرت صاروخ طواف (كروز) أطلقته الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/FZURr1GDaa"
+      },
+      "summary": {
+        "en": "التحالف: \n\nالدفاعات الجوية اعترضت ودمرت صاروخ طواف (كروز) أطلقته الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/FZURr1GDaa",
+        "ar": "التحالف: \n\nالدفاعات الجوية اعترضت ودمرت صاروخ طواف (كروز) أطلقته الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/FZURr1GDaa"
+      },
+      "source": {
+        "name": {
+          "en": "X · @CJFCSpox",
+          "ar": "X · @CJFCSpox"
+        },
+        "url": "https://x.com/CJFCSpox/status/2133095070521815505"
+      },
+      "publishedAt": "2026-12-16T07:01:10Z",
+      "image": "https://pbs.twimg.com/media/HZpGqChXkAAVqMJ.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133092762874499435",
+      "category": "economy",
+      "title": {
+        "en": "قال الأمير عبدالعزيز بن سلمان بن عبدالعزيز، وزير الطاقة، وزير الصناعة والثروة المعدنية، إن طموح المملكة لا يقتصر على تطوير البنية التحتية للكهرباء وتوسعتها، بل يمتد إلى بناء منظومة كهربائية أكثر ذكاءً وكفاءةً وموثوقيةً ومرونةً.\n\nوأوضح أن ذلك يعزز أمن الإمدادات وجودة الخدمات، https://t.co/GYL6R7MDjs",
+        "ar": "قال الأمير عبدالعزيز بن سلمان بن عبدالعزيز، وزير الطاقة، وزير الصناعة والثروة المعدنية، إن طموح المملكة لا يقتصر على تطوير البنية التحتية للكهرباء وتوسعتها، بل يمتد إلى بناء منظومة كهربائية أكثر ذكاءً وكفاءةً وموثوقيةً ومرونةً.\n\nوأوضح أن ذلك يعزز أمن الإمدادات وجودة الخدمات، https://t.co/GYL6R7MDjs"
+      },
+      "summary": {
+        "en": "قال الأمير عبدالعزيز بن سلمان بن عبدالعزيز، وزير الطاقة، وزير الصناعة والثروة المعدنية، إن طموح المملكة لا يقتصر على تطوير البنية التحتية للكهرباء وتوسعتها، بل يمتد إلى بناء منظومة كهربائية أكثر ذكاءً وكفاءةً وموثوقيةً ومرونةً.\n\nوأوضح أن ذلك يعزز أمن الإمدادات وجودة الخدمات، https://t.co/GYL6R7MDjs",
+        "ar": "قال الأمير عبدالعزيز بن سلمان بن عبدالعزيز، وزير الطاقة، وزير الصناعة والثروة المعدنية، إن طموح المملكة لا يقتصر على تطوير البنية التحتية للكهرباء وتوسعتها، بل يمتد إلى بناء منظومة كهربائية أكثر ذكاءً وكفاءةً وموثوقيةً ومرونةً.\n\nوأوضح أن ذلك يعزز أمن الإمدادات وجودة الخدمات، https://t.co/GYL6R7MDjs"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Argaam",
+          "ar": "X · @Argaam"
+        },
+        "url": "https://x.com/Argaam/status/2133092762874499435"
+      },
+      "publishedAt": "2026-12-16T06:52:00Z",
+      "image": "https://pbs.twimg.com/media/HZpEkFKXYAAQIdA.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133091621931504097",
+      "category": "saudi",
+      "title": {
+        "en": "وزارة الرياضة تحدد سقف دعم الأندية العامة عند 10 ملايين ريال سنويا للفئة «ب»، ضمن دليل معايير الحوكمة والالتزام، بحسب نسخة حصلت عليها «الاقتصادية»، مع ربط الاستحقاق بدرجات التقييم وخصومات تصل إلى الحرمان الكامل من الدعم\n\n@abrahim555 https://t.co/5xrttXN4l7",
+        "ar": "وزارة الرياضة تحدد سقف دعم الأندية العامة عند 10 ملايين ريال سنويا للفئة «ب»، ضمن دليل معايير الحوكمة والالتزام، بحسب نسخة حصلت عليها «الاقتصادية»، مع ربط الاستحقاق بدرجات التقييم وخصومات تصل إلى الحرمان الكامل من الدعم\n\n@abrahim555 https://t.co/5xrttXN4l7"
+      },
+      "summary": {
+        "en": "وزارة الرياضة تحدد سقف دعم الأندية العامة عند 10 ملايين ريال سنويا للفئة «ب»، ضمن دليل معايير الحوكمة والالتزام، بحسب نسخة حصلت عليها «الاقتصادية»، مع ربط الاستحقاق بدرجات التقييم وخصومات تصل إلى الحرمان الكامل من الدعم\n\n@abrahim555 https://t.co/5xrttXN4l7",
+        "ar": "وزارة الرياضة تحدد سقف دعم الأندية العامة عند 10 ملايين ريال سنويا للفئة «ب»، ضمن دليل معايير الحوكمة والالتزام، بحسب نسخة حصلت عليها «الاقتصادية»، مع ربط الاستحقاق بدرجات التقييم وخصومات تصل إلى الحرمان الكامل من الدعم\n\n@abrahim555 https://t.co/5xrttXN4l7"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aleqtisadiah",
+          "ar": "X · @aleqtisadiah"
+        },
+        "url": "https://x.com/aleqtisadiah/status/2133091621931504097"
+      },
+      "publishedAt": "2026-12-16T06:47:28Z",
+      "image": "https://pbs.twimg.com/media/HZpC11IWIAAiz_X.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133087452873265482",
+      "category": "tech",
+      "title": {
+        "en": "Filings: Oracle will refund customers ~$13.3B in \"certain pre-payments\" after the US Commerce Department restricted Chinese companies' access to chips overseas (@rafeuddin_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Filings: Oracle will refund customers ~$13.3B in \"certain pre-payments\" after the US Commerce Department restricted Chinese companies' access to chips overseas (@rafeuddin_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Filings: Oracle will refund customers ~$13.3B in \"certain pre-payments\" after the US Commerce Department restricted Chinese companies' access to chips overseas (@rafeuddin_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Filings: Oracle will refund customers ~$13.3B in \"certain pre-payments\" after the US Commerce Department restricted Chinese companies' access to chips overseas (@rafeuddin_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133087452873265482"
+      },
+      "publishedAt": "2026-12-16T06:30:54Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133086338148618664",
+      "category": "economy",
+      "title": {
+        "en": "🛢️استقر النفط قرب أدنى مستوى في 4 أشهر، وسط مؤشرات على أن صادرات الخليج العربي لا تزال بمنأى عن التأثر رغم استمرار الهجمات على الناقلات\n\n🛢️ارتفع خام \"برنت\" مقترباً من 84 دولاراً للبرميل \n\n🛢️تداول خام \"غرب تكساس\" الوسيط قرب 77 دولاراً\n\n🛢️تشهد سوق النفط شحاً في السيولة مع تراجع https://t.co/IxAYbGX86y",
+        "ar": "🛢️استقر النفط قرب أدنى مستوى في 4 أشهر، وسط مؤشرات على أن صادرات الخليج العربي لا تزال بمنأى عن التأثر رغم استمرار الهجمات على الناقلات\n\n🛢️ارتفع خام \"برنت\" مقترباً من 84 دولاراً للبرميل \n\n🛢️تداول خام \"غرب تكساس\" الوسيط قرب 77 دولاراً\n\n🛢️تشهد سوق النفط شحاً في السيولة مع تراجع https://t.co/IxAYbGX86y"
+      },
+      "summary": {
+        "en": "🛢️استقر النفط قرب أدنى مستوى في 4 أشهر، وسط مؤشرات على أن صادرات الخليج العربي لا تزال بمنأى عن التأثر رغم استمرار الهجمات على الناقلات\n\n🛢️ارتفع خام \"برنت\" مقترباً من 84 دولاراً للبرميل \n\n🛢️تداول خام \"غرب تكساس\" الوسيط قرب 77 دولاراً\n\n🛢️تشهد سوق النفط شحاً في السيولة مع تراجع https://t.co/IxAYbGX86y",
+        "ar": "🛢️استقر النفط قرب أدنى مستوى في 4 أشهر، وسط مؤشرات على أن صادرات الخليج العربي لا تزال بمنأى عن التأثر رغم استمرار الهجمات على الناقلات\n\n🛢️ارتفع خام \"برنت\" مقترباً من 84 دولاراً للبرميل \n\n🛢️تداول خام \"غرب تكساس\" الوسيط قرب 77 دولاراً\n\n🛢️تشهد سوق النفط شحاً في السيولة مع تراجع https://t.co/IxAYbGX86y"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2133086338148618664"
+      },
+      "publishedAt": "2026-12-16T06:26:28Z",
+      "image": "https://pbs.twimg.com/media/HZo-uBNWcAA3nlU.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133086124104876186",
+      "category": "gold",
+      "title": {
+        "en": "سعر الذهب يتجه لأسوأ عام منذ 2013 وسط توقعات برفع الفائدة الأميركية https://t.co/lm4lRy87qG",
+        "ar": "سعر الذهب يتجه لأسوأ عام منذ 2013 وسط توقعات برفع الفائدة الأميركية https://t.co/lm4lRy87qG"
+      },
+      "summary": {
+        "en": "سعر الذهب يتجه لأسوأ عام منذ 2013 وسط توقعات برفع الفائدة الأميركية https://t.co/lm4lRy87qG",
+        "ar": "سعر الذهب يتجه لأسوأ عام منذ 2013 وسط توقعات برفع الفائدة الأميركية https://t.co/lm4lRy87qG"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2133086124104876186"
+      },
+      "publishedAt": "2026-12-16T06:25:37Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133084215403028567",
+      "category": "saudi",
+      "title": {
+        "en": "سماء غائمه كلياً #جدة_الان \nمن عمر بن احمد https://t.co/5dhBpTUUlQ",
+        "ar": "سماء غائمه كلياً #جدة_الان \nمن عمر بن احمد https://t.co/5dhBpTUUlQ"
+      },
+      "summary": {
+        "en": "سماء غائمه كلياً #جدة_الان \nمن عمر بن احمد https://t.co/5dhBpTUUlQ",
+        "ar": "سماء غائمه كلياً #جدة_الان \nمن عمر بن احمد https://t.co/5dhBpTUUlQ"
+      },
+      "source": {
+        "name": {
+          "en": "X · @tags_algharbiuh",
+          "ar": "X · @tags_algharbiuh"
+        },
+        "url": "https://x.com/tags_algharbiuh/status/2133084215403028567"
+      },
+      "publishedAt": "2026-12-16T06:18:02Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133084177884905473/img/tVhpH7N-_hv-3V-o.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133084177884905473/vid/avc1/464x832/2cVgQgqEpeZErVWe.mp4"
+    },
+    {
+      "id": "s-2133083692658741571",
+      "category": "ai",
+      "title": {
+        "en": "Manifest, which develops a framework called Harbor to measure and improve AI agent performance, raised a $60M seed co-led by a16z and Laude Ventures (@manifesthq)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Manifest, which develops a framework called Harbor to measure and improve AI agent performance, raised a $60M seed co-led by a16z and Laude Ventures (@manifesthq)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Manifest, which develops a framework called Harbor to measure and improve AI agent performance, raised a $60M seed co-led by a16z and Laude Ventures (@manifesthq)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Manifest, which develops a framework called Harbor to measure and improve AI agent performance, raised a $60M seed co-led by a16z and Laude Ventures (@manifesthq)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133083692658741571"
+      },
+      "publishedAt": "2026-12-16T06:15:57Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133083242106626095",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨— رئيس لانس الفرنسي:\n\nإذا كان لديكم لاعب سعودي آخر يتمتع بنفس جودة سعود وبنفس لطفه فأخبرونا به من فضلكم 💛🇸🇦 https://t.co/JHVWwU6WqT",
+        "ar": "🚨🚨🚨— رئيس لانس الفرنسي:\n\nإذا كان لديكم لاعب سعودي آخر يتمتع بنفس جودة سعود وبنفس لطفه فأخبرونا به من فضلكم 💛🇸🇦 https://t.co/JHVWwU6WqT"
+      },
+      "summary": {
+        "en": "🚨🚨🚨— رئيس لانس الفرنسي:\n\nإذا كان لديكم لاعب سعودي آخر يتمتع بنفس جودة سعود وبنفس لطفه فأخبرونا به من فضلكم 💛🇸🇦 https://t.co/JHVWwU6WqT",
+        "ar": "🚨🚨🚨— رئيس لانس الفرنسي:\n\nإذا كان لديكم لاعب سعودي آخر يتمتع بنفس جودة سعود وبنفس لطفه فأخبرونا به من فضلكم 💛🇸🇦 https://t.co/JHVWwU6WqT"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2133083242106626095"
+      },
+      "publishedAt": "2026-12-16T06:14:10Z",
+      "image": "https://pbs.twimg.com/media/HZo75lfbwAAoJjU.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133077626801488097",
+      "category": "politics",
+      "title": {
+        "en": "تأهب في كندا.. \n\nالسلطات الكندية تدعو السكان إلى الاستعداد المنزلي تحسبًا لهجمات إلكترونية.",
+        "ar": "تأهب في كندا.. \n\nالسلطات الكندية تدعو السكان إلى الاستعداد المنزلي تحسبًا لهجمات إلكترونية."
+      },
+      "summary": {
+        "en": "تأهب في كندا.. \n\nالسلطات الكندية تدعو السكان إلى الاستعداد المنزلي تحسبًا لهجمات إلكترونية.",
+        "ar": "تأهب في كندا.. \n\nالسلطات الكندية تدعو السكان إلى الاستعداد المنزلي تحسبًا لهجمات إلكترونية."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133077626801488097"
+      },
+      "publishedAt": "2026-12-16T05:51:51Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133075196676391117",
+      "category": "forwife",
+      "title": {
+        "en": "好一个机灵布布🐻 https://t.co/T1rVqUtbuA",
+        "ar": "好一个机灵布布🐻 https://t.co/T1rVqUtbuA"
+      },
+      "summary": {
+        "en": "好一个机灵布布🐻 https://t.co/T1rVqUtbuA",
+        "ar": "好一个机灵布布🐻 https://t.co/T1rVqUtbuA"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2133075196676391117"
+      },
+      "publishedAt": "2026-12-16T05:42:12Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133075150996135936/img/hWPGCzZPVFCn1NCr.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133075150996135936/vid/avc1/720x720/z278rplhHOGyEq5-.mp4"
+    },
+    {
+      "id": "s-2133069979138552226",
+      "category": "tech",
+      "title": {
+        "en": "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has more than 500M users in India (TechCrunch)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has more than 500M users in India (TechCrunch)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has more than 500M users in India (TechCrunch)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has more than 500M users in India (TechCrunch)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133069979138552226"
+      },
+      "publishedAt": "2026-12-16T05:21:28Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133067316300820603",
+      "category": "ai",
+      "title": {
+        "en": "Sources: Fireworks AI, which helps developers run and train open-source models, has been in talks to raise funding at a ~$32B valuation, up from $17.5B in July (The Information)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Sources: Fireworks AI, which helps developers run and train open-source models, has been in talks to raise funding at a ~$32B valuation, up from $17.5B in July (The Information)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Sources: Fireworks AI, which helps developers run and train open-source models, has been in talks to raise funding at a ~$32B valuation, up from $17.5B in July (The Information)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Sources: Fireworks AI, which helps developers run and train open-source models, has been in talks to raise funding at a ~$32B valuation, up from $17.5B in July (The Information)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133067316300820603"
+      },
+      "publishedAt": "2026-12-16T05:10:53Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133054309830991972",
+      "category": "forwife",
+      "title": {
+        "en": "🎄圣诞节快乐！ https://t.co/9qPRj5JSwY",
+        "ar": "🎄圣诞节快乐！ https://t.co/9qPRj5JSwY"
+      },
+      "summary": {
+        "en": "🎄圣诞节快乐！ https://t.co/9qPRj5JSwY",
+        "ar": "🎄圣诞节快乐！ https://t.co/9qPRj5JSwY"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2133054309830991972"
+      },
+      "publishedAt": "2026-12-16T04:19:12Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133054265744617472/img/AqcyuxgG3P8BnR6V.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133054265744617472/vid/avc1/1280x720/DEfaaXWqm_mkjH9W.mp4"
+    },
+    {
+      "id": "s-2132874119024632011",
+      "category": "forwife",
+      "title": {
+        "en": "双马尾一晃一晃，跟着一起蹦！ https://t.co/N6iVXBT18O",
+        "ar": "双马尾一晃一晃，跟着一起蹦！ https://t.co/N6iVXBT18O"
+      },
+      "summary": {
+        "en": "双马尾一晃一晃，跟着一起蹦！ https://t.co/N6iVXBT18O",
+        "ar": "双马尾一晃一晃，跟着一起蹦！ https://t.co/N6iVXBT18O"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2132874119024632011"
+      },
+      "publishedAt": "2026-12-15T16:23:11Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132874065916387328/img/aCzqfRcEWIdN01PZ.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132874065916387328/vid/avc1/720x720/M5NPtXE5nz2U6myW.mp4"
+    },
     {
       "id": "s-20261216-0700-kitco-live",
       "category": "gold",
