@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T11:04:43+03:00",
+  "lastUpdated": "2026-12-16T15:01:45+03:00",
   "alerts": [
     {
       "id": "a-2133095070521815505",
@@ -115,6 +115,1080 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-20261216-1500-kitco-live",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,656.80 an ounce, down $46.00 (-1.24%)",
+        "ar": "Gold at $3,656.80 an ounce, down $46.00 (-1.24%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 16 2026 6:59 NY time (last updated 6:58 a.m. EST = 2:58 PM Riyadh): $3,656.80/oz, -46.00 (-1.24%); ask 3,658.80; $117.57/g (-1.48). Day's range 3,647.80–3,706.80. Converted at the 3.75 SAR peg: SAR 13,713.00/oz (-172.50) and SAR 440.89/g.",
+        "ar": "Kitco spot bid, Dec 16 2026 6:59 NY time (last updated 6:58 a.m. EST = 2:58 PM Riyadh): $3,656.80/oz, -46.00 (-1.24%); ask 3,658.80; $117.57/g (-1.48). Day's range 3,647.80–3,706.80. Converted at the 3.75 SAR peg: SAR 13,713.00/oz (-172.50) and SAR 440.89/g."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "Kitco"
+        },
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-16T11:58:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133169734963061110",
+      "category": "politics",
+      "title": {
+        "en": "ترمب وشي يتفقان على التعاون في قطاع أشباه الموصلات على هامش قمة العشرين في فلوريدا في ظل تنافس واشنطن وبكين على ريادة الذكاء الاصطناعي وقيود أميركية على تصدير الرقائق المتطورة\n#العربية https://t.co/QZTKwbGz1R",
+        "ar": "ترمب وشي يتفقان على التعاون في قطاع أشباه الموصلات على هامش قمة العشرين في فلوريدا في ظل تنافس واشنطن وبكين على ريادة الذكاء الاصطناعي وقيود أميركية على تصدير الرقائق المتطورة\n#العربية https://t.co/QZTKwbGz1R"
+      },
+      "summary": {
+        "en": "ترمب وشي يتفقان على التعاون في قطاع أشباه الموصلات على هامش قمة العشرين في فلوريدا في ظل تنافس واشنطن وبكين على ريادة الذكاء الاصطناعي وقيود أميركية على تصدير الرقائق المتطورة\n#العربية https://t.co/QZTKwbGz1R",
+        "ar": "ترمب وشي يتفقان على التعاون في قطاع أشباه الموصلات على هامش قمة العشرين في فلوريدا في ظل تنافس واشنطن وبكين على ريادة الذكاء الاصطناعي وقيود أميركية على تصدير الرقائق المتطورة\n#العربية https://t.co/QZTKwbGz1R"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya",
+          "ar": "X · @AlArabiya"
+        },
+        "url": "https://x.com/AlArabiya/status/2133169734963061110"
+      },
+      "publishedAt": "2026-12-16T11:57:51Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133169645997764608/img/fJxPECEARcIzO9R6.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133169645997764608/vid/avc1/720x1280/D-uahvgvKXHPmpvk.mp4?tag=16"
+    },
+    {
+      "id": "s-2133169635604279393",
+      "category": "politics",
+      "title": {
+        "en": "مراسل العربية: كتائب حزب الله العراق تبدأ تصعيدا ميدانيا بالدعوة إلى الاعتصام والتظاهرات #العربية_عاجل",
+        "ar": "مراسل العربية: كتائب حزب الله العراق تبدأ تصعيدا ميدانيا بالدعوة إلى الاعتصام والتظاهرات #العربية_عاجل"
+      },
+      "summary": {
+        "en": "مراسل العربية: كتائب حزب الله العراق تبدأ تصعيدا ميدانيا بالدعوة إلى الاعتصام والتظاهرات #العربية_عاجل",
+        "ar": "مراسل العربية: كتائب حزب الله العراق تبدأ تصعيدا ميدانيا بالدعوة إلى الاعتصام والتظاهرات #العربية_عاجل"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya_Brk",
+          "ar": "X · @AlArabiya_Brk"
+        },
+        "url": "https://x.com/AlArabiya_Brk/status/2133169635604279393"
+      },
+      "publishedAt": "2026-12-16T11:57:28Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133169249422385542",
+      "category": "tech",
+      "title": {
+        "en": "Howard Lutnick faces intense scrutiny over failures to stop Nvidia chip smuggling to China; a 2025 demand for a 15% Samsung stake caused a diplomatic incident (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Howard Lutnick faces intense scrutiny over failures to stop Nvidia chip smuggling to China; a 2025 demand for a 15% Samsung stake caused a diplomatic incident (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Howard Lutnick faces intense scrutiny over failures to stop Nvidia chip smuggling to China; a 2025 demand for a 15% Samsung stake caused a diplomatic incident (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Howard Lutnick faces intense scrutiny over failures to stop Nvidia chip smuggling to China; a 2025 demand for a 15% Samsung stake caused a diplomatic incident (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133169249422385542"
+      },
+      "publishedAt": "2026-12-16T11:55:56Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133167861103210552",
+      "category": "politics",
+      "title": {
+        "en": "مستشار ترمب للعربية: مضيق هرمز سيظل مهما لأميركا #العربية_عاجل",
+        "ar": "مستشار ترمب للعربية: مضيق هرمز سيظل مهما لأميركا #العربية_عاجل"
+      },
+      "summary": {
+        "en": "مستشار ترمب للعربية: مضيق هرمز سيظل مهما لأميركا #العربية_عاجل",
+        "ar": "مستشار ترمب للعربية: مضيق هرمز سيظل مهما لأميركا #العربية_عاجل"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya_Brk",
+          "ar": "X · @AlArabiya_Brk"
+        },
+        "url": "https://x.com/AlArabiya_Brk/status/2133167861103210552"
+      },
+      "publishedAt": "2026-12-16T11:50:25Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133166815123517592",
+      "category": "sports",
+      "title": {
+        "en": "❤️🤍 Confirmed: Jurrien Timber has signed a new long term deal at Arsenal, as reported. https://t.co/8WcEJ7mwU3 https://t.co/7d27lXQiFa",
+        "ar": "❤️🤍 Confirmed: Jurrien Timber has signed a new long term deal at Arsenal, as reported. https://t.co/8WcEJ7mwU3 https://t.co/7d27lXQiFa"
+      },
+      "summary": {
+        "en": "❤️🤍 Confirmed: Jurrien Timber has signed a new long term deal at Arsenal, as reported. https://t.co/8WcEJ7mwU3 https://t.co/7d27lXQiFa",
+        "ar": "❤️🤍 Confirmed: Jurrien Timber has signed a new long term deal at Arsenal, as reported. https://t.co/8WcEJ7mwU3 https://t.co/7d27lXQiFa"
+      },
+      "source": {
+        "name": {
+          "en": "X · @FabrizioRomano",
+          "ar": "X · @FabrizioRomano"
+        },
+        "url": "https://x.com/FabrizioRomano/status/2133166815123517592"
+      },
+      "publishedAt": "2026-12-16T11:46:15Z",
+      "image": "https://pbs.twimg.com/media/HZqH5_lWsAAZEC4.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133166551578575292",
+      "category": "ai",
+      "title": {
+        "en": "Europeans willing to trade AI performance for national control, report shows https://t.co/xMI4ZOmH03",
+        "ar": "Europeans willing to trade AI performance for national control, report shows https://t.co/xMI4ZOmH03"
+      },
+      "summary": {
+        "en": "Europeans willing to trade AI performance for national control, report shows https://t.co/xMI4ZOmH03",
+        "ar": "Europeans willing to trade AI performance for national control, report shows https://t.co/xMI4ZOmH03"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Reuters",
+          "ar": "X · @Reuters"
+        },
+        "url": "https://x.com/Reuters/status/2133166551578575292"
+      },
+      "publishedAt": "2026-12-16T11:45:12Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133165297565565086",
+      "category": "tech",
+      "title": {
+        "en": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips https://t.co/gkKGdLxfYK",
+        "ar": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips https://t.co/gkKGdLxfYK"
+      },
+      "summary": {
+        "en": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips https://t.co/gkKGdLxfYK",
+        "ar": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips https://t.co/gkKGdLxfYK"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Reuters",
+          "ar": "X · @Reuters"
+        },
+        "url": "https://x.com/Reuters/status/2133165297565565086"
+      },
+      "publishedAt": "2026-12-16T11:40:13Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133165099581943979",
+      "category": "politics",
+      "title": {
+        "en": "آيزنكوت يتعهد بالتصدي لاحتجاجات \"عنصرية\" عنيفة مناهضة لحكومة إسرائيل https://t.co/8OJQHlEVz7",
+        "ar": "آيزنكوت يتعهد بالتصدي لاحتجاجات \"عنصرية\" عنيفة مناهضة لحكومة إسرائيل https://t.co/8OJQHlEVz7"
+      },
+      "summary": {
+        "en": "آيزنكوت يتعهد بالتصدي لاحتجاجات \"عنصرية\" عنيفة مناهضة لحكومة إسرائيل https://t.co/8OJQHlEVz7",
+        "ar": "آيزنكوت يتعهد بالتصدي لاحتجاجات \"عنصرية\" عنيفة مناهضة لحكومة إسرائيل https://t.co/8OJQHlEVz7"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya",
+          "ar": "X · @AlArabiya"
+        },
+        "url": "https://x.com/AlArabiya/status/2133165099581943979"
+      },
+      "publishedAt": "2026-12-16T11:39:26Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133164596579959114",
+      "category": "economy",
+      "title": {
+        "en": "تخطط هيئة الربط الكهربائي الخليجي لاستثمار نحو 4 مليارات دولار خلال 10 سنوات لتوسعة الشبكة ورفع سعتها إلى 3 أضعاف، مع استعدادها لبدء التشغيل التجاري للربط مع العراق صيف 2027.\n\n- تجارة الكهرباء الخليجية تتجاوز 8 تيراواط ساعة في 2026\n\n- المبادلات التجارية مرشحة لبلوغ 800 مليون https://t.co/lLR0oDsvWk",
+        "ar": "تخطط هيئة الربط الكهربائي الخليجي لاستثمار نحو 4 مليارات دولار خلال 10 سنوات لتوسعة الشبكة ورفع سعتها إلى 3 أضعاف، مع استعدادها لبدء التشغيل التجاري للربط مع العراق صيف 2027.\n\n- تجارة الكهرباء الخليجية تتجاوز 8 تيراواط ساعة في 2026\n\n- المبادلات التجارية مرشحة لبلوغ 800 مليون https://t.co/lLR0oDsvWk"
+      },
+      "summary": {
+        "en": "تخطط هيئة الربط الكهربائي الخليجي لاستثمار نحو 4 مليارات دولار خلال 10 سنوات لتوسعة الشبكة ورفع سعتها إلى 3 أضعاف، مع استعدادها لبدء التشغيل التجاري للربط مع العراق صيف 2027.\n\n- تجارة الكهرباء الخليجية تتجاوز 8 تيراواط ساعة في 2026\n\n- المبادلات التجارية مرشحة لبلوغ 800 مليون https://t.co/lLR0oDsvWk",
+        "ar": "تخطط هيئة الربط الكهربائي الخليجي لاستثمار نحو 4 مليارات دولار خلال 10 سنوات لتوسعة الشبكة ورفع سعتها إلى 3 أضعاف، مع استعدادها لبدء التشغيل التجاري للربط مع العراق صيف 2027.\n\n- تجارة الكهرباء الخليجية تتجاوز 8 تيراواط ساعة في 2026\n\n- المبادلات التجارية مرشحة لبلوغ 800 مليون https://t.co/lLR0oDsvWk"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aleqtisadiah",
+          "ar": "X · @aleqtisadiah"
+        },
+        "url": "https://x.com/aleqtisadiah/status/2133164596579959114"
+      },
+      "publishedAt": "2026-12-16T11:37:26Z",
+      "image": "https://pbs.twimg.com/media/HZqF5UmWMAAbDyn.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133162942153822653",
+      "category": "ai",
+      "title": {
+        "en": "GPT-6.3 Astra guessed a phone password from a video with the screen obscured within 10 tries on 4/5 tests; Gemini 4 Neon hit 1/5 and Opus 5.5 refused the task (@intelligence_ai)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "GPT-6.3 Astra guessed a phone password from a video with the screen obscured within 10 tries on 4/5 tests; Gemini 4 Neon hit 1/5 and Opus 5.5 refused the task (@intelligence_ai)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "GPT-6.3 Astra guessed a phone password from a video with the screen obscured within 10 tries on 4/5 tests; Gemini 4 Neon hit 1/5 and Opus 5.5 refused the task (@intelligence_ai)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "GPT-6.3 Astra guessed a phone password from a video with the screen obscured within 10 tries on 4/5 tests; Gemini 4 Neon hit 1/5 and Opus 5.5 refused the task (@intelligence_ai)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133162942153822653"
+      },
+      "publishedAt": "2026-12-16T11:30:52Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133162523239010496",
+      "category": "forwife",
+      "title": {
+        "en": "https://t.co/bO9jSdMDqS",
+        "ar": "https://t.co/bO9jSdMDqS"
+      },
+      "summary": {
+        "en": "https://t.co/bO9jSdMDqS",
+        "ar": "https://t.co/bO9jSdMDqS"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2133162523239010496"
+      },
+      "publishedAt": "2026-12-16T11:29:12Z",
+      "image": "https://pbs.twimg.com/media/HZqEAcfWoAAgLF6.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133160451437658486",
+      "category": "ai",
+      "title": {
+        "en": "Enterprise AI output is rapidly shifting toward agentic AI tools, which accounted for 76% of enterprise output tokens in November, up from 38% in May 2026 (OpenAI)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Enterprise AI output is rapidly shifting toward agentic AI tools, which accounted for 76% of enterprise output tokens in November, up from 38% in May 2026 (OpenAI)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Enterprise AI output is rapidly shifting toward agentic AI tools, which accounted for 76% of enterprise output tokens in November, up from 38% in May 2026 (OpenAI)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Enterprise AI output is rapidly shifting toward agentic AI tools, which accounted for 76% of enterprise output tokens in November, up from 38% in May 2026 (OpenAI)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133160451437658486"
+      },
+      "publishedAt": "2026-12-16T11:20:58Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133158985679213018",
+      "category": "economy",
+      "title": {
+        "en": "The US government has held talks with companies including major Middle East oil producers about ways to overcome legal hurdles to the sale of sanctioned tankers https://t.co/3wHLxW73AO",
+        "ar": "The US government has held talks with companies including major Middle East oil producers about ways to overcome legal hurdles to the sale of sanctioned tankers https://t.co/3wHLxW73AO"
+      },
+      "summary": {
+        "en": "The US government has held talks with companies including major Middle East oil producers about ways to overcome legal hurdles to the sale of sanctioned tankers https://t.co/3wHLxW73AO",
+        "ar": "The US government has held talks with companies including major Middle East oil producers about ways to overcome legal hurdles to the sale of sanctioned tankers https://t.co/3wHLxW73AO"
+      },
+      "source": {
+        "name": {
+          "en": "X · @business",
+          "ar": "X · @business"
+        },
+        "url": "https://x.com/business/status/2133158985679213018"
+      },
+      "publishedAt": "2026-12-16T11:15:09Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133157085835633010",
+      "category": "economy",
+      "title": {
+        "en": "الأسهم العالمية توشك على محو مكاسب 2026 بفعل مخاوف الذكاء الاصطناعي https://t.co/DibOkhjXwL",
+        "ar": "الأسهم العالمية توشك على محو مكاسب 2026 بفعل مخاوف الذكاء الاصطناعي https://t.co/DibOkhjXwL"
+      },
+      "summary": {
+        "en": "الأسهم العالمية توشك على محو مكاسب 2026 بفعل مخاوف الذكاء الاصطناعي https://t.co/DibOkhjXwL",
+        "ar": "الأسهم العالمية توشك على محو مكاسب 2026 بفعل مخاوف الذكاء الاصطناعي https://t.co/DibOkhjXwL"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2133157085835633010"
+      },
+      "publishedAt": "2026-12-16T11:07:36Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133156471827210317",
+      "category": "sports",
+      "title": {
+        "en": "الحكم الدولي عبدالله الشهري يشارك اليوم في إدارة نهائي كأس القارات للأندية 2026 FIFA™️.\n\n#FIFAIntercontinentalCup https://t.co/ldRUD7VIJp",
+        "ar": "الحكم الدولي عبدالله الشهري يشارك اليوم في إدارة نهائي كأس القارات للأندية 2026 FIFA™️.\n\n#FIFAIntercontinentalCup https://t.co/ldRUD7VIJp"
+      },
+      "summary": {
+        "en": "الحكم الدولي عبدالله الشهري يشارك اليوم في إدارة نهائي كأس القارات للأندية 2026 FIFA™️.\n\n#FIFAIntercontinentalCup https://t.co/ldRUD7VIJp",
+        "ar": "الحكم الدولي عبدالله الشهري يشارك اليوم في إدارة نهائي كأس القارات للأندية 2026 FIFA™️.\n\n#FIFAIntercontinentalCup https://t.co/ldRUD7VIJp"
+      },
+      "source": {
+        "name": {
+          "en": "X · @saudiFF",
+          "ar": "X · @saudiFF"
+        },
+        "url": "https://x.com/saudiFF/status/2133156471827210317"
+      },
+      "publishedAt": "2026-12-16T11:05:09Z",
+      "image": "https://pbs.twimg.com/media/HZp-fpQW4AA2ZUH.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133154520226029714",
+      "category": "economy",
+      "title": {
+        "en": "- ارتفع عدد السياح في السعودية بنسبة 0.6% إلى 61.2 مليون سائح خلال النصف الأول من 2026، فيما تراجع الإنفاق السياحي بنسبة 3.4% إلى 151.9 مليار ريال، على أساس سنوي.\n\n- ارتفع عدد السياح المحليين بنسبة 4.6% إلى 48.7 مليون سائح، وزاد إنفاقهم بنسبة 4.9% إلى 70.3 مليار ريال.\n\n- تراجع https://t.co/PFl0vvbJWm",
+        "ar": "- ارتفع عدد السياح في السعودية بنسبة 0.6% إلى 61.2 مليون سائح خلال النصف الأول من 2026، فيما تراجع الإنفاق السياحي بنسبة 3.4% إلى 151.9 مليار ريال، على أساس سنوي.\n\n- ارتفع عدد السياح المحليين بنسبة 4.6% إلى 48.7 مليون سائح، وزاد إنفاقهم بنسبة 4.9% إلى 70.3 مليار ريال.\n\n- تراجع https://t.co/PFl0vvbJWm"
+      },
+      "summary": {
+        "en": "- ارتفع عدد السياح في السعودية بنسبة 0.6% إلى 61.2 مليون سائح خلال النصف الأول من 2026، فيما تراجع الإنفاق السياحي بنسبة 3.4% إلى 151.9 مليار ريال، على أساس سنوي.\n\n- ارتفع عدد السياح المحليين بنسبة 4.6% إلى 48.7 مليون سائح، وزاد إنفاقهم بنسبة 4.9% إلى 70.3 مليار ريال.\n\n- تراجع https://t.co/PFl0vvbJWm",
+        "ar": "- ارتفع عدد السياح في السعودية بنسبة 0.6% إلى 61.2 مليون سائح خلال النصف الأول من 2026، فيما تراجع الإنفاق السياحي بنسبة 3.4% إلى 151.9 مليار ريال، على أساس سنوي.\n\n- ارتفع عدد السياح المحليين بنسبة 4.6% إلى 48.7 مليون سائح، وزاد إنفاقهم بنسبة 4.9% إلى 70.3 مليار ريال.\n\n- تراجع https://t.co/PFl0vvbJWm"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Argaam",
+          "ar": "X · @Argaam"
+        },
+        "url": "https://x.com/Argaam/status/2133154520226029714"
+      },
+      "publishedAt": "2026-12-16T10:57:24Z",
+      "image": "https://pbs.twimg.com/media/HZp8u19WIAAr9XK.png",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133152881247420424",
+      "category": "tech",
+      "title": {
+        "en": "Meta begins rolling out teen safety tools required by its $18B settlement with 52 US state AGs and calls for \"our peer companies to adopt the same rules\" (@m_ccuri / Axios)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Meta begins rolling out teen safety tools required by its $18B settlement with 52 US state AGs and calls for \"our peer companies to adopt the same rules\" (@m_ccuri / Axios)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Meta begins rolling out teen safety tools required by its $18B settlement with 52 US state AGs and calls for \"our peer companies to adopt the same rules\" (@m_ccuri / Axios)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Meta begins rolling out teen safety tools required by its $18B settlement with 52 US state AGs and calls for \"our peer companies to adopt the same rules\" (@m_ccuri / Axios)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133152881247420424"
+      },
+      "publishedAt": "2026-12-16T10:50:53Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133150759214780841",
+      "category": "ai",
+      "title": {
+        "en": "Sources: Jeff Dean's Discovery Loop is seeking to raise billions at a ~$22B pre-money valuation, up from $10B after raising a $1.2B seed earlier in December (Business Insider)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Sources: Jeff Dean's Discovery Loop is seeking to raise billions at a ~$22B pre-money valuation, up from $10B after raising a $1.2B seed earlier in December (Business Insider)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Sources: Jeff Dean's Discovery Loop is seeking to raise billions at a ~$22B pre-money valuation, up from $10B after raising a $1.2B seed earlier in December (Business Insider)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Sources: Jeff Dean's Discovery Loop is seeking to raise billions at a ~$22B pre-money valuation, up from $10B after raising a $1.2B seed earlier in December (Business Insider)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133150759214780841"
+      },
+      "publishedAt": "2026-12-16T10:42:27Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133146042556399837",
+      "category": "saudi",
+      "title": {
+        "en": "بهدف تحسين جودة التنفيذ..\n\nلن يُسمح بتنفيذ مشاريع البنية التحتية بمنطقة الرياض إلا للمنشآت الحاصلة على الاعتماد الفني، وذلك اعتبارًا من 1 يناير 2027.",
+        "ar": "بهدف تحسين جودة التنفيذ..\n\nلن يُسمح بتنفيذ مشاريع البنية التحتية بمنطقة الرياض إلا للمنشآت الحاصلة على الاعتماد الفني، وذلك اعتبارًا من 1 يناير 2027."
+      },
+      "summary": {
+        "en": "بهدف تحسين جودة التنفيذ..\n\nلن يُسمح بتنفيذ مشاريع البنية التحتية بمنطقة الرياض إلا للمنشآت الحاصلة على الاعتماد الفني، وذلك اعتبارًا من 1 يناير 2027.",
+        "ar": "بهدف تحسين جودة التنفيذ..\n\nلن يُسمح بتنفيذ مشاريع البنية التحتية بمنطقة الرياض إلا للمنشآت الحاصلة على الاعتماد الفني، وذلك اعتبارًا من 1 يناير 2027."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133146042556399837"
+      },
+      "publishedAt": "2026-12-16T10:23:43Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133145512379371981",
+      "category": "forwife",
+      "title": {
+        "en": "https://t.co/RQ4sZp4BJZ",
+        "ar": "https://t.co/RQ4sZp4BJZ"
+      },
+      "summary": {
+        "en": "https://t.co/RQ4sZp4BJZ",
+        "ar": "https://t.co/RQ4sZp4BJZ"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Bubududu27",
+          "ar": "X · @Bubududu27"
+        },
+        "url": "https://x.com/Bubududu27/status/2133145512379371981"
+      },
+      "publishedAt": "2026-12-16T10:21:36Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133145472227323904/img/j3yUg9kOEHMJw19l.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133145472227323904/vid/avc1/576x1024/7YMp5XSkVSNDRv1H.mp4"
+    },
+    {
+      "id": "s-2133141643876614311",
+      "category": "saudi",
+      "title": {
+        "en": "البرد يطرق أبواب الرياض..\n\nأجواء شتوية وموجة برد مرتقبة تبدأ الجمعة وتستمر عدة أيام.\n\n- https://t.co/8N73tgMfE2",
+        "ar": "البرد يطرق أبواب الرياض..\n\nأجواء شتوية وموجة برد مرتقبة تبدأ الجمعة وتستمر عدة أيام.\n\n- https://t.co/8N73tgMfE2"
+      },
+      "summary": {
+        "en": "البرد يطرق أبواب الرياض..\n\nأجواء شتوية وموجة برد مرتقبة تبدأ الجمعة وتستمر عدة أيام.\n\n- https://t.co/8N73tgMfE2",
+        "ar": "البرد يطرق أبواب الرياض..\n\nأجواء شتوية وموجة برد مرتقبة تبدأ الجمعة وتستمر عدة أيام.\n\n- https://t.co/8N73tgMfE2"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133141643876614311"
+      },
+      "publishedAt": "2026-12-16T10:06:14Z",
+      "image": "https://pbs.twimg.com/media/HZpxA9NXsAALGH9.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133139803398967512",
+      "category": "forwife",
+      "title": {
+        "en": "一二的衣服太可爱啦 https://t.co/7ATwgDh855",
+        "ar": "一二的衣服太可爱啦 https://t.co/7ATwgDh855"
+      },
+      "summary": {
+        "en": "一二的衣服太可爱啦 https://t.co/7ATwgDh855",
+        "ar": "一二的衣服太可爱啦 https://t.co/7ATwgDh855"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2133139803398967512"
+      },
+      "publishedAt": "2026-12-16T09:58:55Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133139753335758848/img/U5YnPl6F9WfqMV9Y.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133139753335758848/vid/avc1/1280x720/o0-Mi2rCQ7wmJyQz.mp4"
+    },
+    {
+      "id": "s-2133138304304595289",
+      "category": "saudi",
+      "title": {
+        "en": "عبر مسار ملاحي يمر بمضيق باب المندب..\n\nالسعودية تعلن عن إضافة خدمة الشحن الملاحية الجديدة Red Sea Express إلى ميناء جدة الإسلامي لربطه بموانئ:\n\nشنغهاي بالصين\nنينغبو بالصين\nتشوشان بالصين\nنانشا بالصين\nالسخنة بمصر\n\n- https://t.co/pcTTtNcfWH",
+        "ar": "عبر مسار ملاحي يمر بمضيق باب المندب..\n\nالسعودية تعلن عن إضافة خدمة الشحن الملاحية الجديدة Red Sea Express إلى ميناء جدة الإسلامي لربطه بموانئ:\n\nشنغهاي بالصين\nنينغبو بالصين\nتشوشان بالصين\nنانشا بالصين\nالسخنة بمصر\n\n- https://t.co/pcTTtNcfWH"
+      },
+      "summary": {
+        "en": "عبر مسار ملاحي يمر بمضيق باب المندب..\n\nالسعودية تعلن عن إضافة خدمة الشحن الملاحية الجديدة Red Sea Express إلى ميناء جدة الإسلامي لربطه بموانئ:\n\nشنغهاي بالصين\nنينغبو بالصين\nتشوشان بالصين\nنانشا بالصين\nالسخنة بمصر\n\n- https://t.co/pcTTtNcfWH",
+        "ar": "عبر مسار ملاحي يمر بمضيق باب المندب..\n\nالسعودية تعلن عن إضافة خدمة الشحن الملاحية الجديدة Red Sea Express إلى ميناء جدة الإسلامي لربطه بموانئ:\n\nشنغهاي بالصين\nنينغبو بالصين\nتشوشان بالصين\nنانشا بالصين\nالسخنة بمصر\n\n- https://t.co/pcTTtNcfWH"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133138304304595289"
+      },
+      "publishedAt": "2026-12-16T09:52:58Z",
+      "image": "https://pbs.twimg.com/media/HZpt-jBWEAAjIxg.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133137600579817725",
+      "category": "economy",
+      "title": {
+        "en": "Goldman Sachs expects Hormuz disruption to spur global energy investment https://t.co/WyU2ZSXgh0",
+        "ar": "Goldman Sachs expects Hormuz disruption to spur global energy investment https://t.co/WyU2ZSXgh0"
+      },
+      "summary": {
+        "en": "Goldman Sachs expects Hormuz disruption to spur global energy investment https://t.co/WyU2ZSXgh0",
+        "ar": "Goldman Sachs expects Hormuz disruption to spur global energy investment https://t.co/WyU2ZSXgh0"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Reuters",
+          "ar": "X · @Reuters"
+        },
+        "url": "https://x.com/Reuters/status/2133137600579817725"
+      },
+      "publishedAt": "2026-12-16T09:50:10Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133136797072773393",
+      "category": "politics",
+      "title": {
+        "en": "#الشرق_عاجل مساعد الرئيس الروسي: أكثر من ألف جندي روسي يعودون إلى ديارهم اليوم في إطار عملية تبادل بين روسيا وأوكرانيا https://t.co/dKRnI4LJTK",
+        "ar": "#الشرق_عاجل مساعد الرئيس الروسي: أكثر من ألف جندي روسي يعودون إلى ديارهم اليوم في إطار عملية تبادل بين روسيا وأوكرانيا https://t.co/dKRnI4LJTK"
+      },
+      "summary": {
+        "en": "#الشرق_عاجل مساعد الرئيس الروسي: أكثر من ألف جندي روسي يعودون إلى ديارهم اليوم في إطار عملية تبادل بين روسيا وأوكرانيا https://t.co/dKRnI4LJTK",
+        "ar": "#الشرق_عاجل مساعد الرئيس الروسي: أكثر من ألف جندي روسي يعودون إلى ديارهم اليوم في إطار عملية تبادل بين روسيا وأوكرانيا https://t.co/dKRnI4LJTK"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqNewsBrk",
+          "ar": "X · @AsharqNewsBrk"
+        },
+        "url": "https://x.com/AsharqNewsBrk/status/2133136797072773393"
+      },
+      "publishedAt": "2026-12-16T09:46:58Z",
+      "image": "https://pbs.twimg.com/media/HZpsnOQX0AAxxIQ.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133133793342976177",
+      "category": "saudi",
+      "title": {
+        "en": "انطلاق دورات عسكرية متبادلة بين السعودية وسوريا، تنفيذًا لاتفاقية التعاون العسكري الموقّعة في 4 نوفمبر الماضي، وتهدف إلى:\n\n• مكافحة الإرهاب وحماية الحدود.\n\n• تطوير قدرات الجيش السوري.\n\n• تبادل الخبرات العسكرية.\n\n• تأهيل الكوادر العسكرية والقيادية.\n\n• تعزيز التعاون الدفاعي والأمن والاستقرار الإقليمي.\n\n(وكالة الأنباء السورية)\n\n-",
+        "ar": "انطلاق دورات عسكرية متبادلة بين السعودية وسوريا، تنفيذًا لاتفاقية التعاون العسكري الموقّعة في 4 نوفمبر الماضي، وتهدف إلى:\n\n• مكافحة الإرهاب وحماية الحدود.\n\n• تطوير قدرات الجيش السوري.\n\n• تبادل الخبرات العسكرية.\n\n• تأهيل الكوادر العسكرية والقيادية.\n\n• تعزيز التعاون الدفاعي والأمن والاستقرار الإقليمي.\n\n(وكالة الأنباء السورية)\n\n-"
+      },
+      "summary": {
+        "en": "انطلاق دورات عسكرية متبادلة بين السعودية وسوريا، تنفيذًا لاتفاقية التعاون العسكري الموقّعة في 4 نوفمبر الماضي، وتهدف إلى:\n\n• مكافحة الإرهاب وحماية الحدود.\n\n• تطوير قدرات الجيش السوري.\n\n• تبادل الخبرات العسكرية.\n\n• تأهيل الكوادر العسكرية والقيادية.\n\n• تعزيز التعاون الدفاعي والأمن والاستقرار الإقليمي.\n\n(وكالة الأنباء السورية)\n\n-",
+        "ar": "انطلاق دورات عسكرية متبادلة بين السعودية وسوريا، تنفيذًا لاتفاقية التعاون العسكري الموقّعة في 4 نوفمبر الماضي، وتهدف إلى:\n\n• مكافحة الإرهاب وحماية الحدود.\n\n• تطوير قدرات الجيش السوري.\n\n• تبادل الخبرات العسكرية.\n\n• تأهيل الكوادر العسكرية والقيادية.\n\n• تعزيز التعاون الدفاعي والأمن والاستقرار الإقليمي.\n\n(وكالة الأنباء السورية)\n\n-"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133133793342976177"
+      },
+      "publishedAt": "2026-12-16T09:35:02Z",
+      "image": "https://pbs.twimg.com/media/HZpp4CsW4AA7zxV.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133132657680871851",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🚨 عاجل — الشرق الأوسط :\n\nأن رابطة الدوري السعودي للمحترفين قررت تمديد المهلة النهائية الممنوحة للأندية لاستيفاء متطلبات الحصول على شهادة الكفاءة المالية\n\nلتصبح في 28 ديسمبر الحالي بدلاً من الموعد السابق الذي كان مقرراً يوم أمس الثلاثاء (15 ديسمبر) https://t.co/bXYQAoVJhV",
+        "ar": "🚨🚨🚨🚨🚨 عاجل — الشرق الأوسط :\n\nأن رابطة الدوري السعودي للمحترفين قررت تمديد المهلة النهائية الممنوحة للأندية لاستيفاء متطلبات الحصول على شهادة الكفاءة المالية\n\nلتصبح في 28 ديسمبر الحالي بدلاً من الموعد السابق الذي كان مقرراً يوم أمس الثلاثاء (15 ديسمبر) https://t.co/bXYQAoVJhV"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🚨 عاجل — الشرق الأوسط :\n\nأن رابطة الدوري السعودي للمحترفين قررت تمديد المهلة النهائية الممنوحة للأندية لاستيفاء متطلبات الحصول على شهادة الكفاءة المالية\n\nلتصبح في 28 ديسمبر الحالي بدلاً من الموعد السابق الذي كان مقرراً يوم أمس الثلاثاء (15 ديسمبر) https://t.co/bXYQAoVJhV",
+        "ar": "🚨🚨🚨🚨🚨 عاجل — الشرق الأوسط :\n\nأن رابطة الدوري السعودي للمحترفين قررت تمديد المهلة النهائية الممنوحة للأندية لاستيفاء متطلبات الحصول على شهادة الكفاءة المالية\n\nلتصبح في 28 ديسمبر الحالي بدلاً من الموعد السابق الذي كان مقرراً يوم أمس الثلاثاء (15 ديسمبر) https://t.co/bXYQAoVJhV"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2133132657680871851"
+      },
+      "publishedAt": "2026-12-16T09:30:31Z",
+      "image": "https://pbs.twimg.com/media/HZpopEPXoAAM6jM.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133130296585498870",
+      "category": "tech",
+      "title": {
+        "en": "جديد شاومي وصل السعودية🚨\n\nبدأ اليوم الطلب المسبق على هاتف شاومي Xiaomi 18 Pro Max والسعر 5999 ريال مع مجموعة هدايا🆕\n\nسماعة OpenWear Stereo✅\n3 أشهر اشتراك Google AI Pro ✅\n3 أشهر اشتراك YouTube Premium✅\nبكج خدمات VIP ✅\n\nكل الالوان متوفرة⬇️\nhttps://t.co/TB9GWEjtkW https://t.co/ROsW1hD9Eo",
+        "ar": "جديد شاومي وصل السعودية🚨\n\nبدأ اليوم الطلب المسبق على هاتف شاومي Xiaomi 18 Pro Max والسعر 5999 ريال مع مجموعة هدايا🆕\n\nسماعة OpenWear Stereo✅\n3 أشهر اشتراك Google AI Pro ✅\n3 أشهر اشتراك YouTube Premium✅\nبكج خدمات VIP ✅\n\nكل الالوان متوفرة⬇️\nhttps://t.co/TB9GWEjtkW https://t.co/ROsW1hD9Eo"
+      },
+      "summary": {
+        "en": "جديد شاومي وصل السعودية🚨\n\nبدأ اليوم الطلب المسبق على هاتف شاومي Xiaomi 18 Pro Max والسعر 5999 ريال مع مجموعة هدايا🆕\n\nسماعة OpenWear Stereo✅\n3 أشهر اشتراك Google AI Pro ✅\n3 أشهر اشتراك YouTube Premium✅\nبكج خدمات VIP ✅\n\nكل الالوان متوفرة⬇️\nhttps://t.co/TB9GWEjtkW https://t.co/ROsW1hD9Eo",
+        "ar": "جديد شاومي وصل السعودية🚨\n\nبدأ اليوم الطلب المسبق على هاتف شاومي Xiaomi 18 Pro Max والسعر 5999 ريال مع مجموعة هدايا🆕\n\nسماعة OpenWear Stereo✅\n3 أشهر اشتراك Google AI Pro ✅\n3 أشهر اشتراك YouTube Premium✅\nبكج خدمات VIP ✅\n\nكل الالوان متوفرة⬇️\nhttps://t.co/TB9GWEjtkW https://t.co/ROsW1hD9Eo"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiAndroid",
+          "ar": "X · @SaudiAndroid"
+        },
+        "url": "https://x.com/SaudiAndroid/status/2133130296585498870"
+      },
+      "publishedAt": "2026-12-16T09:21:09Z",
+      "image": "https://pbs.twimg.com/media/HZplmE_XsAAZi2D.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133125464013275518",
+      "category": "saudi",
+      "title": {
+        "en": "خادم الحرمين الشريفين وولي العهد يهنئان ملك البحرين بمناسبة ذكرى اليوم الوطني لبلاده.\n\n- https://t.co/2cs1PIR6wr",
+        "ar": "خادم الحرمين الشريفين وولي العهد يهنئان ملك البحرين بمناسبة ذكرى اليوم الوطني لبلاده.\n\n- https://t.co/2cs1PIR6wr"
+      },
+      "summary": {
+        "en": "خادم الحرمين الشريفين وولي العهد يهنئان ملك البحرين بمناسبة ذكرى اليوم الوطني لبلاده.\n\n- https://t.co/2cs1PIR6wr",
+        "ar": "خادم الحرمين الشريفين وولي العهد يهنئان ملك البحرين بمناسبة ذكرى اليوم الوطني لبلاده.\n\n- https://t.co/2cs1PIR6wr"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133125464013275518"
+      },
+      "publishedAt": "2026-12-16T09:01:56Z",
+      "image": "https://pbs.twimg.com/media/HZpiTM8XgAA6U-g.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133112879096234389",
+      "category": "forwife",
+      "title": {
+        "en": "灵魂拷问🐻🐼 https://t.co/wIWXTC01IY",
+        "ar": "灵魂拷问🐻🐼 https://t.co/wIWXTC01IY"
+      },
+      "summary": {
+        "en": "灵魂拷问🐻🐼 https://t.co/wIWXTC01IY",
+        "ar": "灵魂拷问🐻🐼 https://t.co/wIWXTC01IY"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2133112879096234389"
+      },
+      "publishedAt": "2026-12-16T08:11:56Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133112826013032448/img/aFaj6oXxKqIpK4d6.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133112826013032448/vid/avc1/1280x720/gIEVLmB5IHxQIUIn.mp4"
+    },
     {
       "id": "s-2133109877127987458",
       "category": "ai",
