@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-17T15:49:20+03:00",
+  "lastUpdated": "2026-12-17T19:48:56+03:00",
   "alerts": [
+    {
+      "id": "a-2133602046268088814",
+      "title": {
+        "en": "التحالف: الدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض.",
+        "ar": "التحالف: الدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض."
+      },
+      "publishedAt": "2026-12-17T16:35:00Z"
+    },
     {
       "id": "a-2133389043971060193",
       "title": {
@@ -107,6 +115,1120 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-20261217-2000-kitco-live",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,674.60 an ounce, up $17.70 (+0.48%)",
+        "ar": "Gold at $3,674.60 an ounce, up $17.70 (+0.48%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 17 2026 11:46 NY time (last updated 11:45 a.m. EST = 7:45 PM Riyadh): $3,674.60/oz, +17.70 (+0.48%); about $118.14/g. Day's range 3,652.80–3,698.60. Converted at the 3.75 SAR peg: SAR 13,779.75/oz (+66.38) and SAR 443.03/g.",
+        "ar": "Kitco spot bid, Dec 17 2026 11:46 NY time (last updated 11:45 a.m. EST = 7:45 PM Riyadh): $3,674.60/oz, +17.70 (+0.48%); about $118.14/g. Day's range 3,652.80–3,698.60. Converted at the 3.75 SAR peg: SAR 13,779.75/oz (+66.38) and SAR 443.03/g."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "Kitco"
+        },
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-17T16:46:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133604384797815050",
+      "category": "economy",
+      "title": {
+        "en": "📌صناديق عقارية سعودية دفعت لمديريها أكثر من صافي دخلها في 2025\n\n📌6 صناديق \"ريت\" خسرت 194 مليون ريال ودفعت لمديريها 65 مليوناً وسط توجه لربط الأتعاب بعوائد المستثمرين\n\nالتفاصيل: https://t.co/4ya0diDbQs\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/hKI7lBf2x0",
+        "ar": "📌صناديق عقارية سعودية دفعت لمديريها أكثر من صافي دخلها في 2025\n\n📌6 صناديق \"ريت\" خسرت 194 مليون ريال ودفعت لمديريها 65 مليوناً وسط توجه لربط الأتعاب بعوائد المستثمرين\n\nالتفاصيل: https://t.co/4ya0diDbQs\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/hKI7lBf2x0"
+      },
+      "summary": {
+        "en": "📌صناديق عقارية سعودية دفعت لمديريها أكثر من صافي دخلها في 2025\n\n📌6 صناديق \"ريت\" خسرت 194 مليون ريال ودفعت لمديريها 65 مليوناً وسط توجه لربط الأتعاب بعوائد المستثمرين\n\nالتفاصيل: https://t.co/4ya0diDbQs\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/hKI7lBf2x0",
+        "ar": "📌صناديق عقارية سعودية دفعت لمديريها أكثر من صافي دخلها في 2025\n\n📌6 صناديق \"ريت\" خسرت 194 مليون ريال ودفعت لمديريها 65 مليوناً وسط توجه لربط الأتعاب بعوائد المستثمرين\n\nالتفاصيل: https://t.co/4ya0diDbQs\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/hKI7lBf2x0"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2133604384797815050"
+      },
+      "publishedAt": "2026-12-17T16:45:00Z",
+      "image": "https://pbs.twimg.com/media/HZvyBaYX0AABsCh.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133603885113614621",
+      "category": "economy",
+      "title": {
+        "en": "سهم \"إنفيديا\" يعزز مكاسبه إلى أكثر من 10% https://t.co/jGaJPjAhFB",
+        "ar": "سهم \"إنفيديا\" يعزز مكاسبه إلى أكثر من 10% https://t.co/jGaJPjAhFB"
+      },
+      "summary": {
+        "en": "سهم \"إنفيديا\" يعزز مكاسبه إلى أكثر من 10% https://t.co/jGaJPjAhFB",
+        "ar": "سهم \"إنفيديا\" يعزز مكاسبه إلى أكثر من 10% https://t.co/jGaJPjAhFB"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2133603885113614621"
+      },
+      "publishedAt": "2026-12-17T16:43:01Z",
+      "image": "https://pbs.twimg.com/media/HZwVbSGXQAA1SID.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133602243995644147",
+      "category": "saudi",
+      "title": {
+        "en": "أمانة جدة تدعو لتجنب إنشاء الرامبات والمنحدرات العشوائية أمام المنازل، للحفاظ على سلامة المشاة وتحسين المشهد الحضري.\n\nالقرار مو منع كامل، المطلوب فقط تعديلها عشان ما تتعدى حدود ملكيتك وتطلع على الرصيف أو الطريق العام. https://t.co/xtyVMWEvqU",
+        "ar": "أمانة جدة تدعو لتجنب إنشاء الرامبات والمنحدرات العشوائية أمام المنازل، للحفاظ على سلامة المشاة وتحسين المشهد الحضري.\n\nالقرار مو منع كامل، المطلوب فقط تعديلها عشان ما تتعدى حدود ملكيتك وتطلع على الرصيف أو الطريق العام. https://t.co/xtyVMWEvqU"
+      },
+      "summary": {
+        "en": "أمانة جدة تدعو لتجنب إنشاء الرامبات والمنحدرات العشوائية أمام المنازل، للحفاظ على سلامة المشاة وتحسين المشهد الحضري.\n\nالقرار مو منع كامل، المطلوب فقط تعديلها عشان ما تتعدى حدود ملكيتك وتطلع على الرصيف أو الطريق العام. https://t.co/xtyVMWEvqU",
+        "ar": "أمانة جدة تدعو لتجنب إنشاء الرامبات والمنحدرات العشوائية أمام المنازل، للحفاظ على سلامة المشاة وتحسين المشهد الحضري.\n\nالقرار مو منع كامل، المطلوب فقط تعديلها عشان ما تتعدى حدود ملكيتك وتطلع على الرصيف أو الطريق العام. https://t.co/xtyVMWEvqU"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AbtTrend",
+          "ar": "X · @AbtTrend"
+        },
+        "url": "https://x.com/AbtTrend/status/2133602243995644147"
+      },
+      "publishedAt": "2026-12-17T16:36:30Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133602195832524800/img/xM_NmW91mrHAG3XT.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133602195832524800/vid/avc1/576x1024/FCp2_mJGzwzJ-FYv.mp4"
+    },
+    {
+      "id": "s-2133602046268088814",
+      "category": "saudi",
+      "title": {
+        "en": "التحالف: \n\nالدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/crQxvP3yYp",
+        "ar": "التحالف: \n\nالدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/crQxvP3yYp"
+      },
+      "summary": {
+        "en": "التحالف: \n\nالدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/crQxvP3yYp",
+        "ar": "التحالف: \n\nالدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/crQxvP3yYp"
+      },
+      "source": {
+        "name": {
+          "en": "X · @CJFCSpox",
+          "ar": "X · @CJFCSpox"
+        },
+        "url": "https://x.com/CJFCSpox/status/2133602046268088814"
+      },
+      "publishedAt": "2026-12-17T16:35:42Z",
+      "image": "https://pbs.twimg.com/media/HZwTvdlXgAA-I0E.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133600609408340062",
+      "category": "tech",
+      "title": {
+        "en": "يوتيوب بريميوم YouTube Premium يحصل على 6 مزايا جديدة تغيّر طريقة المشاهدة والاستماع .. تعرّف عليها⬇️\nhttps://t.co/XNKvEjEr9S https://t.co/wQEyiAaHya",
+        "ar": "يوتيوب بريميوم YouTube Premium يحصل على 6 مزايا جديدة تغيّر طريقة المشاهدة والاستماع .. تعرّف عليها⬇️\nhttps://t.co/XNKvEjEr9S https://t.co/wQEyiAaHya"
+      },
+      "summary": {
+        "en": "يوتيوب بريميوم YouTube Premium يحصل على 6 مزايا جديدة تغيّر طريقة المشاهدة والاستماع .. تعرّف عليها⬇️\nhttps://t.co/XNKvEjEr9S https://t.co/wQEyiAaHya",
+        "ar": "يوتيوب بريميوم YouTube Premium يحصل على 6 مزايا جديدة تغيّر طريقة المشاهدة والاستماع .. تعرّف عليها⬇️\nhttps://t.co/XNKvEjEr9S https://t.co/wQEyiAaHya"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiAndroid",
+          "ar": "X · @SaudiAndroid"
+        },
+        "url": "https://x.com/SaudiAndroid/status/2133600609408340062"
+      },
+      "publishedAt": "2026-12-17T16:30:00Z",
+      "image": "https://pbs.twimg.com/media/HZwLCmZW0AACHcs.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133598723460534389",
+      "category": "politics",
+      "title": {
+        "en": "الرئيس الإيراني: نعمل في المجال الدبلوماسي على اتخاذ خطوات من شأنها إنهاء حالة \"لا حرب ولا سلم\" https://t.co/lELiev6lZu",
+        "ar": "الرئيس الإيراني: نعمل في المجال الدبلوماسي على اتخاذ خطوات من شأنها إنهاء حالة \"لا حرب ولا سلم\" https://t.co/lELiev6lZu"
+      },
+      "summary": {
+        "en": "الرئيس الإيراني: نعمل في المجال الدبلوماسي على اتخاذ خطوات من شأنها إنهاء حالة \"لا حرب ولا سلم\" https://t.co/lELiev6lZu",
+        "ar": "الرئيس الإيراني: نعمل في المجال الدبلوماسي على اتخاذ خطوات من شأنها إنهاء حالة \"لا حرب ولا سلم\" https://t.co/lELiev6lZu"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2133598723460534389"
+      },
+      "publishedAt": "2026-12-17T16:22:30Z",
+      "image": "https://pbs.twimg.com/media/HZwQu3eX0AEqR2U.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133598352059101184",
+      "category": "ai",
+      "title": {
+        "en": "A natural gas pipeline needed to power a massive data center that Oracle plans to build for OpenAI in New Mexico won US approval on Thursday https://t.co/CHF4XMDbym",
+        "ar": "A natural gas pipeline needed to power a massive data center that Oracle plans to build for OpenAI in New Mexico won US approval on Thursday https://t.co/CHF4XMDbym"
+      },
+      "summary": {
+        "en": "A natural gas pipeline needed to power a massive data center that Oracle plans to build for OpenAI in New Mexico won US approval on Thursday https://t.co/CHF4XMDbym",
+        "ar": "A natural gas pipeline needed to power a massive data center that Oracle plans to build for OpenAI in New Mexico won US approval on Thursday https://t.co/CHF4XMDbym"
+      },
+      "source": {
+        "name": {
+          "en": "X · @business",
+          "ar": "X · @business"
+        },
+        "url": "https://x.com/business/status/2133598352059101184"
+      },
+      "publishedAt": "2026-12-17T16:21:02Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133597945370935764",
+      "category": "economy",
+      "title": {
+        "en": "السعودية تتصدر دول العشرين في حصة الصفقات الموجهة للخارج\nhttps://t.co/8dIIqOhjUC\n\n#إنفوجراف_أرقام\n #السعودية #دول_العشرين https://t.co/3yBwk3ACbJ",
+        "ar": "السعودية تتصدر دول العشرين في حصة الصفقات الموجهة للخارج\nhttps://t.co/8dIIqOhjUC\n\n#إنفوجراف_أرقام\n #السعودية #دول_العشرين https://t.co/3yBwk3ACbJ"
+      },
+      "summary": {
+        "en": "السعودية تتصدر دول العشرين في حصة الصفقات الموجهة للخارج\nhttps://t.co/8dIIqOhjUC\n\n#إنفوجراف_أرقام\n #السعودية #دول_العشرين https://t.co/3yBwk3ACbJ",
+        "ar": "السعودية تتصدر دول العشرين في حصة الصفقات الموجهة للخارج\nhttps://t.co/8dIIqOhjUC\n\n#إنفوجراف_أرقام\n #السعودية #دول_العشرين https://t.co/3yBwk3ACbJ"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Argaam",
+          "ar": "X · @Argaam"
+        },
+        "url": "https://x.com/Argaam/status/2133597945370935764"
+      },
+      "publishedAt": "2026-12-17T16:19:25Z",
+      "image": "https://pbs.twimg.com/media/HZwQBQSWkAAeiH7.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133597894150377730",
+      "category": "ai",
+      "title": {
+        "en": "This is cool for those of us who use OpenRouter.\n\nUniverse will give you an interactive recap of your year:\n\n• How many tokens you used\n• How many models you tried\n• Which models are your favorite ones\n• Your busiest hours and longest usage streaks\n• How much you used text, image, audio, and video models\n\nIt's a cool way to see how your AI habits evolved over time.\n\nThere's also a public version that aggregates everyone's data.",
+        "ar": "This is cool for those of us who use OpenRouter.\n\nUniverse will give you an interactive recap of your year:\n\n• How many tokens you used\n• How many models you tried\n• Which models are your favorite ones\n• Your busiest hours and longest usage streaks\n• How much you used text, image, audio, and video models\n\nIt's a cool way to see how your AI habits evolved over time.\n\nThere's also a public version that aggregates everyone's data."
+      },
+      "summary": {
+        "en": "This is cool for those of us who use OpenRouter.\n\nUniverse will give you an interactive recap of your year:\n\n• How many tokens you used\n• How many models you tried\n• Which models are your favorite ones\n• Your busiest hours and longest usage streaks\n• How much you used text, image, audio, and video models\n\nIt's a cool way to see how your AI habits evolved over time.\n\nThere's also a public version that aggregates everyone's data.",
+        "ar": "This is cool for those of us who use OpenRouter.\n\nUniverse will give you an interactive recap of your year:\n\n• How many tokens you used\n• How many models you tried\n• Which models are your favorite ones\n• Your busiest hours and longest usage streaks\n• How much you used text, image, audio, and video models\n\nIt's a cool way to see how your AI habits evolved over time.\n\nThere's also a public version that aggregates everyone's data."
+      },
+      "source": {
+        "name": {
+          "en": "X · @svpino",
+          "ar": "X · @svpino"
+        },
+        "url": "https://x.com/svpino/status/2133597894150377730"
+      },
+      "publishedAt": "2026-12-17T16:19:12Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133597135761482073",
+      "category": "tech",
+      "title": {
+        "en": "Spotify now lets users upload their own audio to stream across devices and share with up to 10 people; uploads are capped at 10 hours on Free and 100 on Premium (Stevie Bonifield / The Verge)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Spotify now lets users upload their own audio to stream across devices and share with up to 10 people; uploads are capped at 10 hours on Free and 100 on Premium (Stevie Bonifield / The Verge)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Spotify now lets users upload their own audio to stream across devices and share with up to 10 people; uploads are capped at 10 hours on Free and 100 on Premium (Stevie Bonifield / The Verge)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Spotify now lets users upload their own audio to stream across devices and share with up to 10 people; uploads are capped at 10 hours on Free and 100 on Premium (Stevie Bonifield / The Verge)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133597135761482073"
+      },
+      "publishedAt": "2026-12-17T16:16:12Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133595736336113740",
+      "category": "forwife",
+      "title": {
+        "en": "https://t.co/kxq7s6XCTa",
+        "ar": "https://t.co/kxq7s6XCTa"
+      },
+      "summary": {
+        "en": "https://t.co/kxq7s6XCTa",
+        "ar": "https://t.co/kxq7s6XCTa"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aureevielle",
+          "ar": "X · @aureevielle"
+        },
+        "url": "https://x.com/aureevielle/status/2133595736336113740"
+      },
+      "publishedAt": "2026-12-17T16:10:38Z",
+      "image": "https://pbs.twimg.com/media/HZwOAoKXAAExWNy.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133595662692319261",
+      "category": "forwife",
+      "title": {
+        "en": "https://t.co/2ZzPTwivUf",
+        "ar": "https://t.co/2ZzPTwivUf"
+      },
+      "summary": {
+        "en": "https://t.co/2ZzPTwivUf",
+        "ar": "https://t.co/2ZzPTwivUf"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Bubududu27",
+          "ar": "X · @Bubududu27"
+        },
+        "url": "https://x.com/Bubududu27/status/2133595662692319261"
+      },
+      "publishedAt": "2026-12-17T16:10:20Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133595642777706496/img/G3zmoP2QrCXvtseF.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133595642777706496/vid/avc1/576x1024/YjVX7iGqtLsbqr8M.mp4"
+    },
+    {
+      "id": "s-2133593340172009757",
+      "category": "politics",
+      "title": {
+        "en": "مجلس النواب الأمريكي يصوت بأغلبية ساحقة بلغت 415 صوتاً مقابل 5 لتجاوز الفيتو الذي استخدمه الرئيس ترامب ضد مشروع قانون الكشف الكامل عن ملفات إبستين.\n\n*بانتظار تصويت مجلس الشيوخ. https://t.co/IYruje3qWh",
+        "ar": "مجلس النواب الأمريكي يصوت بأغلبية ساحقة بلغت 415 صوتاً مقابل 5 لتجاوز الفيتو الذي استخدمه الرئيس ترامب ضد مشروع قانون الكشف الكامل عن ملفات إبستين.\n\n*بانتظار تصويت مجلس الشيوخ. https://t.co/IYruje3qWh"
+      },
+      "summary": {
+        "en": "مجلس النواب الأمريكي يصوت بأغلبية ساحقة بلغت 415 صوتاً مقابل 5 لتجاوز الفيتو الذي استخدمه الرئيس ترامب ضد مشروع قانون الكشف الكامل عن ملفات إبستين.\n\n*بانتظار تصويت مجلس الشيوخ. https://t.co/IYruje3qWh",
+        "ar": "مجلس النواب الأمريكي يصوت بأغلبية ساحقة بلغت 415 صوتاً مقابل 5 لتجاوز الفيتو الذي استخدمه الرئيس ترامب ضد مشروع قانون الكشف الكامل عن ملفات إبستين.\n\n*بانتظار تصويت مجلس الشيوخ. https://t.co/IYruje3qWh"
+      },
+      "source": {
+        "name": {
+          "en": "X · @mfu46",
+          "ar": "X · @mfu46"
+        },
+        "url": "https://x.com/mfu46/status/2133593340172009757"
+      },
+      "publishedAt": "2026-12-17T16:01:07Z",
+      "image": "https://pbs.twimg.com/media/HZwJ_JsW4AAGgl2.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133588604299669862",
+      "category": "tech",
+      "title": {
+        "en": "Micron plans to invest $25B to build its first US advanced packaging facility for high-bandwidth memory chips in New York, expected to begin production in 2031 (@anhata_rooprai / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Micron plans to invest $25B to build its first US advanced packaging facility for high-bandwidth memory chips in New York, expected to begin production in 2031 (@anhata_rooprai / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Micron plans to invest $25B to build its first US advanced packaging facility for high-bandwidth memory chips in New York, expected to begin production in 2031 (@anhata_rooprai / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Micron plans to invest $25B to build its first US advanced packaging facility for high-bandwidth memory chips in New York, expected to begin production in 2031 (@anhata_rooprai / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133588604299669862"
+      },
+      "publishedAt": "2026-12-17T15:42:18Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133587052747014496",
+      "category": "ai",
+      "title": {
+        "en": "Source: the timeline for OpenAI's first device, expected to be a $300+ donut-shaped speaker, has slipped from February 2027 to at least March or April (The Information)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Source: the timeline for OpenAI's first device, expected to be a $300+ donut-shaped speaker, has slipped from February 2027 to at least March or April (The Information)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Source: the timeline for OpenAI's first device, expected to be a $300+ donut-shaped speaker, has slipped from February 2027 to at least March or April (The Information)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Source: the timeline for OpenAI's first device, expected to be a $300+ donut-shaped speaker, has slipped from February 2027 to at least March or April (The Information)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133587052747014496"
+      },
+      "publishedAt": "2026-12-17T15:36:08Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133584271608557941",
+      "category": "ai",
+      "title": {
+        "en": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.\nhttps://t.co/hDmhmaP1dF",
+        "ar": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.\nhttps://t.co/hDmhmaP1dF"
+      },
+      "summary": {
+        "en": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.\nhttps://t.co/hDmhmaP1dF",
+        "ar": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.\nhttps://t.co/hDmhmaP1dF"
+      },
+      "source": {
+        "name": {
+          "en": "X · @TechCrunch",
+          "ar": "X · @TechCrunch"
+        },
+        "url": "https://x.com/TechCrunch/status/2133584271608557941"
+      },
+      "publishedAt": "2026-12-17T15:25:05Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133583195136196688",
+      "category": "saudi",
+      "title": {
+        "en": "توقعات الأمطار بإذن الله على #الرياض https://t.co/FoxuOn1c1M",
+        "ar": "توقعات الأمطار بإذن الله على #الرياض https://t.co/FoxuOn1c1M"
+      },
+      "summary": {
+        "en": "توقعات الأمطار بإذن الله على #الرياض https://t.co/FoxuOn1c1M",
+        "ar": "توقعات الأمطار بإذن الله على #الرياض https://t.co/FoxuOn1c1M"
+      },
+      "source": {
+        "name": {
+          "en": "X · @saudiweathergr",
+          "ar": "X · @saudiweathergr"
+        },
+        "url": "https://x.com/saudiweathergr/status/2133583195136196688"
+      },
+      "publishedAt": "2026-12-17T15:20:48Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133583160013115393/img/WvizvkzXmfimS2fg.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133583160013115393/vid/avc1/576x1024/XGlz5uEXPv4EQMFP.mp4"
+    },
+    {
+      "id": "s-2133581052970938554",
+      "category": "saudi",
+      "title": {
+        "en": "وزير الدفاع يصل إلى لندن في زيارة رسمية.\n\n- https://t.co/6tzu6WxCqn",
+        "ar": "وزير الدفاع يصل إلى لندن في زيارة رسمية.\n\n- https://t.co/6tzu6WxCqn"
+      },
+      "summary": {
+        "en": "وزير الدفاع يصل إلى لندن في زيارة رسمية.\n\n- https://t.co/6tzu6WxCqn",
+        "ar": "وزير الدفاع يصل إلى لندن في زيارة رسمية.\n\n- https://t.co/6tzu6WxCqn"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133581052970938554"
+      },
+      "publishedAt": "2026-12-17T15:12:17Z",
+      "image": "https://pbs.twimg.com/media/HZwAp9_WgAA1mZ_.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133579947067290109",
+      "category": "saudi",
+      "title": {
+        "en": "إذا عندك فواتير مياه مرتفعة بسبب وجود تسرّب في البيت، شركة المياه الوطنية أطلقت مبادرة «بدر» تساعدك في تسوية الفواتير المرتفعة.\n\n#وش_السالفة\n\nبشرح لك كيف تستفيد منها:\n1.  تحدد مكان التسرّب في بيتك.\n2. توثّق التسرّب قبل الإصلاح وبعده بمقطع فيديو.\n3. تنشر الفيديو على حسابك في منصة X أو تيك توك.\n4. تكتب هاشتاق #المياه_أقرب وتمنشن حساب المبادرة @nwc_bader.\n\nبعدها الشركة بتراجع مشاركتك وتتحقق من استحقاقك للتسوية وفق شروط المبادرة.\n\nيعني باختصار: أصلح التسرّب، وثّق الإصلاح، وشارك في المبادرة عشان تستفيد من فرصة تسوية فاتورتك 👍🏻\n\nفرصة للي مبتلش بفواتيره بسبب التسرب، قريت عن شخص قدر ينزل فاتورته من ٤٠ الف الى ٢٠ الف\n\nالمبادرة من ١٥ ديسمبر الى ١٥ يناير  https://t.co/KFebpQwZil",
+        "ar": "إذا عندك فواتير مياه مرتفعة بسبب وجود تسرّب في البيت، شركة المياه الوطنية أطلقت مبادرة «بدر» تساعدك في تسوية الفواتير المرتفعة.\n\n#وش_السالفة\n\nبشرح لك كيف تستفيد منها:\n1.  تحدد مكان التسرّب في بيتك.\n2. توثّق التسرّب قبل الإصلاح وبعده بمقطع فيديو.\n3. تنشر الفيديو على حسابك في منصة X أو تيك توك.\n4. تكتب هاشتاق #المياه_أقرب وتمنشن حساب المبادرة @nwc_bader.\n\nبعدها الشركة بتراجع مشاركتك وتتحقق من استحقاقك للتسوية وفق شروط المبادرة.\n\nيعني باختصار: أصلح التسرّب، وثّق الإصلاح، وشارك في المبادرة عشان تستفيد من فرصة تسوية فاتورتك 👍🏻\n\nفرصة للي مبتلش بفواتيره بسبب التسرب، قريت عن شخص قدر ينزل فاتورته من ٤٠ الف الى ٢٠ الف\n\nالمبادرة من ١٥ ديسمبر الى ١٥ يناير  https://t.co/KFebpQwZil"
+      },
+      "summary": {
+        "en": "إذا عندك فواتير مياه مرتفعة بسبب وجود تسرّب في البيت، شركة المياه الوطنية أطلقت مبادرة «بدر» تساعدك في تسوية الفواتير المرتفعة.\n\n#وش_السالفة\n\nبشرح لك كيف تستفيد منها:\n1.  تحدد مكان التسرّب في بيتك.\n2. توثّق التسرّب قبل الإصلاح وبعده بمقطع فيديو.\n3. تنشر الفيديو على حسابك في منصة X أو تيك توك.\n4. تكتب هاشتاق #المياه_أقرب وتمنشن حساب المبادرة @nwc_bader.\n\nبعدها الشركة بتراجع مشاركتك وتتحقق من استحقاقك للتسوية وفق شروط المبادرة.\n\nيعني باختصار: أصلح التسرّب، وثّق الإصلاح، وشارك في المبادرة عشان تستفيد من فرصة تسوية فاتورتك 👍🏻\n\nفرصة للي مبتلش بفواتيره بسبب التسرب، قريت عن شخص قدر ينزل فاتورته من ٤٠ الف الى ٢٠ الف\n\nالمبادرة من ١٥ ديسمبر الى ١٥ يناير  https://t.co/KFebpQwZil",
+        "ar": "إذا عندك فواتير مياه مرتفعة بسبب وجود تسرّب في البيت، شركة المياه الوطنية أطلقت مبادرة «بدر» تساعدك في تسوية الفواتير المرتفعة.\n\n#وش_السالفة\n\nبشرح لك كيف تستفيد منها:\n1.  تحدد مكان التسرّب في بيتك.\n2. توثّق التسرّب قبل الإصلاح وبعده بمقطع فيديو.\n3. تنشر الفيديو على حسابك في منصة X أو تيك توك.\n4. تكتب هاشتاق #المياه_أقرب وتمنشن حساب المبادرة @nwc_bader.\n\nبعدها الشركة بتراجع مشاركتك وتتحقق من استحقاقك للتسوية وفق شروط المبادرة.\n\nيعني باختصار: أصلح التسرّب، وثّق الإصلاح، وشارك في المبادرة عشان تستفيد من فرصة تسوية فاتورتك 👍🏻\n\nفرصة للي مبتلش بفواتيره بسبب التسرب، قريت عن شخص قدر ينزل فاتورته من ٤٠ الف الى ٢٠ الف\n\nالمبادرة من ١٥ ديسمبر الى ١٥ يناير  https://t.co/KFebpQwZil"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AbtTrend",
+          "ar": "X · @AbtTrend"
+        },
+        "url": "https://x.com/AbtTrend/status/2133579947067290109"
+      },
+      "publishedAt": "2026-12-17T15:07:54Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132491337568038912/img/sa1ZyXTvINQVfN60.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2132491337568038912/vid/avc1/720x1280/SGcZhJh0TWumgleN.mp4"
+    },
+    {
+      "id": "s-2133578599366000808",
+      "category": "politics",
+      "title": {
+        "en": "القوات المسلحة اليمنية تعلن الانتقال من الدفاع إلى الهجوم في تعز، وإحكام السيطرة على مواقع مهمة جنوب غرب صبر.",
+        "ar": "القوات المسلحة اليمنية تعلن الانتقال من الدفاع إلى الهجوم في تعز، وإحكام السيطرة على مواقع مهمة جنوب غرب صبر."
+      },
+      "summary": {
+        "en": "القوات المسلحة اليمنية تعلن الانتقال من الدفاع إلى الهجوم في تعز، وإحكام السيطرة على مواقع مهمة جنوب غرب صبر.",
+        "ar": "القوات المسلحة اليمنية تعلن الانتقال من الدفاع إلى الهجوم في تعز، وإحكام السيطرة على مواقع مهمة جنوب غرب صبر."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133578599366000808"
+      },
+      "publishedAt": "2026-12-17T15:02:32Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133577903199674444",
+      "category": "gold",
+      "title": {
+        "en": "في الأسواق، السعر هو الخبر، أما هوية المشتري فهي القصة.\nوالذهب هذا العام مثال واضح على ذلك.\nلنبدأ بالقاعدة القديمة. لعقد ونصف، كان المتعاملون يقيّمون الذهب بمعادلة بسيطة: إذا ارتفع العائد الحقيقي الأمريكي هبط الذهب، وإذا انخفض صعد. كانت هذه المعادلة دقيقة إلى حد أن كثيرين توقفوا عن مراجعتها.\nفي 2022 توقفت المعادلة عن العمل. رفع الفيدرالي الفائدة بقوة، وكان يُفترض أن يتراجع الذهب، لكنه واصل الصعود. ومع وصول السعر إلى قرابة 5,600$ في يناير، كانت المعادلة القديمة تحتاج عائداً حقيقياً عند سالب 10% تقريباً لتبرر ذلك السعر، والعائد الفعلي كان قرب 2%.\nما الذي تغيّر؟ تغيّر من يقف على الجانب الآخر من الصفقة. فالبنك المركزي الذي يخفف اعتماده على الدولار يقيس قراره بالمخاطر الجيوسياسية وتركّز الاحتياطيات، ولا يحسب عائد السندات المحمية من التضخم.\nثم جاء هبوط هذا العام ليختبر هذه الفرضية:\n•تراجع السعر إلى نحو 3,800$.\n•قلّص المضاربون مراكزهم من 29.4 مليون أونصة إلى نحو 19.4 مليون.\n•أما صناديق ETF فحافظت على نحو 100 مليون أونصة.\nباع من يتحرك مع الفائدة، وبقي من يحتفظ بالذهب لأسباب أخرى. ولهذا لم يرجع السعر إلى المستوى الذي يتوقعه النموذج القديم عند عائد حقيقي قرب 2.9%، فهو ما زال أعلى منه بكثير.\nهذا لا يعني أن الطريق ممهد. فقد خفّض UBS هدفه لنهاية العام إلى 4,250$، والمراكز قد تتراجع أكثر كما حدث في يونيو.\nالخلاصة أن الذهب لم يعد يُقرأ من شاشة السندات وحدها. ومن لا يزال يقيّمه بأدوات ما قبل 2022 قد يرى الرقم الصحيح ويخطئ في تفسيره.",
+        "ar": "في الأسواق، السعر هو الخبر، أما هوية المشتري فهي القصة.\nوالذهب هذا العام مثال واضح على ذلك.\nلنبدأ بالقاعدة القديمة. لعقد ونصف، كان المتعاملون يقيّمون الذهب بمعادلة بسيطة: إذا ارتفع العائد الحقيقي الأمريكي هبط الذهب، وإذا انخفض صعد. كانت هذه المعادلة دقيقة إلى حد أن كثيرين توقفوا عن مراجعتها.\nفي 2022 توقفت المعادلة عن العمل. رفع الفيدرالي الفائدة بقوة، وكان يُفترض أن يتراجع الذهب، لكنه واصل الصعود. ومع وصول السعر إلى قرابة 5,600$ في يناير، كانت المعادلة القديمة تحتاج عائداً حقيقياً عند سالب 10% تقريباً لتبرر ذلك السعر، والعائد الفعلي كان قرب 2%.\nما الذي تغيّر؟ تغيّر من يقف على الجانب الآخر من الصفقة. فالبنك المركزي الذي يخفف اعتماده على الدولار يقيس قراره بالمخاطر الجيوسياسية وتركّز الاحتياطيات، ولا يحسب عائد السندات المحمية من التضخم.\nثم جاء هبوط هذا العام ليختبر هذه الفرضية:\n•تراجع السعر إلى نحو 3,800$.\n•قلّص المضاربون مراكزهم من 29.4 مليون أونصة إلى نحو 19.4 مليون.\n•أما صناديق ETF فحافظت على نحو 100 مليون أونصة.\nباع من يتحرك مع الفائدة، وبقي من يحتفظ بالذهب لأسباب أخرى. ولهذا لم يرجع السعر إلى المستوى الذي يتوقعه النموذج القديم عند عائد حقيقي قرب 2.9%، فهو ما زال أعلى منه بكثير.\nهذا لا يعني أن الطريق ممهد. فقد خفّض UBS هدفه لنهاية العام إلى 4,250$، والمراكز قد تتراجع أكثر كما حدث في يونيو.\nالخلاصة أن الذهب لم يعد يُقرأ من شاشة السندات وحدها. ومن لا يزال يقيّمه بأدوات ما قبل 2022 قد يرى الرقم الصحيح ويخطئ في تفسيره."
+      },
+      "summary": {
+        "en": "في الأسواق، السعر هو الخبر، أما هوية المشتري فهي القصة.\nوالذهب هذا العام مثال واضح على ذلك.\nلنبدأ بالقاعدة القديمة. لعقد ونصف، كان المتعاملون يقيّمون الذهب بمعادلة بسيطة: إذا ارتفع العائد الحقيقي الأمريكي هبط الذهب، وإذا انخفض صعد. كانت هذه المعادلة دقيقة إلى حد أن كثيرين توقفوا عن مراجعتها.\nفي 2022 توقفت المعادلة عن العمل. رفع الفيدرالي الفائدة بقوة، وكان يُفترض أن يتراجع الذهب، لكنه واصل الصعود. ومع وصول السعر إلى قرابة 5,600$ في يناير، كانت المعادلة القديمة تحتاج عائداً حقيقياً عند سالب 10% تقريباً لتبرر ذلك السعر، والعائد الفعلي كان قرب 2%.\nما الذي تغيّر؟ تغيّر من يقف على الجانب الآخر من الصفقة. فالبنك المركزي الذي يخفف اعتماده على الدولار يقيس قراره بالمخاطر الجيوسياسية وتركّز الاحتياطيات، ولا يحسب عائد السندات المحمية من التضخم.\nثم جاء هبوط هذا العام ليختبر هذه الفرضية:\n•تراجع السعر إلى نحو 3,800$.\n•قلّص المضاربون مراكزهم من 29.4 مليون أونصة إلى نحو 19.4 مليون.\n•أما صناديق ETF فحافظت على نحو 100 مليون أونصة.\nباع من يتحرك مع الفائدة، وبقي من يحتفظ بالذهب لأسباب أخرى. ولهذا لم يرجع السعر إلى المستوى الذي يتوقعه النموذج القديم عند عائد حقيقي قرب 2.9%، فهو ما زال أعلى منه بكثير.\nهذا لا يعني أن الطريق ممهد. فقد خفّض UBS هدفه لنهاية العام إلى 4,250$، والمراكز قد تتراجع أكثر كما حدث في يونيو.\nالخلاصة أن الذهب لم يعد يُقرأ من شاشة السندات وحدها. ومن لا يزال يقيّمه بأدوات ما قبل 2022 قد يرى الرقم الصحيح ويخطئ في تفسيره.",
+        "ar": "في الأسواق، السعر هو الخبر، أما هوية المشتري فهي القصة.\nوالذهب هذا العام مثال واضح على ذلك.\nلنبدأ بالقاعدة القديمة. لعقد ونصف، كان المتعاملون يقيّمون الذهب بمعادلة بسيطة: إذا ارتفع العائد الحقيقي الأمريكي هبط الذهب، وإذا انخفض صعد. كانت هذه المعادلة دقيقة إلى حد أن كثيرين توقفوا عن مراجعتها.\nفي 2022 توقفت المعادلة عن العمل. رفع الفيدرالي الفائدة بقوة، وكان يُفترض أن يتراجع الذهب، لكنه واصل الصعود. ومع وصول السعر إلى قرابة 5,600$ في يناير، كانت المعادلة القديمة تحتاج عائداً حقيقياً عند سالب 10% تقريباً لتبرر ذلك السعر، والعائد الفعلي كان قرب 2%.\nما الذي تغيّر؟ تغيّر من يقف على الجانب الآخر من الصفقة. فالبنك المركزي الذي يخفف اعتماده على الدولار يقيس قراره بالمخاطر الجيوسياسية وتركّز الاحتياطيات، ولا يحسب عائد السندات المحمية من التضخم.\nثم جاء هبوط هذا العام ليختبر هذه الفرضية:\n•تراجع السعر إلى نحو 3,800$.\n•قلّص المضاربون مراكزهم من 29.4 مليون أونصة إلى نحو 19.4 مليون.\n•أما صناديق ETF فحافظت على نحو 100 مليون أونصة.\nباع من يتحرك مع الفائدة، وبقي من يحتفظ بالذهب لأسباب أخرى. ولهذا لم يرجع السعر إلى المستوى الذي يتوقعه النموذج القديم عند عائد حقيقي قرب 2.9%، فهو ما زال أعلى منه بكثير.\nهذا لا يعني أن الطريق ممهد. فقد خفّض UBS هدفه لنهاية العام إلى 4,250$، والمراكز قد تتراجع أكثر كما حدث في يونيو.\nالخلاصة أن الذهب لم يعد يُقرأ من شاشة السندات وحدها. ومن لا يزال يقيّمه بأدوات ما قبل 2022 قد يرى الرقم الصحيح ويخطئ في تفسيره."
+      },
+      "source": {
+        "name": {
+          "en": "X · @Dr_MokhlesNazer",
+          "ar": "X · @Dr_MokhlesNazer"
+        },
+        "url": "https://x.com/Dr_MokhlesNazer/status/2133577903199674444"
+      },
+      "publishedAt": "2026-12-17T14:59:46Z",
+      "image": "https://pbs.twimg.com/media/HZv9ozuX0AAIAcI.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133575729963036951",
+      "category": "saudi",
+      "title": {
+        "en": "إجراءات حازمة وضوابط صارمة لاستضافة المشاهير والمؤثرين لأغراض تسويقية في المنشآت التجارية:\n\n•الحصول على الموافقات الأمنية والإعلامية قبل استضافة المؤثرين والمعلنين.\n\n• استيفاء الموافقات النظامية قبل دعوة الجمهور لأغراض ترويجية.\n\n•تنظيم الممارسات التسويقية والترويجية\n\n•يهدف لمنع للتجمهر والازدحام.\n\n-",
+        "ar": "إجراءات حازمة وضوابط صارمة لاستضافة المشاهير والمؤثرين لأغراض تسويقية في المنشآت التجارية:\n\n•الحصول على الموافقات الأمنية والإعلامية قبل استضافة المؤثرين والمعلنين.\n\n• استيفاء الموافقات النظامية قبل دعوة الجمهور لأغراض ترويجية.\n\n•تنظيم الممارسات التسويقية والترويجية\n\n•يهدف لمنع للتجمهر والازدحام.\n\n-"
+      },
+      "summary": {
+        "en": "إجراءات حازمة وضوابط صارمة لاستضافة المشاهير والمؤثرين لأغراض تسويقية في المنشآت التجارية:\n\n•الحصول على الموافقات الأمنية والإعلامية قبل استضافة المؤثرين والمعلنين.\n\n• استيفاء الموافقات النظامية قبل دعوة الجمهور لأغراض ترويجية.\n\n•تنظيم الممارسات التسويقية والترويجية\n\n•يهدف لمنع للتجمهر والازدحام.\n\n-",
+        "ar": "إجراءات حازمة وضوابط صارمة لاستضافة المشاهير والمؤثرين لأغراض تسويقية في المنشآت التجارية:\n\n•الحصول على الموافقات الأمنية والإعلامية قبل استضافة المؤثرين والمعلنين.\n\n• استيفاء الموافقات النظامية قبل دعوة الجمهور لأغراض ترويجية.\n\n•تنظيم الممارسات التسويقية والترويجية\n\n•يهدف لمنع للتجمهر والازدحام.\n\n-"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133575729963036951"
+      },
+      "publishedAt": "2026-12-17T14:51:08Z",
+      "image": "https://pbs.twimg.com/media/HZv70ImWIAIzSeT.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133571968368881851",
+      "category": "tech",
+      "title": {
+        "en": "US Commerce Secretary Howard Lutnick says he expects ex-Megaspeed exec Alice Huang and associate Kang Wei to be indicted \"very soon\", but offers few details (@alicia_diaz23 / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "US Commerce Secretary Howard Lutnick says he expects ex-Megaspeed exec Alice Huang and associate Kang Wei to be indicted \"very soon\", but offers few details (@alicia_diaz23 / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "US Commerce Secretary Howard Lutnick says he expects ex-Megaspeed exec Alice Huang and associate Kang Wei to be indicted \"very soon\", but offers few details (@alicia_diaz23 / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "US Commerce Secretary Howard Lutnick says he expects ex-Megaspeed exec Alice Huang and associate Kang Wei to be indicted \"very soon\", but offers few details (@alicia_diaz23 / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133571968368881851"
+      },
+      "publishedAt": "2026-12-17T14:36:11Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133571741284999236",
+      "category": "ai",
+      "title": {
+        "en": "These guys are building a public database of mathematical claims.\n\nYou can use agents to prove or disprove these claims using Lean 4.\n\nBasically, they take research papers, extract individual claims, and connect them to results from other papers.\n\nImagine a paper claims that a particular equation holds for every positive integer.\n\n• You give the problem to a coding agent\n• The agent tries to prove it or find a counterexample\n• It writes its solution in Lean 4 and submits a pull request\n• Lean checks whether the reasoning is mathematically valid\n\nIf the solution passes verification and gets merged, the contributor receives permanent credit. Disproving a claim earns the same credit as proving it.",
+        "ar": "These guys are building a public database of mathematical claims.\n\nYou can use agents to prove or disprove these claims using Lean 4.\n\nBasically, they take research papers, extract individual claims, and connect them to results from other papers.\n\nImagine a paper claims that a particular equation holds for every positive integer.\n\n• You give the problem to a coding agent\n• The agent tries to prove it or find a counterexample\n• It writes its solution in Lean 4 and submits a pull request\n• Lean checks whether the reasoning is mathematically valid\n\nIf the solution passes verification and gets merged, the contributor receives permanent credit. Disproving a claim earns the same credit as proving it."
+      },
+      "summary": {
+        "en": "These guys are building a public database of mathematical claims.\n\nYou can use agents to prove or disprove these claims using Lean 4.\n\nBasically, they take research papers, extract individual claims, and connect them to results from other papers.\n\nImagine a paper claims that a particular equation holds for every positive integer.\n\n• You give the problem to a coding agent\n• The agent tries to prove it or find a counterexample\n• It writes its solution in Lean 4 and submits a pull request\n• Lean checks whether the reasoning is mathematically valid\n\nIf the solution passes verification and gets merged, the contributor receives permanent credit. Disproving a claim earns the same credit as proving it.",
+        "ar": "These guys are building a public database of mathematical claims.\n\nYou can use agents to prove or disprove these claims using Lean 4.\n\nBasically, they take research papers, extract individual claims, and connect them to results from other papers.\n\nImagine a paper claims that a particular equation holds for every positive integer.\n\n• You give the problem to a coding agent\n• The agent tries to prove it or find a counterexample\n• It writes its solution in Lean 4 and submits a pull request\n• Lean checks whether the reasoning is mathematically valid\n\nIf the solution passes verification and gets merged, the contributor receives permanent credit. Disproving a claim earns the same credit as proving it."
+      },
+      "source": {
+        "name": {
+          "en": "X · @svpino",
+          "ar": "X · @svpino"
+        },
+        "url": "https://x.com/svpino/status/2133571741284999236"
+      },
+      "publishedAt": "2026-12-17T14:35:17Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133570985274360144",
+      "category": "tech",
+      "title": {
+        "en": "Circana: US video game spending rose 31% YoY to a record $7.13B in November due to GTA VI, the largest entertainment debut ever, and the Ocarina of Time remake (@vladsavov / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Circana: US video game spending rose 31% YoY to a record $7.13B in November due to GTA VI, the largest entertainment debut ever, and the Ocarina of Time remake (@vladsavov / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Circana: US video game spending rose 31% YoY to a record $7.13B in November due to GTA VI, the largest entertainment debut ever, and the Ocarina of Time remake (@vladsavov / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Circana: US video game spending rose 31% YoY to a record $7.13B in November due to GTA VI, the largest entertainment debut ever, and the Ocarina of Time remake (@vladsavov / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133570985274360144"
+      },
+      "publishedAt": "2026-12-17T14:32:17Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133569440264417533",
+      "category": "sports",
+      "title": {
+        "en": "🚨 Real Madrid lose Raúl Asencio again due to injury as he underwent surgery today on the tibia of his right leg. https://t.co/ERrMq77TYm",
+        "ar": "🚨 Real Madrid lose Raúl Asencio again due to injury as he underwent surgery today on the tibia of his right leg. https://t.co/ERrMq77TYm"
+      },
+      "summary": {
+        "en": "🚨 Real Madrid lose Raúl Asencio again due to injury as he underwent surgery today on the tibia of his right leg. https://t.co/ERrMq77TYm",
+        "ar": "🚨 Real Madrid lose Raúl Asencio again due to injury as he underwent surgery today on the tibia of his right leg. https://t.co/ERrMq77TYm"
+      },
+      "source": {
+        "name": {
+          "en": "X · @FabrizioRomano",
+          "ar": "X · @FabrizioRomano"
+        },
+        "url": "https://x.com/FabrizioRomano/status/2133569440264417533"
+      },
+      "publishedAt": "2026-12-17T14:26:09Z",
+      "image": "https://pbs.twimg.com/media/HZv2GH8WAAARLZL.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133568168756940822",
+      "category": "forwife",
+      "title": {
+        "en": "配合一下我的英语学习🐻 https://t.co/cGUwL0elOH",
+        "ar": "配合一下我的英语学习🐻 https://t.co/cGUwL0elOH"
+      },
+      "summary": {
+        "en": "配合一下我的英语学习🐻 https://t.co/cGUwL0elOH",
+        "ar": "配合一下我的英语学习🐻 https://t.co/cGUwL0elOH"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2133568168756940822"
+      },
+      "publishedAt": "2026-12-17T14:21:05Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133568002834518016/img/0Bwwd3tRI_MI-AOg.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133568002834518016/vid/avc1/1280x720/k0O9y9XRgAjl_2Ah.mp4"
+    },
+    {
+      "id": "s-2133565822509654114",
+      "category": "politics",
+      "title": {
+        "en": "الصومال:\n\nتعيين الإمارات ممثلًا لها في هرجيسا دون موافقة الحكومة الفيدرالية إجراء باطل ولاغٍ، وعليها التراجع عنه فورًا.\n\n- https://t.co/dWtiwP4zdX",
+        "ar": "الصومال:\n\nتعيين الإمارات ممثلًا لها في هرجيسا دون موافقة الحكومة الفيدرالية إجراء باطل ولاغٍ، وعليها التراجع عنه فورًا.\n\n- https://t.co/dWtiwP4zdX"
+      },
+      "summary": {
+        "en": "الصومال:\n\nتعيين الإمارات ممثلًا لها في هرجيسا دون موافقة الحكومة الفيدرالية إجراء باطل ولاغٍ، وعليها التراجع عنه فورًا.\n\n- https://t.co/dWtiwP4zdX",
+        "ar": "الصومال:\n\nتعيين الإمارات ممثلًا لها في هرجيسا دون موافقة الحكومة الفيدرالية إجراء باطل ولاغٍ، وعليها التراجع عنه فورًا.\n\n- https://t.co/dWtiwP4zdX"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133565822509654114"
+      },
+      "publishedAt": "2026-12-17T14:11:46Z",
+      "image": "https://pbs.twimg.com/media/HZvyzN4XgAAnJKd.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133561308997943690",
+      "category": "economy",
+      "title": {
+        "en": "نقلة نوعية في العلاقات السعودية الأمريكية..\n\nتعاون أمريكي سعودي يشمل الرقائق المتقدمة والمعادن الحيوية.\n\n(الخارجية الأمريكية)\n\n- https://t.co/9IozAS86vC",
+        "ar": "نقلة نوعية في العلاقات السعودية الأمريكية..\n\nتعاون أمريكي سعودي يشمل الرقائق المتقدمة والمعادن الحيوية.\n\n(الخارجية الأمريكية)\n\n- https://t.co/9IozAS86vC"
+      },
+      "summary": {
+        "en": "نقلة نوعية في العلاقات السعودية الأمريكية..\n\nتعاون أمريكي سعودي يشمل الرقائق المتقدمة والمعادن الحيوية.\n\n(الخارجية الأمريكية)\n\n- https://t.co/9IozAS86vC",
+        "ar": "نقلة نوعية في العلاقات السعودية الأمريكية..\n\nتعاون أمريكي سعودي يشمل الرقائق المتقدمة والمعادن الحيوية.\n\n(الخارجية الأمريكية)\n\n- https://t.co/9IozAS86vC"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133561308997943690"
+      },
+      "publishedAt": "2026-12-17T13:53:50Z",
+      "image": "https://pbs.twimg.com/media/HZsRL1EWMAAEliI.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133554353458098198",
+      "category": "economy",
+      "title": {
+        "en": "إنجازات عالمية لصندوق الاستثمارات العامة في 2026:\n\n• الأول على مستوى الشرق الأوسط.\n\n• الثاني عالميًا بالمشاركة.\n\n• تحقيق 96% في مؤشر الحوكمة والاستدامة والمرونة.\n\n- https://t.co/uqHP93yjVr",
+        "ar": "إنجازات عالمية لصندوق الاستثمارات العامة في 2026:\n\n• الأول على مستوى الشرق الأوسط.\n\n• الثاني عالميًا بالمشاركة.\n\n• تحقيق 96% في مؤشر الحوكمة والاستدامة والمرونة.\n\n- https://t.co/uqHP93yjVr"
+      },
+      "summary": {
+        "en": "إنجازات عالمية لصندوق الاستثمارات العامة في 2026:\n\n• الأول على مستوى الشرق الأوسط.\n\n• الثاني عالميًا بالمشاركة.\n\n• تحقيق 96% في مؤشر الحوكمة والاستدامة والمرونة.\n\n- https://t.co/uqHP93yjVr",
+        "ar": "إنجازات عالمية لصندوق الاستثمارات العامة في 2026:\n\n• الأول على مستوى الشرق الأوسط.\n\n• الثاني عالميًا بالمشاركة.\n\n• تحقيق 96% في مؤشر الحوكمة والاستدامة والمرونة.\n\n- https://t.co/uqHP93yjVr"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133554353458098198"
+      },
+      "publishedAt": "2026-12-17T13:26:12Z",
+      "image": "https://pbs.twimg.com/media/HZvoX4JWEAEWXJ9.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133551299862110699",
+      "category": "politics",
+      "title": {
+        "en": "وزير الخارجية يصل إلى برلين للمشاركة في اجتماع الرباعية الإقليمية والرباعية الأوروبية:\n\n• المجموعة الرباعية الإقليمية: السعودية، مصر، باكستان، تركيا.\n\n• المجموعة الرباعية الأوروبية: ألمانيا، فرنسا، إيطاليا، بريطانيا.\n\n- https://t.co/HuC5HEPcZw",
+        "ar": "وزير الخارجية يصل إلى برلين للمشاركة في اجتماع الرباعية الإقليمية والرباعية الأوروبية:\n\n• المجموعة الرباعية الإقليمية: السعودية، مصر، باكستان، تركيا.\n\n• المجموعة الرباعية الأوروبية: ألمانيا، فرنسا، إيطاليا، بريطانيا.\n\n- https://t.co/HuC5HEPcZw"
+      },
+      "summary": {
+        "en": "وزير الخارجية يصل إلى برلين للمشاركة في اجتماع الرباعية الإقليمية والرباعية الأوروبية:\n\n• المجموعة الرباعية الإقليمية: السعودية، مصر، باكستان، تركيا.\n\n• المجموعة الرباعية الأوروبية: ألمانيا، فرنسا، إيطاليا، بريطانيا.\n\n- https://t.co/HuC5HEPcZw",
+        "ar": "وزير الخارجية يصل إلى برلين للمشاركة في اجتماع الرباعية الإقليمية والرباعية الأوروبية:\n\n• المجموعة الرباعية الإقليمية: السعودية، مصر، باكستان، تركيا.\n\n• المجموعة الرباعية الأوروبية: ألمانيا، فرنسا، إيطاليا، بريطانيا.\n\n- https://t.co/HuC5HEPcZw"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133551299862110699"
+      },
+      "publishedAt": "2026-12-17T13:14:04Z",
+      "image": "https://pbs.twimg.com/media/HZvllyEWkAAe8-7.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
     {
       "id": "s-2133544750607212976",
       "category": "politics",
