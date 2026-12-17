@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T08:52:01+03:00",
+  "lastUpdated": "2026-12-17T12:54:56+03:00",
   "alerts": [
     {
       "id": "a-2133389043971060193",
@@ -107,6 +107,1120 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-20261217-1300-kitco-live",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,678.90 an ounce, up $22.00 (+0.60%)",
+        "ar": "Gold at $3,678.90 an ounce, up $22.00 (+0.60%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 17 2026 4:53 NY time (last updated 4:52 a.m. EST = 12:52 PM Riyadh): $3,678.90/oz, +22.00 (+0.60%); $118.28/g (+0.71). Day's range 3,652.80–3,687.70. Converted at the 3.75 SAR peg: SAR 13,795.88/oz (+82.50) and SAR 443.55/g.",
+        "ar": "Kitco spot bid, Dec 17 2026 4:53 NY time (last updated 4:52 a.m. EST = 12:52 PM Riyadh): $3,678.90/oz, +22.00 (+0.60%); $118.28/g (+0.71). Day's range 3,652.80–3,687.70. Converted at the 3.75 SAR peg: SAR 13,795.88/oz (+82.50) and SAR 443.55/g."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "Kitco"
+        },
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-17T09:52:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133499971991154896",
+      "category": "economy",
+      "title": {
+        "en": "Morning Bid: Four central banks, three growth scares, but few nervous doves https://t.co/sW04DRSzad",
+        "ar": "Morning Bid: Four central banks, three growth scares, but few nervous doves https://t.co/sW04DRSzad"
+      },
+      "summary": {
+        "en": "Morning Bid: Four central banks, three growth scares, but few nervous doves https://t.co/sW04DRSzad",
+        "ar": "Morning Bid: Four central banks, three growth scares, but few nervous doves https://t.co/sW04DRSzad"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Reuters",
+          "ar": "X · @Reuters"
+        },
+        "url": "https://x.com/Reuters/status/2133499971991154896"
+      },
+      "publishedAt": "2026-12-17T09:50:06Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133499247727358227",
+      "category": "ai",
+      "title": {
+        "en": "NanoRelive\n\nInteractive Video Replay in Real Time\n\npaper: https://t.co/L34rHaaKt0 https://t.co/3ayKBIGK3B",
+        "ar": "NanoRelive\n\nInteractive Video Replay in Real Time\n\npaper: https://t.co/L34rHaaKt0 https://t.co/3ayKBIGK3B"
+      },
+      "summary": {
+        "en": "NanoRelive\n\nInteractive Video Replay in Real Time\n\npaper: https://t.co/L34rHaaKt0 https://t.co/3ayKBIGK3B",
+        "ar": "NanoRelive\n\nInteractive Video Replay in Real Time\n\npaper: https://t.co/L34rHaaKt0 https://t.co/3ayKBIGK3B"
+      },
+      "source": {
+        "name": {
+          "en": "X · @_akhaliq",
+          "ar": "X · @_akhaliq"
+        },
+        "url": "https://x.com/_akhaliq/status/2133499247727358227"
+      },
+      "publishedAt": "2026-12-17T09:47:13Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133499221919895552/img/V38D_RzFx5Ciyp9I.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133499221919895552/vid/avc1/1036x720/k6bIXcBesdZk9i-7.mp4"
+    },
+    {
+      "id": "s-2133499148330508557",
+      "category": "economy",
+      "title": {
+        "en": "📌مؤشر تاسي السعودي يتراجع 3% هذا الأسبوع بضغط من جميع القطاعات مع استمرار ضعف أحجام التداول \n\nالتفاصيل حول أداء المؤشر مع كبير المحللين الماليين في \"الشرق بلومبرغ\"، هشام العياص\n\n🔴 تابعوا الشرق بلومبرغ للمزيد \n\n@HISHAMAYASS \n\n@mohamed_alselti https://t.co/NzL237h1wP",
+        "ar": "📌مؤشر تاسي السعودي يتراجع 3% هذا الأسبوع بضغط من جميع القطاعات مع استمرار ضعف أحجام التداول \n\nالتفاصيل حول أداء المؤشر مع كبير المحللين الماليين في \"الشرق بلومبرغ\"، هشام العياص\n\n🔴 تابعوا الشرق بلومبرغ للمزيد \n\n@HISHAMAYASS \n\n@mohamed_alselti https://t.co/NzL237h1wP"
+      },
+      "summary": {
+        "en": "📌مؤشر تاسي السعودي يتراجع 3% هذا الأسبوع بضغط من جميع القطاعات مع استمرار ضعف أحجام التداول \n\nالتفاصيل حول أداء المؤشر مع كبير المحللين الماليين في \"الشرق بلومبرغ\"، هشام العياص\n\n🔴 تابعوا الشرق بلومبرغ للمزيد \n\n@HISHAMAYASS \n\n@mohamed_alselti https://t.co/NzL237h1wP",
+        "ar": "📌مؤشر تاسي السعودي يتراجع 3% هذا الأسبوع بضغط من جميع القطاعات مع استمرار ضعف أحجام التداول \n\nالتفاصيل حول أداء المؤشر مع كبير المحللين الماليين في \"الشرق بلومبرغ\"، هشام العياص\n\n🔴 تابعوا الشرق بلومبرغ للمزيد \n\n@HISHAMAYASS \n\n@mohamed_alselti https://t.co/NzL237h1wP"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2133499148330508557"
+      },
+      "publishedAt": "2026-12-17T09:46:50Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133499016918843392/img/KzcmkdD8hxazZWbB.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133499016918843392/vid/avc1/1280x720/jptVeMScEfcSwwiK.mp4?tag=16"
+    },
+    {
+      "id": "s-2133498688232436000",
+      "category": "tech",
+      "title": {
+        "en": "أعلنت شركة أوميغا تعرضها لاختراق أدى لتسريب بيانات العملاء الشخصية \n\nالشركة تقول ان الاختراق لم يصل إلى البيانات البنكية لعملائها .. وانها قامت مباشرة بإصلاح الثغرة والقيام بتدابير لعدم تكرارها.\n\nتطالب OMEGA العملاء بتغيير ارقامهم السرية المستخدمة في MyOmega https://t.co/m0Rd489FfT",
+        "ar": "أعلنت شركة أوميغا تعرضها لاختراق أدى لتسريب بيانات العملاء الشخصية \n\nالشركة تقول ان الاختراق لم يصل إلى البيانات البنكية لعملائها .. وانها قامت مباشرة بإصلاح الثغرة والقيام بتدابير لعدم تكرارها.\n\nتطالب OMEGA العملاء بتغيير ارقامهم السرية المستخدمة في MyOmega https://t.co/m0Rd489FfT"
+      },
+      "summary": {
+        "en": "أعلنت شركة أوميغا تعرضها لاختراق أدى لتسريب بيانات العملاء الشخصية \n\nالشركة تقول ان الاختراق لم يصل إلى البيانات البنكية لعملائها .. وانها قامت مباشرة بإصلاح الثغرة والقيام بتدابير لعدم تكرارها.\n\nتطالب OMEGA العملاء بتغيير ارقامهم السرية المستخدمة في MyOmega https://t.co/m0Rd489FfT",
+        "ar": "أعلنت شركة أوميغا تعرضها لاختراق أدى لتسريب بيانات العملاء الشخصية \n\nالشركة تقول ان الاختراق لم يصل إلى البيانات البنكية لعملائها .. وانها قامت مباشرة بإصلاح الثغرة والقيام بتدابير لعدم تكرارها.\n\nتطالب OMEGA العملاء بتغيير ارقامهم السرية المستخدمة في MyOmega https://t.co/m0Rd489FfT"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiAndroid",
+          "ar": "X · @SaudiAndroid"
+        },
+        "url": "https://x.com/SaudiAndroid/status/2133498688232436000"
+      },
+      "publishedAt": "2026-12-17T09:45:00Z",
+      "image": "https://pbs.twimg.com/media/HZuxJ67XEAAxCES.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133497443568558186",
+      "category": "saudi",
+      "title": {
+        "en": "تبقّى 14 يومًا فقط..\n\nيُمنع مزاولة أعمال مشاريع البنية التحتية بمنطقة الرياض إلا للمنشآت الحاصلة على الاعتماد الفني من مركز مشاريع البنية التحتية.",
+        "ar": "تبقّى 14 يومًا فقط..\n\nيُمنع مزاولة أعمال مشاريع البنية التحتية بمنطقة الرياض إلا للمنشآت الحاصلة على الاعتماد الفني من مركز مشاريع البنية التحتية."
+      },
+      "summary": {
+        "en": "تبقّى 14 يومًا فقط..\n\nيُمنع مزاولة أعمال مشاريع البنية التحتية بمنطقة الرياض إلا للمنشآت الحاصلة على الاعتماد الفني من مركز مشاريع البنية التحتية.",
+        "ar": "تبقّى 14 يومًا فقط..\n\nيُمنع مزاولة أعمال مشاريع البنية التحتية بمنطقة الرياض إلا للمنشآت الحاصلة على الاعتماد الفني من مركز مشاريع البنية التحتية."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133497443568558186"
+      },
+      "publishedAt": "2026-12-17T09:40:03Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133497197320671632",
+      "category": "politics",
+      "title": {
+        "en": "عاجل | المكتب الإعلامي الحكومي بغزة: تضرر أكثر من 120,000 أسرة وغرق وتضرر أكثر من 160,000 خيمة في المنخفضات الأخيرة",
+        "ar": "عاجل | المكتب الإعلامي الحكومي بغزة: تضرر أكثر من 120,000 أسرة وغرق وتضرر أكثر من 160,000 خيمة في المنخفضات الأخيرة"
+      },
+      "summary": {
+        "en": "عاجل | المكتب الإعلامي الحكومي بغزة: تضرر أكثر من 120,000 أسرة وغرق وتضرر أكثر من 160,000 خيمة في المنخفضات الأخيرة",
+        "ar": "عاجل | المكتب الإعلامي الحكومي بغزة: تضرر أكثر من 120,000 أسرة وغرق وتضرر أكثر من 160,000 خيمة في المنخفضات الأخيرة"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AJABreaking",
+          "ar": "X · @AJABreaking"
+        },
+        "url": "https://x.com/AJABreaking/status/2133497197320671632"
+      },
+      "publishedAt": "2026-12-17T09:39:04Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133496950054166871",
+      "category": "politics",
+      "title": {
+        "en": "BREAKING: Philippine Vice President Sara Duterte was removed from office and disqualified from holding public office again following her impeachment conviction. Follow our live coverage ➡️ https://t.co/uXU2Hpe1RE https://t.co/UsLP6Cx6QV",
+        "ar": "BREAKING: Philippine Vice President Sara Duterte was removed from office and disqualified from holding public office again following her impeachment conviction. Follow our live coverage ➡️ https://t.co/uXU2Hpe1RE https://t.co/UsLP6Cx6QV"
+      },
+      "summary": {
+        "en": "BREAKING: Philippine Vice President Sara Duterte was removed from office and disqualified from holding public office again following her impeachment conviction. Follow our live coverage ➡️ https://t.co/uXU2Hpe1RE https://t.co/UsLP6Cx6QV",
+        "ar": "BREAKING: Philippine Vice President Sara Duterte was removed from office and disqualified from holding public office again following her impeachment conviction. Follow our live coverage ➡️ https://t.co/uXU2Hpe1RE https://t.co/UsLP6Cx6QV"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Reuters",
+          "ar": "X · @Reuters"
+        },
+        "url": "https://x.com/Reuters/status/2133496950054166871"
+      },
+      "publishedAt": "2026-12-17T09:38:06Z",
+      "image": "https://pbs.twimg.com/media/HZu0Jj7aEAAtSIo.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133496925772976411",
+      "category": "politics",
+      "title": {
+        "en": "- مجلس النواب الأمريكي سيصوت اليوم على قرار تجاوز حق الفيتو الذي استخدمه الرئيس ترامب على قانون الإفراج عن كافة ملفات إبستين. https://t.co/UV6hsNQzTz",
+        "ar": "- مجلس النواب الأمريكي سيصوت اليوم على قرار تجاوز حق الفيتو الذي استخدمه الرئيس ترامب على قانون الإفراج عن كافة ملفات إبستين. https://t.co/UV6hsNQzTz"
+      },
+      "summary": {
+        "en": "- مجلس النواب الأمريكي سيصوت اليوم على قرار تجاوز حق الفيتو الذي استخدمه الرئيس ترامب على قانون الإفراج عن كافة ملفات إبستين. https://t.co/UV6hsNQzTz",
+        "ar": "- مجلس النواب الأمريكي سيصوت اليوم على قرار تجاوز حق الفيتو الذي استخدمه الرئيس ترامب على قانون الإفراج عن كافة ملفات إبستين. https://t.co/UV6hsNQzTz"
+      },
+      "source": {
+        "name": {
+          "en": "X · @mfu46",
+          "ar": "X · @mfu46"
+        },
+        "url": "https://x.com/mfu46/status/2133496925772976411"
+      },
+      "publishedAt": "2026-12-17T09:38:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133496855053173149",
+      "category": "forwife",
+      "title": {
+        "en": "when you’re both each other’s peace >>> https://t.co/rkYT6ltCJK",
+        "ar": "when you’re both each other’s peace >>> https://t.co/rkYT6ltCJK"
+      },
+      "summary": {
+        "en": "when you’re both each other’s peace >>> https://t.co/rkYT6ltCJK",
+        "ar": "when you’re both each other’s peace >>> https://t.co/rkYT6ltCJK"
+      },
+      "source": {
+        "name": {
+          "en": "X · @nayreeves70",
+          "ar": "X · @nayreeves70"
+        },
+        "url": "https://x.com/nayreeves70/status/2133496855053173149"
+      },
+      "publishedAt": "2026-12-17T09:37:43Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133496665755549696/img/Z-TGhC4pxrTFYkUy.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133496665755549696/vid/avc1/720x1268/3UCHCLB7Kr-DFXQX.mp4"
+    },
+    {
+      "id": "s-2133495178388185509",
+      "category": "politics",
+      "title": {
+        "en": "الجيش الإيراني: نستعد لخوض حرب تتجاوز حدود المنطقة  \n#العربية https://t.co/Yp9IYAMiSv",
+        "ar": "الجيش الإيراني: نستعد لخوض حرب تتجاوز حدود المنطقة  \n#العربية https://t.co/Yp9IYAMiSv"
+      },
+      "summary": {
+        "en": "الجيش الإيراني: نستعد لخوض حرب تتجاوز حدود المنطقة  \n#العربية https://t.co/Yp9IYAMiSv",
+        "ar": "الجيش الإيراني: نستعد لخوض حرب تتجاوز حدود المنطقة  \n#العربية https://t.co/Yp9IYAMiSv"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya",
+          "ar": "X · @AlArabiya"
+        },
+        "url": "https://x.com/AlArabiya/status/2133495178388185509"
+      },
+      "publishedAt": "2026-12-17T09:31:03Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133495151263703040/img/6MoXe3PFEYrE48Bh.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133495151263703040/vid/avc1/608x1080/DsRL3I1NfKqeHExf.mp4?tag=16"
+    },
+    {
+      "id": "s-2133494933797359652",
+      "category": "economy",
+      "title": {
+        "en": "Asian stocks rally as AI trades roar back, central banks loom https://t.co/E6waUnI5VA",
+        "ar": "Asian stocks rally as AI trades roar back, central banks loom https://t.co/E6waUnI5VA"
+      },
+      "summary": {
+        "en": "Asian stocks rally as AI trades roar back, central banks loom https://t.co/E6waUnI5VA",
+        "ar": "Asian stocks rally as AI trades roar back, central banks loom https://t.co/E6waUnI5VA"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Reuters",
+          "ar": "X · @Reuters"
+        },
+        "url": "https://x.com/Reuters/status/2133494933797359652"
+      },
+      "publishedAt": "2026-12-17T09:30:05Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133494913123639534",
+      "category": "politics",
+      "title": {
+        "en": "4 سفن تعرضت لهجمات خلال يوم واحد.. صحيفة \"وول ستريت جورنال\": إيران توسّع نطاق استهدافاتها البحرية لتشمل خليج عُمان وأقصى أطراف الخليج العربي قرب العراق لعرقلة شحنات النفط \n\n #العربية https://t.co/qJco4NyDIQ",
+        "ar": "4 سفن تعرضت لهجمات خلال يوم واحد.. صحيفة \"وول ستريت جورنال\": إيران توسّع نطاق استهدافاتها البحرية لتشمل خليج عُمان وأقصى أطراف الخليج العربي قرب العراق لعرقلة شحنات النفط \n\n #العربية https://t.co/qJco4NyDIQ"
+      },
+      "summary": {
+        "en": "4 سفن تعرضت لهجمات خلال يوم واحد.. صحيفة \"وول ستريت جورنال\": إيران توسّع نطاق استهدافاتها البحرية لتشمل خليج عُمان وأقصى أطراف الخليج العربي قرب العراق لعرقلة شحنات النفط \n\n #العربية https://t.co/qJco4NyDIQ",
+        "ar": "4 سفن تعرضت لهجمات خلال يوم واحد.. صحيفة \"وول ستريت جورنال\": إيران توسّع نطاق استهدافاتها البحرية لتشمل خليج عُمان وأقصى أطراف الخليج العربي قرب العراق لعرقلة شحنات النفط \n\n #العربية https://t.co/qJco4NyDIQ"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya",
+          "ar": "X · @AlArabiya"
+        },
+        "url": "https://x.com/AlArabiya/status/2133494913123639534"
+      },
+      "publishedAt": "2026-12-17T09:30:00Z",
+      "image": "https://pbs.twimg.com/media/HZumSTEXQAAhiQz.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133494816906355028",
+      "category": "ai",
+      "title": {
+        "en": "الرئيس التنفيذي لشركة \"هيوماين\"، طارق أمين لـ\"الشرق بلومبرغ\": \n\n-نعمل على 7 مجمعات ضخمة للذكاء الاصطناعي في السعودية، ونستعد لافتتاح أولها، على مساحة تعادل ثلث مانهاتن، في الربع الأول من 2027\n\n- تسلمنا أرض المشروع في 15 مارس الماضي\n\n تابعوا الشرق بلومبرغ للمزيد https://t.co/sv0VSk05J3",
+        "ar": "الرئيس التنفيذي لشركة \"هيوماين\"، طارق أمين لـ\"الشرق بلومبرغ\": \n\n-نعمل على 7 مجمعات ضخمة للذكاء الاصطناعي في السعودية، ونستعد لافتتاح أولها، على مساحة تعادل ثلث مانهاتن، في الربع الأول من 2027\n\n- تسلمنا أرض المشروع في 15 مارس الماضي\n\n تابعوا الشرق بلومبرغ للمزيد https://t.co/sv0VSk05J3"
+      },
+      "summary": {
+        "en": "الرئيس التنفيذي لشركة \"هيوماين\"، طارق أمين لـ\"الشرق بلومبرغ\": \n\n-نعمل على 7 مجمعات ضخمة للذكاء الاصطناعي في السعودية، ونستعد لافتتاح أولها، على مساحة تعادل ثلث مانهاتن، في الربع الأول من 2027\n\n- تسلمنا أرض المشروع في 15 مارس الماضي\n\n تابعوا الشرق بلومبرغ للمزيد https://t.co/sv0VSk05J3",
+        "ar": "الرئيس التنفيذي لشركة \"هيوماين\"، طارق أمين لـ\"الشرق بلومبرغ\": \n\n-نعمل على 7 مجمعات ضخمة للذكاء الاصطناعي في السعودية، ونستعد لافتتاح أولها، على مساحة تعادل ثلث مانهاتن، في الربع الأول من 2027\n\n- تسلمنا أرض المشروع في 15 مارس الماضي\n\n تابعوا الشرق بلومبرغ للمزيد https://t.co/sv0VSk05J3"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AsharqBusiness",
+          "ar": "X · @AsharqBusiness"
+        },
+        "url": "https://x.com/AsharqBusiness/status/2133494816906355028"
+      },
+      "publishedAt": "2026-12-17T09:29:37Z",
+      "image": "https://pbs.twimg.com/media/HZuyMAtWEAAmxG-.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133493186001539150",
+      "category": "economy",
+      "title": {
+        "en": "أظهر رصد لـ أرقام، تسجيل عدد من الأسهم المدرجة في السوق السعودي أدنى مستوياتها خلال 52 أسبوعاً، خلال تداولات اليوم الخميس.\n\n لمزيد من التفاصيل: https://t.co/cDs2NAX9VV https://t.co/jivztqf3rP",
+        "ar": "أظهر رصد لـ أرقام، تسجيل عدد من الأسهم المدرجة في السوق السعودي أدنى مستوياتها خلال 52 أسبوعاً، خلال تداولات اليوم الخميس.\n\n لمزيد من التفاصيل: https://t.co/cDs2NAX9VV https://t.co/jivztqf3rP"
+      },
+      "summary": {
+        "en": "أظهر رصد لـ أرقام، تسجيل عدد من الأسهم المدرجة في السوق السعودي أدنى مستوياتها خلال 52 أسبوعاً، خلال تداولات اليوم الخميس.\n\n لمزيد من التفاصيل: https://t.co/cDs2NAX9VV https://t.co/jivztqf3rP",
+        "ar": "أظهر رصد لـ أرقام، تسجيل عدد من الأسهم المدرجة في السوق السعودي أدنى مستوياتها خلال 52 أسبوعاً، خلال تداولات اليوم الخميس.\n\n لمزيد من التفاصيل: https://t.co/cDs2NAX9VV https://t.co/jivztqf3rP"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Argaam",
+          "ar": "X · @Argaam"
+        },
+        "url": "https://x.com/Argaam/status/2133493186001539150"
+      },
+      "publishedAt": "2026-12-17T09:23:08Z",
+      "image": "https://pbs.twimg.com/media/HZuwv01XoAAKI9L.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133492382662357499",
+      "category": "saudi",
+      "title": {
+        "en": "أجواء شرق #مكه_الان https://t.co/pkqseWTwWr",
+        "ar": "أجواء شرق #مكه_الان https://t.co/pkqseWTwWr"
+      },
+      "summary": {
+        "en": "أجواء شرق #مكه_الان https://t.co/pkqseWTwWr",
+        "ar": "أجواء شرق #مكه_الان https://t.co/pkqseWTwWr"
+      },
+      "source": {
+        "name": {
+          "en": "X · @saudiweathergr",
+          "ar": "X · @saudiweathergr"
+        },
+        "url": "https://x.com/saudiweathergr/status/2133492382662357499"
+      },
+      "publishedAt": "2026-12-17T09:19:57Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133492181717409792/img/CFcZ08Muy4XxxhAs.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133492181717409792/vid/avc1/474x850/ambDQRfJbLx0mfcb.mp4"
+    },
+    {
+      "id": "s-2133491298787086611",
+      "category": "tech",
+      "title": {
+        "en": "موقع RTINGS المتخصص في الشاشات يقول ان LG تتلاعب في نتائج الاختبارات !!\n\nشاشات LG فيها أكواد تتعرف على أنماط الإختبارات وتفعّل تحسينات خاصة لتحسين النتائج .. وظهر معهم هذا التلاعب اثناء إختبار إهتزاز الصورة و توازن اللون الأبيض.\n\nشركة إل جي نفت الموضوع وأكدت أن الأكواد المكتشفة صممت لتحسين جودة الصورة بشكل عام، وليس لخداع مواقع الاختبارات.\nوأعلنت الشركة انها إصدار تحديث يضمن تطبيق نفس التحسينات أثناء المشاهدة اليومية.",
+        "ar": "موقع RTINGS المتخصص في الشاشات يقول ان LG تتلاعب في نتائج الاختبارات !!\n\nشاشات LG فيها أكواد تتعرف على أنماط الإختبارات وتفعّل تحسينات خاصة لتحسين النتائج .. وظهر معهم هذا التلاعب اثناء إختبار إهتزاز الصورة و توازن اللون الأبيض.\n\nشركة إل جي نفت الموضوع وأكدت أن الأكواد المكتشفة صممت لتحسين جودة الصورة بشكل عام، وليس لخداع مواقع الاختبارات.\nوأعلنت الشركة انها إصدار تحديث يضمن تطبيق نفس التحسينات أثناء المشاهدة اليومية."
+      },
+      "summary": {
+        "en": "موقع RTINGS المتخصص في الشاشات يقول ان LG تتلاعب في نتائج الاختبارات !!\n\nشاشات LG فيها أكواد تتعرف على أنماط الإختبارات وتفعّل تحسينات خاصة لتحسين النتائج .. وظهر معهم هذا التلاعب اثناء إختبار إهتزاز الصورة و توازن اللون الأبيض.\n\nشركة إل جي نفت الموضوع وأكدت أن الأكواد المكتشفة صممت لتحسين جودة الصورة بشكل عام، وليس لخداع مواقع الاختبارات.\nوأعلنت الشركة انها إصدار تحديث يضمن تطبيق نفس التحسينات أثناء المشاهدة اليومية.",
+        "ar": "موقع RTINGS المتخصص في الشاشات يقول ان LG تتلاعب في نتائج الاختبارات !!\n\nشاشات LG فيها أكواد تتعرف على أنماط الإختبارات وتفعّل تحسينات خاصة لتحسين النتائج .. وظهر معهم هذا التلاعب اثناء إختبار إهتزاز الصورة و توازن اللون الأبيض.\n\nشركة إل جي نفت الموضوع وأكدت أن الأكواد المكتشفة صممت لتحسين جودة الصورة بشكل عام، وليس لخداع مواقع الاختبارات.\nوأعلنت الشركة انها إصدار تحديث يضمن تطبيق نفس التحسينات أثناء المشاهدة اليومية."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiAndroid",
+          "ar": "X · @SaudiAndroid"
+        },
+        "url": "https://x.com/SaudiAndroid/status/2133491298787086611"
+      },
+      "publishedAt": "2026-12-17T09:15:38Z",
+      "image": "https://pbs.twimg.com/media/HZuuopLXEAAiuKe.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133485829959917855",
+      "category": "saudi",
+      "title": {
+        "en": "لأول مرة في تاريخ السعودية..\n\nالصحة القابضة تعلن اكتمال إجراءات المرحلة الأخيرة من انتقال منسوبي وزارة الصحة إلى التجمعات الصحية:\n\n• أكثر من 160 ألف موظف وموظفة تشملهم المرحلة الثالثة والأخيرة.\n\n• نسبة قبول عروض الانتقال تجاوزت 99%.\n\n• بدء الانتقال الفعلي في يناير 2027.\n\n• استكمال إجراءات الانتقال في جميع التجمعات الصحية الـ20 بالمملكة.\n\n• فصل مسؤولية تقديم الخدمات الصحية عن مسؤولية تنظيم القطاع والإشراف عليه.\n\n• تتولى الصحة القابضة تقديم الرعاية الصحية الشاملة والمتكاملة.\n\n• تواصل وزارة الصحة دورها في رسم السياسات الصحية وتنظيم القطاع والإشراف والرقابة عليه.\n\n• تصبح الصحة القابضة إحدى أكبر منظومات تقديم الرعاية الصحية المتكاملة في العالم مع اكتمال الانتقال.\n\nمنظومة الصحة القابضة بالأرقام:\n\n• 20 تجمعًا صحيًا.\n\n• أكثر من 300 ألف موظف وموظفة.\n\n• 2,784 منشأة صحية.\n\n• 313 مستشفى.\n\n• 2,471 مركزًا صحيًا.\n\n• 64,917 سريرًا.\n\nمراحل الانتقال خلال عام 2026:\n\n• يناير: أكثر من 62 ألف موظف وموظفة في 3 تجمعات صحية.\n\n• يوليو: أكثر من 68 ألف موظف وموظفة في 7 تجمعات صحية.\n\n• ديسمبر: اكتمال إجراءات قبول عروض انتقال أكثر من 160 ألف موظف وموظفة في 10 تجمعات صحية.\n\nضمانات وإجراءات الانتقال:\n\n• حفظ الحقوق المالية والوظيفية للموظفين والموظفات.\n\n• ضمان استمرارية تقديم الخدمات الصحية للمستفيدين.\n\n• استكمال المتطلبات التنظيمية والتشغيلية.\n\n• تهيئة بيئات العمل.\n\n• تنفيذ الإجراءات وفق الأطر النظامية المعتمدة وقرار مجلس الوزراء رقم 616.\n\n-",
+        "ar": "لأول مرة في تاريخ السعودية..\n\nالصحة القابضة تعلن اكتمال إجراءات المرحلة الأخيرة من انتقال منسوبي وزارة الصحة إلى التجمعات الصحية:\n\n• أكثر من 160 ألف موظف وموظفة تشملهم المرحلة الثالثة والأخيرة.\n\n• نسبة قبول عروض الانتقال تجاوزت 99%.\n\n• بدء الانتقال الفعلي في يناير 2027.\n\n• استكمال إجراءات الانتقال في جميع التجمعات الصحية الـ20 بالمملكة.\n\n• فصل مسؤولية تقديم الخدمات الصحية عن مسؤولية تنظيم القطاع والإشراف عليه.\n\n• تتولى الصحة القابضة تقديم الرعاية الصحية الشاملة والمتكاملة.\n\n• تواصل وزارة الصحة دورها في رسم السياسات الصحية وتنظيم القطاع والإشراف والرقابة عليه.\n\n• تصبح الصحة القابضة إحدى أكبر منظومات تقديم الرعاية الصحية المتكاملة في العالم مع اكتمال الانتقال.\n\nمنظومة الصحة القابضة بالأرقام:\n\n• 20 تجمعًا صحيًا.\n\n• أكثر من 300 ألف موظف وموظفة.\n\n• 2,784 منشأة صحية.\n\n• 313 مستشفى.\n\n• 2,471 مركزًا صحيًا.\n\n• 64,917 سريرًا.\n\nمراحل الانتقال خلال عام 2026:\n\n• يناير: أكثر من 62 ألف موظف وموظفة في 3 تجمعات صحية.\n\n• يوليو: أكثر من 68 ألف موظف وموظفة في 7 تجمعات صحية.\n\n• ديسمبر: اكتمال إجراءات قبول عروض انتقال أكثر من 160 ألف موظف وموظفة في 10 تجمعات صحية.\n\nضمانات وإجراءات الانتقال:\n\n• حفظ الحقوق المالية والوظيفية للموظفين والموظفات.\n\n• ضمان استمرارية تقديم الخدمات الصحية للمستفيدين.\n\n• استكمال المتطلبات التنظيمية والتشغيلية.\n\n• تهيئة بيئات العمل.\n\n• تنفيذ الإجراءات وفق الأطر النظامية المعتمدة وقرار مجلس الوزراء رقم 616.\n\n-"
+      },
+      "summary": {
+        "en": "لأول مرة في تاريخ السعودية..\n\nالصحة القابضة تعلن اكتمال إجراءات المرحلة الأخيرة من انتقال منسوبي وزارة الصحة إلى التجمعات الصحية:\n\n• أكثر من 160 ألف موظف وموظفة تشملهم المرحلة الثالثة والأخيرة.\n\n• نسبة قبول عروض الانتقال تجاوزت 99%.\n\n• بدء الانتقال الفعلي في يناير 2027.\n\n• استكمال إجراءات الانتقال في جميع التجمعات الصحية الـ20 بالمملكة.\n\n• فصل مسؤولية تقديم الخدمات الصحية عن مسؤولية تنظيم القطاع والإشراف عليه.\n\n• تتولى الصحة القابضة تقديم الرعاية الصحية الشاملة والمتكاملة.\n\n• تواصل وزارة الصحة دورها في رسم السياسات الصحية وتنظيم القطاع والإشراف والرقابة عليه.\n\n• تصبح الصحة القابضة إحدى أكبر منظومات تقديم الرعاية الصحية المتكاملة في العالم مع اكتمال الانتقال.\n\nمنظومة الصحة القابضة بالأرقام:\n\n• 20 تجمعًا صحيًا.\n\n• أكثر من 300 ألف موظف وموظفة.\n\n• 2,784 منشأة صحية.\n\n• 313 مستشفى.\n\n• 2,471 مركزًا صحيًا.\n\n• 64,917 سريرًا.\n\nمراحل الانتقال خلال عام 2026:\n\n• يناير: أكثر من 62 ألف موظف وموظفة في 3 تجمعات صحية.\n\n• يوليو: أكثر من 68 ألف موظف وموظفة في 7 تجمعات صحية.\n\n• ديسمبر: اكتمال إجراءات قبول عروض انتقال أكثر من 160 ألف موظف وموظفة في 10 تجمعات صحية.\n\nضمانات وإجراءات الانتقال:\n\n• حفظ الحقوق المالية والوظيفية للموظفين والموظفات.\n\n• ضمان استمرارية تقديم الخدمات الصحية للمستفيدين.\n\n• استكمال المتطلبات التنظيمية والتشغيلية.\n\n• تهيئة بيئات العمل.\n\n• تنفيذ الإجراءات وفق الأطر النظامية المعتمدة وقرار مجلس الوزراء رقم 616.\n\n-",
+        "ar": "لأول مرة في تاريخ السعودية..\n\nالصحة القابضة تعلن اكتمال إجراءات المرحلة الأخيرة من انتقال منسوبي وزارة الصحة إلى التجمعات الصحية:\n\n• أكثر من 160 ألف موظف وموظفة تشملهم المرحلة الثالثة والأخيرة.\n\n• نسبة قبول عروض الانتقال تجاوزت 99%.\n\n• بدء الانتقال الفعلي في يناير 2027.\n\n• استكمال إجراءات الانتقال في جميع التجمعات الصحية الـ20 بالمملكة.\n\n• فصل مسؤولية تقديم الخدمات الصحية عن مسؤولية تنظيم القطاع والإشراف عليه.\n\n• تتولى الصحة القابضة تقديم الرعاية الصحية الشاملة والمتكاملة.\n\n• تواصل وزارة الصحة دورها في رسم السياسات الصحية وتنظيم القطاع والإشراف والرقابة عليه.\n\n• تصبح الصحة القابضة إحدى أكبر منظومات تقديم الرعاية الصحية المتكاملة في العالم مع اكتمال الانتقال.\n\nمنظومة الصحة القابضة بالأرقام:\n\n• 20 تجمعًا صحيًا.\n\n• أكثر من 300 ألف موظف وموظفة.\n\n• 2,784 منشأة صحية.\n\n• 313 مستشفى.\n\n• 2,471 مركزًا صحيًا.\n\n• 64,917 سريرًا.\n\nمراحل الانتقال خلال عام 2026:\n\n• يناير: أكثر من 62 ألف موظف وموظفة في 3 تجمعات صحية.\n\n• يوليو: أكثر من 68 ألف موظف وموظفة في 7 تجمعات صحية.\n\n• ديسمبر: اكتمال إجراءات قبول عروض انتقال أكثر من 160 ألف موظف وموظفة في 10 تجمعات صحية.\n\nضمانات وإجراءات الانتقال:\n\n• حفظ الحقوق المالية والوظيفية للموظفين والموظفات.\n\n• ضمان استمرارية تقديم الخدمات الصحية للمستفيدين.\n\n• استكمال المتطلبات التنظيمية والتشغيلية.\n\n• تهيئة بيئات العمل.\n\n• تنفيذ الإجراءات وفق الأطر النظامية المعتمدة وقرار مجلس الوزراء رقم 616.\n\n-"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133485829959917855"
+      },
+      "publishedAt": "2026-12-17T08:53:54Z",
+      "image": "https://pbs.twimg.com/media/HZuqDKxWgAAvodm.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133485114265125257",
+      "category": "tech",
+      "title": {
+        "en": "Microsoft says an internal security scan triggered a dormant bug that caused Sunday's Azure outage, disrupting flights, school software, and business apps (@toddbishop / GeekWire)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Microsoft says an internal security scan triggered a dormant bug that caused Sunday's Azure outage, disrupting flights, school software, and business apps (@toddbishop / GeekWire)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Microsoft says an internal security scan triggered a dormant bug that caused Sunday's Azure outage, disrupting flights, school software, and business apps (@toddbishop / GeekWire)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Microsoft says an internal security scan triggered a dormant bug that caused Sunday's Azure outage, disrupting flights, school software, and business apps (@toddbishop / GeekWire)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133485114265125257"
+      },
+      "publishedAt": "2026-12-17T08:51:04Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133484846274240513",
+      "category": "sports",
+      "title": {
+        "en": "🚨 José Mourinho confirms he doesn’t want any exit in January: “Let’s just wait until January 31st passes…\n\n…and then we can start talking about the summer transfer window”. 🔥 https://t.co/drE2iXslY8",
+        "ar": "🚨 José Mourinho confirms he doesn’t want any exit in January: “Let’s just wait until January 31st passes…\n\n…and then we can start talking about the summer transfer window”. 🔥 https://t.co/drE2iXslY8"
+      },
+      "summary": {
+        "en": "🚨 José Mourinho confirms he doesn’t want any exit in January: “Let’s just wait until January 31st passes…\n\n…and then we can start talking about the summer transfer window”. 🔥 https://t.co/drE2iXslY8",
+        "ar": "🚨 José Mourinho confirms he doesn’t want any exit in January: “Let’s just wait until January 31st passes…\n\n…and then we can start talking about the summer transfer window”. 🔥 https://t.co/drE2iXslY8"
+      },
+      "source": {
+        "name": {
+          "en": "X · @FabrizioRomano",
+          "ar": "X · @FabrizioRomano"
+        },
+        "url": "https://x.com/FabrizioRomano/status/2133484846274240513"
+      },
+      "publishedAt": "2026-12-17T08:50:00Z",
+      "image": "https://pbs.twimg.com/media/HZtW0VXWgAAcQxq.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133483562414506494",
+      "category": "tech",
+      "title": {
+        "en": "قوقل وضعت جدار حماية على نتائج البحث !!\n\nتطلب Google الان تسجيل الدخول لتصفح المزيد من النتائج في محرك البحث!!\n\nلو بحثت عن أي شيء تقدر تتصفح اول 3 صفحات من النتائج فقط بدون تسجيل دخول .. إذا تحتاج نتائج أكثر لازم تسجل دخولك. https://t.co/wqBOIHuyHU",
+        "ar": "قوقل وضعت جدار حماية على نتائج البحث !!\n\nتطلب Google الان تسجيل الدخول لتصفح المزيد من النتائج في محرك البحث!!\n\nلو بحثت عن أي شيء تقدر تتصفح اول 3 صفحات من النتائج فقط بدون تسجيل دخول .. إذا تحتاج نتائج أكثر لازم تسجل دخولك. https://t.co/wqBOIHuyHU"
+      },
+      "summary": {
+        "en": "قوقل وضعت جدار حماية على نتائج البحث !!\n\nتطلب Google الان تسجيل الدخول لتصفح المزيد من النتائج في محرك البحث!!\n\nلو بحثت عن أي شيء تقدر تتصفح اول 3 صفحات من النتائج فقط بدون تسجيل دخول .. إذا تحتاج نتائج أكثر لازم تسجل دخولك. https://t.co/wqBOIHuyHU",
+        "ar": "قوقل وضعت جدار حماية على نتائج البحث !!\n\nتطلب Google الان تسجيل الدخول لتصفح المزيد من النتائج في محرك البحث!!\n\nلو بحثت عن أي شيء تقدر تتصفح اول 3 صفحات من النتائج فقط بدون تسجيل دخول .. إذا تحتاج نتائج أكثر لازم تسجل دخولك. https://t.co/wqBOIHuyHU"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiAndroid",
+          "ar": "X · @SaudiAndroid"
+        },
+        "url": "https://x.com/SaudiAndroid/status/2133483562414506494"
+      },
+      "publishedAt": "2026-12-17T08:44:54Z",
+      "image": "https://pbs.twimg.com/media/HZunem4WcAEk2tu.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133483115586650396",
+      "category": "politics",
+      "title": {
+        "en": "السعودية تقف بجانب سوريا في مواجهة الاعتداءات الإسرائيلية:\n\n• إدانة واستنكار شديدان لاستمرار التوغلات والانتهاكات الإسرائيلية في سوريا.\n\n• إدانة القصف المدفعي الإسرائيلي الذي استهدف منشأة تابعة لقوة الأمم المتحدة لمراقبة فض الاشتباك «أوندوف» جنوبي سوريا، وأسفر عن سقوط قتلى ومصابين من أفراد القوة الأممية.\n\n• الرفض القاطع للانتهاكات الإسرائيلية التي تمس سيادة سوريا وسلامة أراضيها.\n\n• رفض استهداف قوات حفظ السلام التابعة للأمم المتحدة أو تعريض سلامة أفرادها للخطر.\n\n• التشديد على ضرورة توفير الحماية لبعثات الأمم المتحدة ومنشآتها وضمان سلامة أفرادها، وفقًا للقانون الدولي والقانون الدولي الإنساني.\n\n-",
+        "ar": "السعودية تقف بجانب سوريا في مواجهة الاعتداءات الإسرائيلية:\n\n• إدانة واستنكار شديدان لاستمرار التوغلات والانتهاكات الإسرائيلية في سوريا.\n\n• إدانة القصف المدفعي الإسرائيلي الذي استهدف منشأة تابعة لقوة الأمم المتحدة لمراقبة فض الاشتباك «أوندوف» جنوبي سوريا، وأسفر عن سقوط قتلى ومصابين من أفراد القوة الأممية.\n\n• الرفض القاطع للانتهاكات الإسرائيلية التي تمس سيادة سوريا وسلامة أراضيها.\n\n• رفض استهداف قوات حفظ السلام التابعة للأمم المتحدة أو تعريض سلامة أفرادها للخطر.\n\n• التشديد على ضرورة توفير الحماية لبعثات الأمم المتحدة ومنشآتها وضمان سلامة أفرادها، وفقًا للقانون الدولي والقانون الدولي الإنساني.\n\n-"
+      },
+      "summary": {
+        "en": "السعودية تقف بجانب سوريا في مواجهة الاعتداءات الإسرائيلية:\n\n• إدانة واستنكار شديدان لاستمرار التوغلات والانتهاكات الإسرائيلية في سوريا.\n\n• إدانة القصف المدفعي الإسرائيلي الذي استهدف منشأة تابعة لقوة الأمم المتحدة لمراقبة فض الاشتباك «أوندوف» جنوبي سوريا، وأسفر عن سقوط قتلى ومصابين من أفراد القوة الأممية.\n\n• الرفض القاطع للانتهاكات الإسرائيلية التي تمس سيادة سوريا وسلامة أراضيها.\n\n• رفض استهداف قوات حفظ السلام التابعة للأمم المتحدة أو تعريض سلامة أفرادها للخطر.\n\n• التشديد على ضرورة توفير الحماية لبعثات الأمم المتحدة ومنشآتها وضمان سلامة أفرادها، وفقًا للقانون الدولي والقانون الدولي الإنساني.\n\n-",
+        "ar": "السعودية تقف بجانب سوريا في مواجهة الاعتداءات الإسرائيلية:\n\n• إدانة واستنكار شديدان لاستمرار التوغلات والانتهاكات الإسرائيلية في سوريا.\n\n• إدانة القصف المدفعي الإسرائيلي الذي استهدف منشأة تابعة لقوة الأمم المتحدة لمراقبة فض الاشتباك «أوندوف» جنوبي سوريا، وأسفر عن سقوط قتلى ومصابين من أفراد القوة الأممية.\n\n• الرفض القاطع للانتهاكات الإسرائيلية التي تمس سيادة سوريا وسلامة أراضيها.\n\n• رفض استهداف قوات حفظ السلام التابعة للأمم المتحدة أو تعريض سلامة أفرادها للخطر.\n\n• التشديد على ضرورة توفير الحماية لبعثات الأمم المتحدة ومنشآتها وضمان سلامة أفرادها، وفقًا للقانون الدولي والقانون الدولي الإنساني.\n\n-"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133483115586650396"
+      },
+      "publishedAt": "2026-12-17T08:43:07Z",
+      "image": "https://pbs.twimg.com/media/HZunlPBWUAAOii-.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133478246444568879",
+      "category": "sports",
+      "title": {
+        "en": "قرعة دور الـ16 من #دوري_أبطال_آسيا2 تضع ممثل الوطن @AltaawounFC في مواجهة نادي أركاداغ التركمانستاني.\n\nأمنياتنا لممثلنا بالتوفيق 🇸🇦🔝\n\n#الوطن_معكم https://t.co/zRlHUybFw3",
+        "ar": "قرعة دور الـ16 من #دوري_أبطال_آسيا2 تضع ممثل الوطن @AltaawounFC في مواجهة نادي أركاداغ التركمانستاني.\n\nأمنياتنا لممثلنا بالتوفيق 🇸🇦🔝\n\n#الوطن_معكم https://t.co/zRlHUybFw3"
+      },
+      "summary": {
+        "en": "قرعة دور الـ16 من #دوري_أبطال_آسيا2 تضع ممثل الوطن @AltaawounFC في مواجهة نادي أركاداغ التركمانستاني.\n\nأمنياتنا لممثلنا بالتوفيق 🇸🇦🔝\n\n#الوطن_معكم https://t.co/zRlHUybFw3",
+        "ar": "قرعة دور الـ16 من #دوري_أبطال_آسيا2 تضع ممثل الوطن @AltaawounFC في مواجهة نادي أركاداغ التركمانستاني.\n\nأمنياتنا لممثلنا بالتوفيق 🇸🇦🔝\n\n#الوطن_معكم https://t.co/zRlHUybFw3"
+      },
+      "source": {
+        "name": {
+          "en": "X · @saudiFF",
+          "ar": "X · @saudiFF"
+        },
+        "url": "https://x.com/saudiFF/status/2133478246444568879"
+      },
+      "publishedAt": "2026-12-17T08:23:46Z",
+      "image": "https://pbs.twimg.com/media/HZujJsIWUAAXpij.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133476935128736205",
+      "category": "forwife",
+      "title": {
+        "en": "honestly, there's something so sweet about a naturally affectionate man. always reaching for your hand, pulling you closer, can't even walk past you without touching you somehow😫❤️",
+        "ar": "honestly, there's something so sweet about a naturally affectionate man. always reaching for your hand, pulling you closer, can't even walk past you without touching you somehow😫❤️"
+      },
+      "summary": {
+        "en": "honestly, there's something so sweet about a naturally affectionate man. always reaching for your hand, pulling you closer, can't even walk past you without touching you somehow😫❤️",
+        "ar": "honestly, there's something so sweet about a naturally affectionate man. always reaching for your hand, pulling you closer, can't even walk past you without touching you somehow😫❤️"
+      },
+      "source": {
+        "name": {
+          "en": "X · @nayreeves70",
+          "ar": "X · @nayreeves70"
+        },
+        "url": "https://x.com/nayreeves70/status/2133476935128736205"
+      },
+      "publishedAt": "2026-12-17T08:18:34Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133213828871561504",
+      "category": "forwife",
+      "title": {
+        "en": "情人节礼物，一次性满足“金、银、花、露”。 https://t.co/jLcI92fO7f",
+        "ar": "情人节礼物，一次性满足“金、银、花、露”。 https://t.co/jLcI92fO7f"
+      },
+      "summary": {
+        "en": "情人节礼物，一次性满足“金、银、花、露”。 https://t.co/jLcI92fO7f",
+        "ar": "情人节礼物，一次性满足“金、银、花、露”。 https://t.co/jLcI92fO7f"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2133213828871561504"
+      },
+      "publishedAt": "2026-12-16T14:53:04Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133213755341156352/img/gvn2DUg0qDujn9ea.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133213755341156352/vid/avc1/1280x720/gTlvG2To7o1EisBT.mp4"
+    },
+    {
+      "id": "s-2133178647729037402",
+      "category": "forwife",
+      "title": {
+        "en": "休想动我的小蛋糕🍰 https://t.co/WBdtnE6MnD",
+        "ar": "休想动我的小蛋糕🍰 https://t.co/WBdtnE6MnD"
+      },
+      "summary": {
+        "en": "休想动我的小蛋糕🍰 https://t.co/WBdtnE6MnD",
+        "ar": "休想动我的小蛋糕🍰 https://t.co/WBdtnE6MnD"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2133178647729037402"
+      },
+      "publishedAt": "2026-12-16T12:33:16Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133178615806210048/img/rsJGYrQzDxux1Un_.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133178615806210048/vid/avc1/960x720/2yB2e6dEnVeZYeU5.mp4"
+    },
+    {
+      "id": "s-2133467639452496289",
+      "category": "ai",
+      "title": {
+        "en": "A historian details using Claude Fable to find a previously unknown 1593 lawsuit against Shakespeare, by testing hundreds of spellings in garbled OCR records (@resobscura / Res Obscura)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "A historian details using Claude Fable to find a previously unknown 1593 lawsuit against Shakespeare, by testing hundreds of spellings in garbled OCR records (@resobscura / Res Obscura)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "A historian details using Claude Fable to find a previously unknown 1593 lawsuit against Shakespeare, by testing hundreds of spellings in garbled OCR records (@resobscura / Res Obscura)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "A historian details using Claude Fable to find a previously unknown 1593 lawsuit against Shakespeare, by testing hundreds of spellings in garbled OCR records (@resobscura / Res Obscura)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133467639452496289"
+      },
+      "publishedAt": "2026-12-17T07:41:37Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133465856831074452",
+      "category": "saudi",
+      "title": {
+        "en": "⠀\nقرار رسمي: \n\nمنع المنحدرات أمام المنازل 🚨🚨\n\nبدء تطبيق منع إنشاء المنحدرات (الرامبات) أمام المنازل لعد أسباب:\n\nإعاقة الحركة المرورية\n\nعرقلة حركة المشاة\n\nتشويه المشهد الحضري\n\nالتأثير على سلامة مستخدمي الطريق\n\nالمصدر @vipsaudi01 https://t.co/Zg4MK8ljWx",
+        "ar": "⠀\nقرار رسمي: \n\nمنع المنحدرات أمام المنازل 🚨🚨\n\nبدء تطبيق منع إنشاء المنحدرات (الرامبات) أمام المنازل لعد أسباب:\n\nإعاقة الحركة المرورية\n\nعرقلة حركة المشاة\n\nتشويه المشهد الحضري\n\nالتأثير على سلامة مستخدمي الطريق\n\nالمصدر @vipsaudi01 https://t.co/Zg4MK8ljWx"
+      },
+      "summary": {
+        "en": "⠀\nقرار رسمي: \n\nمنع المنحدرات أمام المنازل 🚨🚨\n\nبدء تطبيق منع إنشاء المنحدرات (الرامبات) أمام المنازل لعد أسباب:\n\nإعاقة الحركة المرورية\n\nعرقلة حركة المشاة\n\nتشويه المشهد الحضري\n\nالتأثير على سلامة مستخدمي الطريق\n\nالمصدر @vipsaudi01 https://t.co/Zg4MK8ljWx",
+        "ar": "⠀\nقرار رسمي: \n\nمنع المنحدرات أمام المنازل 🚨🚨\n\nبدء تطبيق منع إنشاء المنحدرات (الرامبات) أمام المنازل لعد أسباب:\n\nإعاقة الحركة المرورية\n\nعرقلة حركة المشاة\n\nتشويه المشهد الحضري\n\nالتأثير على سلامة مستخدمي الطريق\n\nالمصدر @vipsaudi01 https://t.co/Zg4MK8ljWx"
+      },
+      "source": {
+        "name": {
+          "en": "X · @saudiweathergr",
+          "ar": "X · @saudiweathergr"
+        },
+        "url": "https://x.com/saudiweathergr/status/2133465856831074452"
+      },
+      "publishedAt": "2026-12-17T07:34:32Z",
+      "image": "https://pbs.twimg.com/media/HZuX4cSWQAAOuHc.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133464998366282074",
+      "category": "ai",
+      "title": {
+        "en": "Interviews with representatives of 21 hacking groups reveal that 14 groups used AI for hacking, as AI makes cyberattacks more efficient by automating tasks (New York Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Interviews with representatives of 21 hacking groups reveal that 14 groups used AI for hacking, as AI makes cyberattacks more efficient by automating tasks (New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Interviews with representatives of 21 hacking groups reveal that 14 groups used AI for hacking, as AI makes cyberattacks more efficient by automating tasks (New York Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Interviews with representatives of 21 hacking groups reveal that 14 groups used AI for hacking, as AI makes cyberattacks more efficient by automating tasks (New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133464998366282074"
+      },
+      "publishedAt": "2026-12-17T07:31:08Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133462472204132601",
+      "category": "ai",
+      "title": {
+        "en": "In sworn statements in a lawsuit by four US state AGs, former OpenAI and Anthropic researchers accuse both companies of compromising safety to stay competitive (@rebeccabellan / TechCrunch)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "In sworn statements in a lawsuit by four US state AGs, former OpenAI and Anthropic researchers accuse both companies of compromising safety to stay competitive (@rebeccabellan / TechCrunch)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "In sworn statements in a lawsuit by four US state AGs, former OpenAI and Anthropic researchers accuse both companies of compromising safety to stay competitive (@rebeccabellan / TechCrunch)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "In sworn statements in a lawsuit by four US state AGs, former OpenAI and Anthropic researchers accuse both companies of compromising safety to stay competitive (@rebeccabellan / TechCrunch)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133462472204132601"
+      },
+      "publishedAt": "2026-12-17T07:21:05Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133461203477516447",
+      "category": "tech",
+      "title": {
+        "en": "Sources: Intel is working with Japan's Toray to improve chip substrate production quality, a key constraint on Intel's ability to expand chip packaging capacity (@chengtingfang / Nikkei Asia)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Sources: Intel is working with Japan's Toray to improve chip substrate production quality, a key constraint on Intel's ability to expand chip packaging capacity (@chengtingfang / Nikkei Asia)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Sources: Intel is working with Japan's Toray to improve chip substrate production quality, a key constraint on Intel's ability to expand chip packaging capacity (@chengtingfang / Nikkei Asia)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Sources: Intel is working with Japan's Toray to improve chip substrate production quality, a key constraint on Intel's ability to expand chip packaging capacity (@chengtingfang / Nikkei Asia)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133461203477516447"
+      },
+      "publishedAt": "2026-12-17T07:16:03Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133451130923581645",
+      "category": "ai",
+      "title": {
+        "en": "As of Feb. 1, Google will require third-party AI agents to use its MCP servers to access Workspace and cap \"Google Technical Information\" retention at 30 days (@aamirsidd94 / Android Authority)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "As of Feb. 1, Google will require third-party AI agents to use its MCP servers to access Workspace and cap \"Google Technical Information\" retention at 30 days (@aamirsidd94 / Android Authority)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "As of Feb. 1, Google will require third-party AI agents to use its MCP servers to access Workspace and cap \"Google Technical Information\" retention at 30 days (@aamirsidd94 / Android Authority)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "As of Feb. 1, Google will require third-party AI agents to use its MCP servers to access Workspace and cap \"Google Technical Information\" retention at 30 days (@aamirsidd94 / Android Authority)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133451130923581645"
+      },
+      "publishedAt": "2026-12-17T06:36:01Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
     {
       "id": "s-2133439632033419533",
       "category": "politics",
