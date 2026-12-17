@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T12:54:56+03:00",
+  "lastUpdated": "2026-12-17T15:49:20+03:00",
   "alerts": [
     {
       "id": "a-2133389043971060193",
@@ -107,6 +107,1011 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-2133544750607212976",
+      "category": "politics",
+      "title": {
+        "en": "China agreed to allow further flows of arms components to be shipped to the Tehran-backed Houthis in Yemen in return for safe passage for oil tankers through the Red Sea https://t.co/JFvn77n7qD",
+        "ar": "China agreed to allow further flows of arms components to be shipped to the Tehran-backed Houthis in Yemen in return for safe passage for oil tankers through the Red Sea https://t.co/JFvn77n7qD"
+      },
+      "summary": {
+        "en": "China agreed to allow further flows of arms components to be shipped to the Tehran-backed Houthis in Yemen in return for safe passage for oil tankers through the Red Sea https://t.co/JFvn77n7qD",
+        "ar": "China agreed to allow further flows of arms components to be shipped to the Tehran-backed Houthis in Yemen in return for safe passage for oil tankers through the Red Sea https://t.co/JFvn77n7qD"
+      },
+      "source": {
+        "name": {
+          "en": "X · @business",
+          "ar": "X · @business"
+        },
+        "url": "https://x.com/business/status/2133544750607212976"
+      },
+      "publishedAt": "2026-12-17T12:48:02Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-20261217-1600-kitco-live",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,681.60 an ounce, up $24.70 (+0.68%)",
+        "ar": "Gold at $3,681.60 an ounce, up $24.70 (+0.68%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 17 2026 7:46 NY time (last updated 7:45 a.m. EST = 3:45 PM Riyadh): $3,681.60/oz, +24.70 (+0.68%); $118.37/g (+0.79). Day's range 3,652.80–3,689.90. Converted at the 3.75 SAR peg: SAR 13,806.00/oz (+92.63) and SAR 443.89/g.",
+        "ar": "Kitco spot bid, Dec 17 2026 7:46 NY time (last updated 7:45 a.m. EST = 3:45 PM Riyadh): $3,681.60/oz, +24.70 (+0.68%); $118.37/g (+0.79). Day's range 3,652.80–3,689.90. Converted at the 3.75 SAR peg: SAR 13,806.00/oz (+92.63) and SAR 443.89/g."
+      },
+      "source": {
+        "name": {
+          "en": "Kitco",
+          "ar": "Kitco"
+        },
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-17T12:46:00Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133544022132117726",
+      "category": "economy",
+      "title": {
+        "en": "Bank of England wrong-foots investors by holding rates but could move in February https://t.co/SAzppyiNxY",
+        "ar": "Bank of England wrong-foots investors by holding rates but could move in February https://t.co/SAzppyiNxY"
+      },
+      "summary": {
+        "en": "Bank of England wrong-foots investors by holding rates but could move in February https://t.co/SAzppyiNxY",
+        "ar": "Bank of England wrong-foots investors by holding rates but could move in February https://t.co/SAzppyiNxY"
+      },
+      "source": {
+        "name": {
+          "en": "X · @ReutersBiz",
+          "ar": "X · @ReutersBiz"
+        },
+        "url": "https://x.com/ReutersBiz/status/2133544022132117726"
+      },
+      "publishedAt": "2026-12-17T12:45:08Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133543558615327108",
+      "category": "politics",
+      "title": {
+        "en": "غارة جوية تستهدف مواقع الحوثيين في تبة الجعوانية شمال مدينة تعز.",
+        "ar": "غارة جوية تستهدف مواقع الحوثيين في تبة الجعوانية شمال مدينة تعز."
+      },
+      "summary": {
+        "en": "غارة جوية تستهدف مواقع الحوثيين في تبة الجعوانية شمال مدينة تعز.",
+        "ar": "غارة جوية تستهدف مواقع الحوثيين في تبة الجعوانية شمال مدينة تعز."
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133543558615327108"
+      },
+      "publishedAt": "2026-12-17T12:43:18Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133543056926290352",
+      "category": "economy",
+      "title": {
+        "en": "الأسهم السعودية تحقق أفضل أداء يومي خلال ديسمبر رغم تراجع معظم الشركات بينما قيم التداول ترتفع بـ29% عن الجلسة السابقة مسجلة 4.1 مليار ريال بالتزامن مع تغيرات مؤشرات فوتسي-راسيل\n \n🟠 المؤشر يقل 15.2% عن القمة السنوية ويرتفع 4.9% عن القاع\n🟠 مكرر الربحية 14 مرة بينما مكرر https://t.co/ULPGRyRxL3",
+        "ar": "الأسهم السعودية تحقق أفضل أداء يومي خلال ديسمبر رغم تراجع معظم الشركات بينما قيم التداول ترتفع بـ29% عن الجلسة السابقة مسجلة 4.1 مليار ريال بالتزامن مع تغيرات مؤشرات فوتسي-راسيل\n \n🟠 المؤشر يقل 15.2% عن القمة السنوية ويرتفع 4.9% عن القاع\n🟠 مكرر الربحية 14 مرة بينما مكرر https://t.co/ULPGRyRxL3"
+      },
+      "summary": {
+        "en": "الأسهم السعودية تحقق أفضل أداء يومي خلال ديسمبر رغم تراجع معظم الشركات بينما قيم التداول ترتفع بـ29% عن الجلسة السابقة مسجلة 4.1 مليار ريال بالتزامن مع تغيرات مؤشرات فوتسي-راسيل\n \n🟠 المؤشر يقل 15.2% عن القمة السنوية ويرتفع 4.9% عن القاع\n🟠 مكرر الربحية 14 مرة بينما مكرر https://t.co/ULPGRyRxL3",
+        "ar": "الأسهم السعودية تحقق أفضل أداء يومي خلال ديسمبر رغم تراجع معظم الشركات بينما قيم التداول ترتفع بـ29% عن الجلسة السابقة مسجلة 4.1 مليار ريال بالتزامن مع تغيرات مؤشرات فوتسي-راسيل\n \n🟠 المؤشر يقل 15.2% عن القمة السنوية ويرتفع 4.9% عن القاع\n🟠 مكرر الربحية 14 مرة بينما مكرر https://t.co/ULPGRyRxL3"
+      },
+      "source": {
+        "name": {
+          "en": "X · @aleqtisadiah",
+          "ar": "X · @aleqtisadiah"
+        },
+        "url": "https://x.com/aleqtisadiah/status/2133543056926290352"
+      },
+      "publishedAt": "2026-12-17T12:41:18Z",
+      "image": "https://pbs.twimg.com/media/HZvd6oHWYAA9VEe.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133540496563970512",
+      "category": "tech",
+      "title": {
+        "en": "Citizen Lab says a now-patched zero-click exploit targeted WeChat and Weixin's Android apps via friend requests, linking it to Israeli spyware company Candiru (Wired)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Citizen Lab says a now-patched zero-click exploit targeted WeChat and Weixin's Android apps via friend requests, linking it to Israeli spyware company Candiru (Wired)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Citizen Lab says a now-patched zero-click exploit targeted WeChat and Weixin's Android apps via friend requests, linking it to Israeli spyware company Candiru (Wired)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Citizen Lab says a now-patched zero-click exploit targeted WeChat and Weixin's Android apps via friend requests, linking it to Israeli spyware company Candiru (Wired)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133540496563970512"
+      },
+      "publishedAt": "2026-12-17T12:31:08Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133539693660676276",
+      "category": "politics",
+      "title": {
+        "en": "جهاز مكافحة الإرهاب العراقي يضبط 3 مستودعات تضم 181 مسيرة ومعدات قتالية في أطراف بغداد #العربية_عاجل",
+        "ar": "جهاز مكافحة الإرهاب العراقي يضبط 3 مستودعات تضم 181 مسيرة ومعدات قتالية في أطراف بغداد #العربية_عاجل"
+      },
+      "summary": {
+        "en": "جهاز مكافحة الإرهاب العراقي يضبط 3 مستودعات تضم 181 مسيرة ومعدات قتالية في أطراف بغداد #العربية_عاجل",
+        "ar": "جهاز مكافحة الإرهاب العراقي يضبط 3 مستودعات تضم 181 مسيرة ومعدات قتالية في أطراف بغداد #العربية_عاجل"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya_Brk",
+          "ar": "X · @AlArabiya_Brk"
+        },
+        "url": "https://x.com/AlArabiya_Brk/status/2133539693660676276"
+      },
+      "publishedAt": "2026-12-17T12:27:56Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133539459744641082",
+      "category": "tech",
+      "title": {
+        "en": "Taiwanese media: ~100 Nvidia chips were stolen from Foxconn subsidiary Ingrasys' factory and sold into Hong Kong and China, with 10+ people allegedly involved (@wenyee_lee / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Taiwanese media: ~100 Nvidia chips were stolen from Foxconn subsidiary Ingrasys' factory and sold into Hong Kong and China, with 10+ people allegedly involved (@wenyee_lee / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Taiwanese media: ~100 Nvidia chips were stolen from Foxconn subsidiary Ingrasys' factory and sold into Hong Kong and China, with 10+ people allegedly involved (@wenyee_lee / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Taiwanese media: ~100 Nvidia chips were stolen from Foxconn subsidiary Ingrasys' factory and sold into Hong Kong and China, with 10+ people allegedly involved (@wenyee_lee / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133539459744641082"
+      },
+      "publishedAt": "2026-12-17T12:27:01Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133539299991634315",
+      "category": "politics",
+      "title": {
+        "en": "بوتين: احتمال نشوب صراع عالمي يتزايد #العربية_عاجل",
+        "ar": "بوتين: احتمال نشوب صراع عالمي يتزايد #العربية_عاجل"
+      },
+      "summary": {
+        "en": "بوتين: احتمال نشوب صراع عالمي يتزايد #العربية_عاجل",
+        "ar": "بوتين: احتمال نشوب صراع عالمي يتزايد #العربية_عاجل"
+      },
+      "source": {
+        "name": {
+          "en": "X · @AlArabiya_Brk",
+          "ar": "X · @AlArabiya_Brk"
+        },
+        "url": "https://x.com/AlArabiya_Brk/status/2133539299991634315"
+      },
+      "publishedAt": "2026-12-17T12:26:23Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133537898997961117",
+      "category": "ai",
+      "title": {
+        "en": "🚨 Someone used OpenAI Skydive to reverse engineer OpenAI Skydive.\n\n30 minutes later, they had an open-source alternative.\n\nMeet Freefall: you talk, it sees your screen and acts before you finish talking.\n\nWorks with any model. MIT licensed. 22K+ stars in days.\n\nhttps://t.co/Z54TGQYBnb",
+        "ar": "🚨 Someone used OpenAI Skydive to reverse engineer OpenAI Skydive.\n\n30 minutes later, they had an open-source alternative.\n\nMeet Freefall: you talk, it sees your screen and acts before you finish talking.\n\nWorks with any model. MIT licensed. 22K+ stars in days.\n\nhttps://t.co/Z54TGQYBnb"
+      },
+      "summary": {
+        "en": "🚨 Someone used OpenAI Skydive to reverse engineer OpenAI Skydive.\n\n30 minutes later, they had an open-source alternative.\n\nMeet Freefall: you talk, it sees your screen and acts before you finish talking.\n\nWorks with any model. MIT licensed. 22K+ stars in days.\n\nhttps://t.co/Z54TGQYBnb",
+        "ar": "🚨 Someone used OpenAI Skydive to reverse engineer OpenAI Skydive.\n\n30 minutes later, they had an open-source alternative.\n\nMeet Freefall: you talk, it sees your screen and acts before you finish talking.\n\nWorks with any model. MIT licensed. 22K+ stars in days.\n\nhttps://t.co/Z54TGQYBnb"
+      },
+      "source": {
+        "name": {
+          "en": "X · @charliejhills",
+          "ar": "X · @charliejhills"
+        },
+        "url": "https://x.com/charliejhills/status/2133537898997961117"
+      },
+      "publishedAt": "2026-12-17T12:20:48Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133537838260183041/img/1Ns7PRVIctolBbjw.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133537838260183041/vid/avc1/1280x720/HBU4uSf0vJyAg50B.mp4"
+    },
+    {
+      "id": "s-2133535737912184959",
+      "category": "saudi",
+      "title": {
+        "en": "بتكلفة تبلغ نحو 100 مليون ريال.. \n\nالأحد القادم بدء تنفيذ مشروع محطة قطار سار بالزلفي.\n\n- https://t.co/ykUK83Dtk2",
+        "ar": "بتكلفة تبلغ نحو 100 مليون ريال.. \n\nالأحد القادم بدء تنفيذ مشروع محطة قطار سار بالزلفي.\n\n- https://t.co/ykUK83Dtk2"
+      },
+      "summary": {
+        "en": "بتكلفة تبلغ نحو 100 مليون ريال.. \n\nالأحد القادم بدء تنفيذ مشروع محطة قطار سار بالزلفي.\n\n- https://t.co/ykUK83Dtk2",
+        "ar": "بتكلفة تبلغ نحو 100 مليون ريال.. \n\nالأحد القادم بدء تنفيذ مشروع محطة قطار سار بالزلفي.\n\n- https://t.co/ykUK83Dtk2"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133535737912184959"
+      },
+      "publishedAt": "2026-12-17T12:12:13Z",
+      "image": "https://pbs.twimg.com/media/HZvXcULWUAAFkSM.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133535349196329127",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\nعااااااااااااااااااااااااااااااااااااااااااااااااااااااااجل — غارديان :\n\nمانشستر يونايتد يريد التعاقد مع مدافع #النصر سيماكان \n\nعلى سبيل الإعارة مع خيار الشراء مقابل 45 مليون باوند!!!💰\n\nسيماكان يريد الانتقال!!!💣\n\n😱😱😱😱😱😱😱😱😱😱😱😱😱😱😱 https://t.co/mf4dxKf9IE",
+        "ar": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\nعااااااااااااااااااااااااااااااااااااااااااااااااااااااااجل — غارديان :\n\nمانشستر يونايتد يريد التعاقد مع مدافع #النصر سيماكان \n\nعلى سبيل الإعارة مع خيار الشراء مقابل 45 مليون باوند!!!💰\n\nسيماكان يريد الانتقال!!!💣\n\n😱😱😱😱😱😱😱😱😱😱😱😱😱😱😱 https://t.co/mf4dxKf9IE"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\nعااااااااااااااااااااااااااااااااااااااااااااااااااااااااجل — غارديان :\n\nمانشستر يونايتد يريد التعاقد مع مدافع #النصر سيماكان \n\nعلى سبيل الإعارة مع خيار الشراء مقابل 45 مليون باوند!!!💰\n\nسيماكان يريد الانتقال!!!💣\n\n😱😱😱😱😱😱😱😱😱😱😱😱😱😱😱 https://t.co/mf4dxKf9IE",
+        "ar": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\nعااااااااااااااااااااااااااااااااااااااااااااااااااااااااجل — غارديان :\n\nمانشستر يونايتد يريد التعاقد مع مدافع #النصر سيماكان \n\nعلى سبيل الإعارة مع خيار الشراء مقابل 45 مليون باوند!!!💰\n\nسيماكان يريد الانتقال!!!💣\n\n😱😱😱😱😱😱😱😱😱😱😱😱😱😱😱 https://t.co/mf4dxKf9IE"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2133535349196329127"
+      },
+      "publishedAt": "2026-12-17T12:10:41Z",
+      "image": "https://pbs.twimg.com/media/HZvXDUQXAAEI2Kb.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133532666771173470",
+      "category": "tech",
+      "title": {
+        "en": "🚨 إضافات ألعاب Bethesda متاحة الآن رسمياً عبر خدمة Xbox Game Pass على الكونسول والحاسب الشخصي! 🔥💚\n\nأبرز الإضافات والتوسعات المتوفرة ضمن الخدمة:\n▫️ DOOM Eternal: توسعتا The Ancient Gods (الجزء الأول والثاني) وتذكرة العام الأول (لفئة Essential).\n\n▫️ Starfield: توسعة Shattered Space (للكونسول والحاسب – لفئة Premium).\n\n▫️ Wolfenstein II: تذكرة الموسم The Freedom Chronicles (لفئة Premium).\n\n▫️ Prey: توسعة Mooncrash (لفئة Premium).\n▫️ The Evil Within: تذكرة الموسم (للكونسول – لفئة Premium).\n\n▫️ RAGE: إضافتا The Scorchers وWasteland Sewer Missions (لـ Xbox 360 – لفئة Premium).\n\nأي إضافة منها ستكون وجهتك الأولى؟ 👀",
+        "ar": "🚨 إضافات ألعاب Bethesda متاحة الآن رسمياً عبر خدمة Xbox Game Pass على الكونسول والحاسب الشخصي! 🔥💚\n\nأبرز الإضافات والتوسعات المتوفرة ضمن الخدمة:\n▫️ DOOM Eternal: توسعتا The Ancient Gods (الجزء الأول والثاني) وتذكرة العام الأول (لفئة Essential).\n\n▫️ Starfield: توسعة Shattered Space (للكونسول والحاسب – لفئة Premium).\n\n▫️ Wolfenstein II: تذكرة الموسم The Freedom Chronicles (لفئة Premium).\n\n▫️ Prey: توسعة Mooncrash (لفئة Premium).\n▫️ The Evil Within: تذكرة الموسم (للكونسول – لفئة Premium).\n\n▫️ RAGE: إضافتا The Scorchers وWasteland Sewer Missions (لـ Xbox 360 – لفئة Premium).\n\nأي إضافة منها ستكون وجهتك الأولى؟ 👀"
+      },
+      "summary": {
+        "en": "🚨 إضافات ألعاب Bethesda متاحة الآن رسمياً عبر خدمة Xbox Game Pass على الكونسول والحاسب الشخصي! 🔥💚\n\nأبرز الإضافات والتوسعات المتوفرة ضمن الخدمة:\n▫️ DOOM Eternal: توسعتا The Ancient Gods (الجزء الأول والثاني) وتذكرة العام الأول (لفئة Essential).\n\n▫️ Starfield: توسعة Shattered Space (للكونسول والحاسب – لفئة Premium).\n\n▫️ Wolfenstein II: تذكرة الموسم The Freedom Chronicles (لفئة Premium).\n\n▫️ Prey: توسعة Mooncrash (لفئة Premium).\n▫️ The Evil Within: تذكرة الموسم (للكونسول – لفئة Premium).\n\n▫️ RAGE: إضافتا The Scorchers وWasteland Sewer Missions (لـ Xbox 360 – لفئة Premium).\n\nأي إضافة منها ستكون وجهتك الأولى؟ 👀",
+        "ar": "🚨 إضافات ألعاب Bethesda متاحة الآن رسمياً عبر خدمة Xbox Game Pass على الكونسول والحاسب الشخصي! 🔥💚\n\nأبرز الإضافات والتوسعات المتوفرة ضمن الخدمة:\n▫️ DOOM Eternal: توسعتا The Ancient Gods (الجزء الأول والثاني) وتذكرة العام الأول (لفئة Essential).\n\n▫️ Starfield: توسعة Shattered Space (للكونسول والحاسب – لفئة Premium).\n\n▫️ Wolfenstein II: تذكرة الموسم The Freedom Chronicles (لفئة Premium).\n\n▫️ Prey: توسعة Mooncrash (لفئة Premium).\n▫️ The Evil Within: تذكرة الموسم (للكونسول – لفئة Premium).\n\n▫️ RAGE: إضافتا The Scorchers وWasteland Sewer Missions (لـ Xbox 360 – لفئة Premium).\n\nأي إضافة منها ستكون وجهتك الأولى؟ 👀"
+      },
+      "source": {
+        "name": {
+          "en": "X · @XboxArabs",
+          "ar": "X · @XboxArabs"
+        },
+        "url": "https://x.com/XboxArabs/status/2133532666771173470"
+      },
+      "publishedAt": "2026-12-17T12:00:01Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133445831000723457/img/o_Yfx6mV_xDvXVRh.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133445831000723457/vid/avc1/1080x712/70GytATQFXtfifTG.mp4"
+    },
+    {
+      "id": "s-2133531369464590452",
+      "category": "politics",
+      "title": {
+        "en": "عاجل..\n\nخادم الحرمين الشريفين وولي العهد يوجهان بتقديم دعم تنموي عاجل لأهالي تعز:\n\n• توفير 300 ألف لتر من المياه يوميًا لمدة 3 أشهر كمرحلة أولى.\n\n• استفادة نحو 53 ألف نسمة في مديريات القاهرة وصالة والمظفر.\n\n• مضاعفة عدد نقاط توزيع المياه من 50 إلى 100 نقطة.\n\n• تشغيل صهاريج نقل المياه لتسهيل وصولها إلى الأهالي.\n\n• توفير 500 ألف لتر من الديزل للمؤسسات الحكومية والمرافق الصحية.\n\n• تسليم 117 ألف لتر من الديزل، واستكمال إيصال الكميات المتبقية تباعًا.\n\n• تخفيف الأعباء المعيشية عن الأهالي وضمان استمرارية الخدمات الأساسية.\n\n• تنفيذ الدعم بالتعاون مع الحكومة اليمنية والتنسيق مع السلطة المحلية في تعز.\n\n• تقديم الدعم عبر البرنامج السعودي لتنمية وإعمار اليمن.\n\n-",
+        "ar": "عاجل..\n\nخادم الحرمين الشريفين وولي العهد يوجهان بتقديم دعم تنموي عاجل لأهالي تعز:\n\n• توفير 300 ألف لتر من المياه يوميًا لمدة 3 أشهر كمرحلة أولى.\n\n• استفادة نحو 53 ألف نسمة في مديريات القاهرة وصالة والمظفر.\n\n• مضاعفة عدد نقاط توزيع المياه من 50 إلى 100 نقطة.\n\n• تشغيل صهاريج نقل المياه لتسهيل وصولها إلى الأهالي.\n\n• توفير 500 ألف لتر من الديزل للمؤسسات الحكومية والمرافق الصحية.\n\n• تسليم 117 ألف لتر من الديزل، واستكمال إيصال الكميات المتبقية تباعًا.\n\n• تخفيف الأعباء المعيشية عن الأهالي وضمان استمرارية الخدمات الأساسية.\n\n• تنفيذ الدعم بالتعاون مع الحكومة اليمنية والتنسيق مع السلطة المحلية في تعز.\n\n• تقديم الدعم عبر البرنامج السعودي لتنمية وإعمار اليمن.\n\n-"
+      },
+      "summary": {
+        "en": "عاجل..\n\nخادم الحرمين الشريفين وولي العهد يوجهان بتقديم دعم تنموي عاجل لأهالي تعز:\n\n• توفير 300 ألف لتر من المياه يوميًا لمدة 3 أشهر كمرحلة أولى.\n\n• استفادة نحو 53 ألف نسمة في مديريات القاهرة وصالة والمظفر.\n\n• مضاعفة عدد نقاط توزيع المياه من 50 إلى 100 نقطة.\n\n• تشغيل صهاريج نقل المياه لتسهيل وصولها إلى الأهالي.\n\n• توفير 500 ألف لتر من الديزل للمؤسسات الحكومية والمرافق الصحية.\n\n• تسليم 117 ألف لتر من الديزل، واستكمال إيصال الكميات المتبقية تباعًا.\n\n• تخفيف الأعباء المعيشية عن الأهالي وضمان استمرارية الخدمات الأساسية.\n\n• تنفيذ الدعم بالتعاون مع الحكومة اليمنية والتنسيق مع السلطة المحلية في تعز.\n\n• تقديم الدعم عبر البرنامج السعودي لتنمية وإعمار اليمن.\n\n-",
+        "ar": "عاجل..\n\nخادم الحرمين الشريفين وولي العهد يوجهان بتقديم دعم تنموي عاجل لأهالي تعز:\n\n• توفير 300 ألف لتر من المياه يوميًا لمدة 3 أشهر كمرحلة أولى.\n\n• استفادة نحو 53 ألف نسمة في مديريات القاهرة وصالة والمظفر.\n\n• مضاعفة عدد نقاط توزيع المياه من 50 إلى 100 نقطة.\n\n• تشغيل صهاريج نقل المياه لتسهيل وصولها إلى الأهالي.\n\n• توفير 500 ألف لتر من الديزل للمؤسسات الحكومية والمرافق الصحية.\n\n• تسليم 117 ألف لتر من الديزل، واستكمال إيصال الكميات المتبقية تباعًا.\n\n• تخفيف الأعباء المعيشية عن الأهالي وضمان استمرارية الخدمات الأساسية.\n\n• تنفيذ الدعم بالتعاون مع الحكومة اليمنية والتنسيق مع السلطة المحلية في تعز.\n\n• تقديم الدعم عبر البرنامج السعودي لتنمية وإعمار اليمن.\n\n-"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133531369464590452"
+      },
+      "publishedAt": "2026-12-17T11:54:52Z",
+      "image": "https://pbs.twimg.com/media/HZvTd9EWIAANgk2.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133525515130794335",
+      "category": "ai",
+      "title": {
+        "en": "Sony, Warner, Universal, and India's T-Series seek to overturn an Indian judge's July interim ruling that OpenAI training on copyrighted material is permissible (@adityakalra / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Sony, Warner, Universal, and India's T-Series seek to overturn an Indian judge's July interim ruling that OpenAI training on copyrighted material is permissible (@adityakalra / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Sony, Warner, Universal, and India's T-Series seek to overturn an Indian judge's July interim ruling that OpenAI training on copyrighted material is permissible (@adityakalra / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Sony, Warner, Universal, and India's T-Series seek to overturn an Indian judge's July interim ruling that OpenAI training on copyrighted material is permissible (@adityakalra / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133525515130794335"
+      },
+      "publishedAt": "2026-12-17T11:31:36Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133525417055441137",
+      "category": "saudi",
+      "title": {
+        "en": "ℹ️ \n\nاجواء كورنيش جدة الان https://t.co/DpSrpCqggj",
+        "ar": "ℹ️ \n\nاجواء كورنيش جدة الان https://t.co/DpSrpCqggj"
+      },
+      "summary": {
+        "en": "ℹ️ \n\nاجواء كورنيش جدة الان https://t.co/DpSrpCqggj",
+        "ar": "ℹ️ \n\nاجواء كورنيش جدة الان https://t.co/DpSrpCqggj"
+      },
+      "source": {
+        "name": {
+          "en": "X · @hem0o77",
+          "ar": "X · @hem0o77"
+        },
+        "url": "https://x.com/hem0o77/status/2133525417055441137"
+      },
+      "publishedAt": "2026-12-17T11:31:13Z",
+      "image": "https://pbs.twimg.com/media/HZvODgqWsAAnvAb.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133522417415000418",
+      "category": "saudi",
+      "title": {
+        "en": "عاجل:\n\nولي العهد يتسلم أول نسخة من الجنيه العربي السعودي من الذهب البنفسجي النادر والأول من نوعه في العالم.\n\n- https://t.co/fo0UB0SiVL",
+        "ar": "عاجل:\n\nولي العهد يتسلم أول نسخة من الجنيه العربي السعودي من الذهب البنفسجي النادر والأول من نوعه في العالم.\n\n- https://t.co/fo0UB0SiVL"
+      },
+      "summary": {
+        "en": "عاجل:\n\nولي العهد يتسلم أول نسخة من الجنيه العربي السعودي من الذهب البنفسجي النادر والأول من نوعه في العالم.\n\n- https://t.co/fo0UB0SiVL",
+        "ar": "عاجل:\n\nولي العهد يتسلم أول نسخة من الجنيه العربي السعودي من الذهب البنفسجي النادر والأول من نوعه في العالم.\n\n- https://t.co/fo0UB0SiVL"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133522417415000418"
+      },
+      "publishedAt": "2026-12-17T11:19:17Z",
+      "image": "https://pbs.twimg.com/media/HZvLUc0WwAApM-C.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133521641502363859",
+      "category": "ai",
+      "title": {
+        "en": "Tsinghua mathematician Kaiyi Zhang says he used GPT-6.3 Astra to develop a classical, non-quantum algorithm to attack elliptic curve encryption in just 10 hours (@cristinacriddle / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Tsinghua mathematician Kaiyi Zhang says he used GPT-6.3 Astra to develop a classical, non-quantum algorithm to attack elliptic curve encryption in just 10 hours (@cristinacriddle / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Tsinghua mathematician Kaiyi Zhang says he used GPT-6.3 Astra to develop a classical, non-quantum algorithm to attack elliptic curve encryption in just 10 hours (@cristinacriddle / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Tsinghua mathematician Kaiyi Zhang says he used GPT-6.3 Astra to develop a classical, non-quantum algorithm to attack elliptic curve encryption in just 10 hours (@cristinacriddle / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133521641502363859"
+      },
+      "publishedAt": "2026-12-17T11:16:12Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133519435516482011",
+      "category": "tech",
+      "title": {
+        "en": "The European Commission fines TikTok a record €1.91B under the DSA for its \"addictive\" algorithms that equate to a \"slot machine\" for kids, and orders changes (@adrianweckler / Irish Independent)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "The European Commission fines TikTok a record €1.91B under the DSA for its \"addictive\" algorithms that equate to a \"slot machine\" for kids, and orders changes (@adrianweckler / Irish Independent)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "The European Commission fines TikTok a record €1.91B under the DSA for its \"addictive\" algorithms that equate to a \"slot machine\" for kids, and orders changes (@adrianweckler / Irish Independent)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "The European Commission fines TikTok a record €1.91B under the DSA for its \"addictive\" algorithms that equate to a \"slot machine\" for kids, and orders changes (@adrianweckler / Irish Independent)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133519435516482011"
+      },
+      "publishedAt": "2026-12-17T11:07:26Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133518161488269628",
+      "category": "ai",
+      "title": {
+        "en": "MiniMax's shares are up nearly 150% since November, trading 30% above its January Hong Kong IPO price, after it released its top-ranked M4 model on December 3 (@jeannyyu / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "MiniMax's shares are up nearly 150% since November, trading 30% above its January Hong Kong IPO price, after it released its top-ranked M4 model on December 3 (@jeannyyu / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "MiniMax's shares are up nearly 150% since November, trading 30% above its January Hong Kong IPO price, after it released its top-ranked M4 model on December 3 (@jeannyyu / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "MiniMax's shares are up nearly 150% since November, trading 30% above its January Hong Kong IPO price, after it released its top-ranked M4 model on December 3 (@jeannyyu / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133518161488269628"
+      },
+      "publishedAt": "2026-12-17T11:02:23Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133516878618427801",
+      "category": "ai",
+      "title": {
+        "en": "AI robotics startup Physical Intelligence raised $1.5B at a $20.6B valuation to grow its physical real-world data collection, taking its total funding to $3.5B+ (New York Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "AI robotics startup Physical Intelligence raised $1.5B at a $20.6B valuation to grow its physical real-world data collection, taking its total funding to $3.5B+ (New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "AI robotics startup Physical Intelligence raised $1.5B at a $20.6B valuation to grow its physical real-world data collection, taking its total funding to $3.5B+ (New York Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "AI robotics startup Physical Intelligence raised $1.5B at a $20.6B valuation to grow its physical real-world data collection, taking its total funding to $3.5B+ (New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @Techmeme",
+          "ar": "X · @Techmeme"
+        },
+        "url": "https://x.com/Techmeme/status/2133516878618427801"
+      },
+      "publishedAt": "2026-12-17T10:57:17Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133516698917441912",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🚨 عاجـل — AS /\n\nميلان يعرض على ريال مدريد 80 مليون يورو للتعاقد مع إندريك\n\nكما يبدي النادي الإيطالي استعداده لإدراج بند إعادة الشراء\n\nيتيح لريال مدريد استعادة اللاعب مقابل نحو 100 مليون يورو https://t.co/GY8MQwWyWL",
+        "ar": "🚨🚨🚨🚨🚨 عاجـل — AS /\n\nميلان يعرض على ريال مدريد 80 مليون يورو للتعاقد مع إندريك\n\nكما يبدي النادي الإيطالي استعداده لإدراج بند إعادة الشراء\n\nيتيح لريال مدريد استعادة اللاعب مقابل نحو 100 مليون يورو https://t.co/GY8MQwWyWL"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🚨 عاجـل — AS /\n\nميلان يعرض على ريال مدريد 80 مليون يورو للتعاقد مع إندريك\n\nكما يبدي النادي الإيطالي استعداده لإدراج بند إعادة الشراء\n\nيتيح لريال مدريد استعادة اللاعب مقابل نحو 100 مليون يورو https://t.co/GY8MQwWyWL",
+        "ar": "🚨🚨🚨🚨🚨 عاجـل — AS /\n\nميلان يعرض على ريال مدريد 80 مليون يورو للتعاقد مع إندريك\n\nكما يبدي النادي الإيطالي استعداده لإدراج بند إعادة الشراء\n\nيتيح لريال مدريد استعادة اللاعب مقابل نحو 100 مليون يورو https://t.co/GY8MQwWyWL"
+      },
+      "source": {
+        "name": {
+          "en": "X · @1SMi_",
+          "ar": "X · @1SMi_"
+        },
+        "url": "https://x.com/1SMi_/status/2133516698917441912"
+      },
+      "publishedAt": "2026-12-17T10:56:34Z",
+      "image": "https://pbs.twimg.com/media/HZvGHPqW8AAOdk-.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133511239414305252",
+      "category": "saudi",
+      "title": {
+        "en": "استعدوا للبرد القارس..\n\nموجة شديدة البرودة وانخفاض حاد في درجات الحرارة يؤثران على مناطق المملكة اعتبارًا من غدٍ الجمعة وطوال الأسبوع المقبل.\n\n- https://t.co/JgGw9WHpvb",
+        "ar": "استعدوا للبرد القارس..\n\nموجة شديدة البرودة وانخفاض حاد في درجات الحرارة يؤثران على مناطق المملكة اعتبارًا من غدٍ الجمعة وطوال الأسبوع المقبل.\n\n- https://t.co/JgGw9WHpvb"
+      },
+      "summary": {
+        "en": "استعدوا للبرد القارس..\n\nموجة شديدة البرودة وانخفاض حاد في درجات الحرارة يؤثران على مناطق المملكة اعتبارًا من غدٍ الجمعة وطوال الأسبوع المقبل.\n\n- https://t.co/JgGw9WHpvb",
+        "ar": "استعدوا للبرد القارس..\n\nموجة شديدة البرودة وانخفاض حاد في درجات الحرارة يؤثران على مناطق المملكة اعتبارًا من غدٍ الجمعة وطوال الأسبوع المقبل.\n\n- https://t.co/JgGw9WHpvb"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133511239414305252"
+      },
+      "publishedAt": "2026-12-17T10:34:52Z",
+      "image": "https://pbs.twimg.com/media/HZvBKThWYAAlZOn.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133508200896798878",
+      "category": "saudi",
+      "title": {
+        "en": "بفضل الله، وفي إنجاز طبي سعودي نوعي..\n\nنجاح زراعة قلب لطفلة بعد 4 سنوات من الاعتماد على جهاز دعم القلب:\n\n• نجاح مستشفى الملك فيصل التخصصي بالرياض في زراعة قلب لطفلة عمرها 14 عامًا.\n\n• اعتمدت على جهاز دعم القلب لأكثر من 4 أعوام، في واحدة من أطول الفترات الموثقة عالميًا لدى الأطفال.\n\n• ارتفاع الأجسام المضادة صعّب العثور على قلب متوافق.\n\n• أمضت عامًا ونصف داخل المستشفى.\n\n• فصلها عن جهاز التنفس الاصطناعي بعد يوم واحد من الزراعة.\n\n• تحسن حالتها الصحية تمهيدًا لعودتها إلى حياتها الطبيعية.\n\n-",
+        "ar": "بفضل الله، وفي إنجاز طبي سعودي نوعي..\n\nنجاح زراعة قلب لطفلة بعد 4 سنوات من الاعتماد على جهاز دعم القلب:\n\n• نجاح مستشفى الملك فيصل التخصصي بالرياض في زراعة قلب لطفلة عمرها 14 عامًا.\n\n• اعتمدت على جهاز دعم القلب لأكثر من 4 أعوام، في واحدة من أطول الفترات الموثقة عالميًا لدى الأطفال.\n\n• ارتفاع الأجسام المضادة صعّب العثور على قلب متوافق.\n\n• أمضت عامًا ونصف داخل المستشفى.\n\n• فصلها عن جهاز التنفس الاصطناعي بعد يوم واحد من الزراعة.\n\n• تحسن حالتها الصحية تمهيدًا لعودتها إلى حياتها الطبيعية.\n\n-"
+      },
+      "summary": {
+        "en": "بفضل الله، وفي إنجاز طبي سعودي نوعي..\n\nنجاح زراعة قلب لطفلة بعد 4 سنوات من الاعتماد على جهاز دعم القلب:\n\n• نجاح مستشفى الملك فيصل التخصصي بالرياض في زراعة قلب لطفلة عمرها 14 عامًا.\n\n• اعتمدت على جهاز دعم القلب لأكثر من 4 أعوام، في واحدة من أطول الفترات الموثقة عالميًا لدى الأطفال.\n\n• ارتفاع الأجسام المضادة صعّب العثور على قلب متوافق.\n\n• أمضت عامًا ونصف داخل المستشفى.\n\n• فصلها عن جهاز التنفس الاصطناعي بعد يوم واحد من الزراعة.\n\n• تحسن حالتها الصحية تمهيدًا لعودتها إلى حياتها الطبيعية.\n\n-",
+        "ar": "بفضل الله، وفي إنجاز طبي سعودي نوعي..\n\nنجاح زراعة قلب لطفلة بعد 4 سنوات من الاعتماد على جهاز دعم القلب:\n\n• نجاح مستشفى الملك فيصل التخصصي بالرياض في زراعة قلب لطفلة عمرها 14 عامًا.\n\n• اعتمدت على جهاز دعم القلب لأكثر من 4 أعوام، في واحدة من أطول الفترات الموثقة عالميًا لدى الأطفال.\n\n• ارتفاع الأجسام المضادة صعّب العثور على قلب متوافق.\n\n• أمضت عامًا ونصف داخل المستشفى.\n\n• فصلها عن جهاز التنفس الاصطناعي بعد يوم واحد من الزراعة.\n\n• تحسن حالتها الصحية تمهيدًا لعودتها إلى حياتها الطبيعية.\n\n-"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133508200896798878"
+      },
+      "publishedAt": "2026-12-17T10:22:48Z",
+      "image": "https://pbs.twimg.com/media/HZu-ZcoXAAEAx1s.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133506510269345854",
+      "category": "economy",
+      "title": {
+        "en": "تجارة النفط الإيرانية تشهد تدهورًا كبيرًا مع تعطيل الحصار الأميركي معظم صادرات طهران.\n\n(وول ستريت جورنال)",
+        "ar": "تجارة النفط الإيرانية تشهد تدهورًا كبيرًا مع تعطيل الحصار الأميركي معظم صادرات طهران.\n\n(وول ستريت جورنال)"
+      },
+      "summary": {
+        "en": "تجارة النفط الإيرانية تشهد تدهورًا كبيرًا مع تعطيل الحصار الأميركي معظم صادرات طهران.\n\n(وول ستريت جورنال)",
+        "ar": "تجارة النفط الإيرانية تشهد تدهورًا كبيرًا مع تعطيل الحصار الأميركي معظم صادرات طهران.\n\n(وول ستريت جورنال)"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133506510269345854"
+      },
+      "publishedAt": "2026-12-17T10:16:05Z",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133504531065405842",
+      "category": "economy",
+      "title": {
+        "en": "أرامكو السعودية في الصدارة عالميًا خارج الولايات المتحدة..\n\nأكبر 5 شركات من حيث القيمة السوقية:\n\n• أرامكو السعودية: 1.7 تريليون دولار.\n\n• تي إس إم سي التايوانية: 1.68 تريليون دولار.\n\n• سامسونج الكورية الجنوبية: 831.67 مليار دولار.\n\n• إس كيه هاينكس الكورية الجنوبية: 602.52 مليار دولار.\n\n• إيه إس إم إل الهولندية: 490.08 مليار دولار.\n\n(Companies Market Cap – 15 ديسمبر 2026)\n\n-",
+        "ar": "أرامكو السعودية في الصدارة عالميًا خارج الولايات المتحدة..\n\nأكبر 5 شركات من حيث القيمة السوقية:\n\n• أرامكو السعودية: 1.7 تريليون دولار.\n\n• تي إس إم سي التايوانية: 1.68 تريليون دولار.\n\n• سامسونج الكورية الجنوبية: 831.67 مليار دولار.\n\n• إس كيه هاينكس الكورية الجنوبية: 602.52 مليار دولار.\n\n• إيه إس إم إل الهولندية: 490.08 مليار دولار.\n\n(Companies Market Cap – 15 ديسمبر 2026)\n\n-"
+      },
+      "summary": {
+        "en": "أرامكو السعودية في الصدارة عالميًا خارج الولايات المتحدة..\n\nأكبر 5 شركات من حيث القيمة السوقية:\n\n• أرامكو السعودية: 1.7 تريليون دولار.\n\n• تي إس إم سي التايوانية: 1.68 تريليون دولار.\n\n• سامسونج الكورية الجنوبية: 831.67 مليار دولار.\n\n• إس كيه هاينكس الكورية الجنوبية: 602.52 مليار دولار.\n\n• إيه إس إم إل الهولندية: 490.08 مليار دولار.\n\n(Companies Market Cap – 15 ديسمبر 2026)\n\n-",
+        "ar": "أرامكو السعودية في الصدارة عالميًا خارج الولايات المتحدة..\n\nأكبر 5 شركات من حيث القيمة السوقية:\n\n• أرامكو السعودية: 1.7 تريليون دولار.\n\n• تي إس إم سي التايوانية: 1.68 تريليون دولار.\n\n• سامسونج الكورية الجنوبية: 831.67 مليار دولار.\n\n• إس كيه هاينكس الكورية الجنوبية: 602.52 مليار دولار.\n\n• إيه إس إم إل الهولندية: 490.08 مليار دولار.\n\n(Companies Market Cap – 15 ديسمبر 2026)\n\n-"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133504531065405842"
+      },
+      "publishedAt": "2026-12-17T10:08:13Z",
+      "image": "https://pbs.twimg.com/media/HZu7DzkWIAANJKa.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133501877715165214",
+      "category": "saudi",
+      "title": {
+        "en": "فرصة لمواصلة الدراسة بتسهيلات أكبر..\n\nرفع سقف التمويل التعليمي من 100 ألف إلى 150 ألف ريال لدى بنك التنمية الاجتماعية:\n\n▫️مزايا التمويل:\n\n• تمويل يبدأ من 3 آلاف ويصل إلى 150 ألف ريال.\n\n• قسط شهري يبدأ من 500 ريال.\n\n• فترة سداد تصل إلى 5 سنوات.\n\n• السداد بشكل شهري.\n\n• الإعفاء من السداد في حالة الوفاة.\n\n• التقديم إلكترونيًا دون الحاجة لزيارة الفرع.\n\n▫️الفئات المستهدفة:\n\n• المواطنون.\n\n• الطلاب.\n\n• النساء.\n\n• الشباب.\n\n• ذوو الدخل المحدود.\n\n▫️شروط الحصول على التمويل:\n\n• عمر المتقدم من 18 إلى 70 عامًا.\n\n• الدخل الشهري لا يتجاوز 20 ألف ريال.\n\n• ارتباط الجهة التعليمية باتفاقية مع البنك.\n\n• حصول المتقدم على قبول من الجهة التعليمية الشريكة.\n\n• ألا يتجاوز عمر الكفيل 60 عامًا.\n\n-",
+        "ar": "فرصة لمواصلة الدراسة بتسهيلات أكبر..\n\nرفع سقف التمويل التعليمي من 100 ألف إلى 150 ألف ريال لدى بنك التنمية الاجتماعية:\n\n▫️مزايا التمويل:\n\n• تمويل يبدأ من 3 آلاف ويصل إلى 150 ألف ريال.\n\n• قسط شهري يبدأ من 500 ريال.\n\n• فترة سداد تصل إلى 5 سنوات.\n\n• السداد بشكل شهري.\n\n• الإعفاء من السداد في حالة الوفاة.\n\n• التقديم إلكترونيًا دون الحاجة لزيارة الفرع.\n\n▫️الفئات المستهدفة:\n\n• المواطنون.\n\n• الطلاب.\n\n• النساء.\n\n• الشباب.\n\n• ذوو الدخل المحدود.\n\n▫️شروط الحصول على التمويل:\n\n• عمر المتقدم من 18 إلى 70 عامًا.\n\n• الدخل الشهري لا يتجاوز 20 ألف ريال.\n\n• ارتباط الجهة التعليمية باتفاقية مع البنك.\n\n• حصول المتقدم على قبول من الجهة التعليمية الشريكة.\n\n• ألا يتجاوز عمر الكفيل 60 عامًا.\n\n-"
+      },
+      "summary": {
+        "en": "فرصة لمواصلة الدراسة بتسهيلات أكبر..\n\nرفع سقف التمويل التعليمي من 100 ألف إلى 150 ألف ريال لدى بنك التنمية الاجتماعية:\n\n▫️مزايا التمويل:\n\n• تمويل يبدأ من 3 آلاف ويصل إلى 150 ألف ريال.\n\n• قسط شهري يبدأ من 500 ريال.\n\n• فترة سداد تصل إلى 5 سنوات.\n\n• السداد بشكل شهري.\n\n• الإعفاء من السداد في حالة الوفاة.\n\n• التقديم إلكترونيًا دون الحاجة لزيارة الفرع.\n\n▫️الفئات المستهدفة:\n\n• المواطنون.\n\n• الطلاب.\n\n• النساء.\n\n• الشباب.\n\n• ذوو الدخل المحدود.\n\n▫️شروط الحصول على التمويل:\n\n• عمر المتقدم من 18 إلى 70 عامًا.\n\n• الدخل الشهري لا يتجاوز 20 ألف ريال.\n\n• ارتباط الجهة التعليمية باتفاقية مع البنك.\n\n• حصول المتقدم على قبول من الجهة التعليمية الشريكة.\n\n• ألا يتجاوز عمر الكفيل 60 عامًا.\n\n-",
+        "ar": "فرصة لمواصلة الدراسة بتسهيلات أكبر..\n\nرفع سقف التمويل التعليمي من 100 ألف إلى 150 ألف ريال لدى بنك التنمية الاجتماعية:\n\n▫️مزايا التمويل:\n\n• تمويل يبدأ من 3 آلاف ويصل إلى 150 ألف ريال.\n\n• قسط شهري يبدأ من 500 ريال.\n\n• فترة سداد تصل إلى 5 سنوات.\n\n• السداد بشكل شهري.\n\n• الإعفاء من السداد في حالة الوفاة.\n\n• التقديم إلكترونيًا دون الحاجة لزيارة الفرع.\n\n▫️الفئات المستهدفة:\n\n• المواطنون.\n\n• الطلاب.\n\n• النساء.\n\n• الشباب.\n\n• ذوو الدخل المحدود.\n\n▫️شروط الحصول على التمويل:\n\n• عمر المتقدم من 18 إلى 70 عامًا.\n\n• الدخل الشهري لا يتجاوز 20 ألف ريال.\n\n• ارتباط الجهة التعليمية باتفاقية مع البنك.\n\n• حصول المتقدم على قبول من الجهة التعليمية الشريكة.\n\n• ألا يتجاوز عمر الكفيل 60 عامًا.\n\n-"
+      },
+      "source": {
+        "name": {
+          "en": "X · @SaudiNews50",
+          "ar": "X · @SaudiNews50"
+        },
+        "url": "https://x.com/SaudiNews50/status/2133501877715165214"
+      },
+      "publishedAt": "2026-12-17T09:57:40Z",
+      "image": "https://pbs.twimg.com/media/HZu4AGhWkAAGYZX.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2133331087481057364",
+      "category": "forwife",
+      "title": {
+        "en": "一二对自己车技非常自信😅 https://t.co/UiorBOfDJ9",
+        "ar": "一二对自己车技非常自信😅 https://t.co/UiorBOfDJ9"
+      },
+      "summary": {
+        "en": "一二对自己车技非常自信😅 https://t.co/UiorBOfDJ9",
+        "ar": "一二对自己车技非常自信😅 https://t.co/UiorBOfDJ9"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2133331087481057364"
+      },
+      "publishedAt": "2026-12-16T22:39:01Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133331009852907520/img/NJCCuCLX40KOhDlX.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133331009852907520/vid/avc1/1280x720/qFbQfR8pWEn-8uTy.mp4"
+    },
+    {
+      "id": "s-2133263134789910905",
+      "category": "forwife",
+      "title": {
+        "en": "你想把窝的钱全部花呗！ https://t.co/j03RM3czi8",
+        "ar": "你想把窝的钱全部花呗！ https://t.co/j03RM3czi8"
+      },
+      "summary": {
+        "en": "你想把窝的钱全部花呗！ https://t.co/j03RM3czi8",
+        "ar": "你想把窝的钱全部花呗！ https://t.co/j03RM3czi8"
+      },
+      "source": {
+        "name": {
+          "en": "X · @zzpsr",
+          "ar": "X · @zzpsr"
+        },
+        "url": "https://x.com/zzpsr/status/2133263134789910905"
+      },
+      "publishedAt": "2026-12-16T18:09:00Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133263097573908480/img/1br33HdStz0Es0_C.jpg",
+      "author": {
+        "en": "",
+        "ar": ""
+      },
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [],
+        "ar": []
+      },
+      "comments": [],
+      "video": "https://video.twimg.com/amplify_video/2133263097573908480/vid/avc1/1280x720/yzq6qTO1xVtMELo-.mp4"
+    },
     {
       "id": "s-20261217-1300-kitco-live",
       "category": "gold",
