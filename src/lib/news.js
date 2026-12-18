@@ -1,4 +1,5 @@
 import { tField } from '../data/newsData.js';
+import { THREAD_FIXTURE } from '../data/threadFixture.js';
 import { previewKey, storyLinks, webUrl, withoutLinks } from './links.js';
 
 const BASE = import.meta.env.BASE_URL;
@@ -201,7 +202,7 @@ export async function loadNews(signal) {
   return {
     lastUpdated: data.lastUpdated ?? null,
     alerts: (Array.isArray(data.alerts) ? data.alerts : []).filter((alert) => !isExpired(alert.publishedAt, now)),
-    stories: (Array.isArray(data.stories) ? data.stories : [])
+    stories: [THREAD_FIXTURE, ...(Array.isArray(data.stories) ? data.stories : [])]
       .map(normalizeStory)
       .filter((story) => !isStoryExpired(story, now)),
   };
