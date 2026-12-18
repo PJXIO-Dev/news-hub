@@ -12,6 +12,77 @@ export function resolveAsset(path) {
   return `${BASE}${path.replace(/^\//, '')}`;
 }
 
+function webHref(value) {
+  if (typeof value !== 'string') return '';
+  const text = value.trim();
+  return webUrl(text) ? text : '';
+}
+
+function threadAuthor(raw) {
+  if (!raw) return null;
+  if (typeof raw === 'string') {
+    const value = raw.trim();
+    if (!value) return null;
+    return value.startsWith('@') ? { name: '', handle: value } : { name: value, handle: '' };
+  }
+  const name = typeof raw.name === 'string' ? raw.name.trim() : '';
+  const handle = typeof raw.handle === 'string' ? raw.handle.trim() : '';
+  return name || handle ? { name, handle } : null;
+}
+
+function threadMedia(raw) {
+  if (!Array.isArray(raw)) return [];
+  return raw.map((item) => {
+    const value = typeof item === 'string' ? { url: item } : item;
+    const url = webHref(value?.url || value?.src);
+    if (!url) return null;
+    const type = value?.type === 'video' || /\.(?:mp4|webm|mov|m3u8)(?:\?|$)/i.test(url) ? 'video' : 'photo';
+    return { url, type, alt: typeof value?.alt === 'string' ? value.alt.slice(0, 500) : '' };
+  }).filter(Boolean);
+}
+
+function threadQuote(raw) {
+  if (!raw || typeof raw !== 'object') return null;
+  const text = raw.text ?? raw.summary ?? '';
+  const url = webHref(raw.url);
+  if (!tField(text, 'en') && !tField(text, 'ar') && !url) return null;
+  return { author: threadAuthor(raw.author), url, text };
+}
+
+// A thread arrives as { rootId, parts: [...] } or a bare array of posts.
+export function normalizeThread(raw) {
+  const list = Array.isArray(raw) ? raw : Array.isArray(raw?.parts) ? raw.parts : null;
+  if (!list) return null;
+  const parts = list.map((part, index) => {
+    if (!part || typeof part !== 'object') return null;
+    const text = part.text ?? part.body ?? '';
+    const media = threadMedia(part.media ?? part.images ?? part.photos);
+    const quote = threadQuote(part.quote ?? part.quoted);
+    const url = webHref(part.url);
+    if (!tField(text, 'en') && !tField(text, 'ar') && !media.length && !quote && !url) return null;
+    const publishedAt = typeof part.publishedAt === 'string' && !Number.isNaN(Date.parse(part.publishedAt)) ? part.publishedAt : '';
+    return {
+      id: String(part.id || ''), url, text, publishedAt,
+      author: threadAuthor(part.author), media, quote, index,
+    };
+  }).filter(Boolean);
+  if (!parts.length) return null;
+  // The feed is expected in chronological order; sort when every part is dated.
+  const ordered = parts.every((part) => part.publishedAt)
+    ? [...parts].sort((a, b) => (Date.parse(a.publishedAt) - Date.parse(b.publishedAt)) || a.index - b.index)
+    : parts;
+  return {
+    rootId: raw?.rootId ? String(raw.rootId) : '',
+    parts: ordered.map(({ index, ...part }) => part),
+  };
+}
+
+// Only multi-post threads change the reader; a single post stays a normal story.
+export function threadPosts(article) {
+  const parts = article?.thread?.parts;
+  return Array.isArray(parts) && parts.length > 1 ? parts : [];
+}
+
 // Fills defaults so stories written by an automated feed only need the required fields.
 export function normalizeStory(raw) {
   return {
@@ -19,6 +90,7 @@ export function normalizeStory(raw) {
     isPopular: Boolean(raw.isPopular),
     trending: Boolean(raw.trending),
     paragraphs: raw.paragraphs ?? null,
+    thread: normalizeThread(raw.thread),
   };
 }
 
@@ -44,11 +116,18 @@ export function isExpired(iso, now = Date.now()) {
   return now - t > MAX_AGE_MS;
 }
 
+// A thread stays current while its newest part is still inside the window.
+export function isStoryExpired(article, now = Date.now()) {
+  const times = [article?.publishedAt, ...threadPosts(article).map((part) => part.publishedAt)]
+    .map((value) => Date.parse(value)).filter(Number.isFinite);
+  return times.length ? isExpired(new Date(Math.max(...times)).toISOString(), now) : false;
+}
+
 // The summary is the post body. Keep a distinct title when it adds words.
 export function cardPostText(article, lang) {
   const title = withoutLinks(tField(article?.title, lang));
   const summary = withoutLinks(tField(article?.summary, lang));
-  if (!summary) return title;
+  if (!summary) return title || withoutLinks(tField(threadPosts(article)[0]?.text, lang));
   if (!title || summary === title || summary.includes(title)) return summary;
   if (title.includes(summary)) return title;
   return `${title}\n\n${summary}`;
@@ -124,7 +203,7 @@ export async function loadNews(signal) {
     alerts: (Array.isArray(data.alerts) ? data.alerts : []).filter((alert) => !isExpired(alert.publishedAt, now)),
     stories: (Array.isArray(data.stories) ? data.stories : [])
       .map(normalizeStory)
-      .filter((story) => !isExpired(story.publishedAt, now)),
+      .filter((story) => !isStoryExpired(story, now)),
   };
 }
 

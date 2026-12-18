@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Check, Share2 } from 'lucide-react';
 import { UI_COPY, tField, topicFor } from '../data/newsData.js';
-import { cardPostText, copyText, sourceLink, storyImages } from '../lib/news.js';
+import { cardPostText, copyText, sourceLink, storyImages, threadPosts } from '../lib/news.js';
 import PublisherBadge from './PublisherBadge.jsx';
 import StoryImage from './StoryImage.jsx';
 
@@ -27,6 +27,7 @@ export default React.memo(function NewsCard({ article, previews, lang, onOpen })
   const post = cardPostText(article, lang);
   const preview = previewOf(post);
   const copy = UI_COPY[lang];
+  const posts = threadPosts(article);
   const open = () => onOpen(article);
   const link = sourceLink(article);
   const [image] = storyImages(article, previews);
@@ -63,11 +64,20 @@ export default React.memo(function NewsCard({ article, previews, lang, onOpen })
           )}
         </div>
       </div>
-      {topic && (
-        <span className={`topic-tag tone-${topic.id}`}>
-          <topic.Icon size={13} />
-          {tField(topic.label, lang)}
-        </span>
+      {(topic || posts.length > 1) && (
+        <div className="card-tags">
+          {topic && (
+            <span className={`topic-tag tone-${topic.id}`}>
+              <topic.Icon size={13} />
+              {tField(topic.label, lang)}
+            </span>
+          )}
+          {posts.length > 1 && (
+            <span className="thread-badge">
+              {copy.thread} · {posts.length.toLocaleString(lang)} {copy.posts}
+            </span>
+          )}
+        </div>
       )}
       {post && (
         <button type="button" className="card-text" onClick={open}>

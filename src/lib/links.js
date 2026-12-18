@@ -62,5 +62,23 @@ export function storyLinks(article) {
     if (typeof paragraph === 'string') text.push(paragraph);
     else text.push(paragraph?.lead, paragraph?.body);
   }
-  return new Set(text.flatMap((value) => webLinks(value).map(({ url }) => url)));
+  const rawThread = article.thread;
+  const thread = Array.isArray(rawThread) ? rawThread : Array.isArray(rawThread?.parts) ? rawThread.parts : [];
+  const extra = [];
+  for (const part of thread) {
+    if (!part || typeof part !== 'object') continue;
+    const partText = part.text;
+    if (typeof partText === 'string') text.push(partText);
+    else if (partText) text.push(...Object.values(partText));
+    const quoteText = part.quote?.text;
+    if (typeof quoteText === 'string') text.push(quoteText);
+    else if (quoteText) text.push(...Object.values(quoteText));
+    for (const url of [part.url, part.quote?.url]) {
+      const link = typeof url === 'string' ? webUrl(url.trim()) : null;
+      if (link) extra.push(link.href);
+    }
+  }
+  const links = new Set(text.flatMap((value) => webLinks(value).map(({ url }) => url)));
+  for (const url of extra) links.add(url);
+  return links;
 }

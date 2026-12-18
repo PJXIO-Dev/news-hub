@@ -2,9 +2,10 @@ import React, { useEffect, useState } from 'react';
 import { ArrowUpRight, Check, Share2, X } from 'lucide-react';
 import { tField, topicFor } from '../data/newsData.js';
 import { withoutLinks } from '../lib/links.js';
-import { copyText, formatDateTime, sourceLink, storyImages, videoSource } from '../lib/news.js';
+import { copyText, formatDateTime, sourceLink, storyImages, threadPosts, videoSource } from '../lib/news.js';
 import Dialog from './Dialog.jsx';
 import StoryImage from './StoryImage.jsx';
+import ThreadTimeline from './ThreadTimeline.jsx';
 import VideoPlayer from './VideoPlayer.jsx';
 
 export default function ArticleSheet({ article, previews, copy, lang, onClose }) {
@@ -20,6 +21,8 @@ export default function ArticleSheet({ article, previews, copy, lang, onClose })
   const videoUrl = videoSource(article);
   const images = storyImages(article, previews);
   const showVideo = Boolean(videoUrl) && !videoFailed;
+  const posts = threadPosts(article);
+  const threaded = posts.length > 1;
   const translated = Array.isArray(article.paragraphs) ? article.paragraphs : article.paragraphs?.[lang] || article.paragraphs?.en;
   const paragraphs = Array.isArray(translated) && translated.length ? translated : (summary || title).split(/\n\s*\n/);
   const body = paragraphs.map((paragraph) => ({
@@ -43,13 +46,15 @@ export default function ArticleSheet({ article, previews, copy, lang, onClose })
       <div className="panel-head"><span className="topic-tag">{tField(topic?.label, lang)}</span>
         <button type="button" autoFocus className="icon-button" aria-label={copy.close} onClick={onClose}><X/></button></div>
       <div className="reader-body">
-        {showVideo && <VideoPlayer src={videoUrl} poster={images[0]?.url} title={copy.dockVideo} onFail={() => setVideoFailed(true)} />}
-        {images.slice(showVideo ? 1 : 0).map(({ url, alt }) => (
+        {!threaded && showVideo && <VideoPlayer src={videoUrl} poster={images[0]?.url} title={copy.dockVideo} onFail={() => setVideoFailed(true)} />}
+        {!threaded && images.slice(showVideo ? 1 : 0).map(({ url, alt }) => (
           <StoryImage key={url} image={url} alt={alt || ''} frameClassName="reader-photo"/>
         ))}
-        {body.map(({ lead, text }, i) => <p key={i} dir="auto">
-          {lead && <><strong>{lead}</strong>{text && ' '}</>}{text}
-        </p>)}
+        {threaded
+          ? <ThreadTimeline article={article} parts={posts} previews={previews} lang={lang} copy={copy} />
+          : body.map(({ lead, text }, i) => <p key={i} dir="auto">
+            {lead && <><strong>{lead}</strong>{text && ' '}</>}{text}
+          </p>)}
         <footer className="reader-meta">
           {author && <span>{copy.by} <bdi>{author}</bdi></span>}
           {source && source !== author && <bdi>{source}</bdi>}
