@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-19T08:54:00+03:00",
+  "lastUpdated": "2026-12-19T12:55:00+03:00",
   "alerts": [
+    {
+      "id": "a-2134221091409117502",
+      "title": {
+        "en": "عاجل | الدفاع المدني السعودي: زوال الخطر عن منطقة نجران",
+        "ar": "عاجل | الدفاع المدني السعودي: زوال الخطر عن منطقة نجران"
+      },
+      "publishedAt": "2026-12-19T09:35:34.000Z"
+    },
+    {
+      "id": "a-2134205865339052217",
+      "title": {
+        "en": "الحرس الثوري الإيراني: ناقلتا نفط اصطدمتا بألغام بحرية في مضيق هرمز https://t.co/W5vrcjq1Cn",
+        "ar": "الحرس الثوري الإيراني: ناقلتا نفط اصطدمتا بألغام بحرية في مضيق هرمز https://t.co/W5vrcjq1Cn"
+      },
+      "publishedAt": "2026-12-19T08:35:04.000Z"
+    },
     {
       "id": "a-2133996006211465462",
       "title": {
@@ -67,6 +83,951 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-2134224417899389431",
+      "category": "politics",
+      "title": {
+        "en": "الأردن:",
+        "ar": "الأردن:"
+      },
+      "summary": {
+        "en": "الأردن:\n\nإحباط محاولة تهريب كمية من المواد المخدرة بواسطة بالونات موجّهة، بعد رصدها أثناء محاولتها اجتياز الحدود باتجاه الأراضي الأردنية.\n\n- https://t.co/MUFRcSWKFg",
+        "ar": "الأردن:\n\nإحباط محاولة تهريب كمية من المواد المخدرة بواسطة بالونات موجّهة، بعد رصدها أثناء محاولتها اجتياز الحدود باتجاه الأراضي الأردنية.\n\n- https://t.co/MUFRcSWKFg"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2134224417899389431"
+      },
+      "publishedAt": "2026-12-19T09:48:47.000Z",
+      "author": "أخبار السعودية",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "الأردن:\n\nإحباط محاولة تهريب كمية من المواد المخدرة بواسطة بالونات موجّهة، بعد رصدها أثناء محاولتها اجتياز الحدود باتجاه الأراضي الأردنية.\n\n- https://t.co/MUFRcSWKFg"
+        ],
+        "ar": [
+          "الأردن:\n\nإحباط محاولة تهريب كمية من المواد المخدرة بواسطة بالونات موجّهة، بعد رصدها أثناء محاولتها اجتياز الحدود باتجاه الأراضي الأردنية.\n\n- https://t.co/MUFRcSWKFg"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZ5JySzXcAA7bY1.jpg"
+    },
+    {
+      "id": "s-2134223859540746533",
+      "category": "politics",
+      "title": {
+        "en": "عاجل | وزارة الدفاع الروسية: قواتنا أسقطت 582 مسيرة أوكرانية خلال 24 ساعة",
+        "ar": "عاجل | وزارة الدفاع الروسية: قواتنا أسقطت 582 مسيرة أوكرانية خلال 24 ساعة"
+      },
+      "summary": {
+        "en": "عاجل | وزارة الدفاع الروسية: قواتنا أسقطت 582 مسيرة أوكرانية خلال 24 ساعة",
+        "ar": "عاجل | وزارة الدفاع الروسية: قواتنا أسقطت 582 مسيرة أوكرانية خلال 24 ساعة"
+      },
+      "source": {
+        "name": "@AJABreaking",
+        "url": "https://x.com/AJABreaking/status/2134223859540746533"
+      },
+      "publishedAt": "2026-12-19T09:46:34.000Z",
+      "author": "الجزيرة - عاجل",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "عاجل | وزارة الدفاع الروسية: قواتنا أسقطت 582 مسيرة أوكرانية خلال 24 ساعة"
+        ],
+        "ar": [
+          "عاجل | وزارة الدفاع الروسية: قواتنا أسقطت 582 مسيرة أوكرانية خلال 24 ساعة"
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2134221852478230957",
+      "category": "economy",
+      "title": {
+        "en": "الصين تبقي على رسوم تصل إلى 222% على المطاط الأميركي https://t.co/SMOiO2dLpr",
+        "ar": "الصين تبقي على رسوم تصل إلى 222% على المطاط الأميركي https://t.co/SMOiO2dLpr"
+      },
+      "summary": {
+        "en": "الصين تبقي على رسوم تصل إلى 222% على المطاط الأميركي https://t.co/SMOiO2dLpr",
+        "ar": "الصين تبقي على رسوم تصل إلى 222% على المطاط الأميركي https://t.co/SMOiO2dLpr"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2134221852478230957"
+      },
+      "publishedAt": "2026-12-19T09:38:36.000Z",
+      "author": "Asharq Bloomberg الشرق بلومبرغ",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "الصين تبقي على رسوم تصل إلى 222% على المطاط الأميركي https://t.co/SMOiO2dLpr"
+        ],
+        "ar": [
+          "الصين تبقي على رسوم تصل إلى 222% على المطاط الأميركي https://t.co/SMOiO2dLpr"
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2134221590200041661",
+      "category": "politics",
+      "title": {
+        "en": "فرنسا.. اندلاع حريق قرب موقع للصناعات العسكرية والفضائية في محيط ستراسبورغ",
+        "ar": "فرنسا.. اندلاع حريق قرب موقع للصناعات العسكرية والفضائية في محيط ستراسبورغ"
+      },
+      "summary": {
+        "en": "فرنسا.. اندلاع حريق قرب موقع للصناعات العسكرية والفضائية في محيط ستراسبورغ\n\n#الحدث https://t.co/en1j9E2L3D",
+        "ar": "فرنسا.. اندلاع حريق قرب موقع للصناعات العسكرية والفضائية في محيط ستراسبورغ\n\n#الحدث https://t.co/en1j9E2L3D"
+      },
+      "source": {
+        "name": "@AlHadath",
+        "url": "https://x.com/AlHadath/status/2134221590200041661"
+      },
+      "publishedAt": "2026-12-19T09:37:33.000Z",
+      "author": "الحدث",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "فرنسا.. اندلاع حريق قرب موقع للصناعات العسكرية والفضائية في محيط ستراسبورغ\n\n#الحدث https://t.co/en1j9E2L3D"
+        ],
+        "ar": [
+          "فرنسا.. اندلاع حريق قرب موقع للصناعات العسكرية والفضائية في محيط ستراسبورغ\n\n#الحدث https://t.co/en1j9E2L3D"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZ5HOcBW0AAOTgF.jpg"
+    },
+    {
+      "id": "s-2134221091409117502",
+      "category": "saudi",
+      "title": {
+        "en": "عاجل | الدفاع المدني السعودي: زوال الخطر عن منطقة نجران",
+        "ar": "عاجل | الدفاع المدني السعودي: زوال الخطر عن منطقة نجران"
+      },
+      "summary": {
+        "en": "عاجل | الدفاع المدني السعودي: زوال الخطر عن منطقة نجران",
+        "ar": "عاجل | الدفاع المدني السعودي: زوال الخطر عن منطقة نجران"
+      },
+      "source": {
+        "name": "@AJABreaking",
+        "url": "https://x.com/AJABreaking/status/2134221091409117502"
+      },
+      "publishedAt": "2026-12-19T09:35:34.000Z",
+      "author": "الجزيرة - عاجل",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "عاجل | الدفاع المدني السعودي: زوال الخطر عن منطقة نجران"
+        ],
+        "ar": [
+          "عاجل | الدفاع المدني السعودي: زوال الخطر عن منطقة نجران"
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2134217198839238784",
+      "category": "politics",
+      "title": {
+        "en": "US Treasury lifts sanctions on six companies and nine tankers https://t.co/tt6v7IqwGM",
+        "ar": "US Treasury lifts sanctions on six companies and nine tankers https://t.co/tt6v7IqwGM"
+      },
+      "summary": {
+        "en": "US Treasury lifts sanctions on six companies and nine tankers https://t.co/tt6v7IqwGM",
+        "ar": "US Treasury lifts sanctions on six companies and nine tankers https://t.co/tt6v7IqwGM"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2134217198839238784"
+      },
+      "publishedAt": "2026-12-19T09:20:06.000Z",
+      "author": "Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "US Treasury lifts sanctions on six companies and nine tankers https://t.co/tt6v7IqwGM"
+        ],
+        "ar": [
+          "US Treasury lifts sanctions on six companies and nine tankers https://t.co/tt6v7IqwGM"
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2134215371976573186",
+      "category": "saudi",
+      "title": {
+        "en": "للمرة الأولى هذا الموسم..",
+        "ar": "للمرة الأولى هذا الموسم.."
+      },
+      "summary": {
+        "en": "للمرة الأولى هذا الموسم..\n\nطريف تسجّل 1 تحت تحت الصفر، كأبرد مدن المملكة اليوم.\n\n- https://t.co/uCCUojlItn",
+        "ar": "للمرة الأولى هذا الموسم..\n\nطريف تسجّل 1 تحت تحت الصفر، كأبرد مدن المملكة اليوم.\n\n- https://t.co/uCCUojlItn"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2134215371976573186"
+      },
+      "publishedAt": "2026-12-19T09:12:51.000Z",
+      "author": "أخبار السعودية",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "للمرة الأولى هذا الموسم..\n\nطريف تسجّل 1 تحت تحت الصفر، كأبرد مدن المملكة اليوم.\n\n- https://t.co/uCCUojlItn"
+        ],
+        "ar": [
+          "للمرة الأولى هذا الموسم..\n\nطريف تسجّل 1 تحت تحت الصفر، كأبرد مدن المملكة اليوم.\n\n- https://t.co/uCCUojlItn"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZ5BkStXYAAz7w-.jpg"
+    },
+    {
+      "id": "s-2134215051221311681",
+      "category": "ai",
+      "title": {
+        "en": "895 مليار دولار التزامات \"أنثروبيك\" وحدها للحوسبة والبنية التحتية خلال السنوات المقبلة، بحسب نشرة اكتتابها، فهل يستطيع الذكاء الاصطناعي تغيير العالم وتحقيق إيرادات تكفي لسداد فواتيره؟ https://t.co/mUjSk3oYiN",
+        "ar": "895 مليار دولار التزامات \"أنثروبيك\" وحدها للحوسبة والبنية التحتية خلال السنوات المقبلة، بحسب نشرة اكتتابها، فهل يستطيع الذكاء الاصطناعي تغيير العالم وتحقيق إيرادات تكفي لسداد فواتيره؟ https://t.co/mUjSk3oYiN"
+      },
+      "summary": {
+        "en": "895 مليار دولار التزامات \"أنثروبيك\" وحدها للحوسبة والبنية التحتية خلال السنوات المقبلة، بحسب نشرة اكتتابها، فهل يستطيع الذكاء الاصطناعي تغيير العالم وتحقيق إيرادات تكفي لسداد فواتيره؟ https://t.co/mUjSk3oYiN",
+        "ar": "895 مليار دولار التزامات \"أنثروبيك\" وحدها للحوسبة والبنية التحتية خلال السنوات المقبلة، بحسب نشرة اكتتابها، فهل يستطيع الذكاء الاصطناعي تغيير العالم وتحقيق إيرادات تكفي لسداد فواتيره؟ https://t.co/mUjSk3oYiN"
+      },
+      "source": {
+        "name": "@aleqtisadiah",
+        "url": "https://x.com/aleqtisadiah/status/2134215051221311681"
+      },
+      "publishedAt": "2026-12-19T09:11:34.000Z",
+      "author": "صحيفة الاقتصادية",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "895 مليار دولار التزامات \"أنثروبيك\" وحدها للحوسبة والبنية التحتية خلال السنوات المقبلة، بحسب نشرة اكتتابها، فهل يستطيع الذكاء الاصطناعي تغيير العالم وتحقيق إيرادات تكفي لسداد فواتيره؟ https://t.co/mUjSk3oYiN"
+        ],
+        "ar": [
+          "895 مليار دولار التزامات \"أنثروبيك\" وحدها للحوسبة والبنية التحتية خلال السنوات المقبلة، بحسب نشرة اكتتابها، فهل يستطيع الذكاء الاصطناعي تغيير العالم وتحقيق إيرادات تكفي لسداد فواتيره؟ https://t.co/mUjSk3oYiN"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZ5BRHYXMAA9_pG.jpg"
+    },
+    {
+      "id": "s-2134214136930127954",
+      "category": "tech",
+      "title": {
+        "en": "\"أمازون\" تعتزم الاستثمار في بناء 12 مفاعلاً نووياً صغيراً بأميركا https://t.co/jZzmGY1C3k",
+        "ar": "\"أمازون\" تعتزم الاستثمار في بناء 12 مفاعلاً نووياً صغيراً بأميركا https://t.co/jZzmGY1C3k"
+      },
+      "summary": {
+        "en": "\"أمازون\" تعتزم الاستثمار في بناء 12 مفاعلاً نووياً صغيراً بأميركا https://t.co/jZzmGY1C3k",
+        "ar": "\"أمازون\" تعتزم الاستثمار في بناء 12 مفاعلاً نووياً صغيراً بأميركا https://t.co/jZzmGY1C3k"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2134214136930127954"
+      },
+      "publishedAt": "2026-12-19T09:07:56.000Z",
+      "author": "Asharq Bloomberg الشرق بلومبرغ",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "\"أمازون\" تعتزم الاستثمار في بناء 12 مفاعلاً نووياً صغيراً بأميركا https://t.co/jZzmGY1C3k"
+        ],
+        "ar": [
+          "\"أمازون\" تعتزم الاستثمار في بناء 12 مفاعلاً نووياً صغيراً بأميركا https://t.co/jZzmGY1C3k"
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2134208652395331682",
+      "category": "economy",
+      "title": {
+        "en": "وقّعت شركتا وادي الحلول وكهرباء السعودية لتطوير المشاريع التابعتان لـ \"السعودية للطاقة\" عقدين مع شركة هيوماين لتطوير البنية التحتية الكهربائية اللازمة لتشغيل مراكز بيانات الشركة المخصصة لتطبيقات الذكاء الاصطناعي في المملكة.",
+        "ar": "وقّعت شركتا وادي الحلول وكهرباء السعودية لتطوير المشاريع التابعتان لـ \"السعودية للطاقة\" عقدين مع شركة هيوماين لتطوير البنية التحتية الكهربائية اللازمة لتشغيل مراكز بيانات الشركة المخصصة لتطبيقات الذكاء الاصطناعي في المملكة."
+      },
+      "summary": {
+        "en": "وقّعت شركتا وادي الحلول وكهرباء السعودية لتطوير المشاريع التابعتان لـ \"السعودية للطاقة\" عقدين مع شركة هيوماين لتطوير البنية التحتية الكهربائية اللازمة لتشغيل مراكز بيانات الشركة المخصصة لتطبيقات الذكاء الاصطناعي في المملكة.\n\nيشمل المشروع توفير 6 محطات كهربائية متنقلة عالية الجهد https://t.co/HqqphyO72A",
+        "ar": "وقّعت شركتا وادي الحلول وكهرباء السعودية لتطوير المشاريع التابعتان لـ \"السعودية للطاقة\" عقدين مع شركة هيوماين لتطوير البنية التحتية الكهربائية اللازمة لتشغيل مراكز بيانات الشركة المخصصة لتطبيقات الذكاء الاصطناعي في المملكة.\n\nيشمل المشروع توفير 6 محطات كهربائية متنقلة عالية الجهد https://t.co/HqqphyO72A"
+      },
+      "source": {
+        "name": "@Argaam",
+        "url": "https://x.com/Argaam/status/2134208652395331682"
+      },
+      "publishedAt": "2026-12-19T08:46:09.000Z",
+      "author": "بوابة أرقام المالية",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "وقّعت شركتا وادي الحلول وكهرباء السعودية لتطوير المشاريع التابعتان لـ \"السعودية للطاقة\" عقدين مع شركة هيوماين لتطوير البنية التحتية الكهربائية اللازمة لتشغيل مراكز بيانات الشركة المخصصة لتطبيقات الذكاء الاصطناعي في المملكة.\n\nيشمل المشروع توفير 6 محطات كهربائية متنقلة عالية الجهد https://t.co/HqqphyO72A"
+        ],
+        "ar": [
+          "وقّعت شركتا وادي الحلول وكهرباء السعودية لتطوير المشاريع التابعتان لـ \"السعودية للطاقة\" عقدين مع شركة هيوماين لتطوير البنية التحتية الكهربائية اللازمة لتشغيل مراكز بيانات الشركة المخصصة لتطبيقات الذكاء الاصطناعي في المملكة.\n\nيشمل المشروع توفير 6 محطات كهربائية متنقلة عالية الجهد https://t.co/HqqphyO72A"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZ47daTXEAAfsKE.png"
+    },
+    {
+      "id": "s-2134208411080507722",
+      "category": "saudi",
+      "title": {
+        "en": "بين قسوة الشتاء ومأساة النزوح..",
+        "ar": "بين قسوة الشتاء ومأساة النزوح.."
+      },
+      "summary": {
+        "en": "بين قسوة الشتاء ومأساة النزوح..\n\nالسعودية تسارع لإغاثة الأسر التي غمرت السيول خيامها في غزة، عبر تدخلات ميدانية عاجلة لمواجهة تداعيات المنخفض الجوي والبرد القارس.\n\n- https://t.co/lFWHa6ilTR",
+        "ar": "بين قسوة الشتاء ومأساة النزوح..\n\nالسعودية تسارع لإغاثة الأسر التي غمرت السيول خيامها في غزة، عبر تدخلات ميدانية عاجلة لمواجهة تداعيات المنخفض الجوي والبرد القارس.\n\n- https://t.co/lFWHa6ilTR"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2134208411080507722"
+      },
+      "publishedAt": "2026-12-19T08:45:11.000Z",
+      "author": "أخبار السعودية",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "بين قسوة الشتاء ومأساة النزوح..\n\nالسعودية تسارع لإغاثة الأسر التي غمرت السيول خيامها في غزة، عبر تدخلات ميدانية عاجلة لمواجهة تداعيات المنخفض الجوي والبرد القارس.\n\n- https://t.co/lFWHa6ilTR"
+        ],
+        "ar": [
+          "بين قسوة الشتاء ومأساة النزوح..\n\nالسعودية تسارع لإغاثة الأسر التي غمرت السيول خيامها في غزة، عبر تدخلات ميدانية عاجلة لمواجهة تداعيات المنخفض الجوي والبرد القارس.\n\n- https://t.co/lFWHa6ilTR"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZ47PA5WkAAMHdf.jpg"
+    },
+    {
+      "id": "s-2134206090447311000",
+      "category": "economy",
+      "title": {
+        "en": "بيانات اقتصادية حكومية إيرانية: اقتصاد إيران ينكمش 10.8% https://t.co/nXexhl6WbD",
+        "ar": "بيانات اقتصادية حكومية إيرانية: اقتصاد إيران ينكمش 10.8% https://t.co/nXexhl6WbD"
+      },
+      "summary": {
+        "en": "بيانات اقتصادية حكومية إيرانية: اقتصاد إيران ينكمش 10.8% https://t.co/nXexhl6WbD",
+        "ar": "بيانات اقتصادية حكومية إيرانية: اقتصاد إيران ينكمش 10.8% https://t.co/nXexhl6WbD"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2134206090447311000"
+      },
+      "publishedAt": "2026-12-19T08:35:58.000Z",
+      "author": "Asharq Bloomberg الشرق بلومبرغ",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "بيانات اقتصادية حكومية إيرانية: اقتصاد إيران ينكمش 10.8% https://t.co/nXexhl6WbD"
+        ],
+        "ar": [
+          "بيانات اقتصادية حكومية إيرانية: اقتصاد إيران ينكمش 10.8% https://t.co/nXexhl6WbD"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZ45IR8XYAADrlO.jpg"
+    },
+    {
+      "id": "s-2134205865339052217",
+      "category": "economy",
+      "title": {
+        "en": "الحرس الثوري الإيراني: ناقلتا نفط اصطدمتا بألغام بحرية في مضيق هرمز https://t.co/W5vrcjq1Cn",
+        "ar": "الحرس الثوري الإيراني: ناقلتا نفط اصطدمتا بألغام بحرية في مضيق هرمز https://t.co/W5vrcjq1Cn"
+      },
+      "summary": {
+        "en": "الحرس الثوري الإيراني: ناقلتا نفط اصطدمتا بألغام بحرية في مضيق هرمز https://t.co/W5vrcjq1Cn",
+        "ar": "الحرس الثوري الإيراني: ناقلتا نفط اصطدمتا بألغام بحرية في مضيق هرمز https://t.co/W5vrcjq1Cn"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2134205865339052217"
+      },
+      "publishedAt": "2026-12-19T08:35:04.000Z",
+      "author": "Asharq Bloomberg الشرق بلومبرغ",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "الحرس الثوري الإيراني: ناقلتا نفط اصطدمتا بألغام بحرية في مضيق هرمز https://t.co/W5vrcjq1Cn"
+        ],
+        "ar": [
+          "الحرس الثوري الإيراني: ناقلتا نفط اصطدمتا بألغام بحرية في مضيق هرمز https://t.co/W5vrcjq1Cn"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZ447IQXgAAYP2m.jpg"
+    },
+    {
+      "id": "s-2134204334317474094",
+      "category": "politics",
+      "title": {
+        "en": "الكويت:",
+        "ar": "الكويت:"
+      },
+      "summary": {
+        "en": "الكويت:\n\n•الاعتداءات الحوثية على السعودية انتهاك صارخ لسيادتها، وخرق جسيم للقانون الدولي والإنساني.\n\n•يجب أن يكون هناك موقف دولي حازم لوقف الاعتداءات الحوثية ومحاسبة مرتكبيها.\n\n- https://t.co/lud72yZyIN",
+        "ar": "الكويت:\n\n•الاعتداءات الحوثية على السعودية انتهاك صارخ لسيادتها، وخرق جسيم للقانون الدولي والإنساني.\n\n•يجب أن يكون هناك موقف دولي حازم لوقف الاعتداءات الحوثية ومحاسبة مرتكبيها.\n\n- https://t.co/lud72yZyIN"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2134204334317474094"
+      },
+      "publishedAt": "2026-12-19T08:28:59.000Z",
+      "author": "أخبار السعودية",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "الكويت:\n\n•الاعتداءات الحوثية على السعودية انتهاك صارخ لسيادتها، وخرق جسيم للقانون الدولي والإنساني.\n\n•يجب أن يكون هناك موقف دولي حازم لوقف الاعتداءات الحوثية ومحاسبة مرتكبيها.\n\n- https://t.co/lud72yZyIN"
+        ],
+        "ar": [
+          "الكويت:\n\n•الاعتداءات الحوثية على السعودية انتهاك صارخ لسيادتها، وخرق جسيم للقانون الدولي والإنساني.\n\n•يجب أن يكون هناك موقف دولي حازم لوقف الاعتداءات الحوثية ومحاسبة مرتكبيها.\n\n- https://t.co/lud72yZyIN"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZ43hqsWkAApWsS.jpg"
+    },
+    {
+      "id": "s-2134194665004118205",
+      "category": "forwife",
+      "title": {
+        "en": "girl to girl,  always choose a man who brings you peace, not one who gives you another reason to heal.",
+        "ar": "girl to girl,  always choose a man who brings you peace, not one who gives you another reason to heal."
+      },
+      "summary": {
+        "en": "girl to girl,  always choose a man who brings you peace, not one who gives you another reason to heal.",
+        "ar": "girl to girl,  always choose a man who brings you peace, not one who gives you another reason to heal."
+      },
+      "source": {
+        "name": "@nayreeves70",
+        "url": "https://x.com/nayreeves70/status/2134194665004118205"
+      },
+      "publishedAt": "2026-12-19T07:50:34.000Z",
+      "author": "Nayy🌺🌸",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "girl to girl,  always choose a man who brings you peace, not one who gives you another reason to heal."
+        ],
+        "ar": [
+          "girl to girl,  always choose a man who brings you peace, not one who gives you another reason to heal."
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2134191079784349865",
+      "category": "ai",
+      "title": {
+        "en": "A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue (@realrobcopeland / New York Times)",
+        "ar": "A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue (@realrobcopeland / New York Times)"
+      },
+      "summary": {
+        "en": "A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue (@realrobcopeland / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue (@realrobcopeland / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2134191079784349865"
+      },
+      "publishedAt": "2026-12-19T07:36:19.000Z",
+      "author": "Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue (@realrobcopeland / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+        ],
+        "ar": [
+          "A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue (@realrobcopeland / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2134188763244834959",
+      "category": "forwife",
+      "title": {
+        "en": "一二买的东西就是可爱，布布都忍不住想带出去。 https://t.co/Me7GS2DauT",
+        "ar": "一二买的东西就是可爱，布布都忍不住想带出去。 https://t.co/Me7GS2DauT"
+      },
+      "summary": {
+        "en": "一二买的东西就是可爱，布布都忍不住想带出去。 https://t.co/Me7GS2DauT",
+        "ar": "一二买的东西就是可爱，布布都忍不住想带出去。 https://t.co/Me7GS2DauT"
+      },
+      "source": {
+        "name": "@zzpsr",
+        "url": "https://x.com/zzpsr/status/2134188763244834959"
+      },
+      "publishedAt": "2026-12-19T07:27:07.000Z",
+      "author": "秋刀鱼",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "一二买的东西就是可爱，布布都忍不住想带出去。 https://t.co/Me7GS2DauT"
+        ],
+        "ar": [
+          "一二买的东西就是可爱，布布都忍不住想带出去。 https://t.co/Me7GS2DauT"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2134188712963584000/img/7o7x5zcUjb3oXPxm.jpg"
+    },
+    {
+      "id": "s-2134187873650065601",
+      "category": "ai",
+      "title": {
+        "en": "Can GB200 and H200 produce bitwise-identical logits for a 552B model?",
+        "ar": "Can GB200 and H200 produce bitwise-identical logits for a 552B model?"
+      },
+      "summary": {
+        "en": "Can GB200 and H200 produce bitwise-identical logits for a 552B model?\n\n@NVIDIA and @Inferact tested @deepseek_ai’s DeepSeek-V4.1-Flash on both. All 480 full-vocabulary tensors matched bit for bit.\n\nOur latest blog covers the trade-offs 👇\nhttps://t.co/DmniXOMjPw",
+        "ar": "Can GB200 and H200 produce bitwise-identical logits for a 552B model?\n\n@NVIDIA and @Inferact tested @deepseek_ai’s DeepSeek-V4.1-Flash on both. All 480 full-vocabulary tensors matched bit for bit.\n\nOur latest blog covers the trade-offs 👇\nhttps://t.co/DmniXOMjPw"
+      },
+      "source": {
+        "name": "@vllm_project",
+        "url": "https://x.com/vllm_project/status/2134187873650065601"
+      },
+      "publishedAt": "2026-12-19T07:23:35.000Z",
+      "author": "vLLM",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "Can GB200 and H200 produce bitwise-identical logits for a 552B model?\n\n@NVIDIA and @Inferact tested @deepseek_ai’s DeepSeek-V4.1-Flash on both. All 480 full-vocabulary tensors matched bit for bit.\n\nOur latest blog covers the trade-offs 👇\nhttps://t.co/DmniXOMjPw"
+        ],
+        "ar": [
+          "Can GB200 and H200 produce bitwise-identical logits for a 552B model?\n\n@NVIDIA and @Inferact tested @deepseek_ai’s DeepSeek-V4.1-Flash on both. All 480 full-vocabulary tensors matched bit for bit.\n\nOur latest blog covers the trade-offs 👇\nhttps://t.co/DmniXOMjPw"
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2134185966281838806",
+      "category": "tech",
+      "title": {
+        "en": "⭕️وزارة التجارة الأميركية أدرجت الجمعة عشرات الكيانات حول العالم على قائمتها السوداء�� من بينها الفرع الإندونيسي لشركة «ميغاسبيد» التي تقدم خدمات الحوسبة السحابية، والمتورطة في فضيحة تتعلق بشركة إنفيديا",
+        "ar": "⭕️وزارة التجارة الأميركية أدرجت الجمعة عشرات الكيانات حول العالم على قائمتها السوداء�� من بينها الفرع الإندونيسي لشركة «ميغاسبيد» التي تقدم خدمات الحوسبة السحابية، والمتورطة في فضيحة تتعلق بشركة إنفيديا"
+      },
+      "summary": {
+        "en": "⭕️وزارة التجارة الأميركية أدرجت الجمعة عشرات الكيانات حول العالم على قائمتها السوداء�� من بينها الفرع الإندونيسي لشركة «ميغاسبيد» التي تقدم خدمات الحوسبة السحابية، والمتورطة في فضيحة تتعلق بشركة إنفيديا\n\n🔹وأعلنت وزارة التجارة أن شركة \"ميغاسبيد إنترناشيونال إندونيسيا\" كانت من بين https://t.co/bzIhAX00w6",
+        "ar": "⭕️وزارة التجارة الأميركية أدرجت الجمعة عشرات الكيانات حول العالم على قائمتها السوداء�� من بينها الفرع الإندونيسي لشركة «ميغاسبيد» التي تقدم خدمات الحوسبة السحابية، والمتورطة في فضيحة تتعلق بشركة إنفيديا\n\n🔹وأعلنت وزارة التجارة أن شركة \"ميغاسبيد إنترناشيونال إندونيسيا\" كانت من بين https://t.co/bzIhAX00w6"
+      },
+      "source": {
+        "name": "@CNBCArabia",
+        "url": "https://x.com/CNBCArabia/status/2134185966281838806"
+      },
+      "publishedAt": "2026-12-19T07:16:00.000Z",
+      "author": "CNBC Arabia",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "⭕️وزارة التجارة الأميركية أدرجت الجمعة عشرات الكيانات حول العالم على قائمتها السوداء�� من بينها الفرع الإندونيسي لشركة «ميغاسبيد» التي تقدم خدمات الحوسبة السحابية، والمتورطة في فضيحة تتعلق بشركة إنفيديا\n\n🔹وأعلنت وزارة التجارة أن شركة \"ميغاسبيد إنترناشيونال إندونيسيا\" كانت من بين https://t.co/bzIhAX00w6"
+        ],
+        "ar": [
+          "⭕️وزارة التجارة الأميركية أدرجت الجمعة عشرات الكيانات حول العالم على قائمتها السوداء�� من بينها الفرع الإندونيسي لشركة «ميغاسبيد» التي تقدم خدمات الحوسبة السحابية، والمتورطة في فضيحة تتعلق بشركة إنفيديا\n\n🔹وأعلنت وزارة التجارة أن شركة \"ميغاسبيد إنترناشيونال إندونيسيا\" كانت من بين https://t.co/bzIhAX00w6"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZ4kjipbkAAecPy.jpg"
+    },
+    {
+      "id": "s-2134185820437303530",
+      "category": "saudi",
+      "title": {
+        "en": "أصدر وزير المالية قراراً باعتماد الآليات والترتيبات والإجراءات اللازمة لإنفاذ المادة الحادية عشرة من نظام إدارة الأموال المحجوزة والمصادرة في جرائم غسل الأموال والجرائم الأصلية المرتبطة بها وجرائم تمويل الإرهاب.",
+        "ar": "أصدر وزير المالية قراراً باعتماد الآليات والترتيبات والإجراءات اللازمة لإنفاذ المادة الحادية عشرة من نظام إدارة الأموال المحجوزة والمصادرة في جرائم غسل الأموال والجرائم الأصلية المرتبطة بها وجرائم تمويل الإرهاب."
+      },
+      "summary": {
+        "en": "أصدر وزير المالية قراراً باعتماد الآليات والترتيبات والإجراءات اللازمة لإنفاذ المادة الحادية عشرة من نظام إدارة الأموال المحجوزة والمصادرة في جرائم غسل الأموال والجرائم الأصلية المرتبطة بها وجرائم تمويل الإرهاب.\n\nنصت الآليات على أن تقوم المحكمة المختصة بإشعار وزارة المالية بوجود https://t.co/2D3l2ca9ep",
+        "ar": "أصدر وزير المالية قراراً باعتماد الآليات والترتيبات والإجراءات اللازمة لإنفاذ المادة الحادية عشرة من نظام إدارة الأموال المحجوزة والمصادرة في جرائم غسل الأموال والجرائم الأصلية المرتبطة بها وجرائم تمويل الإرهاب.\n\nنصت الآليات على أن تقوم المحكمة المختصة بإشعار وزارة المالية بوجود https://t.co/2D3l2ca9ep"
+      },
+      "source": {
+        "name": "@Argaam",
+        "url": "https://x.com/Argaam/status/2134185820437303530"
+      },
+      "publishedAt": "2026-12-19T07:15:25.000Z",
+      "author": "بوابة أرقام المالية",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "أصدر وزير المالية قراراً باعتماد الآليات والترتيبات والإجراءات اللازمة لإنفاذ المادة الحادية عشرة من نظام إدارة الأموال المحجوزة والمصادرة في جرائم غسل الأموال والجرائم الأصلية المرتبطة بها وجرائم تمويل الإرهاب.\n\nنصت الآليات على أن تقوم المحكمة المختصة بإشعار وزارة المالية بوجود https://t.co/2D3l2ca9ep"
+        ],
+        "ar": [
+          "أصدر وزير المالية قراراً باعتماد الآليات والترتيبات والإجراءات اللازمة لإنفاذ المادة الحادية عشرة من نظام إدارة الأموال المحجوزة والمصادرة في جرائم غسل الأموال والجرائم الأصلية المرتبطة بها وجرائم تمويل الإرهاب.\n\nنصت الآليات على أن تقوم المحكمة المختصة بإشعار وزارة المالية بوجود https://t.co/2D3l2ca9ep"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZ4msarXgAAmBC5.jpg"
+    },
+    {
+      "id": "s-2134184425675981027",
+      "category": "sports",
+      "title": {
+        "en": "رسوم وكلاء اللاعبين تكلف الأندية السعودية 67.4 مليون دولار في 2026 https://t.co/c0viGxMS8o",
+        "ar": "رسوم وكلاء اللاعبين تكلف الأندية السعودية 67.4 مليون دولار في 2026 https://t.co/c0viGxMS8o"
+      },
+      "summary": {
+        "en": "رسوم وكلاء اللاعبين تكلف الأندية السعودية 67.4 مليون دولار في 2026 https://t.co/c0viGxMS8o",
+        "ar": "رسوم وكلاء اللاعبين تكلف الأندية السعودية 67.4 مليون دولار في 2026 https://t.co/c0viGxMS8o"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2134184425675981027"
+      },
+      "publishedAt": "2026-12-19T07:09:52.000Z",
+      "author": "Asharq Bloomberg الشرق بلومبرغ",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "رسوم وكلاء اللاعبين تكلف الأندية السعودية 67.4 مليون دولار في 2026 https://t.co/c0viGxMS8o"
+        ],
+        "ar": [
+          "رسوم وكلاء اللاعبين تكلف الأندية السعودية 67.4 مليون دولار في 2026 https://t.co/c0viGxMS8o"
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2134179677489213857",
+      "category": "ai",
+      "title": {
+        "en": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (@cristinacriddle / Financial Times)",
+        "ar": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (@cristinacriddle / Financial Times)"
+      },
+      "summary": {
+        "en": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (@cristinacriddle / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (@cristinacriddle / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2134179677489213857"
+      },
+      "publishedAt": "2026-12-19T06:51:00.000Z",
+      "author": "Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (@cristinacriddle / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+        ],
+        "ar": [
+          "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (@cristinacriddle / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2134179600393507317",
+      "category": "tech",
+      "title": {
+        "en": "⭕️ إنفيديا كشفت للكونغرس تفاصيل جديدة بشأن قرار إعادة جنسن هوانغ إلى منصب الرئيس التنفيذي موضحة أن مجلس إدارتها تواصل مع مسؤولين كبار في إدارة ترامب خلال الأيام التي أعقبت استقالته بينهم وزير الخزانة سكوت بيسنت ومدير الاستخبارات الوطنية جاي كلايتون",
+        "ar": "⭕️ إنفيديا كشفت للكونغرس تفاصيل جديدة بشأن قرار إعادة جنسن هوانغ إلى منصب الرئيس التنفيذي موضحة أن مجلس إدارتها تواصل مع مسؤولين كبار في إدارة ترامب خلال الأيام التي أعقبت استقالته بينهم وزير الخزانة سكوت بيسنت ومدير الاستخبارات الوطنية جاي كلايتون"
+      },
+      "summary": {
+        "en": "⭕️ إنفيديا كشفت للكونغرس تفاصيل جديدة بشأن قرار إعادة جنسن هوانغ إلى منصب الرئيس التنفيذي موضحة أن مجلس إدارتها تواصل مع مسؤولين كبار في إدارة ترامب خلال الأيام التي أعقبت استقالته بينهم وزير الخزانة سكوت بيسنت ومدير الاستخبارات الوطنية جاي كلايتون\n\n 🔹 كما تلقى إفادة من مستشار https://t.co/mDhpB4g9y2",
+        "ar": "⭕️ إنفيديا كشفت للكونغرس تفاصيل جديدة بشأن قرار إعادة جنسن هوانغ إلى منصب الرئيس التنفيذي موضحة أن مجلس إدارتها تواصل مع مسؤولين كبار في إدارة ترامب خلال الأيام التي أعقبت استقالته بينهم وزير الخزانة سكوت بيسنت ومدير الاستخبارات الوطنية جاي كلايتون\n\n 🔹 كما تلقى إفادة من مستشار https://t.co/mDhpB4g9y2"
+      },
+      "source": {
+        "name": "@CNBCArabia",
+        "url": "https://x.com/CNBCArabia/status/2134179600393507317"
+      },
+      "publishedAt": "2026-12-19T06:50:42.000Z",
+      "author": "CNBC Arabia",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "⭕️ إنفيديا كشفت للكونغرس تفاصيل جديدة بشأن قرار إعادة جنسن هوانغ إلى منصب الرئيس التنفيذي موضحة أن مجلس إدارتها تواصل مع مسؤولين كبار في إدارة ترامب خلال الأيام التي أعقبت استقالته بينهم وزير الخزانة سكوت بيسنت ومدير الاستخبارات الوطنية جاي كلايتون\n\n 🔹 كما تلقى إفادة من مستشار https://t.co/mDhpB4g9y2"
+        ],
+        "ar": [
+          "⭕️ إنفيديا كشفت للكونغرس تفاصيل جديدة بشأن قرار إعادة جنسن هوانغ إلى منصب الرئيس التنفيذي موضحة أن مجلس إدارتها تواصل مع مسؤولين كبار في إدارة ترامب خلال الأيام التي أعقبت استقالته بينهم وزير الخزانة سكوت بيسنت ومدير الاستخبارات الوطنية جاي كلايتون\n\n 🔹 كما تلقى إفادة من مستشار https://t.co/mDhpB4g9y2"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HZ4gsyAboAAEHfs.jpg"
+    },
+    {
+      "id": "s-2134175889160388912",
+      "category": "ai",
+      "title": {
+        "en": "Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model (@yanjunann / South China Morning Post)",
+        "ar": "Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model (@yanjunann / South China Morning Post)"
+      },
+      "summary": {
+        "en": "Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model (@yanjunann / South China Morning Post)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model (@yanjunann / South China Morning Post)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2134175889160388912"
+      },
+      "publishedAt": "2026-12-19T06:35:57.000Z",
+      "author": "Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model (@yanjunann / South China Morning Post)\n\n(Visit Techmeme dot com for the link and full context!)"
+        ],
+        "ar": [
+          "Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model (@yanjunann / South China Morning Post)\n\n(Visit Techmeme dot com for the link and full context!)"
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2134174641589563819",
+      "category": "sports",
+      "title": {
+        "en": "🚨 JJ Gabriel will play for Real Madrid from 2027. The two clubs are advancing in talks to agree on fee and mantain good relationship. https://t.co/myxEB4l2Jq",
+        "ar": "🚨 JJ Gabriel will play for Real Madrid from 2027. The two clubs are advancing in talks to agree on fee and mantain good relationship. https://t.co/myxEB4l2Jq"
+      },
+      "summary": {
+        "en": "🚨 JJ Gabriel will play for Real Madrid from 2027. The two clubs are advancing in talks to agree on fee and mantain good relationship. https://t.co/myxEB4l2Jq",
+        "ar": "🚨 JJ Gabriel will play for Real Madrid from 2027. The two clubs are advancing in talks to agree on fee and mantain good relationship. https://t.co/myxEB4l2Jq"
+      },
+      "source": {
+        "name": "@FabrizioRomano",
+        "url": "https://x.com/FabrizioRomano/status/2134174641589563819"
+      },
+      "publishedAt": "2026-12-19T06:31:00.000Z",
+      "author": "Fabrizio Romano",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "🚨 JJ Gabriel will play for Real Madrid from 2027. The two clubs are advancing in talks to agree on fee and mantain good relationship. https://t.co/myxEB4l2Jq"
+        ],
+        "ar": [
+          "🚨 JJ Gabriel will play for Real Madrid from 2027. The two clubs are advancing in talks to agree on fee and mantain good relationship. https://t.co/myxEB4l2Jq"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133963366964015104/img/yYtRPdkV3t3zTdv1.jpg"
+    },
+    {
+      "id": "s-2134166586332434829",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🚨🚨 عاجل /",
+        "ar": "🚨🚨🚨🚨🚨🚨 عاجل /"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🚨🚨 عاجل /\n\nبقيادة توماس مولر نادي فانكوفر وايت كابس يحقق\n\nلقب الدوري الامريكي MLS ولأول مرة بتاريخ النادي\n\n😱😱😱😱😱😱😱😱🇺🇸🇺🇸🇺🇸🇺🇸🇺🇸🇺🇸🇺🇸🇺🇸🇺🇸 https://t.co/OadRTlGM5K",
+        "ar": "🚨🚨🚨🚨🚨🚨 عاجل /\n\nبقيادة توماس مولر نادي فانكوفر وايت كابس يحقق\n\nلقب الدوري الامريكي MLS ولأول مرة بتاريخ النادي\n\n😱😱😱😱😱😱😱😱🇺🇸🇺🇸🇺🇸🇺🇸🇺🇸🇺🇸🇺🇸🇺🇸🇺🇸 https://t.co/OadRTlGM5K"
+      },
+      "source": {
+        "name": "@1SMi_",
+        "url": "https://x.com/1SMi_/status/2134166586332434829"
+      },
+      "publishedAt": "2026-12-19T05:58:59.000Z",
+      "author": "سهم",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "🚨🚨🚨🚨🚨🚨 عاجل /\n\nبقيادة توماس مولر نادي فانكوفر وايت كابس يحقق\n\nلقب الدوري الامريكي MLS ولأول مرة بتاريخ النادي\n\n😱😱😱😱😱😱😱😱🇺🇸🇺🇸🇺🇸🇺🇸🇺🇸🇺🇸🇺🇸🇺🇸🇺🇸 https://t.co/OadRTlGM5K"
+        ],
+        "ar": [
+          "🚨🚨🚨🚨🚨🚨 عاجل /\n\nبقيادة توماس مولر نادي فانكوفر وايت كابس يحقق\n\nلقب الدوري الامريكي MLS ولأول مرة بتاريخ النادي\n\n😱😱😱😱😱😱😱😱🇺🇸🇺🇸🇺🇸🇺🇸🇺🇸🇺🇸🇺🇸🇺🇸🇺🇸 https://t.co/OadRTlGM5K"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2134145058513281024/img/NMyPKe9jnCE69Qj5.jpg"
+    },
+    {
+      "id": "s-2134164606281277836",
+      "category": "tech",
+      "title": {
+        "en": "World's biggest insurance broker Marsh received 141 US cyber insurance claims last week, 10x+ its 2025 weekly average of 13, amid a surge in AI-driven attacks (@leee_harris / Financial Times)",
+        "ar": "World's biggest insurance broker Marsh received 141 US cyber insurance claims last week, 10x+ its 2025 weekly average of 13, amid a surge in AI-driven attacks (@leee_harris / Financial Times)"
+      },
+      "summary": {
+        "en": "World's biggest insurance broker Marsh received 141 US cyber insurance claims last week, 10x+ its 2025 weekly average of 13, amid a surge in AI-driven attacks (@leee_harris / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "World's biggest insurance broker Marsh received 141 US cyber insurance claims last week, 10x+ its 2025 weekly average of 13, amid a surge in AI-driven attacks (@leee_harris / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2134164606281277836"
+      },
+      "publishedAt": "2026-12-19T05:51:07.000Z",
+      "author": "Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "World's biggest insurance broker Marsh received 141 US cyber insurance claims last week, 10x+ its 2025 weekly average of 13, amid a surge in AI-driven attacks (@leee_harris / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+        ],
+        "ar": [
+          "World's biggest insurance broker Marsh received 141 US cyber insurance claims last week, 10x+ its 2025 weekly average of 13, amid a surge in AI-driven attacks (@leee_harris / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2134131463595397548",
+      "category": "forwife",
+      "title": {
+        "en": "一人一件，穿在身上，也把彼此放在心上。 https://t.co/9qP4arQL02",
+        "ar": "一人一件，穿在身上，也把彼此放在心上。 https://t.co/9qP4arQL02"
+      },
+      "summary": {
+        "en": "一人一件，穿在身上，也把彼此放在心上。 https://t.co/9qP4arQL02",
+        "ar": "一人一件，穿在身上，也把彼此放在心上。 https://t.co/9qP4arQL02"
+      },
+      "source": {
+        "name": "@zzpsr",
+        "url": "https://x.com/zzpsr/status/2134131463595397548"
+      },
+      "publishedAt": "2026-12-19T03:39:25.000Z",
+      "author": "秋刀鱼",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "一人一件，穿在身上，也把彼此放在心上。 https://t.co/9qP4arQL02"
+        ],
+        "ar": [
+          "一人一件，穿在身上，也把彼此放在心上。 https://t.co/9qP4arQL02"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2134131427654463488/img/I7hv7erxzXm3ZHxC.jpg"
+    },
+    {
+      "id": "s-2134077083018293355",
+      "category": "forwife",
+      "title": {
+        "en": "this..  https://t.co/9LbHakLE9g",
+        "ar": "this..  https://t.co/9LbHakLE9g"
+      },
+      "summary": {
+        "en": "this..  https://t.co/9LbHakLE9g",
+        "ar": "this..  https://t.co/9LbHakLE9g"
+      },
+      "source": {
+        "name": "@aureevielle",
+        "url": "https://x.com/aureevielle/status/2134077083018293355"
+      },
+      "publishedAt": "2026-12-19T00:03:20.000Z",
+      "author": "𖤓",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "this..  https://t.co/9LbHakLE9g"
+        ],
+        "ar": [
+          "this..  https://t.co/9LbHakLE9g"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2117418862979194880/img/1izxwLZKTpjD5C0J.jpg"
+    },
     {
       "id": "s-2134161820688494887",
       "category": "politics",
