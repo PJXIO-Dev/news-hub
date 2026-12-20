@@ -14,6 +14,7 @@ export default function VideoPlayer({ src, poster, title, onFail }) {
         controls
         playsInline
         preload="metadata"
+        referrerPolicy="no-referrer"
         onLoadedData={() => setReady(true)}
         onError={onFail}
       />
