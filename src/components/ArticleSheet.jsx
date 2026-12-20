@@ -18,7 +18,7 @@ export default function ArticleSheet({ article, previews, copy, lang, onClose })
   const published = formatDateTime(article.publishedAt, lang);
   const topic = topicFor(article.category);
   const link = sourceLink(article);
-  const videoUrl = videoSource(article);
+  const videoUrl = videoSource(article, previews);
   const images = storyImages(article, previews);
   const showVideo = Boolean(videoUrl) && !videoFailed;
   const posts = threadPosts(article);

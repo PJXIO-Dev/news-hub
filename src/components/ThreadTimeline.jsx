@@ -13,7 +13,7 @@ function PartMedia({ part, article, index, previews, copy }) {
   if (part.media.length) items.push(...part.media);
   else {
     if (index === 0) {
-      const video = videoSource(article);
+      const video = videoSource(article, previews);
       if (video) items.push({ url: video, type: 'video', alt: '' });
       else if (typeof article.image === 'string' && article.image.trim()) items.push({ url: article.image.trim(), type: 'photo', alt: '' });
     }

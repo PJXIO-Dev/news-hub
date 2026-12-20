@@ -1,6 +1,6 @@
 import { tField } from '../data/newsData.js';
 import { THREAD_FIXTURE } from '../data/threadFixture.js';
-import { previewKey, storyLinks, webUrl, withoutLinks } from './links.js';
+import { VIDEO_POSTER, previewKey, storyLinks, webUrl, withoutLinks } from './links.js';
 
 const BASE = import.meta.env.BASE_URL;
 const TIME_ZONE = 'Asia/Riyadh';
@@ -95,19 +95,21 @@ export function normalizeStory(raw) {
   };
 }
 
-const VIDEO_IMAGE = /amplify_video|video_thumb|\.mp4|youtu\.?be/i;
-
 // Direct video file for a story, when the feed supplies one. Accepts a plain
-// URL string, { url } or { src }.
-export function videoSource(article) {
+// URL string, { url } or { src }. When the feed has none, the build step's
+// preview index may hold the file it recovered for the post's own link.
+export function videoSource(article, previews) {
   const raw = article?.video ?? article?.videoUrl;
   const url = typeof raw === 'string' ? raw : raw?.url || raw?.src || '';
-  return url ? resolveAsset(String(url).trim()) : '';
+  if (url) return resolveAsset(String(url).trim());
+  const key = previewKey(sourceLink(article));
+  const recovered = key ? previews?.[key]?.video : '';
+  return typeof recovered === 'string' && webUrl(recovered.trim()) ? resolveAsset(recovered.trim()) : '';
 }
 
 // True when the story is a video: it has a direct file, or its picture is a video poster.
 export function isVideoStory(article) {
-  return Boolean(videoSource(article)) || VIDEO_IMAGE.test(article?.image || '');
+  return Boolean(videoSource(article)) || VIDEO_POSTER.test(article?.image || '');
 }
 
 // True when publishedAt is more than 72 hours before now. Missing or invalid dates stay visible.

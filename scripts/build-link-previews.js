@@ -6,7 +6,7 @@ import { isIP } from 'node:net';
 import { DomUtils, parseDocument } from 'htmlparser2';
 import ipaddr from 'ipaddr.js';
 import { fetchTweet } from 'react-tweet/api';
-import { previewKey, storyLinks, webUrl, xPostId } from '../src/lib/links.js';
+import { VIDEO_POSTER, previewKey, storyLinks, webUrl, xPostId } from '../src/lib/links.js';
 
 const MAX_HTML_BYTES = 256 * 1024;
 const CONCURRENT_REQUESTS = 8;
@@ -45,6 +45,17 @@ function sourceImage(url, alt) {
   const image = webUrl(url);
   if (image?.protocol === 'https:') return { url: image.href, alt: typeof alt === 'string' ? alt.slice(0, 500) : undefined };
   return null;
+}
+
+// The best MP4 X offers for a video post, or '' when the post has none.
+function videoFile(media) {
+  const variants = media?.video_info?.variants;
+  if (!Array.isArray(variants)) return '';
+  const best = variants
+    .filter((variant) => variant?.content_type === 'video/mp4' && typeof variant.url === 'string')
+    .sort((a, b) => (b.bitrate || 0) - (a.bitrate || 0))[0];
+  const url = best ? webUrl(best.url.trim()) : null;
+  return url?.protocol === 'https:' ? url.href : '';
 }
 
 function pageImage(html, url) {
@@ -123,10 +134,12 @@ for (const story of stories) {
       urls.add(href);
       continue;
     }
-    if (!posts.has(id)) posts.set(id, { id, urls: new Set(), related: new Set(), needsPhoto: false });
+    if (!posts.has(id)) posts.set(id, { id, urls: new Set(), related: new Set(), needsPhoto: false, needsVideo: false });
     const post = posts.get(id);
     post.urls.add(href);
     if (href !== source || !story.image) post.needsPhoto = true;
+    // A video post whose feed entry carries no file: recover the file from the post itself.
+    if (href === source && !story.video && !story.videoUrl && VIDEO_POSTER.test(story.image || '')) post.needsVideo = true;
     if (href === source) {
       for (const related of links) if (!xPostId(related)) post.related.add(related);
     }
@@ -138,8 +151,8 @@ await collect(urls, async (href) => {
   if (image) results.set(href, image);
 });
 
-await collect(posts, async ({ id, urls: postUrls, related, needsPhoto }) => {
-  if (!needsPhoto && Array.from(related).every((href) => results.has(href))) return;
+await collect(posts, async ({ id, urls: postUrls, related, needsPhoto, needsVideo }) => {
+  if (!needsPhoto && !needsVideo && Array.from(related).every((href) => results.has(href))) return;
   const { data } = await fetchTweet(id, { signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS) });
   if (!data) return;
 
@@ -154,7 +167,14 @@ await collect(posts, async ({ id, urls: postUrls, related, needsPhoto }) => {
   const mediaLink = previewKey(media?.url);
   if (attachment && mediaLink && !results.has(mediaLink)) results.set(mediaLink, attachment);
   const image = attachment || (cardLink && results.get(cardLink)) || cardImage;
-  if (image) for (const href of postUrls) results.set(href, image);
+  const video = videoFile(media);
+  for (const href of postUrls) {
+    const previous = results.get(href);
+    if (!previous && !image && !video) continue;
+    const entry = { ...(previous || {}), ...(image || {}) };
+    if (video) entry.video = video;
+    results.set(href, entry);
+  }
 });
 
 await writeFile(outputPath, JSON.stringify(Object.fromEntries(results)));

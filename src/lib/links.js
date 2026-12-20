@@ -8,6 +8,9 @@ export function webUrl(value) {
   }
 }
 
+// A picture that is really a video poster: X serves these for video posts.
+export const VIDEO_POSTER = /amplify_video|video_thumb|\.mp4|youtu\.?be/i;
+
 const X_HOSTS = new Set(['x.com', 'twitter.com', 'mobile.twitter.com', 'mobile.x.com']);
 
 export function xPostId(value) {
