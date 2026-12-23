@@ -45,7 +45,7 @@ const NO_ICON_HOSTS = new Set([
   'news.bloomberglaw.com',
 ]);
 
-export default function PublisherBadge({ source, publishedAt, lang = 'en', now }) {
+export default function PublisherBadge({ source, publishedAt, lang = 'en', now, children }) {
   const style = getSourceStyle(source);
   const host = hostOf(source?.url);
   const onX = isXHost(host);
@@ -73,7 +73,7 @@ export default function PublisherBadge({ source, publishedAt, lang = 'en', now }
       </span>
       <span className="publisher-copy">
         <span className="publisher-name"><bdi>{tField(source?.name, lang)}</bdi></span>
-        <time dateTime={publishedAt}>{formatRelative(publishedAt, lang, now)}</time>
+        <span className="publisher-meta"><time dateTime={publishedAt}>{formatRelative(publishedAt, lang, now)}</time>{children}</span>
       </span>
     </div>
   );

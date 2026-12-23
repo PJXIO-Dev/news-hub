@@ -1,10 +1,12 @@
 import React from 'react';
-import { Home, PlaySquare } from 'lucide-react';
+import { Bookmark, Home, PlaySquare, Search } from 'lucide-react';
 
 export default function BottomDock({ activeTab, copy, onChangeTab }) {
   const items = [
     { id: 'home', label: copy.dockHome, Icon: Home },
     { id: 'video', label: copy.dockVideo, Icon: PlaySquare },
+    { id: 'search', label: copy.dockSearch, Icon: Search },
+    { id: 'saved', label: copy.dockSaved, Icon: Bookmark },
   ];
 
   return (

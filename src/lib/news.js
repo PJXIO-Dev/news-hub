@@ -1,5 +1,4 @@
 import { tField } from '../data/newsData.js';
-import { THREAD_FIXTURE } from '../data/threadFixture.js';
 import { usableEntries } from './feed.js';
 import { VIDEO_POSTER, previewKey, storyLinks, webUrl, withoutLinks } from './links.js';
 
@@ -167,6 +166,13 @@ export async function loadPreviewImages(signal) {
   return response.ok ? response.json() : {};
 }
 
+// A copy to keep after the feed drops the story. The preview index changes with the
+// feed too, so the picture and video it supplied are written into the copy.
+export function storyCopy(article, previews) {
+  const [image] = storyImages(article, previews);
+  return { ...article, image: image?.url || '', video: videoSource(article, previews) || null };
+}
+
 // Copy text to the clipboard. Falls back to a hidden field when the async
 // clipboard is blocked (older or embedded browsers). Resolves to true on success.
 export async function copyText(text) {
@@ -205,7 +211,7 @@ export async function loadNews(signal) {
   return {
     lastUpdated: data.lastUpdated ?? null,
     alerts: usableEntries(data.alerts).filter((alert) => !isExpired(alert.publishedAt, now)),
-    stories: [THREAD_FIXTURE, ...usableEntries(data.stories)]
+    stories: usableEntries(data.stories)
       .map(normalizeStory)
       .filter((story) => !isStoryExpired(story, now)),
   };
