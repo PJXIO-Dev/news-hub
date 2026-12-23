@@ -1,15 +1,20 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowUp, ArrowUpRight, Bell, CalendarDays, CheckCheck, ChevronDown, Clock3, LayoutGrid, Moon, Newspaper, Sun, X } from 'lucide-react';
+import { ArrowUp, ArrowUpRight, Bell, CalendarDays, CheckCheck, Clock3, LayoutGrid, Moon, Newspaper, Sun, X } from 'lucide-react';
 import { CATEGORIES, UI_COPY, tField, topicFor } from './data/newsData.js';
-import { alertTarget, isStale } from './lib/feed.js';
+import { alertTarget, isStale, leadStory } from './lib/feed.js';
+import { splitGold } from './lib/gold.js';
 import { withoutLinks } from './lib/links.js';
 import { formatDateTime, formatRelative, isVideoStory } from './lib/news.js';
 import { useFeed } from './lib/useFeed.js';
 import { useOverlay } from './lib/useOverlay.js';
+import GoldTile from './components/GoldTile.jsx';
 import NewsCard from './components/NewsCard.jsx';
+import TopicChips from './components/TopicChips.jsx';
 import ArticleSheet from './components/ArticleSheet.jsx';
 import BottomDock from './components/BottomDock.jsx';
 import Dialog from './components/Dialog.jsx';
+
+const PAGE_SIZE = 20;
 
 function getStored(key) {
   try { return localStorage.getItem(`news-hub-${key}`); } catch { return null; }
@@ -46,6 +51,7 @@ export default function App() {
   const [theme, setTheme] = useState(() => getStored('theme') === 'dark' ? 'dark' : 'light');
   const [category, setCategory] = useState('all');
   const { storyId, panel, open, close } = useOverlay();
+  const [shown, setShown] = useState(PAGE_SIZE);
   const overlayOpen = Boolean(storyId || panel);
   // New stories go straight in only when that cannot move what is being read.
   const { stories, alerts, lastUpdated, previews, status, retry, now, pendingCount, showPending } =
@@ -76,13 +82,13 @@ export default function App() {
   }, [panel, visibleAlerts, read, unread, status]);
 
   const byNewest = (a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt);
-  const filtered = useMemo(() => stories
-    .filter((article) => category === 'all' || article.category === category)
-    .sort(byNewest), [stories, category]);
-  const listed = useMemo(() => {
-    if (dock === 'video') return stories.filter((article) => isVideoStory(article, previews)).sort(byNewest);
-    return filtered;
-  }, [dock, stories, filtered, previews]);
+  const { gold, news } = useMemo(() => splitGold(stories), [stories]);
+  const listed = useMemo(() => news
+    .filter((article) => (dock === 'video' ? isVideoStory(article, previews) : category === 'all' || article.category === category))
+    .sort(byNewest), [dock, news, category, previews]);
+  const lead = useMemo(() => leadStory(listed, category), [listed, category]);
+  const ordered = lead ? [lead, ...listed.filter((article) => article !== lead)] : listed;
+  const selected = dock === 'video' ? '' : category;
 
   // Keep the open story on screen if a refresh drops it from the feed.
   const lastStory = useRef(null);
@@ -95,15 +101,15 @@ export default function App() {
   const pickTopic = (id) => {
     setDock('home');
     setCategory(id);
-    if (overlayOpen) close(() => window.scrollTo(0, 0));
-    else window.scrollTo(0, 0);
+    setShown(PAGE_SIZE);
+    window.scrollTo(0, 0);
   };
   const changeDock = (id) => {
     setDock(id);
+    setShown(PAGE_SIZE);
     if (id === 'home') setCategory('all');
     window.scrollTo(0, 0);
   };
-  const topicList = <Topics articles={stories} selected={category} lang={lang} onSelect={pickTopic}/>;
   const selectedLabel = tField(topicFor(category)?.label, lang);
   const stale = Boolean(lastUpdated) && isStale(lastUpdated, now);
   const editionDate = new Intl.DateTimeFormat(lang === 'ar' ? 'ar-u-ca-gregory' : 'en-GB', {
@@ -137,7 +143,8 @@ export default function App() {
       </div>
       <div className="desk-layout">
         <div className="feed-column">
-          <button className="mobile-topic" onClick={() => open({ panel: 'topics' })}><LayoutGrid size={17}/>{copy.topics}<span>{selectedLabel}</span><ChevronDown size={16}/></button>
+          <TopicChips selected={selected} lang={lang} label={copy.topics} onSelect={pickTopic}/>
+          {gold && (selected === 'all' || selected === 'gold') && <GoldTile gold={gold} copy={copy} lang={lang} now={now} onOpen={openStory}/>}
           <section className="feed-section">
             <div className="section-heading"><span className="section-icon"><Newspaper/></span>
               <h2>{dock === 'video' ? copy.dockVideo : category !== 'all' ? selectedLabel : copy.latestStories}</h2>
@@ -145,22 +152,23 @@ export default function App() {
             </div>
             {status === 'loading' && <p className="state" role="status">{copy.loading}</p>}
             {status === 'error' && <div className="state" role="alert">{copy.loadError}<button onClick={retry}>{copy.retry}</button></div>}
-            {status === 'ready' && (listed.length ? <div className="story-list">{listed.map((article) =>
-              <NewsCard key={article.id} article={article} previews={previews} lang={lang} now={now} onOpen={openStory}/>)}</div> :
+            {status === 'ready' && (listed.length ? <><div className="story-list">{ordered.slice(0, shown).map((article) =>
+              <NewsCard key={article.id} article={article} lead={article === lead} previews={previews} lang={lang} now={now} onOpen={openStory}/>)}</div>
+              {ordered.length > shown && <button type="button" className="load-more" onClick={() => setShown(shown + PAGE_SIZE)}>{copy.loadMore.replace('{n}', (ordered.length - shown).toLocaleString(lang))}</button>}</> :
               <div className="state">{dock === 'video' ? copy.noVideos : copy.noStories}</div>)}
           </section>
         </div>
         <aside className="sidebar">
           <div className="side-head"><LayoutGrid size={17}/><h2>{copy.myTopics}</h2></div>
-          {topicList}
+          <Topics articles={news} selected={selected} lang={lang} onSelect={pickTopic}/>
           {lastUpdated && <div className="update-info"><Clock3 size={15}/><div>{copy.updated}<time dateTime={lastUpdated}>{formatDateTime(lastUpdated, lang)}</time></div></div>}
         </aside>
       </div>
     </main>
     <BottomDock activeTab={dock} copy={copy} onChangeTab={changeDock}/>
-    {panel && <Dialog label={panel === 'topics' ? copy.myTopics : copy.notifications} onClose={closeOverlay}>
-      <div className="panel-head"><h2>{panel === 'topics' ? copy.myTopics : copy.notifications}</h2><button type="button" autoFocus className="icon-button" aria-label={copy.close} onClick={closeOverlay}><X/></button></div>
-      {panel === 'topics' ? topicList : <div className="alerts-content">
+    {panel === 'alerts' && <Dialog label={copy.notifications} onClose={closeOverlay}>
+      <div className="panel-head"><h2>{copy.notifications}</h2><button type="button" autoFocus className="icon-button" aria-label={copy.close} onClick={closeOverlay}><X/></button></div>
+      <div className="alerts-content">
         {status === 'loading' ? <p role="status">{copy.loading}</p> : status === 'error' ? <div className="state">{copy.loadError}<button onClick={retry}>{copy.retry}</button></div> : visibleAlerts.length ? <>
           <button className="clear-alerts" onClick={() => {
             const ids = [...new Set([...cleared, ...visibleAlerts.map((a) => a.id)])];
@@ -168,7 +176,7 @@ export default function App() {
           }}><CheckCheck size={17}/>{copy.clearAlerts}</button>
           <ul>{visibleAlerts.map((a) => <AlertItem key={a.id} alert={a} target={alertTarget(a, stories)} lang={lang} now={now} onOpen={open}/>)}</ul>
         </> : <p className="empty-alerts"><CheckCheck/>{copy.noAlerts}</p>}
-      </div>}
+      </div>
     </Dialog>}
     {story && <ArticleSheet key={story.id} article={story} previews={previews} copy={copy} lang={lang} onClose={closeOverlay}/>}
     {storyId && !story && status === 'ready' && <Dialog label={copy.readStory} onClose={closeOverlay}>

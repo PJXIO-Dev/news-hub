@@ -89,3 +89,23 @@ export function alertTarget(alert, stories) {
   const story = stories.find(({ id }) => id === `s-${post}`);
   return story ? { storyId: story.id } : { url: `https://x.com/i/web/status/${post}` };
 }
+
+const LEAD_WINDOW_HOURS = 12;
+
+// The story to open a list with: recent, with a picture, and widely read. Every six
+// hours of age cost as much as a tenfold drop in readers. Null for short lists.
+export function leadStory(stories, category) {
+  if (stories.length < 4) return null;
+  const newest = Math.max(...stories.map((story) => Date.parse(story.publishedAt)).filter(Number.isFinite));
+  let lead = null;
+  let best = -Infinity;
+  for (const story of stories) {
+    const hours = (newest - Date.parse(story.publishedAt)) / 3600000;
+    if (!(hours <= LEAD_WINDOW_HOURS) || typeof story.image !== 'string' || !story.image.trim()) continue;
+    // Personal posts lead only their own topic.
+    if (story.category === 'forwife' && category !== 'forwife') continue;
+    const score = Math.log10(1 + (Number(story.likes) || 0) + (Number(story.views) || 0) / 100) - hours / 6;
+    if (score > best) [lead, best] = [story, score];
+  }
+  return lead;
+}

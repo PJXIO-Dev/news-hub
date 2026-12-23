@@ -1,34 +1,23 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Check, Share2 } from 'lucide-react';
 import { UI_COPY, tField, topicFor } from '../data/newsData.js';
+import { smallImage } from '../lib/links.js';
 import { cardPostText, copyText, isVideoStory, sourceLink, storyImages, threadPosts } from '../lib/news.js';
 import PublisherBadge from './PublisherBadge.jsx';
 import StoryImage from './StoryImage.jsx';
 
-const PREVIEW_LIMIT = 330;
 const STATUS_MS = 2000;
 
-// Shorten a long post at a word boundary. Returns null when the post already fits.
-function previewOf(text) {
-  const chars = Array.from(text);
-  if (chars.length <= PREVIEW_LIMIT) return null;
-  let cut = chars.slice(0, PREVIEW_LIMIT).join('');
-  const space = cut.lastIndexOf(' ');
-  if (space > PREVIEW_LIMIT * 0.6) cut = cut.slice(0, space);
-  return cut.trimEnd();
-}
-
-export default React.memo(function NewsCard({ article, previews, lang, now, onOpen }) {
-  const [expanded, setExpanded] = useState(false);
+// A short row with a thumbnail, or the large card that opens the list. CSS trims
+// the text; the whole card opens the full story.
+export default React.memo(function NewsCard({ article, previews, lang, now, onOpen, lead = false }) {
   const [status, setStatus] = useState('');
   const [failedImage, setFailedImage] = useState('');
   const timer = useRef(null);
   const topic = topicFor(article.category);
-  const post = cardPostText(article, lang);
-  const preview = previewOf(post);
+  const post = cardPostText(article, lang).replace(/\n\s*\n/g, '\n');
   const copy = UI_COPY[lang];
   const posts = threadPosts(article);
-  const open = () => onOpen(article);
   const link = sourceLink(article);
   const [image] = storyImages(article, previews);
   const video = isVideoStory(article, previews);
@@ -45,10 +34,16 @@ export default React.memo(function NewsCard({ article, previews, lang, now, onOp
   }
 
   return (
-    <article className="story-card">
+    <article className={`story-card${lead ? ' is-lead' : ''}`}>
       <div className="card-top">
         <PublisherBadge source={article.source} publishedAt={article.publishedAt} lang={lang} now={now} />
         <div className="card-tools">
+          {topic && (
+            <span className={`topic-tag tone-${topic.id}`}>
+              <topic.Icon size={13} />
+              {tField(topic.label, lang)}
+            </span>
+          )}
           <button
             type="button"
             aria-label={copy.copyLink}
@@ -65,14 +60,9 @@ export default React.memo(function NewsCard({ article, previews, lang, now, onOp
           )}
         </div>
       </div>
-      {(topic || posts.length > 1) && (
+      {(lead || posts.length > 1) && (
         <div className="card-tags">
-          {topic && (
-            <span className={`topic-tag tone-${topic.id}`}>
-              <topic.Icon size={13} />
-              {tField(topic.label, lang)}
-            </span>
-          )}
+          {lead && <span className="thread-badge">{copy.topStory}</span>}
           {posts.length > 1 && (
             <span className="thread-badge">
               {copy.thread} · {posts.length.toLocaleString(lang)} {copy.posts}
@@ -80,27 +70,13 @@ export default React.memo(function NewsCard({ article, previews, lang, now, onOp
           )}
         </div>
       )}
-      {post && (
-        <button type="button" className="card-text" onClick={open}>
-          <p className="story-title" dir="auto">{preview && !expanded ? `${preview}…` : post}</p>
-        </button>
-      )}
-      {preview && (
-        <button
-          type="button"
-          className="card-more"
-          aria-expanded={expanded}
-          onClick={() => setExpanded(!expanded)}
-        >
-          {expanded ? copy.readLess : copy.readMore}
-        </button>
-      )}
-      {showImage && (
-        <button type="button" className="card-photo-hit" onClick={open} aria-label={video ? `${copy.readStory} · ${copy.dockVideo}` : copy.readStory}>
-          <StoryImage image={image.url} video={video} alt={image.alt || ''} frameClassName="card-photo" onFail={() => setFailedImage(image.url)}/>
-        </button>
-      )}
-      {!post && !showImage && <button type="button" className="card-more" onClick={open}>{copy.readStory}</button>}
+      <button type="button" className="card-main" onClick={() => onOpen(article)}>
+        <span className="story-title" dir="auto">{post || (video ? copy.dockVideo : copy.readStory)}</span>
+        {showImage && (
+          <StoryImage image={lead ? image.url : smallImage(image.url)} alt={image.alt || ''} video={video}
+            frameClassName="card-photo" onFail={() => setFailedImage(image.url)}/>
+        )}
+      </button>
     </article>
   );
 });
