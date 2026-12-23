@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
-import { ArrowUpRight, Bookmark, Check, Share2, X } from 'lucide-react';
-import { tField, topicFor } from '../data/newsData.js';
+import { ArrowUpRight, Bookmark, Check, Languages, Share2, X } from 'lucide-react';
+import { isTranslation, tField, topicFor } from '../data/newsData.js';
 import { withoutLinks } from '../lib/links.js';
 import { copyText, formatDateTime, isVideoStory, sourceLink, storyImages, threadPosts, videoSource } from '../lib/news.js';
 import Dialog from './Dialog.jsx';
@@ -11,8 +11,11 @@ import VideoPlayer from './VideoPlayer.jsx';
 export default function ArticleSheet({ article, previews, copy, lang, saved, onToggleSave, onClose }) {
   const [status, setStatus] = useState(null);
   const [videoFailed, setVideoFailed] = useState(false);
-  const title = withoutLinks(tField(article.title, lang));
-  const summary = withoutLinks(tField(article.summary, lang));
+  const [original, setOriginal] = useState(false);
+  const translation = isTranslation(article, lang);
+  const textLang = translation && original ? article.lang : lang;
+  const title = withoutLinks(tField(article.title, textLang));
+  const summary = withoutLinks(tField(article.summary, textLang));
   const author = tField(article.author, lang);
   const source = tField(article.source?.name, lang);
   const published = formatDateTime(article.publishedAt, lang);
@@ -25,7 +28,7 @@ export default function ArticleSheet({ article, previews, copy, lang, saved, onT
   const watchElsewhere = !showVideo && Boolean(link) && isVideoStory(article, previews);
   const posts = threadPosts(article);
   const threaded = posts.length > 1;
-  const translated = Array.isArray(article.paragraphs) ? article.paragraphs : article.paragraphs?.[lang] || article.paragraphs?.en;
+  const translated = Array.isArray(article.paragraphs) ? article.paragraphs : article.paragraphs?.[textLang] || article.paragraphs?.en;
   const paragraphs = Array.isArray(translated) && translated.length ? translated : (summary || title).split(/\n\s*\n/);
   const body = paragraphs.map((paragraph) => ({
     lead: withoutLinks(paragraph?.lead),
@@ -61,10 +64,13 @@ export default function ArticleSheet({ article, previews, copy, lang, saved, onT
           : <StoryImage key={url} image={url} alt={alt || ''} frameClassName="reader-photo"/>
         ))}
         {threaded
-          ? <ThreadTimeline article={article} parts={posts} previews={previews} lang={lang} copy={copy} />
+          ? <ThreadTimeline article={article} parts={posts} previews={previews} lang={lang} textLang={textLang} copy={copy} />
           : body.map(({ lead, text }, i) => <p key={i} dir="auto">
             {lead && <><strong>{lead}</strong>{text && ' '}</>}{text}
           </p>)}
+        {translation && <button type="button" className="translation-toggle" onClick={() => setOriginal(!original)}>
+          <Languages size={16} aria-hidden="true"/>{original ? copy.showTranslation : `${copy.translated} · ${copy.showOriginal}`}
+        </button>}
         <footer className="reader-meta">
           {author && <span>{copy.by} <bdi>{author}</bdi></span>}
           {source && source !== author && <bdi>{source}</bdi>}

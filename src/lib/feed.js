@@ -1,4 +1,6 @@
-import { webUrl } from './links.js';
+import { VIDEO_POSTER, webUrl } from './links.js';
+
+const MAX_AGE_MS = 72 * 60 * 60 * 1000;
 
 // Briefings run from 9 AM to 8 PM Riyadh time, so the longest normal gap is 13 hours.
 const STALE_AFTER_MS = 15 * 60 * 60 * 1000;
@@ -24,6 +26,54 @@ export function usableEntries(list) {
     if (entryProblem(entry) || seen.has(entry.id)) return false;
     seen.add(entry.id);
     return true;
+  });
+}
+
+// True 72 hours after publishing. A thread counts from its newest post, and entries
+// without a valid date stay visible.
+export function isExpired(entry, now) {
+  const parts = Array.isArray(entry?.thread) ? entry.thread : entry?.thread?.parts;
+  const times = [entry?.publishedAt, ...(Array.isArray(parts) ? parts.map((part) => part?.publishedAt) : [])]
+    .map((value) => Date.parse(value)).filter(Number.isFinite);
+  return times.length > 0 && now - Math.max(...times) > MAX_AGE_MS;
+}
+
+// The feed without expired entries. A feed that has only old stories is returned as
+// it is: old news with a warning is better than a blank page.
+export function pruneFeed(feed, now) {
+  const current = (list) => list.filter((entry) => !isExpired(entry, now));
+  const stories = current(feed.stories);
+  if (!stories.length) return feed;
+  return { ...feed, stories, ...(Array.isArray(feed.alerts) && { alerts: current(feed.alerts) }) };
+}
+
+// Whether text reads as English or Arabic, judged by its letters. Links, names and
+// tags stay the same in a translation, so they do not count, and neither does text
+// too short to judge.
+function readsAs(lang, text) {
+  const letters = text.replace(/https?:\/\/\S+|[@#][\p{L}\p{N}_]+/gu, '').match(/\p{L}/gu) || [];
+  if (letters.length < 12) return true;
+  const own = letters.filter((letter) => (lang === 'ar' ? /\p{Script=Arabic}/u : /\p{Script=Latin}/u).test(letter)).length;
+  // Arabic news keeps many names in Latin letters.
+  return own / letters.length >= (lang === 'ar' ? 0.3 : 0.5);
+}
+
+function isTranslated(entry) {
+  return [entry.title, entry.summary].filter(hasText).every((field) => ['en', 'ar'].every((lang) =>
+    typeof field === 'object' && hasText(field[lang]) && readsAs(lang, field[lang])));
+}
+
+// Rules from AGENTS.md that the site can live without, as one line per rule.
+function qualityWarnings(entries, kind, lastUpdated) {
+  const rules = [
+    ['without both an English and an Arabic text', (entry) => !isTranslated(entry)],
+    ['without the original language in "lang"', (entry) => typeof entry.lang !== 'string' || !hasText(entry.title?.[entry.lang])],
+    ['older than 72 hours', (entry) => isExpired(entry, Date.parse(lastUpdated))],
+    ['that are videos without a video file', (entry) => VIDEO_POSTER.test(entry.image || '') && !entry.video && !entry.videoUrl],
+  ];
+  return rules.flatMap(([problem, applies]) => {
+    const ids = entries.filter(applies).map(({ id }) => id);
+    return ids.length ? [`${ids.length} of ${entries.length} ${kind} ${problem}: ${ids.slice(0, 3).join(', ')}${ids.length > 3 ? ', …' : ''}`] : [];
   });
 }
 
@@ -63,6 +113,10 @@ export function checkFeed(feed, categories) {
       if (!hasText(alert.title)) warnings.push(`Alert ${alert.id} has no title.`);
     });
   }
+  warnings.push(
+    ...qualityWarnings(usableEntries(feed.stories), 'stories', feed.lastUpdated),
+    ...qualityWarnings(usableEntries(feed.alerts), 'alerts', feed.lastUpdated),
+  );
   return { errors, warnings };
 }
 

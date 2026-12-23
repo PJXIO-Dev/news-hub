@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Bookmark, Check, Share2 } from 'lucide-react';
-import { UI_COPY, tField, topicFor } from '../data/newsData.js';
+import { Bookmark, Check, Languages, Share2 } from 'lucide-react';
+import { UI_COPY, isTranslation, tField, topicFor } from '../data/newsData.js';
 import { smallImage } from '../lib/links.js';
 import { cardPostText, copyText, isVideoStory, sourceLink, storyImages, threadPosts } from '../lib/news.js';
 import PublisherBadge from './PublisherBadge.jsx';
@@ -47,6 +47,7 @@ export default React.memo(function NewsCard({ article, previews, lang, now, save
       <div className="card-top">
         <PublisherBadge source={article.source} publishedAt={article.publishedAt} lang={lang} now={now}>
           {topic && <span className={`card-topic tone-${topic.id}`}>{tField(topic.label, lang)}</span>}
+          {isTranslation(article, lang) && <Languages className="translated-mark" size={13} role="img" aria-label={copy.translated} />}
         </PublisherBadge>
         <div className="card-tools">
           <button

@@ -1,10 +1,9 @@
 import { tField } from '../data/newsData.js';
-import { usableEntries } from './feed.js';
+import { isExpired, usableEntries } from './feed.js';
 import { VIDEO_POSTER, previewKey, storyLinks, webUrl, withoutLinks } from './links.js';
 
 const BASE = import.meta.env.BASE_URL;
 const TIME_ZONE = 'Asia/Riyadh';
-const MAX_AGE_MS = 72 * 60 * 60 * 1000;
 
 // Resolve a path from news.json against the Vite base. Absolute URLs pass through.
 export function resolveAsset(path) {
@@ -112,20 +111,6 @@ export function isVideoStory(article, previews) {
   return Boolean(videoSource(article, previews)) || VIDEO_POSTER.test(article?.image || '');
 }
 
-// True when publishedAt is more than 72 hours before now. Missing or invalid dates stay visible.
-export function isExpired(iso, now = Date.now()) {
-  const t = new Date(iso).getTime();
-  if (!iso || Number.isNaN(t)) return false;
-  return now - t > MAX_AGE_MS;
-}
-
-// A thread stays current while its newest part is still inside the window.
-export function isStoryExpired(article, now = Date.now()) {
-  const times = [article?.publishedAt, ...threadPosts(article).map((part) => part.publishedAt)]
-    .map((value) => Date.parse(value)).filter(Number.isFinite);
-  return times.length ? isExpired(new Date(Math.max(...times)).toISOString(), now) : false;
-}
-
 // The summary is the post body. Keep a distinct title when it adds words.
 export function cardPostText(article, lang) {
   const title = withoutLinks(tField(article?.title, lang));
@@ -210,10 +195,10 @@ export async function loadNews(signal) {
   const now = Date.now();
   return {
     lastUpdated: data.lastUpdated ?? null,
-    alerts: usableEntries(data.alerts).filter((alert) => !isExpired(alert.publishedAt, now)),
+    alerts: usableEntries(data.alerts).filter((alert) => !isExpired(alert, now)),
     stories: usableEntries(data.stories)
       .map(normalizeStory)
-      .filter((story) => !isStoryExpired(story, now)),
+      .filter((story) => !isExpired(story, now)),
   };
 }
 

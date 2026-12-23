@@ -31,7 +31,7 @@ export const UI_COPY = {
     searchStart: 'Search the last 72 hours of news by word, topic or source.', noResults: 'No stories match your search.',
     save: 'Save', unsave: 'Remove from saved', saved: 'Saved', removed: 'Removed', saveError: 'Could not save on this device.',
     noSaved: 'No saved stories yet. Tap the bookmark on a story to keep it here.', savedNote: 'Saved stories stay on this device only.',
-    topStory: 'Top story', loadMore: 'Load more ({n})', goldPrice: 'Gold price', perOunce: '/ oz', sarPerGram: 'SAR/g',
+    topStory: 'Top story', loadMore: 'Load more ({n})', translated: 'Translated', showOriginal: 'Show original', showTranslation: 'Show translation', goldPrice: 'Gold price', perOunce: '/ oz', sarPerGram: 'SAR/g',
   },
   ar: {
     newsHub: 'مركز الأخبار', pageTitle: 'مركز الأخبار — أخباري', desk: 'أخباري',
@@ -51,13 +51,19 @@ export const UI_COPY = {
     searchStart: 'ابحث في أخبار آخر 72 ساعة بكلمة أو تصنيف أو مصدر.', noResults: 'لا توجد أخبار تطابق بحثك.',
     save: 'حفظ', unsave: 'إزالة من المحفوظات', saved: 'تم الحفظ', removed: 'تمت الإزالة', saveError: 'تعذّر الحفظ على هذا الجهاز.',
     noSaved: 'لا توجد أخبار محفوظة بعد. اضغط على علامة الحفظ في أي خبر ليبقى هنا.', savedNote: 'تبقى الأخبار المحفوظة على هذا الجهاز فقط.',
-    topStory: 'أبرز خبر', loadMore: 'عرض المزيد ({n})', goldPrice: 'سعر الذهب', perOunce: '/ أونصة', sarPerGram: 'ريال/غرام',
+    topStory: 'أبرز خبر', loadMore: 'عرض المزيد ({n})', translated: 'مترجم', showOriginal: 'عرض النص الأصلي', showTranslation: 'عرض الترجمة', goldPrice: 'سعر الذهب', perOunce: '/ أونصة', sarPerGram: 'ريال/غرام',
   },
 };
 
 export function tField(val, lang) {
   if (typeof val === 'string') return val;
   return val?.[lang] || val?.en || val?.ar || '';
+}
+
+// True when the text shown in this language is a translation of the source's words.
+export function isTranslation(story, lang) {
+  const original = story.lang && story.title?.[story.lang];
+  return Boolean(original) && story.lang !== lang && tField(story.title, lang) !== original;
 }
 
 export function topicFor(id) {
