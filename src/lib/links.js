@@ -23,6 +23,14 @@ export function xPostId(value) {
   return /^\/(?:[\w]+|i\/web)\/status(?:es)?\/(\d+)(?:\/|$)/i.exec(url.pathname)?.[1] || '';
 }
 
+// X serves a smaller copy of its pictures on request: enough for a thumbnail.
+export function smallImage(value) {
+  const url = webUrl(value);
+  if (url?.hostname !== 'pbs.twimg.com') return value;
+  url.searchParams.set('name', 'small');
+  return url.href;
+}
+
 export function previewKey(value) {
   const url = webUrl(typeof value === 'string' ? value.trim() : value);
   if (!url) return '';

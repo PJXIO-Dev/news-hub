@@ -17,7 +17,7 @@ export const UI_COPY = {
     newsHub: 'News Hub', pageTitle: 'News Hub — My news desk', desk: 'My news desk',
     feed: 'News feed', topics: 'Topics', myTopics: 'My topics',
     latestStories: 'Latest stories', stories: 'Stories',
-    readStory: 'Read story', readMore: 'Read more', readLess: 'Show less',
+    readStory: 'Read story', readLess: 'Show less',
     thread: 'Thread', posts: 'posts', continueThread: 'Continue thread ({n} more)', openPost: 'Open post',
     notifications: 'Notifications', alerts: 'Alerts', clearAlerts: 'Clear all', noAlerts: 'You’re all caught up.',
     unread: 'Unread', close: 'Close', noStories: 'No recent stories in this topic.',
@@ -27,12 +27,13 @@ export const UI_COPY = {
     dockHome: 'Home', dockVideo: 'Video', noVideos: 'No video stories right now.',
     updatedAgo: 'Updated {time}', noUpdates: 'No new stories since {time}', newStories: 'New stories: {n}',
     storyGone: 'This story is no longer available. Stories stay here for 72 hours.', watchAtSource: 'Watch at source',
+    topStory: 'Top story', loadMore: 'Load more ({n})', goldPrice: 'Gold price', perOunce: '/ oz', sarPerGram: 'SAR/g',
   },
   ar: {
     newsHub: 'مركز الأخبار', pageTitle: 'مركز الأخبار — أخباري', desk: 'أخباري',
     feed: 'الأخبار', topics: 'التصنيفات', myTopics: 'تصنيفاتي',
     latestStories: 'أحدث الأخبار', stories: 'الأخبار',
-    readStory: 'قراءة الخبر', readMore: 'اقرأ المزيد', readLess: 'عرض أقل',
+    readStory: 'قراءة الخبر', readLess: 'عرض أقل',
     thread: 'سلسلة', posts: 'منشورات', continueThread: 'متابعة السلسلة (بقية {n})', openPost: 'فتح المنشور',
     notifications: 'الإشعارات', alerts: 'تنبيهات', clearAlerts: 'مسح الكل', noAlerts: 'اطّلعت على جميع الإشعارات.',
     unread: 'غير مقروءة', close: 'إغلاق', noStories: 'لا توجد أخبار حديثة في هذا التصنيف.',
@@ -42,6 +43,7 @@ export const UI_COPY = {
     dockHome: 'الرئيسية', dockVideo: 'فيديو', noVideos: 'لا توجد أخبار فيديو الآن.',
     updatedAgo: 'آخر تحديث {time}', noUpdates: 'لا أخبار جديدة منذ {time}', newStories: 'أخبار جديدة: {n}',
     storyGone: 'لم يعد هذا الخبر متاحًا. تبقى الأخبار هنا لمدة 72 ساعة.', watchAtSource: 'المشاهدة من المصدر',
+    topStory: 'أبرز خبر', loadMore: 'عرض المزيد ({n})', goldPrice: 'سعر الذهب', perOunce: '/ أونصة', sarPerGram: 'ريال/غرام',
   },
 };
 
