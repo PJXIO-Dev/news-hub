@@ -28,8 +28,8 @@ function PartMedia({ part, article, index, previews, copy }) {
     : <StoryImage key={item.url + i} image={item.url} alt={item.alt || ''} frameClassName="thread-photo" />);
 }
 
-function QuoteCard({ quote, lang, copy }) {
-  const text = withoutLinks(tField(quote.text, lang));
+function QuoteCard({ quote, textLang, copy }) {
+  const text = withoutLinks(tField(quote.text, textLang));
   if (!text && !quote.url) return null;
   const authorLine = [quote.author?.name, quote.author?.handle].filter(Boolean).join(' ');
   const content = <>
@@ -42,13 +42,13 @@ function QuoteCard({ quote, lang, copy }) {
 }
 
 // Show a self-thread as a vertical timeline; long threads start with the first parts.
-export default function ThreadTimeline({ article, parts, previews, lang, copy }) {
+export default function ThreadTimeline({ article, parts, previews, lang, textLang, copy }) {
   const [expanded, setExpanded] = useState(false);
   const shown = expanded ? parts : parts.slice(0, THREAD_LIMIT);
   return <div className="thread">
     <ol className="thread-parts">
       {shown.map((part, index) => {
-        const text = withoutLinks(tField(part.text, lang));
+        const text = withoutLinks(tField(part.text, textLang));
         const author = part.author || {};
         const name = author.name || author.handle;
         const handle = author.name && author.handle ? author.handle : '';
@@ -63,7 +63,7 @@ export default function ThreadTimeline({ article, parts, previews, lang, copy })
             </div>
             {text && <p className="thread-text" dir="auto">{text}</p>}
             <PartMedia part={part} article={article} index={index} previews={previews} copy={copy} />
-            {part.quote && <QuoteCard quote={part.quote} lang={lang} copy={copy} />}
+            {part.quote && <QuoteCard quote={part.quote} textLang={textLang} copy={copy} />}
           </div>
         </li>;
       })}

@@ -8,6 +8,7 @@
     "build": "vite build",
     "test": "node --test",
     "check:feed": "node scripts/check-feed.js",
+    "feed:prune": "node scripts/prune-feed.js",
     "build:previews": "node scripts/build-link-previews.js",
     "preview": "vite preview --port 5174"
   },

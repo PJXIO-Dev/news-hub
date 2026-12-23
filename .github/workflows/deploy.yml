@@ -26,6 +26,7 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run check:feed
+      - run: npm run feed:prune
       - run: npm run build:previews && npm run build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
