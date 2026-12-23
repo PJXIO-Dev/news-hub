@@ -151,9 +151,15 @@ await collect(urls, async (href) => {
   if (image) results.set(href, image);
 });
 
+let postsTried = 0;
+let postsRefused = 0;
 await collect(posts, async ({ id, urls: postUrls, related, needsPhoto, needsVideo }) => {
   if (!needsPhoto && !needsVideo && Array.from(related).every((href) => results.has(href))) return;
-  const { data } = await fetchTweet(id, { signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS) });
+  postsTried += 1;
+  const { data } = await fetchTweet(id, { signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS) }).catch((error) => {
+    postsRefused += 1;
+    throw error;
+  });
   if (!data) return;
 
   const media = data.mediaDetails?.[0];
@@ -177,5 +183,6 @@ await collect(posts, async ({ id, urls: postUrls, related, needsPhoto, needsVide
   }
 });
 
+if (postsRefused) console.log(`::warning::X refused ${postsRefused} of ${postsTried} post lookups, so their pictures and videos may be missing.`);
 await writeFile(outputPath, JSON.stringify(Object.fromEntries(results)));
 console.log(`Built source image previews for ${results.size} URLs.`);

@@ -13,9 +13,13 @@ export const VIDEO_POSTER = /amplify_video|video_thumb|\.mp4|youtu\.?be/i;
 
 const X_HOSTS = new Set(['x.com', 'twitter.com', 'mobile.twitter.com', 'mobile.x.com']);
 
+export function isXHost(host) {
+  return X_HOSTS.has(host.replace(/^www\./, ''));
+}
+
 export function xPostId(value) {
   const url = webUrl(value);
-  if (!url || !X_HOSTS.has(url.hostname.replace(/^www\./, ''))) return '';
+  if (!url || !isXHost(url.hostname)) return '';
   return /^\/(?:[\w]+|i\/web)\/status(?:es)?\/(\d+)(?:\/|$)/i.exec(url.pathname)?.[1] || '';
 }
 

@@ -25,7 +25,6 @@ export default {
         ink: '#111315',
         muted: '#6c7370',
         mint: '#d7ecd9',
-        verified: '#2563eb',
       },
       boxShadow: {
         card: '0 12px 32px -12px rgba(16, 24, 20, 0.08), 0 0 0 1px rgba(16, 24, 20, 0.04)',

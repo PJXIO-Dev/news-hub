@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { ArrowUpRight, Check, Share2, X } from 'lucide-react';
 import { tField, topicFor } from '../data/newsData.js';
 import { withoutLinks } from '../lib/links.js';
-import { copyText, formatDateTime, sourceLink, storyImages, threadPosts, videoSource } from '../lib/news.js';
+import { copyText, formatDateTime, isVideoStory, sourceLink, storyImages, threadPosts, videoSource } from '../lib/news.js';
 import Dialog from './Dialog.jsx';
 import StoryImage from './StoryImage.jsx';
 import ThreadTimeline from './ThreadTimeline.jsx';
@@ -21,6 +21,8 @@ export default function ArticleSheet({ article, previews, copy, lang, onClose })
   const videoUrl = videoSource(article, previews);
   const images = storyImages(article, previews);
   const showVideo = Boolean(videoUrl) && !videoFailed;
+  // A video whose file is missing or fails to play: its poster leads to the source.
+  const watchElsewhere = !showVideo && Boolean(link) && isVideoStory(article, previews);
   const posts = threadPosts(article);
   const threaded = posts.length > 1;
   const translated = Array.isArray(article.paragraphs) ? article.paragraphs : article.paragraphs?.[lang] || article.paragraphs?.en;
@@ -47,8 +49,11 @@ export default function ArticleSheet({ article, previews, copy, lang, onClose })
         <button type="button" autoFocus className="icon-button" aria-label={copy.close} onClick={onClose}><X/></button></div>
       <div className="reader-body">
         {!threaded && showVideo && <VideoPlayer src={videoUrl} poster={images[0]?.url} title={copy.dockVideo} onFail={() => setVideoFailed(true)} />}
-        {!threaded && images.slice(showVideo ? 1 : 0).map(({ url, alt }) => (
-          <StoryImage key={url} image={url} alt={alt || ''} frameClassName="reader-photo"/>
+        {!threaded && images.slice(showVideo ? 1 : 0).map(({ url, alt }, i) => (watchElsewhere && i === 0
+          ? <a key={url} className="reader-watch" href={link} target="_blank" rel="noopener noreferrer" aria-label={copy.watchAtSource}>
+            <StoryImage image={url} alt={alt || ''} video frameClassName="reader-photo"/>
+          </a>
+          : <StoryImage key={url} image={url} alt={alt || ''} frameClassName="reader-photo"/>
         ))}
         {threaded
           ? <ThreadTimeline article={article} parts={posts} previews={previews} lang={lang} copy={copy} />
@@ -61,7 +66,7 @@ export default function ArticleSheet({ article, previews, copy, lang, onClose })
           {published && <time dateTime={article.publishedAt}>{published}</time>}
         </footer>
         {link && <div className="reader-actions">
-          <a href={link} target="_blank" rel="noopener noreferrer">{copy.readAtSource}<ArrowUpRight size={16} aria-hidden="true"/></a>
+          <a href={link} target="_blank" rel="noopener noreferrer">{watchElsewhere ? copy.watchAtSource : copy.readAtSource}<ArrowUpRight size={16} aria-hidden="true"/></a>
           <button type="button" title={copy.copyLink} onClick={share}>{status?.copied ? <Check size={16}/> : <Share2 size={16}/>} {copy.share}</button>
           <div className="reader-share-status" role="status">{status && (status.copied ? copy.copied : copy.shareError)}</div>
         </div>}

@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Check, Share2 } from 'lucide-react';
 import { UI_COPY, tField, topicFor } from '../data/newsData.js';
-import { cardPostText, copyText, sourceLink, storyImages, threadPosts } from '../lib/news.js';
+import { cardPostText, copyText, isVideoStory, sourceLink, storyImages, threadPosts } from '../lib/news.js';
 import PublisherBadge from './PublisherBadge.jsx';
 import StoryImage from './StoryImage.jsx';
 
@@ -18,7 +18,7 @@ function previewOf(text) {
   return cut.trimEnd();
 }
 
-export default React.memo(function NewsCard({ article, previews, lang, onOpen }) {
+export default React.memo(function NewsCard({ article, previews, lang, now, onOpen }) {
   const [expanded, setExpanded] = useState(false);
   const [status, setStatus] = useState('');
   const [failedImage, setFailedImage] = useState('');
@@ -31,6 +31,7 @@ export default React.memo(function NewsCard({ article, previews, lang, onOpen })
   const open = () => onOpen(article);
   const link = sourceLink(article);
   const [image] = storyImages(article, previews);
+  const video = isVideoStory(article, previews);
   const showImage = image && failedImage !== image.url;
 
   useEffect(() => () => clearTimeout(timer.current), []);
@@ -46,7 +47,7 @@ export default React.memo(function NewsCard({ article, previews, lang, onOpen })
   return (
     <article className="story-card">
       <div className="card-top">
-        <PublisherBadge source={article.source} publishedAt={article.publishedAt} lang={lang} />
+        <PublisherBadge source={article.source} publishedAt={article.publishedAt} lang={lang} now={now} />
         <div className="card-tools">
           <button
             type="button"
@@ -95,8 +96,8 @@ export default React.memo(function NewsCard({ article, previews, lang, onOpen })
         </button>
       )}
       {showImage && (
-        <button type="button" className="card-photo-hit" onClick={open} aria-label={copy.readStory}>
-          <StoryImage image={image.url} alt={image.alt || ''} frameClassName="card-photo" onFail={() => setFailedImage(image.url)}/>
+        <button type="button" className="card-photo-hit" onClick={open} aria-label={video ? `${copy.readStory} · ${copy.dockVideo}` : copy.readStory}>
+          <StoryImage image={image.url} video={video} alt={image.alt || ''} frameClassName="card-photo" onFail={() => setFailedImage(image.url)}/>
         </button>
       )}
       {!post && !showImage && <button type="button" className="card-more" onClick={open}>{copy.readStory}</button>}
