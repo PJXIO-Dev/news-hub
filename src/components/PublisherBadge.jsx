@@ -1,15 +1,15 @@
 import React, { useState } from 'react';
 import { tField } from '../data/newsData.js';
-import { formatRelative, getSourceStyle } from '../lib/news.js';
+import { isXHost } from '../lib/links.js';
+import { formatRelative } from '../lib/news.js';
+import { getSourceStyle } from '../lib/source.js';
 
-function VerifiedCheck() {
+// Every X account shares one favicon, so X posts show the account's initials
+// with this small mark instead.
+function XMark() {
   return (
-    <svg className="verified-tick" viewBox="0 0 20 20" fill="currentColor" aria-label="Verified publisher">
-      <path
-        fillRule="evenodd"
-        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z"
-        clipRule="evenodd"
-      />
+    <svg className="publisher-x" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z" />
     </svg>
   );
 }
@@ -23,7 +23,7 @@ function hostOf(url) {
   }
 }
 
-// Brand icon of the publisher's site (X logo, Kitco, CNBC…).
+// Brand icon of the publisher's site (Kitco, CNBC…).
 function brandIcon(host) {
   return host ? `https://www.google.com/s2/favicons?domain=${encodeURIComponent(host)}&sz=64` : '';
 }
@@ -45,10 +45,11 @@ const NO_ICON_HOSTS = new Set([
   'news.bloomberglaw.com',
 ]);
 
-export default function PublisherBadge({ source, publishedAt, lang = 'en' }) {
+export default function PublisherBadge({ source, publishedAt, lang = 'en', now }) {
   const style = getSourceStyle(source);
   const host = hostOf(source?.url);
-  const icon = NO_ICON_HOSTS.has(host) ? '' : brandIcon(host);
+  const onX = isXHost(host);
+  const icon = onX || NO_ICON_HOSTS.has(host) ? '' : brandIcon(host);
   const [failed, setFailed] = useState('');
   const showIcon = Boolean(icon) && failed !== icon;
 
@@ -68,10 +69,11 @@ export default function PublisherBadge({ source, publishedAt, lang = 'en' }) {
             onError={() => setFailed(icon)}
           />
         ) : style.monogram}
+        {onX && <XMark />}
       </span>
       <span className="publisher-copy">
-        <span className="publisher-name"><bdi>{tField(source?.name, lang)}</bdi><VerifiedCheck /></span>
-        <time dateTime={publishedAt}>{formatRelative(publishedAt, lang)}</time>
+        <span className="publisher-name"><bdi>{tField(source?.name, lang)}</bdi></span>
+        <time dateTime={publishedAt}>{formatRelative(publishedAt, lang, now)}</time>
       </span>
     </div>
   );

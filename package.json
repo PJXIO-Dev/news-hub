@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "vite --port 5174 --host",
     "build": "vite build",
+    "test": "node --test",
+    "check:feed": "node scripts/check-feed.js",
     "build:previews": "node scripts/build-link-previews.js",
     "preview": "vite preview --port 5174"
   },

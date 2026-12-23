@@ -25,6 +25,8 @@ export const UI_COPY = {
     retry: 'Try again', readAtSource: 'Read at source', share: 'Share', copyLink: 'Copy source link', copied: 'Link copied',
     shareError: 'Could not copy the link.', dark: 'Dark theme', light: 'Light theme', by: 'By',
     dockHome: 'Home', dockVideo: 'Video', noVideos: 'No video stories right now.',
+    updatedAgo: 'Updated {time}', noUpdates: 'No new stories since {time}', newStories: 'New stories: {n}',
+    storyGone: 'This story is no longer available. Stories stay here for 72 hours.', watchAtSource: 'Watch at source',
   },
   ar: {
     newsHub: 'مركز الأخبار', pageTitle: 'مركز الأخبار — أخباري', desk: 'أخباري',
@@ -38,6 +40,8 @@ export const UI_COPY = {
     retry: 'إعادة المحاولة', readAtSource: 'قراءة الخبر من المصدر', share: 'مشاركة', copyLink: 'نسخ رابط المصدر', copied: 'تم نسخ الرابط',
     shareError: 'تعذّر نسخ الرابط.', dark: 'الوضع الداكن', light: 'الوضع الفاتح', by: 'بقلم',
     dockHome: 'الرئيسية', dockVideo: 'فيديو', noVideos: 'لا توجد أخبار فيديو الآن.',
+    updatedAgo: 'آخر تحديث {time}', noUpdates: 'لا أخبار جديدة منذ {time}', newStories: 'أخبار جديدة: {n}',
+    storyGone: 'لم يعد هذا الخبر متاحًا. تبقى الأخبار هنا لمدة 72 ساعة.', watchAtSource: 'المشاهدة من المصدر',
   },
 };
 

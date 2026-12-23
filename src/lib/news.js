@@ -1,5 +1,6 @@
 import { tField } from '../data/newsData.js';
 import { THREAD_FIXTURE } from '../data/threadFixture.js';
+import { usableEntries } from './feed.js';
 import { VIDEO_POSTER, previewKey, storyLinks, webUrl, withoutLinks } from './links.js';
 
 const BASE = import.meta.env.BASE_URL;
@@ -108,8 +109,8 @@ export function videoSource(article, previews) {
 }
 
 // True when the story is a video: it has a direct file, or its picture is a video poster.
-export function isVideoStory(article) {
-  return Boolean(videoSource(article)) || VIDEO_POSTER.test(article?.image || '');
+export function isVideoStory(article, previews) {
+  return Boolean(videoSource(article, previews)) || VIDEO_POSTER.test(article?.image || '');
 }
 
 // True when publishedAt is more than 72 hours before now. Missing or invalid dates stay visible.
@@ -203,17 +204,17 @@ export async function loadNews(signal) {
   const now = Date.now();
   return {
     lastUpdated: data.lastUpdated ?? null,
-    alerts: (Array.isArray(data.alerts) ? data.alerts : []).filter((alert) => !isExpired(alert.publishedAt, now)),
-    stories: [THREAD_FIXTURE, ...(Array.isArray(data.stories) ? data.stories : [])]
+    alerts: usableEntries(data.alerts).filter((alert) => !isExpired(alert.publishedAt, now)),
+    stories: [THREAD_FIXTURE, ...usableEntries(data.stories)]
       .map(normalizeStory)
       .filter((story) => !isStoryExpired(story, now)),
   };
 }
 
-export function formatRelative(iso, lang) {
+export function formatRelative(iso, lang, now = Date.now()) {
   const t = new Date(iso).getTime();
   if (!iso || Number.isNaN(t)) return '';
-  const diffSec = Math.round((t - Date.now()) / 1000);
+  const diffSec = Math.round((t - now) / 1000);
   const abs = Math.abs(diffSec);
   const rtf = new Intl.RelativeTimeFormat(lang, { numeric: 'auto' });
   if (abs < 60) return rtf.format(0, 'second');
@@ -231,15 +232,4 @@ export function formatDateTime(iso, lang, withTime = true) {
   if (withTime) Object.assign(opts, { hour: '2-digit', minute: '2-digit', hour12: true });
   const out = new Intl.DateTimeFormat(locale, opts).format(d);
   return lang === 'ar' ? out : out.replace(/\b(am|pm)\b/, (m) => m.toUpperCase());
-}
-
-export function getSourceStyle(source) {
-  const name = tField(source?.name, 'en').trim();
-  let hash = 0;
-  for (const ch of name) hash = (hash * 31 + ch.charCodeAt(0)) % 360;
-  const words = name.split(/\s+/).filter(Boolean);
-  const monogram = (words.length > 1 ? words.map((word) => word[0]).join('') : name.slice(0, 2))
-    .slice(0, 3)
-    .toUpperCase();
-  return { monogram: monogram || '?', bg: `hsl(${hash} 45% 38%)` };
 }
