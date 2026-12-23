@@ -27,6 +27,10 @@ export const UI_COPY = {
     dockHome: 'Home', dockVideo: 'Video', noVideos: 'No video stories right now.',
     updatedAgo: 'Updated {time}', noUpdates: 'No new stories since {time}', newStories: 'New stories: {n}',
     storyGone: 'This story is no longer available. Stories stay here for 72 hours.', watchAtSource: 'Watch at source',
+    dockSearch: 'Search', dockSaved: 'Saved', searchHint: 'Search news or sources', clearSearch: 'Clear search',
+    searchStart: 'Search the last 72 hours of news by word, topic or source.', noResults: 'No stories match your search.',
+    save: 'Save', unsave: 'Remove from saved', saved: 'Saved', removed: 'Removed', saveError: 'Could not save on this device.',
+    noSaved: 'No saved stories yet. Tap the bookmark on a story to keep it here.', savedNote: 'Saved stories stay on this device only.',
     topStory: 'Top story', loadMore: 'Load more ({n})', goldPrice: 'Gold price', perOunce: '/ oz', sarPerGram: 'SAR/g',
   },
   ar: {
@@ -43,6 +47,10 @@ export const UI_COPY = {
     dockHome: 'الرئيسية', dockVideo: 'فيديو', noVideos: 'لا توجد أخبار فيديو الآن.',
     updatedAgo: 'آخر تحديث {time}', noUpdates: 'لا أخبار جديدة منذ {time}', newStories: 'أخبار جديدة: {n}',
     storyGone: 'لم يعد هذا الخبر متاحًا. تبقى الأخبار هنا لمدة 72 ساعة.', watchAtSource: 'المشاهدة من المصدر',
+    dockSearch: 'بحث', dockSaved: 'المحفوظات', searchHint: 'ابحث في الأخبار أو المصادر', clearSearch: 'مسح البحث',
+    searchStart: 'ابحث في أخبار آخر 72 ساعة بكلمة أو تصنيف أو مصدر.', noResults: 'لا توجد أخبار تطابق بحثك.',
+    save: 'حفظ', unsave: 'إزالة من المحفوظات', saved: 'تم الحفظ', removed: 'تمت الإزالة', saveError: 'تعذّر الحفظ على هذا الجهاز.',
+    noSaved: 'لا توجد أخبار محفوظة بعد. اضغط على علامة الحفظ في أي خبر ليبقى هنا.', savedNote: 'تبقى الأخبار المحفوظة على هذا الجهاز فقط.',
     topStory: 'أبرز خبر', loadMore: 'عرض المزيد ({n})', goldPrice: 'سعر الذهب', perOunce: '/ أونصة', sarPerGram: 'ريال/غرام',
   },
 };

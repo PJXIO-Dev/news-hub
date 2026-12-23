@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { ArrowUpRight, Check, Share2, X } from 'lucide-react';
+import { ArrowUpRight, Bookmark, Check, Share2, X } from 'lucide-react';
 import { tField, topicFor } from '../data/newsData.js';
 import { withoutLinks } from '../lib/links.js';
 import { copyText, formatDateTime, isVideoStory, sourceLink, storyImages, threadPosts, videoSource } from '../lib/news.js';
@@ -8,7 +8,7 @@ import StoryImage from './StoryImage.jsx';
 import ThreadTimeline from './ThreadTimeline.jsx';
 import VideoPlayer from './VideoPlayer.jsx';
 
-export default function ArticleSheet({ article, previews, copy, lang, onClose }) {
+export default function ArticleSheet({ article, previews, copy, lang, saved, onToggleSave, onClose }) {
   const [status, setStatus] = useState(null);
   const [videoFailed, setVideoFailed] = useState(false);
   const title = withoutLinks(tField(article.title, lang));
@@ -40,7 +40,12 @@ export default function ArticleSheet({ article, previews, copy, lang, onClose })
 
   async function share() {
     const copied = link ? await copyText(link) : false;
-    setStatus({ copied });
+    setStatus({ copied, text: copied ? copy.copied : copy.shareError });
+  }
+
+  function toggleSave() {
+    const done = onToggleSave(article);
+    setStatus({ text: !done ? copy.saveError : saved ? copy.removed : copy.saved });
   }
 
   return (
@@ -65,11 +70,12 @@ export default function ArticleSheet({ article, previews, copy, lang, onClose })
           {source && source !== author && <bdi>{source}</bdi>}
           {published && <time dateTime={article.publishedAt}>{published}</time>}
         </footer>
-        {link && <div className="reader-actions">
-          <a href={link} target="_blank" rel="noopener noreferrer">{watchElsewhere ? copy.watchAtSource : copy.readAtSource}<ArrowUpRight size={16} aria-hidden="true"/></a>
-          <button type="button" title={copy.copyLink} onClick={share}>{status?.copied ? <Check size={16}/> : <Share2 size={16}/>} {copy.share}</button>
-          <div className="reader-share-status" role="status">{status && (status.copied ? copy.copied : copy.shareError)}</div>
-        </div>}
+        <div className="reader-actions">
+          {link && <a href={link} target="_blank" rel="noopener noreferrer">{watchElsewhere ? copy.watchAtSource : copy.readAtSource}<ArrowUpRight size={16} aria-hidden="true"/></a>}
+          <button type="button" aria-pressed={saved} title={saved ? copy.unsave : copy.save} onClick={toggleSave}><Bookmark size={16}/> {copy.save}</button>
+          {link && <button type="button" title={copy.copyLink} onClick={share}>{status?.copied ? <Check size={16}/> : <Share2 size={16}/>} {copy.share}</button>}
+          <div className="reader-share-status" role="status">{status?.text}</div>
+        </div>
       </div>
     </Dialog>
   );

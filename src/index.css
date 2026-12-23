@@ -90,9 +90,12 @@ h1 { font-size: clamp(34px,4.2vw,53px); line-height: 1.22; letter-spacing: -.035
 .publisher-copy { min-width: 0; text-align: start; }
 .publisher-name { display: flex; min-width: 0; align-items: center; gap: 4px; font-size: 13.5px; font-weight: 650; }
 .publisher-name bdi { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.publisher time { display: block; margin-top: 1px; font-size: 11.5px; color: var(--muted); }
-.card-tools .topic-tag { white-space: nowrap; }
-.card-tools { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
+.publisher-meta { display: flex; gap: 7px; margin-top: 1px; font-size: 11.5px; white-space: nowrap; color: var(--muted); }
+.card-topic { overflow: hidden; text-overflow: ellipsis; font-weight: 650; color: var(--topic-ink, var(--accent)); }
+.dark .card-topic { color: var(--accent-ink); }
+.card-tools { display: flex; align-items: center; flex-shrink: 0; margin-inline-end: -8px; }
+[aria-pressed=true] > .lucide-bookmark { fill: currentColor; }
+.card-tool[aria-pressed=true] { color: var(--accent); }
 .card-tool { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; color: var(--muted); }
 .card-tool:hover { background: var(--hover); }
 .card-tool.is-copied { color: var(--accent); }
@@ -111,6 +114,13 @@ h1 { font-size: clamp(34px,4.2vw,53px); line-height: 1.22; letter-spacing: -.035
 :is(.reader-photo, .thread-photo):not(.is-loaded) { aspect-ratio: 16 / 9; border-radius: 10px; }
 .card-photo .play-mark svg { width: 16px; height: 16px; padding: 10px 9px 10px 11px; }
 .is-lead .card-photo .play-mark svg { width: 24px; height: 24px; padding: 17px 15px 17px 19px; }
+/* 16px text keeps iPhones from zooming in on the field. */
+.search-field { display: flex; align-items: center; gap: 9px; min-height: 48px; margin-bottom: 16px; padding-inline: 14px 4px; border: 1px solid var(--line); border-radius: 13px; background: var(--surface); color: var(--muted); }
+.search-field:focus-within { border-color: var(--accent); }
+.search-field input { flex: 1; min-width: 0; height: 46px; border: 0; outline: 0; background: none; color: var(--ink); font-size: 16px; appearance: none; }
+.search-field input::-webkit-search-cancel-button { display: none; }
+.search-field button { display: grid; place-items: center; width: 44px; height: 44px; }
+.saved-note { margin-top: 14px; text-align: center; font-size: 12.5px; color: var(--muted); }
 .load-more { display: block; width: 100%; min-height: 48px; margin-top: 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--accent); font-size: 14px; font-weight: 650; }
 .gold-tile { display: flex; align-items: center; gap: 11px; width: 100%; margin-bottom: 16px; padding: 11px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); text-align: start; font-size: 12px; color: var(--muted); }
 .gold-tile b { font-size: 14px; font-weight: 700; color: var(--ink); }

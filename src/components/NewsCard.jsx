@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Check, Share2 } from 'lucide-react';
+import { Bookmark, Check, Share2 } from 'lucide-react';
 import { UI_COPY, tField, topicFor } from '../data/newsData.js';
 import { smallImage } from '../lib/links.js';
 import { cardPostText, copyText, isVideoStory, sourceLink, storyImages, threadPosts } from '../lib/news.js';
@@ -10,7 +10,7 @@ const STATUS_MS = 2000;
 
 // A short row with a thumbnail, or the large card that opens the list. CSS trims
 // the text; the whole card opens the full story.
-export default React.memo(function NewsCard({ article, previews, lang, now, onOpen, lead = false }) {
+export default React.memo(function NewsCard({ article, previews, lang, now, saved, onOpen, onToggleSave, lead = false }) {
   const [status, setStatus] = useState('');
   const [failedImage, setFailedImage] = useState('');
   const timer = useRef(null);
@@ -25,25 +25,40 @@ export default React.memo(function NewsCard({ article, previews, lang, now, onOp
 
   useEffect(() => () => clearTimeout(timer.current), []);
 
+  function announce(next) {
+    setStatus(next);
+    clearTimeout(timer.current);
+    timer.current = setTimeout(() => setStatus(''), STATUS_MS);
+  }
+
   // One tap copies the story's own source link, never this site's address.
   async function share() {
     const copied = link ? await copyText(link) : false;
-    setStatus(copied ? 'copied' : 'error');
-    clearTimeout(timer.current);
-    timer.current = setTimeout(() => setStatus(''), STATUS_MS);
+    announce(copied ? 'copied' : 'shareError');
+  }
+
+  function toggleSave() {
+    const done = onToggleSave(article);
+    announce(!done ? 'saveError' : saved ? 'removed' : 'saved');
   }
 
   return (
     <article className={`story-card${lead ? ' is-lead' : ''}`}>
       <div className="card-top">
-        <PublisherBadge source={article.source} publishedAt={article.publishedAt} lang={lang} now={now} />
+        <PublisherBadge source={article.source} publishedAt={article.publishedAt} lang={lang} now={now}>
+          {topic && <span className={`card-topic tone-${topic.id}`}>{tField(topic.label, lang)}</span>}
+        </PublisherBadge>
         <div className="card-tools">
-          {topic && (
-            <span className={`topic-tag tone-${topic.id}`}>
-              <topic.Icon size={13} />
-              {tField(topic.label, lang)}
-            </span>
-          )}
+          <button
+            type="button"
+            aria-label={copy.save}
+            aria-pressed={saved}
+            title={saved ? copy.unsave : copy.save}
+            className="card-tool"
+            onClick={toggleSave}
+          >
+            <Bookmark size={18} />
+          </button>
           <button
             type="button"
             aria-label={copy.copyLink}
@@ -55,7 +70,7 @@ export default React.memo(function NewsCard({ article, previews, lang, now, onOp
           </button>
           {status && (
             <span className="card-toast" role="status">
-              {status === 'copied' ? copy.copied : copy.shareError}
+              {copy[status]}
             </span>
           )}
         </div>

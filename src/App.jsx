@@ -1,14 +1,18 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { flushSync } from 'react-dom';
 import { ArrowUp, ArrowUpRight, Bell, CalendarDays, CheckCheck, Clock3, LayoutGrid, Moon, Newspaper, Sun, X } from 'lucide-react';
 import { CATEGORIES, UI_COPY, tField, topicFor } from './data/newsData.js';
 import { alertTarget, isStale, leadStory } from './lib/feed.js';
 import { splitGold } from './lib/gold.js';
 import { withoutLinks } from './lib/links.js';
-import { formatDateTime, formatRelative, isVideoStory } from './lib/news.js';
+import { formatDateTime, formatRelative, isVideoStory, storyCopy } from './lib/news.js';
+import { searchStories } from './lib/search.js';
 import { useFeed } from './lib/useFeed.js';
 import { useOverlay } from './lib/useOverlay.js';
+import { useSaved } from './lib/useSaved.js';
 import GoldTile from './components/GoldTile.jsx';
 import NewsCard from './components/NewsCard.jsx';
+import SearchField from './components/SearchField.jsx';
 import TopicChips from './components/TopicChips.jsx';
 import ArticleSheet from './components/ArticleSheet.jsx';
 import BottomDock from './components/BottomDock.jsx';
@@ -59,6 +63,11 @@ export default function App() {
   const [read, setRead] = useState(() => storedIds('read-alerts'));
   const [cleared, setCleared] = useState(() => storedIds('cleared-alerts'));
   const [dock, setDock] = useState('home');
+  const [query, setQuery] = useState('');
+  const searchInput = useRef(null);
+  const { saved, toggle } = useSaved();
+  const savedIds = useMemo(() => new Set(saved.map(({ id }) => id)), [saved]);
+  const toggleSave = useCallback((article) => toggle(storyCopy(article, previews)), [toggle, previews]);
   const copy = UI_COPY[lang];
 
   useEffect(() => {
@@ -83,16 +92,22 @@ export default function App() {
 
   const byNewest = (a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt);
   const { gold, news } = useMemo(() => splitGold(stories), [stories]);
-  const listed = useMemo(() => news
-    .filter((article) => (dock === 'video' ? isVideoStory(article, previews) : category === 'all' || article.category === category))
-    .sort(byNewest), [dock, news, category, previews]);
-  const lead = useMemo(() => leadStory(listed, category), [listed, category]);
+  const listed = useMemo(() => {
+    if (dock === 'saved') return saved;
+    if (dock === 'search') return searchStories(stories, query).sort(byNewest);
+    return news
+      .filter((article) => (dock === 'video' ? isVideoStory(article, previews) : category === 'all' || article.category === category))
+      .sort(byNewest);
+  }, [dock, saved, stories, query, news, category, previews]);
+  const lead = useMemo(() => (dock === 'home' || dock === 'video' ? leadStory(listed, category) : null), [dock, listed, category]);
   const ordered = lead ? [lead, ...listed.filter((article) => article !== lead)] : listed;
-  const selected = dock === 'video' ? '' : category;
+  const selected = dock === 'home' ? category : '';
+  // Saved stories are on the device, so they show even when the feed does not load.
+  const listStatus = dock === 'saved' ? 'ready' : status;
 
   // Keep the open story on screen if a refresh drops it from the feed.
   const lastStory = useRef(null);
-  const found = storyId ? stories.find(({ id }) => id === storyId) : null;
+  const found = storyId ? stories.find(({ id }) => id === storyId) || saved.find(({ id }) => id === storyId) : null;
   if (found) lastStory.current = found;
   const story = found || (storyId && lastStory.current?.id === storyId ? lastStory.current : null);
   const openStory = useCallback((article) => open({ storyId: article.id }), [open]);
@@ -105,11 +120,17 @@ export default function App() {
     window.scrollTo(0, 0);
   };
   const changeDock = (id) => {
-    setDock(id);
-    setShown(PAGE_SIZE);
-    if (id === 'home') setCategory('all');
+    // Render first: phones open the keyboard only when the field gets focus during the tap.
+    flushSync(() => {
+      setDock(id);
+      setShown(PAGE_SIZE);
+      if (id === 'home') setCategory('all');
+    });
     window.scrollTo(0, 0);
+    if (id === 'search') searchInput.current.focus({ preventScroll: true });
   };
+  const headings = { video: copy.dockVideo, search: copy.dockSearch, saved: copy.dockSaved };
+  const emptyText = { video: copy.noVideos, search: query.trim() ? copy.noResults : copy.searchStart, saved: copy.noSaved }[dock] || copy.noStories;
   const selectedLabel = tField(topicFor(category)?.label, lang);
   const stale = Boolean(lastUpdated) && isStale(lastUpdated, now);
   const editionDate = new Intl.DateTimeFormat(lang === 'ar' ? 'ar-u-ca-gregory' : 'en-GB', {
@@ -143,19 +164,22 @@ export default function App() {
       </div>
       <div className="desk-layout">
         <div className="feed-column">
-          <TopicChips selected={selected} lang={lang} label={copy.topics} onSelect={pickTopic}/>
+          {dock === 'search'
+            ? <SearchField ref={searchInput} query={query} copy={copy} onChange={(value) => { setQuery(value); setShown(PAGE_SIZE); }}/>
+            : <TopicChips selected={selected} lang={lang} label={copy.topics} onSelect={pickTopic}/>}
           {gold && (selected === 'all' || selected === 'gold') && <GoldTile gold={gold} copy={copy} lang={lang} now={now} onOpen={openStory}/>}
           <section className="feed-section">
             <div className="section-heading"><span className="section-icon"><Newspaper/></span>
-              <h2>{dock === 'video' ? copy.dockVideo : category !== 'all' ? selectedLabel : copy.latestStories}</h2>
-              {status === 'ready' && <span className="section-count">{listed.length.toLocaleString(lang)}</span>}
+              <h2>{headings[dock] || (category !== 'all' ? selectedLabel : copy.latestStories)}</h2>
+              {listStatus === 'ready' && (dock !== 'search' || query.trim()) && <span className="section-count">{listed.length.toLocaleString(lang)}</span>}
             </div>
-            {status === 'loading' && <p className="state" role="status">{copy.loading}</p>}
-            {status === 'error' && <div className="state" role="alert">{copy.loadError}<button onClick={retry}>{copy.retry}</button></div>}
-            {status === 'ready' && (listed.length ? <><div className="story-list">{ordered.slice(0, shown).map((article) =>
-              <NewsCard key={article.id} article={article} lead={article === lead} previews={previews} lang={lang} now={now} onOpen={openStory}/>)}</div>
+            {listStatus === 'loading' && <p className="state" role="status">{copy.loading}</p>}
+            {listStatus === 'error' && <div className="state" role="alert">{copy.loadError}<button onClick={retry}>{copy.retry}</button></div>}
+            {listStatus === 'ready' && (listed.length ? <><div className="story-list">{ordered.slice(0, shown).map((article) =>
+              <NewsCard key={article.id} article={article} lead={article === lead} previews={previews} lang={lang} now={now} saved={savedIds.has(article.id)} onOpen={openStory} onToggleSave={toggleSave}/>)}</div>
               {ordered.length > shown && <button type="button" className="load-more" onClick={() => setShown(shown + PAGE_SIZE)}>{copy.loadMore.replace('{n}', (ordered.length - shown).toLocaleString(lang))}</button>}</> :
-              <div className="state">{dock === 'video' ? copy.noVideos : copy.noStories}</div>)}
+              <div className="state">{emptyText}</div>)}
+            {dock === 'saved' && listed.length > 0 && <p className="saved-note">{copy.savedNote}</p>}
           </section>
         </div>
         <aside className="sidebar">
@@ -178,7 +202,7 @@ export default function App() {
         </> : <p className="empty-alerts"><CheckCheck/>{copy.noAlerts}</p>}
       </div>
     </Dialog>}
-    {story && <ArticleSheet key={story.id} article={story} previews={previews} copy={copy} lang={lang} onClose={closeOverlay}/>}
+    {story && <ArticleSheet key={story.id} article={story} previews={previews} copy={copy} lang={lang} saved={savedIds.has(story.id)} onToggleSave={toggleSave} onClose={closeOverlay}/>}
     {storyId && !story && status === 'ready' && <Dialog label={copy.readStory} onClose={closeOverlay}>
       <div className="panel-head"><h2>{copy.newsHub}</h2><button type="button" autoFocus className="icon-button" aria-label={copy.close} onClick={closeOverlay}><X/></button></div>
       <p className="story-gone">{copy.storyGone}</p>
