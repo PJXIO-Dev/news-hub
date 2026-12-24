@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-24T16:00:00+03:00",
+  "lastUpdated": "2026-12-24T20:00:00+03:00",
   "alerts": [
+    {
+      "id": "alert-2136124741195071709",
+      "title": {
+        "en": "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan killed at least 19 people, police said, underscoring domestic security challenges. Inaam Gul, a witness, said the blast occurred as soon as the prayers concluded https://t.co/CJj8Tg8Wjk https://t.co/FfdVlvZhSa",
+        "ar": "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan killed at least 19 people, police said, underscoring domestic security challenges. Inaam Gul, a witness, said the blast occurred as soon as the prayers concluded https://t.co/CJj8Tg8Wjk https://t.co/FfdVlvZhSa"
+      },
+      "publishedAt": "2026-12-24T15:40:00.000Z"
+    },
     {
       "id": "alert-2136063139607183474",
       "title": {
@@ -91,6 +99,810 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-2136141684786282703",
+      "category": "politics",
+      "title": {
+        "en": "الحكومة السودانية ترحب بتعهد رئيس وزراء إثيوبيا بعدم شن هجمات انطلاقا من أراضيها #العربية_عاجل",
+        "ar": "الحكومة السودانية ترحب بتعهد رئيس وزراء إثيوبيا بعدم شن هجمات انطلاقا من أراضيها #العربية_عاجل"
+      },
+      "summary": {
+        "en": "الحكومة السودانية ترحب بتعهد رئيس وزراء إثيوبيا بعدم شن هجمات انطلاقا من أراضيها #العربية_عاجل",
+        "ar": "الحكومة السودانية ترحب بتعهد رئيس وزراء إثيوبيا بعدم شن هجمات انطلاقا من أراضيها #العربية_عاجل"
+      },
+      "source": {
+        "name": "@AlArabiya_Brk",
+        "url": "https://x.com/AlArabiya_Brk/status/2136141684786282703"
+      },
+      "publishedAt": "2026-12-24T16:47:19.000Z",
+      "author": "@AlArabiya_Brk",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "الحكومة السودانية ترحب بتعهد رئيس وزراء إثيوبيا بعدم شن هجمات انطلاقا من أراضيها #العربية_عاجل",
+          "ar": "الحكومة السودانية ترحب بتعهد رئيس وزراء إثيوبيا بعدم شن هجمات انطلاقا من أراضيها #العربية_عاجل"
+        }
+      ]
+    },
+    {
+      "id": "s-2136141135093637327",
+      "category": "saudi",
+      "title": {
+        "en": "بتوجيهات القيادة..\n\nوزير الدفاع يسلّم نائب الرئيس الصيني رسالة خطية من خادم الحرمين الشريفين إلى الرئيس الصيني.\n\n•تم مناقشة وقف الاعتداءات على المدنيين والمنشآت المدنية.\n\n• التأكيد على رفض تهديد أمن وحرية الملاحة الدولية.\n\n- https://t.co/a4GBF1Trrz",
+        "ar": "بتوجيهات القيادة..\n\nوزير الدفاع يسلّم نائب الرئيس الصيني رسالة خطية من خادم الحرمين الشريفين إلى الرئيس الصيني.\n\n•تم مناقشة وقف الاعتداءات على المدنيين والمنشآت المدنية.\n\n• التأكيد على رفض تهديد أمن وحرية الملاحة الدولية.\n\n- https://t.co/a4GBF1Trrz"
+      },
+      "summary": {
+        "en": "بتوجيهات القيادة..\n\nوزير الدفاع يسلّم نائب الرئيس الصيني رسالة خطية من خادم الحرمين الشريفين إلى الرئيس الصيني.\n\n•تم مناقشة وقف الاعتداءات على المدنيين والمنشآت المدنية.\n\n• التأكيد على رفض تهديد أمن وحرية الملاحة الدولية.\n\n- https://t.co/a4GBF1Trrz",
+        "ar": "بتوجيهات القيادة..\n\nوزير الدفاع يسلّم نائب الرئيس الصيني رسالة خطية من خادم الحرمين الشريفين إلى الرئيس الصيني.\n\n•تم مناقشة وقف الاعتداءات على المدنيين والمنشآت المدنية.\n\n• التأكيد على رفض تهديد أمن وحرية الملاحة الدولية.\n\n- https://t.co/a4GBF1Trrz"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2136141135093637327"
+      },
+      "publishedAt": "2026-12-24T16:45:08.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 16,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "بتوجيهات القيادة..\n\nوزير الدفاع يسلّم نائب الرئيس الصيني رسالة خطية من خادم الحرمين الشريفين إلى الرئيس الصيني.\n\n•تم مناقشة وقف الاعتداءات على المدنيين والمنشآت المدنية.\n\n• التأكيد على رفض تهديد أمن وحرية الملاحة الدولية.\n\n- https://t.co/a4GBF1Trrz",
+          "ar": "بتوجيهات القيادة..\n\nوزير الدفاع يسلّم نائب الرئيس الصيني رسالة خطية من خادم الحرمين الشريفين إلى الرئيس الصيني.\n\n•تم مناقشة وقف الاعتداءات على المدنيين والمنشآت المدنية.\n\n• التأكيد على رفض تهديد أمن وحرية الملاحة الدولية.\n\n- https://t.co/a4GBF1Trrz"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaUZAfdXYAA-Z1X.jpg"
+    },
+    {
+      "id": "s-20261224-2000-kitco-gold",
+      "category": "gold",
+      "title": {
+        "en": "Gold Spot (Kitco, Dec 24, 2026 · 11:44 AM NY / 7:44 PM AST): $3,630.10/oz (+$5.20 / +0.14%) · 13,612.88 SAR/oz (converted at 3.75 peg)",
+        "ar": "Gold Spot (Kitco, Dec 24, 2026 · 11:44 AM NY / 7:44 PM AST): $3,630.10/oz (+$5.20 / +0.14%) · 13,612.88 SAR/oz (converted at 3.75 peg)"
+      },
+      "summary": {
+        "en": "Kitco live bid $3,630.10/oz (+$5.20, +0.14%; day range $3,605.80–$3,663.30; $116.71/g, +$0.17). Converted to SAR at 3.75 peg: 13,612.88 SAR/oz, 437.66 SAR/g.",
+        "ar": "Kitco live bid $3,630.10/oz (+$5.20, +0.14%; day range $3,605.80–$3,663.30; $116.71/g, +$0.17). Converted to SAR at 3.75 peg: 13,612.88 SAR/oz, 437.66 SAR/g."
+      },
+      "source": {
+        "name": "Kitco",
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-24T16:44:00.000Z",
+      "author": "Kitco",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "Kitco live bid $3,630.10/oz (+$5.20, +0.14%; day range $3,605.80–$3,663.30; $116.71/g, +$0.17). Converted to SAR at 3.75 peg: 13,612.88 SAR/oz, 437.66 SAR/g.",
+          "ar": "Kitco live bid $3,630.10/oz (+$5.20, +0.14%; day range $3,605.80–$3,663.30; $116.71/g, +$0.17). Converted to SAR at 3.75 peg: 13,612.88 SAR/oz, 437.66 SAR/g."
+        }
+      ]
+    },
+    {
+      "id": "s-2136139295094395248",
+      "category": "saudi",
+      "title": {
+        "en": "منظمة الصحة العالمية عبر بيان رسمي:\n\nالسعودية ساعدت العالم في إيصال لقاح شلل الأطفال إلى 252 مليون طفل في 27 دولة بأفريقيا وآسيا، من خلال تمويل من مركز الملك سلمان للإغاثة لمنظمتي اليونيسف والصحة العالمية، شمل الأطفال في مناطق النزاعات والنزوح والطوارئ الإنسانية.\n\n- https://t.co/dCQpyCUBKj",
+        "ar": "منظمة الصحة العالمية عبر بيان رسمي:\n\nالسعودية ساعدت العالم في إيصال لقاح شلل الأطفال إلى 252 مليون طفل في 27 دولة بأفريقيا وآسيا، من خلال تمويل من مركز الملك سلمان للإغاثة لمنظمتي اليونيسف والصحة العالمية، شمل الأطفال في مناطق النزاعات والنزوح والطوارئ الإنسانية.\n\n- https://t.co/dCQpyCUBKj"
+      },
+      "summary": {
+        "en": "منظمة الصحة العالمية عبر بيان رسمي:\n\nالسعودية ساعدت العالم في إيصال لقاح شلل الأطفال إلى 252 مليون طفل في 27 دولة بأفريقيا وآسيا، من خلال تمويل من مركز الملك سلمان للإغاثة لمنظمتي اليونيسف والصحة العالمية، شمل الأطفال في مناطق النزاعات والنزوح والطوارئ الإنسانية.\n\n- https://t.co/dCQpyCUBKj",
+        "ar": "منظمة الصحة العالمية عبر بيان رسمي:\n\nالسعودية ساعدت العالم في إيصال لقاح شلل الأطفال إلى 252 مليون طفل في 27 دولة بأفريقيا وآسيا، من خلال تمويل من مركز الملك سلمان للإغاثة لمنظمتي اليونيسف والصحة العالمية، شمل الأطفال في مناطق النزاعات والنزوح والطوارئ الإنسانية.\n\n- https://t.co/dCQpyCUBKj"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2136139295094395248"
+      },
+      "publishedAt": "2026-12-24T16:37:50.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 69,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "منظمة الصحة العالمية عبر بيان رسمي:\n\nالسعودية ساعدت العالم في إيصال لقاح شلل الأطفال إلى 252 مليون طفل في 27 دولة بأفريقيا وآسيا، من خلال تمويل من مركز الملك سلمان للإغاثة لمنظمتي اليونيسف والصحة العالمية، شمل الأطفال في مناطق النزاعات والنزوح والطوارئ الإنسانية.\n\n- https://t.co/dCQpyCUBKj",
+          "ar": "منظمة الصحة العالمية عبر بيان رسمي:\n\nالسعودية ساعدت العالم في إيصال لقاح شلل الأطفال إلى 252 مليون طفل في 27 دولة بأفريقيا وآسيا، من خلال تمويل من مركز الملك سلمان للإغاثة لمنظمتي اليونيسف والصحة العالمية، شمل الأطفال في مناطق النزاعات والنزوح والطوارئ الإنسانية.\n\n- https://t.co/dCQpyCUBKj"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaUXWq7WoAATV-0.jpg"
+    },
+    {
+      "id": "s-2136138778964058209",
+      "category": "politics",
+      "title": {
+        "en": "بوتين: قواتنا تعمل على إنشاء منطقة أمنية على طول الحدود الروسية الأوكرانية.. ونريد سلاما أبديا مع أوكرانيا لكن لا يمكن الاتفاق مع سلطة غير شرعية\n\n =======\n\nالرئيس الروسي فلاديمير بوتين:\n\n🔴 وقف النار تم احترامه بالكامل والانتهاكات المسجلة ليست ذات أهمية\n\n🔴 مسألة شرعية السلطات في كييف أمر بالغ الأهمية قبل أي تسوية\n\n🔴 دونيتسك ولوغانسك وزابوريجيا وخيرسون لم تكن جزءا من أوكرانيا\n\n🔴 روسيا ستواصل تحرير ما تبقى من إقليم دونباس\n\n🔴 لم نتلق أي طلبات لتمديد الهدنة\n\n🔴 قواتنا تعمل على إنشاء منطقة أمنية على طول الحدود الروسية الأوكرانية\n\n🔴 نريد سلاما أبديا مع أوكرانيا لكن لا يمكن الاتفاق مع سلطة غير شرعية\n\n#العربية",
+        "ar": "بوتين: قواتنا تعمل على إنشاء منطقة أمنية على طول الحدود الروسية الأوكرانية.. ونريد سلاما أبديا مع أوكرانيا لكن لا يمكن الاتفاق مع سلطة غير شرعية\n\n =======\n\nالرئيس الروسي فلاديمير بوتين:\n\n🔴 وقف النار تم احترامه بالكامل والانتهاكات المسجلة ليست ذات أهمية\n\n🔴 مسألة شرعية السلطات في كييف أمر بالغ الأهمية قبل أي تسوية\n\n🔴 دونيتسك ولوغانسك وزابوريجيا وخيرسون لم تكن جزءا من أوكرانيا\n\n🔴 روسيا ستواصل تحرير ما تبقى من إقليم دونباس\n\n🔴 لم نتلق أي طلبات لتمديد الهدنة\n\n🔴 قواتنا تعمل على إنشاء منطقة أمنية على طول الحدود الروسية الأوكرانية\n\n🔴 نريد سلاما أبديا مع أوكرانيا لكن لا يمكن الاتفاق مع سلطة غير شرعية\n\n#العربية"
+      },
+      "summary": {
+        "en": "بوتين: قواتنا تعمل على إنشاء منطقة أمنية على طول الحدود الروسية الأوكرانية.. ونريد سلاما أبديا مع أوكرانيا لكن لا يمكن الاتفاق مع سلطة غير شرعية\n\n =======\n\nالرئيس الروسي فلاديمير بوتين:\n\n🔴 وقف النار تم احترامه بالكامل والانتهاكات المسجلة ليست ذات أهمية\n\n🔴 مسألة شرعية السلطات في كييف أمر بالغ الأهمية قبل أي تسوية\n\n🔴 دونيتسك ولوغانسك وزابوريجيا وخيرسون لم تكن جزءا من أوكرانيا\n\n🔴 روسيا ستواصل تحرير ما تبقى من إقليم دونباس\n\n🔴 لم نتلق أي طلبات لتمديد الهدنة\n\n🔴 قواتنا تعمل على إنشاء منطقة أمنية على طول الحدود الروسية الأوكرانية\n\n🔴 نريد سلاما أبديا مع أوكرانيا لكن لا يمكن الاتفاق مع سلطة غير شرعية\n\n#العربية",
+        "ar": "بوتين: قواتنا تعمل على إنشاء منطقة أمنية على طول الحدود الروسية الأوكرانية.. ونريد سلاما أبديا مع أوكرانيا لكن لا يمكن الاتفاق مع سلطة غير شرعية\n\n =======\n\nالرئيس الروسي فلاديمير بوتين:\n\n🔴 وقف النار تم احترامه بالكامل والانتهاكات المسجلة ليست ذات أهمية\n\n🔴 مسألة شرعية السلطات في كييف أمر بالغ الأهمية قبل أي تسوية\n\n🔴 دونيتسك ولوغانسك وزابوريجيا وخيرسون لم تكن جزءا من أوكرانيا\n\n🔴 روسيا ستواصل تحرير ما تبقى من إقليم دونباس\n\n🔴 لم نتلق أي طلبات لتمديد الهدنة\n\n🔴 قواتنا تعمل على إنشاء منطقة أمنية على طول الحدود الروسية الأوكرانية\n\n🔴 نريد سلاما أبديا مع أوكرانيا لكن لا يمكن الاتفاق مع سلطة غير شرعية\n\n#العربية"
+      },
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2136138778964058209"
+      },
+      "publishedAt": "2026-12-24T16:35:47.000Z",
+      "author": "@AlArabiya",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "بوتين: قواتنا تعمل على إنشاء منطقة أمنية على طول الحدود الروسية الأوكرانية.. ونريد سلاما أبديا مع أوكرانيا لكن لا يمكن الاتفاق مع سلطة غير شرعية\n\n =======\n\nالرئيس الروسي فلاديمير بوتين:\n\n🔴 وقف النار تم احترامه بالكامل والانتهاكات المسجلة ليست ذات أهمية\n\n🔴 مسألة شرعية السلطات في كييف أمر بالغ الأهمية قبل أي تسوية\n\n🔴 دونيتسك ولوغانسك وزابوريجيا وخيرسون لم تكن جزءا من أوكرانيا\n\n🔴 روسيا ستواصل تحرير ما تبقى من إقليم دونباس\n\n🔴 لم نتلق أي طلبات لتمديد الهدنة\n\n🔴 قواتنا تعمل على إنشاء منطقة أمنية على طول الحدود الروسية الأوكرانية\n\n🔴 نريد سلاما أبديا مع أوكرانيا لكن لا يمكن الاتفاق مع سلطة غير شرعية\n\n#العربية",
+          "ar": "بوتين: قواتنا تعمل على إنشاء منطقة أمنية على طول الحدود الروسية الأوكرانية.. ونريد سلاما أبديا مع أوكرانيا لكن لا يمكن الاتفاق مع سلطة غير شرعية\n\n =======\n\nالرئيس الروسي فلاديمير بوتين:\n\n🔴 وقف النار تم احترامه بالكامل والانتهاكات المسجلة ليست ذات أهمية\n\n🔴 مسألة شرعية السلطات في كييف أمر بالغ الأهمية قبل أي تسوية\n\n🔴 دونيتسك ولوغانسك وزابوريجيا وخيرسون لم تكن جزءا من أوكرانيا\n\n🔴 روسيا ستواصل تحرير ما تبقى من إقليم دونباس\n\n🔴 لم نتلق أي طلبات لتمديد الهدنة\n\n🔴 قواتنا تعمل على إنشاء منطقة أمنية على طول الحدود الروسية الأوكرانية\n\n🔴 نريد سلاما أبديا مع أوكرانيا لكن لا يمكن الاتفاق مع سلطة غير شرعية\n\n#العربية"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaUW5hQX0AEcqp1.jpg"
+    },
+    {
+      "id": "s-2136138584314843496",
+      "category": "politics",
+      "title": {
+        "en": "\"العربية\" ترصد آثار انفجار سيارة في حي المزة 86 بالعاصمة السورية دمشق.. الأمن يطوق المكان والحادث تسبب في وقوع إصابات\n\n#العربية https://t.co/05PIQHjocM",
+        "ar": "\"العربية\" ترصد آثار انفجار سيارة في حي المزة 86 بالعاصمة السورية دمشق.. الأمن يطوق المكان والحادث تسبب في وقوع إصابات\n\n#العربية https://t.co/05PIQHjocM"
+      },
+      "summary": {
+        "en": "\"العربية\" ترصد آثار انفجار سيارة في حي المزة 86 بالعاصمة السورية دمشق.. الأمن يطوق المكان والحادث تسبب في وقوع إصابات\n\n#العربية https://t.co/05PIQHjocM",
+        "ar": "\"العربية\" ترصد آثار انفجار سيارة في حي المزة 86 بالعاصمة السورية دمشق.. الأمن يطوق المكان والحادث تسبب في وقوع إصابات\n\n#العربية https://t.co/05PIQHjocM"
+      },
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2136138584314843496"
+      },
+      "publishedAt": "2026-12-24T16:35:00.000Z",
+      "author": "@AlArabiya",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "\"العربية\" ترصد آثار انفجار سيارة في حي المزة 86 بالعاصمة السورية دمشق.. الأمن يطوق المكان والحادث تسبب في وقوع إصابات\n\n#العربية https://t.co/05PIQHjocM",
+          "ar": "\"العربية\" ترصد آثار انفجار سيارة في حي المزة 86 بالعاصمة السورية دمشق.. الأمن يطوق المكان والحادث تسبب في وقوع إصابات\n\n#العربية https://t.co/05PIQHjocM"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaUOlNAWwAA3r2j.jpg"
+    },
+    {
+      "id": "s-2136137364799996242",
+      "category": "economy",
+      "title": {
+        "en": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco takeover offer https://t.co/n1VMNOiI0C",
+        "ar": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco takeover offer https://t.co/n1VMNOiI0C"
+      },
+      "summary": {
+        "en": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco takeover offer https://t.co/n1VMNOiI0C",
+        "ar": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco takeover offer https://t.co/n1VMNOiI0C"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2136137364799996242"
+      },
+      "publishedAt": "2026-12-24T16:30:09.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 6,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco takeover offer https://t.co/n1VMNOiI0C",
+          "ar": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco takeover offer https://t.co/n1VMNOiI0C"
+        }
+      ]
+    },
+    {
+      "id": "s-2136134871932137658",
+      "category": "ai",
+      "title": {
+        "en": "Claude Sonnet 5.6 and Claude Opus 5.6 rank #3 and #4 on AA-3D v2, our benchmark of models building interactive 3D scenes\n\nClaude Sonnet 5.6 (max) from @AnthropicAI scores 1259 on AA-3D v2, up ~150 Elo from Claude Sonnet 5.5, and Claude Opus 5.6 (max) scores 1246, up ~130 Elo from Claude Opus 5.5. This places both models behind only GPT-6.3 Astra (max, 1360) and GPT-6.2 Sol (max, 1281) from @OpenAI\n\nAA-3D v2 tests models on building interactive 3D scenes from a written brief. Models work as agents with a GPU and internet access, with up to 1,000 turns and 20 hours per scene. Scenes are then compared in blind head-to-head human votes, which are combined into a single AA-3D Elo\n\nKey results:\n\n➤ Claude Sonnet 5.6 improves 149 points over Claude Sonnet 5.5, and Claude Opus 5.6 improves 131 points over Claude Opus 5.5: Cost per scene rises from ~$44 to ~$63 for Claude Sonnet, and is similar for Claude Opus (~$91 to ~$97)\n\n➤ Claude Sonnet 5.6 is level with Claude Opus 5.6 at ~35% lower cost: The two models are 13 points apart and statistically tied, with Claude Sonnet 5.6 costing ~$63 per scene compared with ~$97 for Claude Opus 5.6\n\n➤ Claude Opus 5.6 improves while using fewer turns: Claude Opus 5.6 averages ~685 turns per scene, ~13% fewer than Claude Opus 5.5 (~788). Claude Sonnet 5.6 averages ~956, ~51% more than Claude Sonnet 5.5 (~632)",
+        "ar": "Claude Sonnet 5.6 and Claude Opus 5.6 rank #3 and #4 on AA-3D v2, our benchmark of models building interactive 3D scenes\n\nClaude Sonnet 5.6 (max) from @AnthropicAI scores 1259 on AA-3D v2, up ~150 Elo from Claude Sonnet 5.5, and Claude Opus 5.6 (max) scores 1246, up ~130 Elo from Claude Opus 5.5. This places both models behind only GPT-6.3 Astra (max, 1360) and GPT-6.2 Sol (max, 1281) from @OpenAI\n\nAA-3D v2 tests models on building interactive 3D scenes from a written brief. Models work as agents with a GPU and internet access, with up to 1,000 turns and 20 hours per scene. Scenes are then compared in blind head-to-head human votes, which are combined into a single AA-3D Elo\n\nKey results:\n\n➤ Claude Sonnet 5.6 improves 149 points over Claude Sonnet 5.5, and Claude Opus 5.6 improves 131 points over Claude Opus 5.5: Cost per scene rises from ~$44 to ~$63 for Claude Sonnet, and is similar for Claude Opus (~$91 to ~$97)\n\n➤ Claude Sonnet 5.6 is level with Claude Opus 5.6 at ~35% lower cost: The two models are 13 points apart and statistically tied, with Claude Sonnet 5.6 costing ~$63 per scene compared with ~$97 for Claude Opus 5.6\n\n➤ Claude Opus 5.6 improves while using fewer turns: Claude Opus 5.6 averages ~685 turns per scene, ~13% fewer than Claude Opus 5.5 (~788). Claude Sonnet 5.6 averages ~956, ~51% more than Claude Sonnet 5.5 (~632)"
+      },
+      "summary": {
+        "en": "Claude Sonnet 5.6 and Claude Opus 5.6 rank #3 and #4 on AA-3D v2, our benchmark of models building interactive 3D scenes\n\nClaude Sonnet 5.6 (max) from @AnthropicAI scores 1259 on AA-3D v2, up ~150 Elo from Claude Sonnet 5.5, and Claude Opus 5.6 (max) scores 1246, up ~130 Elo from Claude Opus 5.5. This places both models behind only GPT-6.3 Astra (max, 1360) and GPT-6.2 Sol (max, 1281) from @OpenAI\n\nAA-3D v2 tests models on building interactive 3D scenes from a written brief. Models work as agents with a GPU and internet access, with up to 1,000 turns and 20 hours per scene. Scenes are then compared in blind head-to-head human votes, which are combined into a single AA-3D Elo\n\nKey results:\n\n➤ Claude Sonnet 5.6 improves 149 points over Claude Sonnet 5.5, and Claude Opus 5.6 improves 131 points over Claude Opus 5.5: Cost per scene rises from ~$44 to ~$63 for Claude Sonnet, and is similar for Claude Opus (~$91 to ~$97)\n\n➤ Claude Sonnet 5.6 is level with Claude Opus 5.6 at ~35% lower cost: The two models are 13 points apart and statistically tied, with Claude Sonnet 5.6 costing ~$63 per scene compared with ~$97 for Claude Opus 5.6\n\n➤ Claude Opus 5.6 improves while using fewer turns: Claude Opus 5.6 averages ~685 turns per scene, ~13% fewer than Claude Opus 5.5 (~788). Claude Sonnet 5.6 averages ~956, ~51% more than Claude Sonnet 5.5 (~632)",
+        "ar": "Claude Sonnet 5.6 and Claude Opus 5.6 rank #3 and #4 on AA-3D v2, our benchmark of models building interactive 3D scenes\n\nClaude Sonnet 5.6 (max) from @AnthropicAI scores 1259 on AA-3D v2, up ~150 Elo from Claude Sonnet 5.5, and Claude Opus 5.6 (max) scores 1246, up ~130 Elo from Claude Opus 5.5. This places both models behind only GPT-6.3 Astra (max, 1360) and GPT-6.2 Sol (max, 1281) from @OpenAI\n\nAA-3D v2 tests models on building interactive 3D scenes from a written brief. Models work as agents with a GPU and internet access, with up to 1,000 turns and 20 hours per scene. Scenes are then compared in blind head-to-head human votes, which are combined into a single AA-3D Elo\n\nKey results:\n\n➤ Claude Sonnet 5.6 improves 149 points over Claude Sonnet 5.5, and Claude Opus 5.6 improves 131 points over Claude Opus 5.5: Cost per scene rises from ~$44 to ~$63 for Claude Sonnet, and is similar for Claude Opus (~$91 to ~$97)\n\n➤ Claude Sonnet 5.6 is level with Claude Opus 5.6 at ~35% lower cost: The two models are 13 points apart and statistically tied, with Claude Sonnet 5.6 costing ~$63 per scene compared with ~$97 for Claude Opus 5.6\n\n➤ Claude Opus 5.6 improves while using fewer turns: Claude Opus 5.6 averages ~685 turns per scene, ~13% fewer than Claude Opus 5.5 (~788). Claude Sonnet 5.6 averages ~956, ~51% more than Claude Sonnet 5.5 (~632)"
+      },
+      "source": {
+        "name": "@ArtificialAnlys",
+        "url": "https://x.com/ArtificialAnlys/status/2136134871932137658"
+      },
+      "publishedAt": "2026-12-24T16:20:15.000Z",
+      "author": "@ArtificialAnlys",
+      "isPopular": false,
+      "trending": false,
+      "likes": 74,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "Claude Sonnet 5.6 and Claude Opus 5.6 rank #3 and #4 on AA-3D v2, our benchmark of models building interactive 3D scenes\n\nClaude Sonnet 5.6 (max) from @AnthropicAI scores 1259 on AA-3D v2, up ~150 Elo from Claude Sonnet 5.5, and Claude Opus 5.6 (max) scores 1246, up ~130 Elo from Claude Opus 5.5. This places both models behind only GPT-6.3 Astra (max, 1360) and GPT-6.2 Sol (max, 1281) from @OpenAI\n\nAA-3D v2 tests models on building interactive 3D scenes from a written brief. Models work as agents with a GPU and internet access, with up to 1,000 turns and 20 hours per scene. Scenes are then compared in blind head-to-head human votes, which are combined into a single AA-3D Elo\n\nKey results:\n\n➤ Claude Sonnet 5.6 improves 149 points over Claude Sonnet 5.5, and Claude Opus 5.6 improves 131 points over Claude Opus 5.5: Cost per scene rises from ~$44 to ~$63 for Claude Sonnet, and is similar for Claude Opus (~$91 to ~$97)\n\n➤ Claude Sonnet 5.6 is level with Claude Opus 5.6 at ~35% lower cost: The two models are 13 points apart and statistically tied, with Claude Sonnet 5.6 costing ~$63 per scene compared with ~$97 for Claude Opus 5.6\n\n➤ Claude Opus 5.6 improves while using fewer turns: Claude Opus 5.6 averages ~685 turns per scene, ~13% fewer than Claude Opus 5.5 (~788). Claude Sonnet 5.6 averages ~956, ~51% more than Claude Sonnet 5.5 (~632)",
+          "ar": "Claude Sonnet 5.6 and Claude Opus 5.6 rank #3 and #4 on AA-3D v2, our benchmark of models building interactive 3D scenes\n\nClaude Sonnet 5.6 (max) from @AnthropicAI scores 1259 on AA-3D v2, up ~150 Elo from Claude Sonnet 5.5, and Claude Opus 5.6 (max) scores 1246, up ~130 Elo from Claude Opus 5.5. This places both models behind only GPT-6.3 Astra (max, 1360) and GPT-6.2 Sol (max, 1281) from @OpenAI\n\nAA-3D v2 tests models on building interactive 3D scenes from a written brief. Models work as agents with a GPU and internet access, with up to 1,000 turns and 20 hours per scene. Scenes are then compared in blind head-to-head human votes, which are combined into a single AA-3D Elo\n\nKey results:\n\n➤ Claude Sonnet 5.6 improves 149 points over Claude Sonnet 5.5, and Claude Opus 5.6 improves 131 points over Claude Opus 5.5: Cost per scene rises from ~$44 to ~$63 for Claude Sonnet, and is similar for Claude Opus (~$91 to ~$97)\n\n➤ Claude Sonnet 5.6 is level with Claude Opus 5.6 at ~35% lower cost: The two models are 13 points apart and statistically tied, with Claude Sonnet 5.6 costing ~$63 per scene compared with ~$97 for Claude Opus 5.6\n\n➤ Claude Opus 5.6 improves while using fewer turns: Claude Opus 5.6 averages ~685 turns per scene, ~13% fewer than Claude Opus 5.5 (~788). Claude Sonnet 5.6 averages ~956, ~51% more than Claude Sonnet 5.5 (~632)"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136134406343479311/img/bMSm6wrUwjy2hRmR.jpg",
+      "video": "https://video.twimg.com/amplify_video/2136134406343479311/vid/avc1/720x720/mSQzkoZfY6jFRr9z.mp4"
+    },
+    {
+      "id": "s-2136134609582936331",
+      "category": "politics",
+      "title": {
+        "en": "الرئيس اليمني: \n\nتعز ستظل في قلب المعركة الوطنية، وستكون محور التحول الشامل لاستعادة مؤسسات الدولة بدعم مخلص من تحالف دعم الشرعية بقيادة السعودية.\n\n- https://t.co/cBTml1utrc",
+        "ar": "الرئيس اليمني: \n\nتعز ستظل في قلب المعركة الوطنية، وستكون محور التحول الشامل لاستعادة مؤسسات الدولة بدعم مخلص من تحالف دعم الشرعية بقيادة السعودية.\n\n- https://t.co/cBTml1utrc"
+      },
+      "summary": {
+        "en": "الرئيس اليمني: \n\nتعز ستظل في قلب المعركة الوطنية، وستكون محور التحول الشامل لاستعادة مؤسسات الدولة بدعم مخلص من تحالف دعم الشرعية بقيادة السعودية.\n\n- https://t.co/cBTml1utrc",
+        "ar": "الرئيس اليمني: \n\nتعز ستظل في قلب المعركة الوطنية، وستكون محور التحول الشامل لاستعادة مؤسسات الدولة بدعم مخلص من تحالف دعم الشرعية بقيادة السعودية.\n\n- https://t.co/cBTml1utrc"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2136134609582936331"
+      },
+      "publishedAt": "2026-12-24T16:19:13.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 186,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "الرئيس اليمني: \n\nتعز ستظل في قلب المعركة الوطنية، وستكون محور التحول الشامل لاستعادة مؤسسات الدولة بدعم مخلص من تحالف دعم الشرعية بقيادة السعودية.\n\n- https://t.co/cBTml1utrc",
+          "ar": "الرئيس اليمني: \n\nتعز ستظل في قلب المعركة الوطنية، وستكون محور التحول الشامل لاستعادة مؤسسات الدولة بدعم مخلص من تحالف دعم الشرعية بقيادة السعودية.\n\n- https://t.co/cBTml1utrc"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaUTGSpWQAASSAY.jpg"
+    },
+    {
+      "id": "s-2136133162115780831",
+      "category": "economy",
+      "title": {
+        "en": "رقم اليوم\n104.4 مليار ريال\nقيمة الصادرات البترولية السعودية في أكتوبر 2026 بارتفاع 48.9% مقارنة بنفس الفترة من عام 2025 لتسجل أعلى مستوى منذ أغسطس 2022\n\n#إنفوجراف_أرقام\n #الصادرات_السعودية #أسعار_النفط https://t.co/arkAtrNWns",
+        "ar": "رقم اليوم\n104.4 مليار ريال\nقيمة الصادرات البترولية السعودية في أكتوبر 2026 بارتفاع 48.9% مقارنة بنفس الفترة من عام 2025 لتسجل أعلى مستوى منذ أغسطس 2022\n\n#إنفوجراف_أرقام\n #الصادرات_السعودية #أسعار_النفط https://t.co/arkAtrNWns"
+      },
+      "summary": {
+        "en": "رقم اليوم\n104.4 مليار ريال\nقيمة الصادرات البترولية السعودية في أكتوبر 2026 بارتفاع 48.9% مقارنة بنفس الفترة من عام 2025 لتسجل أعلى مستوى منذ أغسطس 2022\n\n#إنفوجراف_أرقام\n #الصادرات_السعودية #أسعار_النفط https://t.co/arkAtrNWns",
+        "ar": "رقم اليوم\n104.4 مليار ريال\nقيمة الصادرات البترولية السعودية في أكتوبر 2026 بارتفاع 48.9% مقارنة بنفس الفترة من عام 2025 لتسجل أعلى مستوى منذ أغسطس 2022\n\n#إنفوجراف_أرقام\n #الصادرات_السعودية #أسعار_النفط https://t.co/arkAtrNWns"
+      },
+      "source": {
+        "name": "@Argaam",
+        "url": "https://x.com/Argaam/status/2136133162115780831"
+      },
+      "publishedAt": "2026-12-24T16:13:27.000Z",
+      "author": "@Argaam",
+      "isPopular": false,
+      "trending": false,
+      "likes": 2,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "رقم اليوم\n104.4 مليار ريال\nقيمة الصادرات البترولية السعودية في أكتوبر 2026 بارتفاع 48.9% مقارنة بنفس الفترة من عام 2025 لتسجل أعلى مستوى منذ أغسطس 2022\n\n#إنفوجراف_أرقام\n #الصادرات_السعودية #أسعار_النفط https://t.co/arkAtrNWns",
+          "ar": "رقم اليوم\n104.4 مليار ريال\nقيمة الصادرات البترولية السعودية في أكتوبر 2026 بارتفاع 48.9% مقارنة بنفس الفترة من عام 2025 لتسجل أعلى مستوى منذ أغسطس 2022\n\n#إنفوجراف_أرقام\n #الصادرات_السعودية #أسعار_النفط https://t.co/arkAtrNWns"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaURynOXoAAULbs.jpg"
+    },
+    {
+      "id": "s-2136132541501628534",
+      "category": "ai",
+      "title": {
+        "en": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2136132541501628534"
+      },
+      "publishedAt": "2026-12-24T16:10:59.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2136131161122361514",
+      "category": "economy",
+      "title": {
+        "en": "رئيس الهيئة العامة للطيران المدني في السعودية، عبدالعزيز بن عبدالله الدعيلج:\n\n📌 التخصيص في قطاع الطيران المدني ليس غاية في حد ذاته، بل هو أحد الممكنات الرئيسية لتحقيق مستهدفات برنامج الطيران، وتعزيز الاستدامة المالية والتشغيلية للمطارات، ورفع كفاءتها وقدرتها على مواكبة النمو https://t.co/ygU87yKKg4",
+        "ar": "رئيس الهيئة العامة للطيران المدني في السعودية، عبدالعزيز بن عبدالله الدعيلج:\n\n📌 التخصيص في قطاع الطيران المدني ليس غاية في حد ذاته، بل هو أحد الممكنات الرئيسية لتحقيق مستهدفات برنامج الطيران، وتعزيز الاستدامة المالية والتشغيلية للمطارات، ورفع كفاءتها وقدرتها على مواكبة النمو https://t.co/ygU87yKKg4"
+      },
+      "summary": {
+        "en": "رئيس الهيئة العامة للطيران المدني في السعودية، عبدالعزيز بن عبدالله الدعيلج:\n\n📌 التخصيص في قطاع الطيران المدني ليس غاية في حد ذاته، بل هو أحد الممكنات الرئيسية لتحقيق مستهدفات برنامج الطيران، وتعزيز الاستدامة المالية والتشغيلية للمطارات، ورفع كفاءتها وقدرتها على مواكبة النمو https://t.co/ygU87yKKg4",
+        "ar": "رئيس الهيئة العامة للطيران المدني في السعودية، عبدالعزيز بن عبدالله الدعيلج:\n\n📌 التخصيص في قطاع الطيران المدني ليس غاية في حد ذاته، بل هو أحد الممكنات الرئيسية لتحقيق مستهدفات برنامج الطيران، وتعزيز الاستدامة المالية والتشغيلية للمطارات، ورفع كفاءتها وقدرتها على مواكبة النمو https://t.co/ygU87yKKg4"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2136131161122361514"
+      },
+      "publishedAt": "2026-12-24T16:05:30.000Z",
+      "author": "@AsharqBusiness",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "رئيس الهيئة العامة للطيران المدني في السعودية، عبدالعزيز بن عبدالله الدعيلج:\n\n📌 التخصيص في قطاع الطيران المدني ليس غاية في حد ذاته، بل هو أحد الممكنات الرئيسية لتحقيق مستهدفات برنامج الطيران، وتعزيز الاستدامة المالية والتشغيلية للمطارات، ورفع كفاءتها وقدرتها على مواكبة النمو https://t.co/ygU87yKKg4",
+          "ar": "رئيس الهيئة العامة للطيران المدني في السعودية، عبدالعزيز بن عبدالله الدعيلج:\n\n📌 التخصيص في قطاع الطيران المدني ليس غاية في حد ذاته، بل هو أحد الممكنات الرئيسية لتحقيق مستهدفات برنامج الطيران، وتعزيز الاستدامة المالية والتشغيلية للمطارات، ورفع كفاءتها وقدرتها على مواكبة النمو https://t.co/ygU87yKKg4"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaUP-FaXEAARQl7.jpg"
+    },
+    {
+      "id": "s-2136131115320586569",
+      "category": "economy",
+      "title": {
+        "en": "🛢️ أسعار النفط تواصل تراجعها خلال تعاملات الخميس بعد أن استبعد الرئيس الأميركي دونالد ترامب تنفيذ عمل عسكري ⁠فوري ضد إيران، لتنحسر المخاوف حيال حدوث مزيد من الاضطرابا�� في إمدادات النفط من الشرق الأوسط\n\nللمزيد:\n\nhttps://t.co/EvStaHunRe https://t.co/nuawpxQsau",
+        "ar": "🛢️ أسعار النفط تواصل تراجعها خلال تعاملات الخميس بعد أن استبعد الرئيس الأميركي دونالد ترامب تنفيذ عمل عسكري ⁠فوري ضد إيران، لتنحسر المخاوف حيال حدوث مزيد من الاضطرابا�� في إمدادات النفط من الشرق الأوسط\n\nللمزيد:\n\nhttps://t.co/EvStaHunRe https://t.co/nuawpxQsau"
+      },
+      "summary": {
+        "en": "🛢️ أسعار النفط تواصل تراجعها خلال تعاملات الخميس بعد أن استبعد الرئيس الأميركي دونالد ترامب تنفيذ عمل عسكري ⁠فوري ضد إيران، لتنحسر المخاوف حيال حدوث مزيد من الاضطرابا�� في إمدادات النفط من الشرق الأوسط\n\nللمزيد:\n\nhttps://t.co/EvStaHunRe https://t.co/nuawpxQsau",
+        "ar": "🛢️ أسعار النفط تواصل تراجعها خلال تعاملات الخميس بعد أن استبعد الرئيس الأميركي دونالد ترامب تنفيذ عمل عسكري ⁠فوري ضد إيران، لتنحسر المخاوف حيال حدوث مزيد من الاضطرابا�� في إمدادات النفط من الشرق الأوسط\n\nللمزيد:\n\nhttps://t.co/EvStaHunRe https://t.co/nuawpxQsau"
+      },
+      "source": {
+        "name": "@CNBCArabia",
+        "url": "https://x.com/CNBCArabia/status/2136131115320586569"
+      },
+      "publishedAt": "2026-12-24T16:05:19.000Z",
+      "author": "@CNBCArabia",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "🛢️ أسعار النفط تواصل تراجعها خلال تعاملات الخميس بعد أن استبعد الرئيس الأميركي دونالد ترامب تنفيذ عمل عسكري ⁠فوري ضد إيران، لتنحسر المخاوف حيال حدوث مزيد من الاضطرابا�� في إمدادات النفط من الشرق الأوسط\n\nللمزيد:\n\nhttps://t.co/EvStaHunRe https://t.co/nuawpxQsau",
+          "ar": "🛢️ أسعار النفط تواصل تراجعها خلال تعاملات الخميس بعد أن استبعد الرئيس الأميركي دونالد ترامب تنفيذ عمل عسكري ⁠فوري ضد إيران، لتنحسر المخاوف حيال حدوث مزيد من الاضطرابا�� في إمدادات النفط من الشرق الأوسط\n\nللمزيد:\n\nhttps://t.co/EvStaHunRe https://t.co/nuawpxQsau"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaUP7AeWgAAVf5R.jpg"
+    },
+    {
+      "id": "s-2136128398913388610",
+      "category": "saudi",
+      "title": {
+        "en": "بعد إطلاق الخدمة حديثًا..\n\nخطوات طباعة مشهد عام عبر أبشر دون الحاجة لمراجعة مراكز الشرطة:\n\n• تسجيل الدخول إلى منصة أبشر.\n\n• اختيار خدماتي.\n\n• اختيار الأمن العام.\n\n• اختيار خدمة طباعة مشهد.\n\n• تحديد نوع المشهد واختياره من القائمة.\n\n(الأمن العام)\n\n- https://t.co/GZLIyRhFlI",
+        "ar": "بعد إطلاق الخدمة حديثًا..\n\nخطوات طباعة مشهد عام عبر أبشر دون الحاجة لمراجعة مراكز الشرطة:\n\n• تسجيل الدخول إلى منصة أبشر.\n\n• اختيار خدماتي.\n\n• اختيار الأمن العام.\n\n• اختيار خدمة طباعة مشهد.\n\n• تحديد نوع المشهد واختياره من القائمة.\n\n(الأمن العام)\n\n- https://t.co/GZLIyRhFlI"
+      },
+      "summary": {
+        "en": "بعد إطلاق الخدمة حديثًا..\n\nخطوات طباعة مشهد عام عبر أبشر دون الحاجة لمراجعة مراكز الشرطة:\n\n• تسجيل الدخول إلى منصة أبشر.\n\n• اختيار خدماتي.\n\n• اختيار الأمن العام.\n\n• اختيار خدمة طباعة مشهد.\n\n• تحديد نوع المشهد واختياره من القائمة.\n\n(الأمن العام)\n\n- https://t.co/GZLIyRhFlI",
+        "ar": "بعد إطلاق الخدمة حديثًا..\n\nخطوات طباعة مشهد عام عبر أبشر دون الحاجة لمراجعة مراكز الشرطة:\n\n• تسجيل الدخول إلى منصة أبشر.\n\n• اختيار خدماتي.\n\n• اختيار الأمن العام.\n\n• اختيار خدمة طباعة مشهد.\n\n• تحديد نوع المشهد واختياره من القائمة.\n\n(الأمن العام)\n\n- https://t.co/GZLIyRhFlI"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2136128398913388610"
+      },
+      "publishedAt": "2026-12-24T15:54:32.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 64,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "بعد إطلاق الخدمة حديثًا..\n\nخطوات طباعة مشهد عام عبر أبشر دون الحاجة لمراجعة مراكز الشرطة:\n\n• تسجيل الدخول إلى منصة أبشر.\n\n• اختيار خدماتي.\n\n• اختيار الأمن العام.\n\n• اختيار خدمة طباعة مشهد.\n\n• تحديد نوع المشهد واختياره من القائمة.\n\n(الأمن العام)\n\n- https://t.co/GZLIyRhFlI",
+          "ar": "بعد إطلاق الخدمة حديثًا..\n\nخطوات طباعة مشهد عام عبر أبشر دون الحاجة لمراجعة مراكز الشرطة:\n\n• تسجيل الدخول إلى منصة أبشر.\n\n• اختيار خدماتي.\n\n• اختيار الأمن العام.\n\n• اختيار خدمة طباعة مشهد.\n\n• تحديد نوع المشهد واختياره من القائمة.\n\n(الأمن العام)\n\n- https://t.co/GZLIyRhFlI"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaULISMXwAASTbO.jpg"
+    },
+    {
+      "id": "s-2136127307953692830",
+      "category": "economy",
+      "title": {
+        "en": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year https://t.co/NpMljNiZ7m",
+        "ar": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year https://t.co/NpMljNiZ7m"
+      },
+      "summary": {
+        "en": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year https://t.co/NpMljNiZ7m",
+        "ar": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year https://t.co/NpMljNiZ7m"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2136127307953692830"
+      },
+      "publishedAt": "2026-12-24T15:50:12.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 6,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year https://t.co/NpMljNiZ7m",
+          "ar": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year https://t.co/NpMljNiZ7m"
+        }
+      ]
+    },
+    {
+      "id": "s-2136125378259304929",
+      "category": "saudi",
+      "title": {
+        "en": "إنفاذًا للأمر الملكي.. \n\nاعتماد معايير دعم أجور السعوديين، وفق التفاصيل التالية:\n\n•اللجنة الوزارية تعتمد معايير تحديد القطاعات والمنشآت المستحقة لدعم أجور السعوديين عبر نظام ساند.\n\n▫️معايير تحديد القطاعات:\n\n• ثبوت تأثر النشاط بالمستجدات الراهنة.\n• تراجع النشاط التشغيلي والإيرادات.\n• تأثير ذلك على استمرارية وظائف السعوديين.\n\n▫️معايير تقييم المنشآت:\n\n• ثبوت تأثر المنشأة بالمستجدات الراهنة.\n• انخفاض إيراداتها أو تراجع أنشطتها التشغيلية مقارنة بمدد مماثلة.\n• حاجتها الفعلية للوفاء بالتزاماتها تجاه العاملين السعوديين لديها.\n• أن تكون المنشأة منتظمة في سداد الأجور والاشتراكات التأمينية.\n\n▫️شروط الاستحقاق للعاملين:\n\n• سعودي الجنسية، وعلى رأس العمل.\n• مشترك في نظام التأمين ضد التعطل عن العمل قبل 1 يوليو 2026م.\n• ألا يكون لديه دخل من عمل آخر خلال مدة الدعم.\n\n▫️آلية الاستفادة من الدعم:\n\n• تقديم الجهات المشرفة طلب شمول القطاع إلى اللجنة الوزارية.\n• دراسة الطلب وتقييم مدى استيفائه للمعايير المعتمدة.\n• تقييم المنشآت التابعة للقطاع المشمول والتحقق من استيفائها للمتطلبات.\n• إشعار المنشآت المستحقة عبر منصة «GOSI أعمال».\n• ترشيح العاملين المشمولين بالدعم والتحقق من أهليتهم.\n• صرف التعويض عبر نظام «ساند» لمدة لا تتجاوز ثلاثة أشهر.\n\n-",
+        "ar": "إنفاذًا للأمر الملكي.. \n\nاعتماد معايير دعم أجور السعوديين، وفق التفاصيل التالية:\n\n•اللجنة الوزارية تعتمد معايير تحديد القطاعات والمنشآت المستحقة لدعم أجور السعوديين عبر نظام ساند.\n\n▫️معايير تحديد القطاعات:\n\n• ثبوت تأثر النشاط بالمستجدات الراهنة.\n• تراجع النشاط التشغيلي والإيرادات.\n• تأثير ذلك على استمرارية وظائف السعوديين.\n\n▫️معايير تقييم المنشآت:\n\n• ثبوت تأثر المنشأة بالمستجدات الراهنة.\n• انخفاض إيراداتها أو تراجع أنشطتها التشغيلية مقارنة بمدد مماثلة.\n• حاجتها الفعلية للوفاء بالتزاماتها تجاه العاملين السعوديين لديها.\n• أن تكون المنشأة منتظمة في سداد الأجور والاشتراكات التأمينية.\n\n▫️شروط الاستحقاق للعاملين:\n\n• سعودي الجنسية، وعلى رأس العمل.\n• مشترك في نظام التأمين ضد التعطل عن العمل قبل 1 يوليو 2026م.\n• ألا يكون لديه دخل من عمل آخر خلال مدة الدعم.\n\n▫️آلية الاستفادة من الدعم:\n\n• تقديم الجهات المشرفة طلب شمول القطاع إلى اللجنة الوزارية.\n• دراسة الطلب وتقييم مدى استيفائه للمعايير المعتمدة.\n• تقييم المنشآت التابعة للقطاع المشمول والتحقق من استيفائها للمتطلبات.\n• إشعار المنشآت المستحقة عبر منصة «GOSI أعمال».\n• ترشيح العاملين المشمولين بالدعم والتحقق من أهليتهم.\n• صرف التعويض عبر نظام «ساند» لمدة لا تتجاوز ثلاثة أشهر.\n\n-"
+      },
+      "summary": {
+        "en": "إنفاذًا للأمر الملكي.. \n\nاعتماد معايير دعم أجور السعوديين، وفق التفاصيل التالية:\n\n•اللجنة الوزارية تعتمد معايير تحديد القطاعات والمنشآت المستحقة لدعم أجور السعوديين عبر نظام ساند.\n\n▫️معايير تحديد القطاعات:\n\n• ثبوت تأثر النشاط بالمستجدات الراهنة.\n• تراجع النشاط التشغيلي والإيرادات.\n• تأثير ذلك على استمرارية وظائف السعوديين.\n\n▫️معايير تقييم المنشآت:\n\n• ثبوت تأثر المنشأة بالمستجدات الراهنة.\n• انخفاض إيراداتها أو تراجع أنشطتها التشغيلية مقارنة بمدد مماثلة.\n• حاجتها الفعلية للوفاء بالتزاماتها تجاه العاملين السعوديين لديها.\n• أن تكون المنشأة منتظمة في سداد الأجور والاشتراكات التأمينية.\n\n▫️شروط الاستحقاق للعاملين:\n\n• سعودي الجنسية، وعلى رأس العمل.\n• مشترك في نظام التأمين ضد التعطل عن العمل قبل 1 يوليو 2026م.\n• ألا يكون لديه دخل من عمل آخر خلال مدة الدعم.\n\n▫️آلية الاستفادة من الدعم:\n\n• تقديم الجهات المشرفة طلب شمول القطاع إلى اللجنة الوزارية.\n• دراسة الطلب وتقييم مدى استيفائه للمعايير المعتمدة.\n• تقييم المنشآت التابعة للقطاع المشمول والتحقق من استيفائها للمتطلبات.\n• إشعار المنشآت المستحقة عبر منصة «GOSI أعمال».\n• ترشيح العاملين المشمولين بالدعم والتحقق من أهليتهم.\n• صرف التعويض عبر نظام «ساند» لمدة لا تتجاوز ثلاثة أشهر.\n\n-",
+        "ar": "إنفاذًا للأمر الملكي.. \n\nاعتماد معايير دعم أجور السعوديين، وفق التفاصيل التالية:\n\n•اللجنة الوزارية تعتمد معايير تحديد القطاعات والمنشآت المستحقة لدعم أجور السعوديين عبر نظام ساند.\n\n▫️معايير تحديد القطاعات:\n\n• ثبوت تأثر النشاط بالمستجدات الراهنة.\n• تراجع النشاط التشغيلي والإيرادات.\n• تأثير ذلك على استمرارية وظائف السعوديين.\n\n▫️معايير تقييم المنشآت:\n\n• ثبوت تأثر المنشأة بالمستجدات الراهنة.\n• انخفاض إيراداتها أو تراجع أنشطتها التشغيلية مقارنة بمدد مماثلة.\n• حاجتها الفعلية للوفاء بالتزاماتها تجاه العاملين السعوديين لديها.\n• أن تكون المنشأة منتظمة في سداد الأجور والاشتراكات التأمينية.\n\n▫️شروط الاستحقاق للعاملين:\n\n• سعودي الجنسية، وعلى رأس العمل.\n• مشترك في نظام التأمين ضد التعطل عن العمل قبل 1 يوليو 2026م.\n• ألا يكون لديه دخل من عمل آخر خلال مدة الدعم.\n\n▫️آلية الاستفادة من الدعم:\n\n• تقديم الجهات المشرفة طلب شمول القطاع إلى اللجنة الوزارية.\n• دراسة الطلب وتقييم مدى استيفائه للمعايير المعتمدة.\n• تقييم المنشآت التابعة للقطاع المشمول والتحقق من استيفائها للمتطلبات.\n• إشعار المنشآت المستحقة عبر منصة «GOSI أعمال».\n• ترشيح العاملين المشمولين بالدعم والتحقق من أهليتهم.\n• صرف التعويض عبر نظام «ساند» لمدة لا تتجاوز ثلاثة أشهر.\n\n-"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2136125378259304929"
+      },
+      "publishedAt": "2026-12-24T15:42:32.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 136,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "إنفاذًا للأمر الملكي.. \n\nاعتماد معايير دعم أجور السعوديين، وفق التفاصيل التالية:\n\n•اللجنة الوزارية تعتمد معايير تحديد القطاعات والمنشآت المستحقة لدعم أجور السعوديين عبر نظام ساند.\n\n▫️معايير تحديد القطاعات:\n\n• ثبوت تأثر النشاط بالمستجدات الراهنة.\n• تراجع النشاط التشغيلي والإيرادات.\n• تأثير ذلك على استمرارية وظائف السعوديين.\n\n▫️معايير تقييم المنشآت:\n\n• ثبوت تأثر المنشأة بالمستجدات الراهنة.\n• انخفاض إيراداتها أو تراجع أنشطتها التشغيلية مقارنة بمدد مماثلة.\n• حاجتها الفعلية للوفاء بالتزاماتها تجاه العاملين السعوديين لديها.\n• أن تكون المنشأة منتظمة في سداد الأجور والاشتراكات التأمينية.\n\n▫️شروط الاستحقاق للعاملين:\n\n• سعودي الجنسية، وعلى رأس العمل.\n• مشترك في نظام التأمين ضد التعطل عن العمل قبل 1 يوليو 2026م.\n• ألا يكون لديه دخل من عمل آخر خلال مدة الدعم.\n\n▫️آلية الاستفادة من الدعم:\n\n• تقديم الجهات المشرفة طلب شمول القطاع إلى اللجنة الوزارية.\n• دراسة الطلب وتقييم مدى استيفائه للمعايير المعتمدة.\n• تقييم المنشآت التابعة للقطاع المشمول والتحقق من استيفائها للمتطلبات.\n• إشعار المنشآت المستحقة عبر منصة «GOSI أعمال».\n• ترشيح العاملين المشمولين بالدعم والتحقق من أهليتهم.\n• صرف التعويض عبر نظام «ساند» لمدة لا تتجاوز ثلاثة أشهر.\n\n-",
+          "ar": "إنفاذًا للأمر الملكي.. \n\nاعتماد معايير دعم أجور السعوديين، وفق التفاصيل التالية:\n\n•اللجنة الوزارية تعتمد معايير تحديد القطاعات والمنشآت المستحقة لدعم أجور السعوديين عبر نظام ساند.\n\n▫️معايير تحديد القطاعات:\n\n• ثبوت تأثر النشاط بالمستجدات الراهنة.\n• تراجع النشاط التشغيلي والإيرادات.\n• تأثير ذلك على استمرارية وظائف السعوديين.\n\n▫️معايير تقييم المنشآت:\n\n• ثبوت تأثر المنشأة بالمستجدات الراهنة.\n• انخفاض إيراداتها أو تراجع أنشطتها التشغيلية مقارنة بمدد مماثلة.\n• حاجتها الفعلية للوفاء بالتزاماتها تجاه العاملين السعوديين لديها.\n• أن تكون المنشأة منتظمة في سداد الأجور والاشتراكات التأمينية.\n\n▫️شروط الاستحقاق للعاملين:\n\n• سعودي الجنسية، وعلى رأس العمل.\n• مشترك في نظام التأمين ضد التعطل عن العمل قبل 1 يوليو 2026م.\n• ألا يكون لديه دخل من عمل آخر خلال مدة الدعم.\n\n▫️آلية الاستفادة من الدعم:\n\n• تقديم الجهات المشرفة طلب شمول القطاع إلى اللجنة الوزارية.\n• دراسة الطلب وتقييم مدى استيفائه للمعايير المعتمدة.\n• تقييم المنشآت التابعة للقطاع المشمول والتحقق من استيفائها للمتطلبات.\n• إشعار المنشآت المستحقة عبر منصة «GOSI أعمال».\n• ترشيح العاملين المشمولين بالدعم والتحقق من أهليتهم.\n• صرف التعويض عبر نظام «ساند» لمدة لا تتجاوز ثلاثة أشهر.\n\n-"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaUKtMfW0AEX5zq.jpg"
+    },
+    {
+      "id": "s-2136124796484137427",
+      "category": "tech",
+      "title": {
+        "en": "Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say https://t.co/14t5wLfPCJ",
+        "ar": "Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say https://t.co/14t5wLfPCJ"
+      },
+      "summary": {
+        "en": "Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say https://t.co/14t5wLfPCJ",
+        "ar": "Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say https://t.co/14t5wLfPCJ"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2136124796484137427"
+      },
+      "publishedAt": "2026-12-24T15:40:13.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 5,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say https://t.co/14t5wLfPCJ",
+          "ar": "Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say https://t.co/14t5wLfPCJ"
+        }
+      ]
+    },
+    {
+      "id": "s-2136124741195071709",
+      "category": "politics",
+      "title": {
+        "en": "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan killed at least 19 people, police said, underscoring domestic security challenges. Inaam Gul, a witness, said the blast occurred as soon as the prayers concluded https://t.co/CJj8Tg8Wjk https://t.co/FfdVlvZhSa",
+        "ar": "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan killed at least 19 people, police said, underscoring domestic security challenges. Inaam Gul, a witness, said the blast occurred as soon as the prayers concluded https://t.co/CJj8Tg8Wjk https://t.co/FfdVlvZhSa"
+      },
+      "summary": {
+        "en": "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan killed at least 19 people, police said, underscoring domestic security challenges. Inaam Gul, a witness, said the blast occurred as soon as the prayers concluded https://t.co/CJj8Tg8Wjk https://t.co/FfdVlvZhSa",
+        "ar": "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan killed at least 19 people, police said, underscoring domestic security challenges. Inaam Gul, a witness, said the blast occurred as soon as the prayers concluded https://t.co/CJj8Tg8Wjk https://t.co/FfdVlvZhSa"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2136124741195071709"
+      },
+      "publishedAt": "2026-12-24T15:40:00.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 63,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan killed at least 19 people, police said, underscoring domestic security challenges. Inaam Gul, a witness, said the blast occurred as soon as the prayers concluded https://t.co/CJj8Tg8Wjk https://t.co/FfdVlvZhSa",
+          "ar": "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan killed at least 19 people, police said, underscoring domestic security challenges. Inaam Gul, a witness, said the blast occurred as soon as the prayers concluded https://t.co/CJj8Tg8Wjk https://t.co/FfdVlvZhSa"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaUG7xhaEAE9MzG.jpg"
+    },
+    {
+      "id": "s-2136122299883389378",
+      "category": "ai",
+      "title": {
+        "en": "Drex Max v2.5 is the new equal #1 on the Artificial Analysis Decision Index v2.1\n\n@NaceAI's new Drex Max v2.5 scores 81 on the Artificial Analysis Decision Index, tying Salesforce's Koa Decisions (Preview) for the #1 spot. The price has been reduced from Drex Max v2’s launch price of $0.04 to $0.035 per 1M input tokens, with no charge for output.\n\nKey results:\n\n➤ Drex Max v2.5 improves on Drex Max v2 by 4 points. It scores 81 on the Artificial Analysis Decision Index, up from 77, with gains on all six evaluations. On AA-Paperclip, our private decision-making and extraction benchmark, it rises 5 points to 84, behind only Koa Decisions (Preview) (87) and GLiDE v1.3 (86)\n\n➤ Drex Max v2.5 places #1 on AA-Symmetry and #2 on AA-Omniscience-Decision. It scores 94 on AA-Symmetry, our private test of decision consistency, narrowly ahead of GLiDE v1.3 (93). On AA-Omniscience-Decision, our private knowledge and hallucination benchmark, it gains 10 points to 70, behind Gemini Decision 2 (79)\n\n➤ Drex Max v2.5 sits on the Decision Index vs. Cost per Task Pareto frontier. Drex Max v2.5 costs $119 per 1M Tasks, ~13% less than Drex Max v2 ($137), due to its lower token price. It also costs less than other leading models such as GLiDE v1.3 ($142) and Gemini Decision 2 ($341). The next cheaper model on the frontier, d1.3 ($63), scores 75\n\n➤ Drex Max v2.5 takes less than half the Time per Task of its predecessor. Drex Max v2.5 has a Time per Task of 134 ms, ~55% lower than Drex Max v2 (300 ms). This is close to Gemini Decision 2 (123 ms) and faster than Koa Decisions (Preview) (251 ms) and GLiDE v1.3 (351 ms)\n\nAdditional model details:\n\n➤ Context window: 262K tokens\n\n➤ Pricing: $0.035 per 1M input tokens, with no charge for output\n\n➤ Multimodality: Text and image input\n\n➤ Availability: Drex Max v2.5 is a proprietary model available through Nace AI’s first-party API",
+        "ar": "Drex Max v2.5 is the new equal #1 on the Artificial Analysis Decision Index v2.1\n\n@NaceAI's new Drex Max v2.5 scores 81 on the Artificial Analysis Decision Index, tying Salesforce's Koa Decisions (Preview) for the #1 spot. The price has been reduced from Drex Max v2’s launch price of $0.04 to $0.035 per 1M input tokens, with no charge for output.\n\nKey results:\n\n➤ Drex Max v2.5 improves on Drex Max v2 by 4 points. It scores 81 on the Artificial Analysis Decision Index, up from 77, with gains on all six evaluations. On AA-Paperclip, our private decision-making and extraction benchmark, it rises 5 points to 84, behind only Koa Decisions (Preview) (87) and GLiDE v1.3 (86)\n\n➤ Drex Max v2.5 places #1 on AA-Symmetry and #2 on AA-Omniscience-Decision. It scores 94 on AA-Symmetry, our private test of decision consistency, narrowly ahead of GLiDE v1.3 (93). On AA-Omniscience-Decision, our private knowledge and hallucination benchmark, it gains 10 points to 70, behind Gemini Decision 2 (79)\n\n➤ Drex Max v2.5 sits on the Decision Index vs. Cost per Task Pareto frontier. Drex Max v2.5 costs $119 per 1M Tasks, ~13% less than Drex Max v2 ($137), due to its lower token price. It also costs less than other leading models such as GLiDE v1.3 ($142) and Gemini Decision 2 ($341). The next cheaper model on the frontier, d1.3 ($63), scores 75\n\n➤ Drex Max v2.5 takes less than half the Time per Task of its predecessor. Drex Max v2.5 has a Time per Task of 134 ms, ~55% lower than Drex Max v2 (300 ms). This is close to Gemini Decision 2 (123 ms) and faster than Koa Decisions (Preview) (251 ms) and GLiDE v1.3 (351 ms)\n\nAdditional model details:\n\n➤ Context window: 262K tokens\n\n➤ Pricing: $0.035 per 1M input tokens, with no charge for output\n\n➤ Multimodality: Text and image input\n\n➤ Availability: Drex Max v2.5 is a proprietary model available through Nace AI’s first-party API"
+      },
+      "summary": {
+        "en": "Drex Max v2.5 is the new equal #1 on the Artificial Analysis Decision Index v2.1\n\n@NaceAI's new Drex Max v2.5 scores 81 on the Artificial Analysis Decision Index, tying Salesforce's Koa Decisions (Preview) for the #1 spot. The price has been reduced from Drex Max v2’s launch price of $0.04 to $0.035 per 1M input tokens, with no charge for output.\n\nKey results:\n\n➤ Drex Max v2.5 improves on Drex Max v2 by 4 points. It scores 81 on the Artificial Analysis Decision Index, up from 77, with gains on all six evaluations. On AA-Paperclip, our private decision-making and extraction benchmark, it rises 5 points to 84, behind only Koa Decisions (Preview) (87) and GLiDE v1.3 (86)\n\n➤ Drex Max v2.5 places #1 on AA-Symmetry and #2 on AA-Omniscience-Decision. It scores 94 on AA-Symmetry, our private test of decision consistency, narrowly ahead of GLiDE v1.3 (93). On AA-Omniscience-Decision, our private knowledge and hallucination benchmark, it gains 10 points to 70, behind Gemini Decision 2 (79)\n\n➤ Drex Max v2.5 sits on the Decision Index vs. Cost per Task Pareto frontier. Drex Max v2.5 costs $119 per 1M Tasks, ~13% less than Drex Max v2 ($137), due to its lower token price. It also costs less than other leading models such as GLiDE v1.3 ($142) and Gemini Decision 2 ($341). The next cheaper model on the frontier, d1.3 ($63), scores 75\n\n➤ Drex Max v2.5 takes less than half the Time per Task of its predecessor. Drex Max v2.5 has a Time per Task of 134 ms, ~55% lower than Drex Max v2 (300 ms). This is close to Gemini Decision 2 (123 ms) and faster than Koa Decisions (Preview) (251 ms) and GLiDE v1.3 (351 ms)\n\nAdditional model details:\n\n➤ Context window: 262K tokens\n\n➤ Pricing: $0.035 per 1M input tokens, with no charge for output\n\n➤ Multimodality: Text and image input\n\n➤ Availability: Drex Max v2.5 is a proprietary model available through Nace AI’s first-party API",
+        "ar": "Drex Max v2.5 is the new equal #1 on the Artificial Analysis Decision Index v2.1\n\n@NaceAI's new Drex Max v2.5 scores 81 on the Artificial Analysis Decision Index, tying Salesforce's Koa Decisions (Preview) for the #1 spot. The price has been reduced from Drex Max v2’s launch price of $0.04 to $0.035 per 1M input tokens, with no charge for output.\n\nKey results:\n\n➤ Drex Max v2.5 improves on Drex Max v2 by 4 points. It scores 81 on the Artificial Analysis Decision Index, up from 77, with gains on all six evaluations. On AA-Paperclip, our private decision-making and extraction benchmark, it rises 5 points to 84, behind only Koa Decisions (Preview) (87) and GLiDE v1.3 (86)\n\n➤ Drex Max v2.5 places #1 on AA-Symmetry and #2 on AA-Omniscience-Decision. It scores 94 on AA-Symmetry, our private test of decision consistency, narrowly ahead of GLiDE v1.3 (93). On AA-Omniscience-Decision, our private knowledge and hallucination benchmark, it gains 10 points to 70, behind Gemini Decision 2 (79)\n\n➤ Drex Max v2.5 sits on the Decision Index vs. Cost per Task Pareto frontier. Drex Max v2.5 costs $119 per 1M Tasks, ~13% less than Drex Max v2 ($137), due to its lower token price. It also costs less than other leading models such as GLiDE v1.3 ($142) and Gemini Decision 2 ($341). The next cheaper model on the frontier, d1.3 ($63), scores 75\n\n➤ Drex Max v2.5 takes less than half the Time per Task of its predecessor. Drex Max v2.5 has a Time per Task of 134 ms, ~55% lower than Drex Max v2 (300 ms). This is close to Gemini Decision 2 (123 ms) and faster than Koa Decisions (Preview) (251 ms) and GLiDE v1.3 (351 ms)\n\nAdditional model details:\n\n➤ Context window: 262K tokens\n\n➤ Pricing: $0.035 per 1M input tokens, with no charge for output\n\n➤ Multimodality: Text and image input\n\n➤ Availability: Drex Max v2.5 is a proprietary model available through Nace AI’s first-party API"
+      },
+      "source": {
+        "name": "@ArtificialAnlys",
+        "url": "https://x.com/ArtificialAnlys/status/2136122299883389378"
+      },
+      "publishedAt": "2026-12-24T15:30:18.000Z",
+      "author": "@ArtificialAnlys",
+      "isPopular": false,
+      "trending": false,
+      "likes": 65,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "Drex Max v2.5 is the new equal #1 on the Artificial Analysis Decision Index v2.1\n\n@NaceAI's new Drex Max v2.5 scores 81 on the Artificial Analysis Decision Index, tying Salesforce's Koa Decisions (Preview) for the #1 spot. The price has been reduced from Drex Max v2’s launch price of $0.04 to $0.035 per 1M input tokens, with no charge for output.\n\nKey results:\n\n➤ Drex Max v2.5 improves on Drex Max v2 by 4 points. It scores 81 on the Artificial Analysis Decision Index, up from 77, with gains on all six evaluations. On AA-Paperclip, our private decision-making and extraction benchmark, it rises 5 points to 84, behind only Koa Decisions (Preview) (87) and GLiDE v1.3 (86)\n\n➤ Drex Max v2.5 places #1 on AA-Symmetry and #2 on AA-Omniscience-Decision. It scores 94 on AA-Symmetry, our private test of decision consistency, narrowly ahead of GLiDE v1.3 (93). On AA-Omniscience-Decision, our private knowledge and hallucination benchmark, it gains 10 points to 70, behind Gemini Decision 2 (79)\n\n➤ Drex Max v2.5 sits on the Decision Index vs. Cost per Task Pareto frontier. Drex Max v2.5 costs $119 per 1M Tasks, ~13% less than Drex Max v2 ($137), due to its lower token price. It also costs less than other leading models such as GLiDE v1.3 ($142) and Gemini Decision 2 ($341). The next cheaper model on the frontier, d1.3 ($63), scores 75\n\n➤ Drex Max v2.5 takes less than half the Time per Task of its predecessor. Drex Max v2.5 has a Time per Task of 134 ms, ~55% lower than Drex Max v2 (300 ms). This is close to Gemini Decision 2 (123 ms) and faster than Koa Decisions (Preview) (251 ms) and GLiDE v1.3 (351 ms)\n\nAdditional model details:\n\n➤ Context window: 262K tokens\n\n➤ Pricing: $0.035 per 1M input tokens, with no charge for output\n\n➤ Multimodality: Text and image input\n\n➤ Availability: Drex Max v2.5 is a proprietary model available through Nace AI’s first-party API",
+          "ar": "Drex Max v2.5 is the new equal #1 on the Artificial Analysis Decision Index v2.1\n\n@NaceAI's new Drex Max v2.5 scores 81 on the Artificial Analysis Decision Index, tying Salesforce's Koa Decisions (Preview) for the #1 spot. The price has been reduced from Drex Max v2’s launch price of $0.04 to $0.035 per 1M input tokens, with no charge for output.\n\nKey results:\n\n➤ Drex Max v2.5 improves on Drex Max v2 by 4 points. It scores 81 on the Artificial Analysis Decision Index, up from 77, with gains on all six evaluations. On AA-Paperclip, our private decision-making and extraction benchmark, it rises 5 points to 84, behind only Koa Decisions (Preview) (87) and GLiDE v1.3 (86)\n\n➤ Drex Max v2.5 places #1 on AA-Symmetry and #2 on AA-Omniscience-Decision. It scores 94 on AA-Symmetry, our private test of decision consistency, narrowly ahead of GLiDE v1.3 (93). On AA-Omniscience-Decision, our private knowledge and hallucination benchmark, it gains 10 points to 70, behind Gemini Decision 2 (79)\n\n➤ Drex Max v2.5 sits on the Decision Index vs. Cost per Task Pareto frontier. Drex Max v2.5 costs $119 per 1M Tasks, ~13% less than Drex Max v2 ($137), due to its lower token price. It also costs less than other leading models such as GLiDE v1.3 ($142) and Gemini Decision 2 ($341). The next cheaper model on the frontier, d1.3 ($63), scores 75\n\n➤ Drex Max v2.5 takes less than half the Time per Task of its predecessor. Drex Max v2.5 has a Time per Task of 134 ms, ~55% lower than Drex Max v2 (300 ms). This is close to Gemini Decision 2 (123 ms) and faster than Koa Decisions (Preview) (251 ms) and GLiDE v1.3 (351 ms)\n\nAdditional model details:\n\n➤ Context window: 262K tokens\n\n➤ Pricing: $0.035 per 1M input tokens, with no charge for output\n\n➤ Multimodality: Text and image input\n\n➤ Availability: Drex Max v2.5 is a proprietary model available through Nace AI’s first-party API"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaUGbJ8W0AAZE8o.jpg"
+    },
+    {
+      "id": "s-2136115697755324713",
+      "category": "saudi",
+      "title": {
+        "en": "عاجل:\n\nولي العهد يلتقي رئيس الاتحاد الدولي لكرة القدم ويستعرضان مجالات التعاون الرياضي مع الاتحاد الدولي لكرة القدم.\n\n- https://t.co/aYAOlXGklO",
+        "ar": "عاجل:\n\nولي العهد يلتقي رئيس الاتحاد الدولي لكرة القدم ويستعرضان مجالات التعاون الرياضي مع الاتحاد الدولي لكرة القدم.\n\n- https://t.co/aYAOlXGklO"
+      },
+      "summary": {
+        "en": "عاجل:\n\nولي العهد يلتقي رئيس الاتحاد الدولي لكرة القدم ويستعرضان مجالات التعاون الرياضي مع الاتحاد الدولي لكرة القدم.\n\n- https://t.co/aYAOlXGklO",
+        "ar": "عاجل:\n\nولي العهد يلتقي رئيس الاتحاد الدولي لكرة القدم ويستعرضان مجالات التعاون الرياضي مع الاتحاد الدولي لكرة القدم.\n\n- https://t.co/aYAOlXGklO"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2136115697755324713"
+      },
+      "publishedAt": "2026-12-24T15:04:04.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 813,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "عاجل:\n\nولي العهد يلتقي رئيس الاتحاد الدولي لكرة القدم ويستعرضان مجالات التعاون الرياضي مع الاتحاد الدولي لكرة القدم.\n\n- https://t.co/aYAOlXGklO",
+          "ar": "عاجل:\n\nولي العهد يلتقي رئيس الاتحاد الدولي لكرة القدم ويستعرضان مجالات التعاون الرياضي مع الاتحاد الدولي لكرة القدم.\n\n- https://t.co/aYAOlXGklO"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaUB4t4XoAAmDKv.jpg"
+    },
+    {
+      "id": "s-2136107274649424217",
+      "category": "tech",
+      "title": {
+        "en": "US lawmakers are preparing bipartisan chip bills for 2027 despite Trump's warnings they could cause a trade war and China's threats to cut off rare earths (@_arihawkins / Politico)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "US lawmakers are preparing bipartisan chip bills for 2027 despite Trump's warnings they could cause a trade war and China's threats to cut off rare earths (@_arihawkins / Politico)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "US lawmakers are preparing bipartisan chip bills for 2027 despite Trump's warnings they could cause a trade war and China's threats to cut off rare earths (@_arihawkins / Politico)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "US lawmakers are preparing bipartisan chip bills for 2027 despite Trump's warnings they could cause a trade war and China's threats to cut off rare earths (@_arihawkins / Politico)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2136107274649424217"
+      },
+      "publishedAt": "2026-12-24T14:30:35.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 2,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "US lawmakers are preparing bipartisan chip bills for 2027 despite Trump's warnings they could cause a trade war and China's threats to cut off rare earths (@_arihawkins / Politico)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "US lawmakers are preparing bipartisan chip bills for 2027 despite Trump's warnings they could cause a trade war and China's threats to cut off rare earths (@_arihawkins / Politico)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2136107127806570926",
+      "category": "sports",
+      "title": {
+        "en": "إيفان توني 🏴󠁧󠁢󠁥󠁮󠁧󠁿\n\nأفضل لاعب في شهر ديسمبر 🏆\n\nمقدمة من مجموعة روشن\n\n#دوري_روشن_السعودي | @ALAHLI_FC https://t.co/ZT3LtUyWsp",
+        "ar": "إيفان توني 🏴󠁧󠁢󠁥󠁮󠁧󠁿\n\nأفضل لاعب في شهر ديسمبر 🏆\n\nمقدمة من مجموعة روشن\n\n#دوري_روشن_السعودي | @ALAHLI_FC https://t.co/ZT3LtUyWsp"
+      },
+      "summary": {
+        "en": "إيفان توني 🏴󠁧󠁢󠁥󠁮󠁧󠁿\n\nأفضل لاعب في شهر ديسمبر 🏆\n\nمقدمة من مجموعة روشن\n\n#دوري_روشن_السعودي | @ALAHLI_FC https://t.co/ZT3LtUyWsp",
+        "ar": "إيفان توني 🏴󠁧󠁢󠁥󠁮󠁧󠁿\n\nأفضل لاعب في شهر ديسمبر 🏆\n\nمقدمة من مجموعة روشن\n\n#دوري_روشن_السعودي | @ALAHLI_FC https://t.co/ZT3LtUyWsp"
+      },
+      "source": {
+        "name": "@SPL",
+        "url": "https://x.com/SPL/status/2136107127806570926"
+      },
+      "publishedAt": "2026-12-24T14:30:00.000Z",
+      "author": "@SPL",
+      "isPopular": false,
+      "trending": false,
+      "likes": 499,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "إيفان توني 🏴󠁧󠁢󠁥󠁮󠁧󠁿\n\nأفضل لاعب في شهر ديسمبر 🏆\n\nمقدمة من مجموعة روشن\n\n#دوري_روشن_السعودي | @ALAHLI_FC https://t.co/ZT3LtUyWsp",
+          "ar": "إيفان توني 🏴󠁧󠁢󠁥󠁮󠁧󠁿\n\nأفضل لاعب في شهر ديسمبر 🏆\n\nمقدمة من مجموعة روشن\n\n#دوري_روشن_السعودي | @ALAHLI_FC https://t.co/ZT3LtUyWsp"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaTpnRcXIAAsSuE.jpg"
+    },
+    {
+      "id": "s-2136100801437446478",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🚨 عـاجـل — Sky Sport | \n\nريال مدريد لا يستبعد فكرة رحيل فينيسيوس خلال فترة الانتقالات الشتوية\n\nحتى إن خيار إعارته في يناير مطروح على الطاولة!!!!!!🤯💣🔥 https://t.co/II2WGOykwd",
+        "ar": "🚨🚨🚨🚨🚨 عـاجـل — Sky Sport | \n\nريال مدريد لا يستبعد فكرة رحيل فينيسيوس خلال فترة الانتقالات الشتوية\n\nحتى إن خيار إعارته في يناير مطروح على الطاولة!!!!!!🤯💣🔥 https://t.co/II2WGOykwd"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🚨 عـاجـل — Sky Sport | \n\nريال مدريد لا يستبعد فكرة رحيل فينيسيوس خلال فترة الانتقالات الشتوية\n\nحتى إن خيار إعارته في يناير مطروح على الطاولة!!!!!!🤯💣🔥 https://t.co/II2WGOykwd",
+        "ar": "🚨🚨🚨🚨🚨 عـاجـل — Sky Sport | \n\nريال مدريد لا يستبعد فكرة رحيل فينيسيوس خلال فترة الانتقالات الشتوية\n\nحتى إن خيار إعارته في يناير مطروح على الطاولة!!!!!!🤯💣🔥 https://t.co/II2WGOykwd"
+      },
+      "source": {
+        "name": "@1SMi_",
+        "url": "https://x.com/1SMi_/status/2136100801437446478"
+      },
+      "publishedAt": "2026-12-24T14:04:52.000Z",
+      "author": "@1SMi_",
+      "isPopular": false,
+      "trending": false,
+      "likes": 237,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "🚨🚨🚨🚨🚨 عـاجـل — Sky Sport | \n\nريال مدريد لا يستبعد فكرة رحيل فينيسيوس خلال فترة الانتقالات الشتوية\n\nحتى إن خيار إعارته في يناير مطروح على الطاولة!!!!!!🤯💣🔥 https://t.co/II2WGOykwd",
+          "ar": "🚨🚨🚨🚨🚨 عـاجـل — Sky Sport | \n\nريال مدريد لا يستبعد فكرة رحيل فينيسيوس خلال فترة الانتقالات الشتوية\n\nحتى إن خيار إعارته في يناير مطروح على الطاولة!!!!!!🤯💣🔥 https://t.co/II2WGOykwd"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaT0Wt6aoAAIO_Q.jpg"
+    },
+    {
+      "id": "s-2136098675474776503",
+      "category": "sports",
+      "title": {
+        "en": "🚨 Manu Fajardo’s move to Liverpool as new director will be completed soon with formal steps to follow.\n\nReal Betis are already informed, preparing for his exit from summer 2027.\n\n🎥➕ https://t.co/BzqZSw0yOj https://t.co/sv8QJDNNVH",
+        "ar": "🚨 Manu Fajardo’s move to Liverpool as new director will be completed soon with formal steps to follow.\n\nReal Betis are already informed, preparing for his exit from summer 2027.\n\n🎥➕ https://t.co/BzqZSw0yOj https://t.co/sv8QJDNNVH"
+      },
+      "summary": {
+        "en": "🚨 Manu Fajardo’s move to Liverpool as new director will be completed soon with formal steps to follow.\n\nReal Betis are already informed, preparing for his exit from summer 2027.\n\n🎥➕ https://t.co/BzqZSw0yOj https://t.co/sv8QJDNNVH",
+        "ar": "🚨 Manu Fajardo’s move to Liverpool as new director will be completed soon with formal steps to follow.\n\nReal Betis are already informed, preparing for his exit from summer 2027.\n\n🎥➕ https://t.co/BzqZSw0yOj https://t.co/sv8QJDNNVH"
+      },
+      "source": {
+        "name": "@FabrizioRomano",
+        "url": "https://x.com/FabrizioRomano/status/2136098675474776503"
+      },
+      "publishedAt": "2026-12-24T13:56:25.000Z",
+      "author": "@FabrizioRomano",
+      "isPopular": false,
+      "trending": false,
+      "likes": 5684,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "🚨 Manu Fajardo’s move to Liverpool as new director will be completed soon with formal steps to follow.\n\nReal Betis are already informed, preparing for his exit from summer 2027.\n\n🎥➕ https://t.co/BzqZSw0yOj https://t.co/sv8QJDNNVH",
+          "ar": "🚨 Manu Fajardo’s move to Liverpool as new director will be completed soon with formal steps to follow.\n\nReal Betis are already informed, preparing for his exit from summer 2027.\n\n🎥➕ https://t.co/BzqZSw0yOj https://t.co/sv8QJDNNVH"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaTybDyXYAAWSIG.jpg"
+    },
+    {
+      "id": "s-2136095800732115426",
+      "category": "tech",
+      "title": {
+        "en": "تحديث Samsung Wallet المرتقب يغيّر واجهة المحفظة ويضيف ميزة بحث جديدة : إليك التغييرات المنتظرة⬇️\nhttps://t.co/oZ4irvM0gr https://t.co/0NtbtKIRno",
+        "ar": "تحديث Samsung Wallet المرتقب يغيّر واجهة المحفظة ويضيف ميزة بحث جديدة : إليك التغييرات المنتظرة⬇️\nhttps://t.co/oZ4irvM0gr https://t.co/0NtbtKIRno"
+      },
+      "summary": {
+        "en": "تحديث Samsung Wallet المرتقب يغيّر واجهة المحفظة ويضيف ميزة بحث جديدة : إليك التغييرات المنتظرة⬇️\nhttps://t.co/oZ4irvM0gr https://t.co/0NtbtKIRno",
+        "ar": "تحديث Samsung Wallet المرتقب يغيّر واجهة المحفظة ويضيف ميزة بحث جديدة : إليك التغييرات المنتظرة⬇️\nhttps://t.co/oZ4irvM0gr https://t.co/0NtbtKIRno"
+      },
+      "source": {
+        "name": "@SaudiAndroid",
+        "url": "https://x.com/SaudiAndroid/status/2136095800732115426"
+      },
+      "publishedAt": "2026-12-24T13:45:00.000Z",
+      "author": "@SaudiAndroid",
+      "isPopular": false,
+      "trending": false,
+      "likes": 24,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "تحديث Samsung Wallet المرتقب يغيّر واجهة المحفظة ويضيف ميزة بحث جديدة : إليك التغييرات المنتظرة⬇️\nhttps://t.co/oZ4irvM0gr https://t.co/0NtbtKIRno",
+          "ar": "تحديث Samsung Wallet المرتقب يغيّر واجهة المحفظة ويضيف ميزة بحث جديدة : إليك التغييرات المنتظرة⬇️\nhttps://t.co/oZ4irvM0gr https://t.co/0NtbtKIRno"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaTXlShWMAAkmee.jpg"
+    },
+    {
+      "id": "s-2136093692356096240",
+      "category": "forwife",
+      "title": {
+        "en": "https://t.co/1tOewjhv0G",
+        "ar": "https://t.co/1tOewjhv0G"
+      },
+      "summary": {
+        "en": "https://t.co/1tOewjhv0G",
+        "ar": "https://t.co/1tOewjhv0G"
+      },
+      "source": {
+        "name": "@Bubududu27",
+        "url": "https://x.com/Bubududu27/status/2136093692356096240"
+      },
+      "publishedAt": "2026-12-24T13:36:37.000Z",
+      "author": "@Bubududu27",
+      "isPopular": false,
+      "trending": false,
+      "likes": 167,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "https://t.co/1tOewjhv0G",
+          "ar": "https://t.co/1tOewjhv0G"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136093671908868096/img/odrhomPuzioMbjFC.jpg",
+      "video": "https://video.twimg.com/amplify_video/2136093671908868096/vid/avc1/576x1024/MORQv2PYGhDc4VIC.mp4"
+    },
+    {
+      "id": "s-2136092286169878792",
+      "category": "ai",
+      "title": {
+        "en": "Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed (The Information)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed (The Information)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed (The Information)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed (The Information)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2136092286169878792"
+      },
+      "publishedAt": "2026-12-24T13:31:02.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 4,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed (The Information)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed (The Information)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
     {
       "id": "s-20261224-1600-kitco-gold",
       "category": "gold",
