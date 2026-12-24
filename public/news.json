@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-23T20:00:00+03:00",
+  "lastUpdated": "2026-12-24T09:00:00+03:00",
   "alerts": [
+    {
+      "id": "a-2135915076603216022",
+      "title": {
+        "en": "التحالف : \n\n- اعتراض وتدمير صاروخ باليستي أطلقته الميليشيا الحوثية الإرهابية باتجاه شرق المملكة.\n\n- سقوط شظايا الاعتراض دون وقوع إصابات. https://t.co/0RG1dJKSLF",
+        "ar": "التحالف : \n\n- اعتراض وتدمير صاروخ باليستي أطلقته الميليشيا الحوثية الإرهابية باتجاه شرق المملكة.\n\n- سقوط شظايا الاعتراض دون وقوع إصابات. https://t.co/0RG1dJKSLF"
+      },
+      "publishedAt": "2026-12-24T01:46:52.000Z"
+    },
+    {
+      "id": "a-2135824870608879936",
+      "title": {
+        "en": "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت (4) طائرات مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/waUUkPJct8",
+        "ar": "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت (4) طائرات مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/waUUkPJct8"
+      },
+      "publishedAt": "2026-12-23T19:48:25.000Z"
+    },
     {
       "id": "a-2135774525715255327",
       "title": {
@@ -48,17 +64,1096 @@
         "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر صاروخ طواف (كروز)  أطلقته الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/DOamM7B1NA"
       },
       "publishedAt": "2026-12-22T22:18:29.000Z"
-    },
-    {
-      "id": "a-2134541452021776594",
-      "title": {
-        "en": "التحالف:\n\n- تعرض شركة خزين للغاز بمدينة جدة لإعتداء بطائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية وجار مباشرة الموقع من قبل جهات الإختصاص.\n\n- الاعتداءات الممنهجة من قبل الميليشيا الحوثية الإرهابية للمدنيين والأعيان المدنية سيتم الرد عليها بحزم. https://t.co/WnWPmE1efq",
-        "ar": "التحالف:\n\n- تعرض شركة خزين للغاز بمدينة جدة لإعتداء بطائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية وجار مباشرة الموقع من قبل جهات الإختصاص.\n\n- الاعتداءات الممنهجة من قبل الميليشيا الحوثية الإرهابية للمدنيين والأعيان المدنية سيتم الرد عليها بحزم. https://t.co/WnWPmE1efq"
-      },
-      "publishedAt": "2026-12-20T06:48:34.000Z"
     }
   ],
   "stories": [
+    {
+      "id": "s-2135977570654924912",
+      "category": "economy",
+      "title": {
+        "en": "عاجل\n📌 صادرات النفط السعودية تقفز 49% في أكتوبر إلى أعلى مستوى في أكثر من 4 سنوات\n\n📍قفزت قيمة الصادرات البترولية السعودية بنسبة 48.9% على أساس سنوي في أكتوبر 2026، لتبلغ 104.4 مليار ريال، مسجلة أعلى مستوى منذ أغسطس 2022، بحسب بيانات أولية للهيئة العامة للإحصاء.\n\n📍دفعت القفزة في الصادرات النفطية إجمالي الصادرات السلعية للمملكة إلى الارتفاع بنسبة 28.9% على أساس سنوي، لتصل إلى 134.3 مليار ريال، وهو أعلى مستوى منذ يوليو 2022.\n\n🔴 تابعوا الشرق بلومبرغ للمزيد",
+        "ar": "عاجل\n📌 صادرات النفط السعودية تقفز 49% في أكتوبر إلى أعلى مستوى في أكثر من 4 سنوات\n\n📍قفزت قيمة الصادرات البترولية السعودية بنسبة 48.9% على أساس سنوي في أكتوبر 2026، لتبلغ 104.4 مليار ريال، مسجلة أعلى مستوى منذ أغسطس 2022، بحسب بيانات أولية للهيئة العامة للإحصاء.\n\n📍دفعت القفزة في الصادرات النفطية إجمالي الصادرات السلعية للمملكة إلى الارتفاع بنسبة 28.9% على أساس سنوي، لتصل إلى 134.3 مليار ريال، وهو أعلى مستوى منذ يوليو 2022.\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
+      },
+      "summary": {
+        "en": "عاجل\n📌 صادرات النفط السعودية تقفز 49% في أكتوبر إلى أعلى مستوى في أكثر من 4 سنوات\n\n📍قفزت قيمة الصادرات البترولية السعودية بنسبة 48.9% على أساس سنوي في أكتوبر 2026، لتبلغ 104.4 مليار ريال، مسجلة أعلى مستوى منذ أغسطس 2022، بحسب بيانات أولية للهيئة العامة للإحصاء.\n\n📍دفعت القفزة في الصادرات النفطية إجمالي الصادرات السلعية للمملكة إلى الارتفاع بنسبة 28.9% على أساس سنوي، لتصل إلى 134.3 مليار ريال، وهو أعلى مستوى منذ يوليو 2022.\n\n🔴 تابعوا الشرق بلومبرغ للمزيد",
+        "ar": "عاجل\n📌 صادرات النفط السعودية تقفز 49% في أكتوبر إلى أعلى مستوى في أكثر من 4 سنوات\n\n📍قفزت قيمة الصادرات البترولية السعودية بنسبة 48.9% على أساس سنوي في أكتوبر 2026، لتبلغ 104.4 مليار ريال، مسجلة أعلى مستوى منذ أغسطس 2022، بحسب بيانات أولية للهيئة العامة للإحصاء.\n\n📍دفعت القفزة في الصادرات النفطية إجمالي الصادرات السلعية للمملكة إلى الارتفاع بنسبة 28.9% على أساس سنوي، لتصل إلى 134.3 مليار ريال، وهو أعلى مستوى منذ يوليو 2022.\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2135977570654924912"
+      },
+      "publishedAt": "2026-12-24T05:55:12.000Z",
+      "author": "@AsharqBusiness",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "عاجل\n📌 صادرات النفط السعودية تقفز 49% في أكتوبر إلى أعلى مستوى في أكثر من 4 سنوات\n\n📍قفزت قيمة الصادرات البترولية السعودية بنسبة 48.9% على أساس سنوي في أكتوبر 2026، لتبلغ 104.4 مليار ريال، مسجلة أعلى مستوى منذ أغسطس 2022، بحسب بيانات أولية للهيئة العامة للإحصاء.\n\n📍دفعت القفزة في الصادرات النفطية إجمالي الصادرات السلعية للمملكة إلى الارتفاع بنسبة 28.9% على أساس سنوي، لتصل إلى 134.3 مليار ريال، وهو أعلى مستوى منذ يوليو 2022.\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
+        ],
+        "ar": [
+          "عاجل\n📌 صادرات النفط السعودية تقفز 49% في أكتوبر إلى أعلى مستوى في أكثر من 4 سنوات\n\n📍قفزت قيمة الصادرات البترولية السعودية بنسبة 48.9% على أساس سنوي في أكتوبر 2026، لتبلغ 104.4 مليار ريال، مسجلة أعلى مستوى منذ أغسطس 2022، بحسب بيانات أولية للهيئة العامة للإحصاء.\n\n📍دفعت القفزة في الصادرات النفطية إجمالي الصادرات السلعية للمملكة إلى الارتفاع بنسبة 28.9% على أساس سنوي، لتصل إلى 134.3 مليار ريال، وهو أعلى مستوى منذ يوليو 2022.\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135977504355561472/img/YuKo0NekuH4VfhcY.jpg",
+      "video": "https://video.twimg.com/amplify_video/2135977504355561472/vid/avc1/1280x720/pXbdG2X8cjFnB9te.mp4?tag=16"
+    },
+    {
+      "id": "s-20261224-0900-kitco-gold",
+      "category": "gold",
+      "title": {
+        "en": "Gold (Kitco live, 24 Dec 8:53 AM AST): $3,644.90/oz (+$20.00 / +0.55%) · 13,668.38 SAR/oz · 439.45 SAR/g (converted at 3.75 peg)",
+        "ar": "Gold (Kitco live, 24 Dec 8:53 AM AST): $3,644.90/oz (+$20.00 / +0.55%) · 13,668.38 SAR/oz · 439.45 SAR/g (converted at 3.75 peg)"
+      },
+      "summary": {
+        "en": "Kitco live spot gold bid $3,644.90/oz ($117.19/g), change +$20.00 (+0.55%), day range $3,605.80–$3,649.50/oz as of 24 Dec 2026 00:53 NY / 08:53 AST. Converted at the 3.75 SAR/USD peg: 13,668.38 SAR/oz (439.45 SAR/g).",
+        "ar": "Kitco live spot gold bid $3,644.90/oz ($117.19/g), change +$20.00 (+0.55%), day range $3,605.80–$3,649.50/oz as of 24 Dec 2026 00:53 NY / 08:53 AST. Converted at the 3.75 SAR/USD peg: 13,668.38 SAR/oz (439.45 SAR/g)."
+      },
+      "source": {
+        "name": "Kitco",
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-24T05:53:00.000Z",
+      "author": "Kitco",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "Kitco live spot gold bid $3,644.90/oz ($117.19/g), change +$20.00 (+0.55%), day range $3,605.80–$3,649.50/oz as of 24 Dec 2026 00:53 NY / 08:53 AST. Converted at the 3.75 SAR/USD peg: 13,668.38 SAR/oz (439.45 SAR/g)."
+        ],
+        "ar": [
+          "Kitco live spot gold bid $3,644.90/oz ($117.19/g), change +$20.00 (+0.55%), day range $3,605.80–$3,649.50/oz as of 24 Dec 2026 00:53 NY / 08:53 AST. Converted at the 3.75 SAR/USD peg: 13,668.38 SAR/oz (439.45 SAR/g)."
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2135976227085205665",
+      "category": "economy",
+      "title": {
+        "en": "عاجل\n📌فائض السعودية التجاري يقفز 160% إلى 55 مليار ريال في أكتوبر بدعم من صعود الصادرات النفطية 49%\n\n- صادرات السلعية ارتفعت بنسبة 28.9% على أساس سنوي إلى نحو 134 مليار ريال، وفي المقابل تراجعت الواردات السلعية 4.8% إلى نحو 79 مليار ريال\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/cIhSjKzIaQ",
+        "ar": "عاجل\n📌فائض السعودية التجاري يقفز 160% إلى 55 مليار ريال في أكتوبر بدعم من صعود الصادرات النفطية 49%\n\n- صادرات السلعية ارتفعت بنسبة 28.9% على أساس سنوي إلى نحو 134 مليار ريال، وفي المقابل تراجعت الواردات السلعية 4.8% إلى نحو 79 مليار ريال\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/cIhSjKzIaQ"
+      },
+      "summary": {
+        "en": "عاجل\n📌فائض السعودية التجاري يقفز 160% إلى 55 مليار ريال في أكتوبر بدعم من صعود الصادرات النفطية 49%\n\n- صادرات السلعية ارتفعت بنسبة 28.9% على أساس سنوي إلى نحو 134 مليار ريال، وفي المقابل تراجعت الواردات السلعية 4.8% إلى نحو 79 مليار ريال\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/cIhSjKzIaQ",
+        "ar": "عاجل\n📌فائض السعودية التجاري يقفز 160% إلى 55 مليار ريال في أكتوبر بدعم من صعود الصادرات النفطية 49%\n\n- صادرات السلعية ارتفعت بنسبة 28.9% على أساس سنوي إلى نحو 134 مليار ريال، وفي المقابل تراجعت الواردات السلعية 4.8% إلى نحو 79 مليار ريال\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/cIhSjKzIaQ"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2135976227085205665"
+      },
+      "publishedAt": "2026-12-24T05:49:51.000Z",
+      "author": "@AsharqBusiness",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "عاجل\n📌فائض السعودية التجاري يقفز 160% إلى 55 مليار ريال في أكتوبر بدعم من صعود الصادرات النفطية 49%\n\n- صادرات السلعية ارتفعت بنسبة 28.9% على أساس سنوي إلى نحو 134 مليار ريال، وفي المقابل تراجعت الواردات السلعية 4.8% إلى نحو 79 مليار ريال\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/cIhSjKzIaQ"
+        ],
+        "ar": [
+          "عاجل\n📌فائض السعودية التجاري يقفز 160% إلى 55 مليار ريال في أكتوبر بدعم من صعود الصادرات النفطية 49%\n\n- صادرات السلعية ارتفعت بنسبة 28.9% على أساس سنوي إلى نحو 134 مليار ريال، وفي المقابل تراجعت الواردات السلعية 4.8% إلى نحو 79 مليار ريال\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/cIhSjKzIaQ"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135976160018243584/img/S060WE4TFlKmUTHF.jpg",
+      "video": "https://video.twimg.com/amplify_video/2135976160018243584/vid/avc1/1280x720/dbbDsg7UPRNhcHt4.mp4?tag=16"
+    },
+    {
+      "id": "s-2135975522983182538",
+      "category": "politics",
+      "title": {
+        "en": "ترمب يدرس مهاجمة إيران ويقول إن نظامها يحتضر.. وتوافق مع آيزنكوت على منع طهران من امتلاك أسلحة كيميائية\n\n#الحدث https://t.co/8QlhENmdhn",
+        "ar": "ترمب يدرس مهاجمة إيران ويقول إن نظامها يحتضر.. وتوافق مع آيزنكوت على منع طهران من امتلاك أسلحة كيميائية\n\n#الحدث https://t.co/8QlhENmdhn"
+      },
+      "summary": {
+        "en": "ترمب يدرس مهاجمة إيران ويقول إن نظامها يحتضر.. وتوافق مع آيزنكوت على منع طهران من امتلاك أسلحة كيميائية\n\n#الحدث https://t.co/8QlhENmdhn",
+        "ar": "ترمب يدرس مهاجمة إيران ويقول إن نظامها يحتضر.. وتوافق مع آيزنكوت على منع طهران من امتلاك أسلحة كيميائية\n\n#الحدث https://t.co/8QlhENmdhn"
+      },
+      "source": {
+        "name": "@AlHadath",
+        "url": "https://x.com/AlHadath/status/2135975522983182538"
+      },
+      "publishedAt": "2026-12-24T05:47:03.000Z",
+      "author": "@AlHadath",
+      "isPopular": false,
+      "trending": false,
+      "likes": 3,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "ترمب يدرس مهاجمة إيران ويقول إن نظامها يحتضر.. وتوافق مع آيزنكوت على منع طهران من امتلاك أسلحة كيميائية\n\n#الحدث https://t.co/8QlhENmdhn"
+        ],
+        "ar": [
+          "ترمب يدرس مهاجمة إيران ويقول إن نظامها يحتضر.. وتوافق مع آيزنكوت على منع طهران من امتلاك أسلحة كيميائية\n\n#الحدث https://t.co/8QlhENmdhn"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HaSCanPXYAA53OR.jpg",
+      "video": "https://video.twimg.com/amplify_video/2135975283962322945/vid/avc1/1280x720/I3FQoFN2zHtkKrNn.mp4?tag=16"
+    },
+    {
+      "id": "s-2135974885096858059",
+      "category": "gold",
+      "title": {
+        "en": "حافظ #الذهب على مكاسبه في وقت يقيم فيه المتعاملون مسار #الفائدة لدى #الفيدرالي، بعدما سجل الإنفاق الاستهلاكي في أمريكا ارتفاعا خلال نوفمبر\n\nتداول المعدن عند 3620 دولارا للأونصة، حيث يتعرض لضغوط جراء ارتفاع تكاليف الاقتراض وقوة #الدولار، ويتجه لتسجيل أسوأ أداء سنوي له منذ 2013 https://t.co/jnPqb41qXc",
+        "ar": "حافظ #الذهب على مكاسبه في وقت يقيم فيه المتعاملون مسار #الفائدة لدى #الفيدرالي، بعدما سجل الإنفاق الاستهلاكي في أمريكا ارتفاعا خلال نوفمبر\n\nتداول المعدن عند 3620 دولارا للأونصة، حيث يتعرض لضغوط جراء ارتفاع تكاليف الاقتراض وقوة #الدولار، ويتجه لتسجيل أسوأ أداء سنوي له منذ 2013 https://t.co/jnPqb41qXc"
+      },
+      "summary": {
+        "en": "حافظ #الذهب على مكاسبه في وقت يقيم فيه المتعاملون مسار #الفائدة لدى #الفيدرالي، بعدما سجل الإنفاق الاستهلاكي في أمريكا ارتفاعا خلال نوفمبر\n\nتداول المعدن عند 3620 دولارا للأونصة، حيث يتعرض لضغوط جراء ارتفاع تكاليف الاقتراض وقوة #الدولار، ويتجه لتسجيل أسوأ أداء سنوي له منذ 2013 https://t.co/jnPqb41qXc",
+        "ar": "حافظ #الذهب على مكاسبه في وقت يقيم فيه المتعاملون مسار #الفائدة لدى #الفيدرالي، بعدما سجل الإنفاق الاستهلاكي في أمريكا ارتفاعا خلال نوفمبر\n\nتداول المعدن عند 3620 دولارا للأونصة، حيث يتعرض لضغوط جراء ارتفاع تكاليف الاقتراض وقوة #الدولار، ويتجه لتسجيل أسوأ أداء سنوي له منذ 2013 https://t.co/jnPqb41qXc"
+      },
+      "source": {
+        "name": "@aleqtisadiah",
+        "url": "https://x.com/aleqtisadiah/status/2135974885096858059"
+      },
+      "publishedAt": "2026-12-24T05:44:31.000Z",
+      "author": "@aleqtisadiah",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "حافظ #الذهب على مكاسبه في وقت يقيم فيه المتعاملون مسار #الفائدة لدى #الفيدرالي، بعدما سجل الإنفاق الاستهلاكي في أمريكا ارتفاعا خلال نوفمبر\n\nتداول المعدن عند 3620 دولارا للأونصة، حيث يتعرض لضغوط جراء ارتفاع تكاليف الاقتراض وقوة #الدولار، ويتجه لتسجيل أسوأ أداء سنوي له منذ 2013 https://t.co/jnPqb41qXc"
+        ],
+        "ar": [
+          "حافظ #الذهب على مكاسبه في وقت يقيم فيه المتعاملون مسار #الفائدة لدى #الفيدرالي، بعدما سجل الإنفاق الاستهلاكي في أمريكا ارتفاعا خلال نوفمبر\n\nتداول المعدن عند 3620 دولارا للأونصة، حيث يتعرض لضغوط جراء ارتفاع تكاليف الاقتراض وقوة #الدولار، ويتجه لتسجيل أسوأ أداء سنوي له منذ 2013 https://t.co/jnPqb41qXc"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HaSBzfKW4AAj0H-.jpg"
+    },
+    {
+      "id": "s-2135972885176955339",
+      "category": "politics",
+      "title": {
+        "en": "WSJ: مسؤولون أميركيون قدموا لترمب اقتراحات لقتل واعتقال شخصيات من النظام في كوبا #العربية_عاجل",
+        "ar": "WSJ: مسؤولون أميركيون قدموا لترمب اقتراحات لقتل واعتقال شخصيات من النظام في كوبا #العربية_عاجل"
+      },
+      "summary": {
+        "en": "WSJ: مسؤولون أميركيون قدموا لترمب اقتراحات لقتل واعتقال شخصيات من النظام في كوبا #العربية_عاجل",
+        "ar": "WSJ: مسؤولون أميركيون قدموا لترمب اقتراحات لقتل واعتقال شخصيات من النظام في كوبا #العربية_عاجل"
+      },
+      "source": {
+        "name": "@AlArabiya_Brk",
+        "url": "https://x.com/AlArabiya_Brk/status/2135972885176955339"
+      },
+      "publishedAt": "2026-12-24T05:36:34.000Z",
+      "author": "@AlArabiya_Brk",
+      "isPopular": false,
+      "trending": false,
+      "likes": 9,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "WSJ: مسؤولون أميركيون قدموا لترمب اقتراحات لقتل واعتقال شخصيات من النظام في كوبا #العربية_عاجل"
+        ],
+        "ar": [
+          "WSJ: مسؤولون أميركيون قدموا لترمب اقتراحات لقتل واعتقال شخصيات من النظام في كوبا #العربية_عاجل"
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2135972014493958235",
+      "category": "politics",
+      "title": {
+        "en": "إقلاع تاريخي نحو القاهرة يطوي 37 عاماً من الانتظار.. مطار \"رينيه معوض\" في القليعات يدخل الخدمة رسمياً ��يكون متنفساً جوياً جديداً للبنان\n\n#الحدث https://t.co/VaFhZQ2XG3",
+        "ar": "إقلاع تاريخي نحو القاهرة يطوي 37 عاماً من الانتظار.. مطار \"رينيه معوض\" في القليعات يدخل الخدمة رسمياً ��يكون متنفساً جوياً جديداً للبنان\n\n#الحدث https://t.co/VaFhZQ2XG3"
+      },
+      "summary": {
+        "en": "إقلاع تاريخي نحو القاهرة يطوي 37 عاماً من الانتظار.. مطار \"رينيه معوض\" في القليعات يدخل الخدمة رسمياً ��يكون متنفساً جوياً جديداً للبنان\n\n#الحدث https://t.co/VaFhZQ2XG3",
+        "ar": "إقلاع تاريخي نحو القاهرة يطوي 37 عاماً من الانتظار.. مطار \"رينيه معوض\" في القليعات يدخل الخدمة رسمياً ��يكون متنفساً جوياً جديداً للبنان\n\n#الحدث https://t.co/VaFhZQ2XG3"
+      },
+      "source": {
+        "name": "@AlHadath",
+        "url": "https://x.com/AlHadath/status/2135972014493958235"
+      },
+      "publishedAt": "2026-12-24T05:33:07.000Z",
+      "author": "@AlHadath",
+      "isPopular": false,
+      "trending": false,
+      "likes": 4,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "إقلاع تاريخي نحو القاهرة يطوي 37 عاماً من الانتظار.. مطار \"رينيه معوض\" في القليعات يدخل الخدمة رسمياً ��يكون متنفساً جوياً جديداً للبنان\n\n#الحدث https://t.co/VaFhZQ2XG3"
+        ],
+        "ar": [
+          "إقلاع تاريخي نحو القاهرة يطوي 37 عاماً من الانتظار.. مطار \"رينيه معوض\" في القليعات يدخل الخدمة رسمياً ��يكون متنفساً جوياً جديداً للبنان\n\n#الحدث https://t.co/VaFhZQ2XG3"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HaR_Ob3WoAA8uz4.jpg",
+      "video": "https://video.twimg.com/amplify_video/2135971830703808512/vid/avc1/1280x720/jJP0W3oLukyWc_WD.mp4?tag=16"
+    },
+    {
+      "id": "s-2135971494341800229",
+      "category": "economy",
+      "title": {
+        "en": "استقرت أسعار #النفط بعد تراجعها 3% أمس، وسط تقييم للتهديدات التي تواجه حركة الشحن، رغم تصريحات بأن الشحنات عبر مضيق هرمز لا تزال قوية\n\nحافظ #برنت على التداول فوق 90 دولارا للبرميل، فيما اقترب \"تكساس\" من 81 دولارا، إثر إعلان أمريكا أنها لا تعتزم حاليا استئناف الهجمات على إيران https://t.co/ClD7eKQWxe",
+        "ar": "استقرت أسعار #النفط بعد تراجعها 3% أمس، وسط تقييم للتهديدات التي تواجه حركة الشحن، رغم تصريحات بأن الشحنات عبر مضيق هرمز لا تزال قوية\n\nحافظ #برنت على التداول فوق 90 دولارا للبرميل، فيما اقترب \"تكساس\" من 81 دولارا، إثر إعلان أمريكا أنها لا تعتزم حاليا استئناف الهجمات على إيران https://t.co/ClD7eKQWxe"
+      },
+      "summary": {
+        "en": "استقرت أسعار #النفط بعد تراجعها 3% أمس، وسط تقييم للتهديدات التي تواجه حركة الشحن، رغم تصريحات بأن الشحنات عبر مضيق هرمز لا تزال قوية\n\nحافظ #برنت على التداول فوق 90 دولارا للبرميل، فيما اقترب \"تكساس\" من 81 دولارا، إثر إعلان أمريكا أنها لا تعتزم حاليا استئناف الهجمات على إيران https://t.co/ClD7eKQWxe",
+        "ar": "استقرت أسعار #النفط بعد تراجعها 3% أمس، وسط تقييم للتهديدات التي تواجه حركة الشحن، رغم تصريحات بأن الشحنات عبر مضيق هرمز لا تزال قوية\n\nحافظ #برنت على التداول فوق 90 دولارا للبرميل، فيما اقترب \"تكساس\" من 81 دولارا، إثر إعلان أمريكا أنها لا تعتزم حاليا استئناف الهجمات على إيران https://t.co/ClD7eKQWxe"
+      },
+      "source": {
+        "name": "@aleqtisadiah",
+        "url": "https://x.com/aleqtisadiah/status/2135971494341800229"
+      },
+      "publishedAt": "2026-12-24T05:31:03.000Z",
+      "author": "@aleqtisadiah",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "استقرت أسعار #النفط بعد تراجعها 3% أمس، وسط تقييم للتهديدات التي تواجه حركة الشحن، رغم تصريحات بأن الشحنات عبر مضيق هرمز لا تزال قوية\n\nحافظ #برنت على التداول فوق 90 دولارا للبرميل، فيما اقترب \"تكساس\" من 81 دولارا، إثر إعلان أمريكا أنها لا تعتزم حاليا استئناف الهجمات على إيران https://t.co/ClD7eKQWxe"
+        ],
+        "ar": [
+          "استقرت أسعار #النفط بعد تراجعها 3% أمس، وسط تقييم للتهديدات التي تواجه حركة الشحن، رغم تصريحات بأن الشحنات عبر مضيق هرمز لا تزال قوية\n\nحافظ #برنت على التداول فوق 90 دولارا للبرميل، فيما اقترب \"تكساس\" من 81 دولارا، إثر إعلان أمريكا أنها لا تعتزم حاليا استئناف الهجمات على إيران https://t.co/ClD7eKQWxe"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HaR-W4_WYAAj95h.jpg"
+    },
+    {
+      "id": "s-2135971464998445371",
+      "category": "tech",
+      "title": {
+        "en": "Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip-smuggling scandal (@gaoyuan86 / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip-smuggling scandal (@gaoyuan86 / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip-smuggling scandal (@gaoyuan86 / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip-smuggling scandal (@gaoyuan86 / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2135971464998445371"
+      },
+      "publishedAt": "2026-12-24T05:30:56.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip-smuggling scandal (@gaoyuan86 / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+        ],
+        "ar": [
+          "Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip-smuggling scandal (@gaoyuan86 / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2135969142507217336",
+      "category": "saudi",
+      "title": {
+        "en": "خبر مستفز 🚨✈️\n\nالمفوضية الأوروبية تطالب البوسنة والهرسك بإيقاف الإعفاء الموسمي من التأشيرة لمواطني:\n\n• السعودية 🇸🇦 \n• البحرين 🇧🇭 \n• عمان 🇴🇲 \n\nليش طيب؟\n\nبحجة أن الإعفاء ممكن يسهّل دخول أشخاص للبوسنة، ومنها يحاولون الوصول لدول الاتحاد الأوروبي بدون تأشيرة 🤦🏻‍♂️.\n\nيعني فوق ما انهم يماطلون في سالفة الإعفاء من الشنغن، المره هذي يطالبون البوسنة بإيقاف الإعفاء الموسمي!",
+        "ar": "خبر مستفز 🚨✈️\n\nالمفوضية الأوروبية تطالب البوسنة والهرسك بإيقاف الإعفاء الموسمي من التأشيرة لمواطني:\n\n• السعودية 🇸🇦 \n• البحرين 🇧🇭 \n• عمان 🇴🇲 \n\nليش طيب؟\n\nبحجة أن الإعفاء ممكن يسهّل دخول أشخاص للبوسنة، ومنها يحاولون الوصول لدول الاتحاد الأوروبي بدون تأشيرة 🤦🏻‍♂️.\n\nيعني فوق ما انهم يماطلون في سالفة الإعفاء من الشنغن، المره هذي يطالبون البوسنة بإيقاف الإعفاء الموسمي!"
+      },
+      "summary": {
+        "en": "خبر مستفز 🚨✈️\n\nالمفوضية الأوروبية تطالب البوسنة والهرسك بإيقاف الإعفاء الموسمي من التأشيرة لمواطني:\n\n• السعودية 🇸🇦 \n• البحرين 🇧🇭 \n• عمان 🇴🇲 \n\nليش طيب؟\n\nبحجة أن الإعفاء ممكن يسهّل دخول أشخاص للبوسنة، ومنها يحاولون الوصول لدول الاتحاد الأوروبي بدون تأشيرة 🤦🏻‍♂️.\n\nيعني فوق ما انهم يماطلون في سالفة الإعفاء من الشنغن، المره هذي يطالبون البوسنة بإيقاف الإعفاء الموسمي!",
+        "ar": "خبر مستفز 🚨✈️\n\nالمفوضية الأوروبية تطالب البوسنة والهرسك بإيقاف الإعفاء الموسمي من التأشيرة لمواطني:\n\n• السعودية 🇸🇦 \n• البحرين 🇧🇭 \n• عمان 🇴🇲 \n\nليش طيب؟\n\nبحجة أن الإعفاء ممكن يسهّل دخول أشخاص للبوسنة، ومنها يحاولون الوصول لدول الاتحاد الأوروبي بدون تأشيرة 🤦🏻‍♂️.\n\nيعني فوق ما انهم يماطلون في سالفة الإعفاء من الشنغن، المره هذي يطالبون البوسنة بإيقاف الإعفاء الموسمي!"
+      },
+      "source": {
+        "name": "@almasrhy",
+        "url": "https://x.com/almasrhy/status/2135969142507217336"
+      },
+      "publishedAt": "2026-12-24T05:21:42.000Z",
+      "author": "@almasrhy",
+      "isPopular": false,
+      "trending": false,
+      "likes": 2,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "خبر مستفز 🚨✈️\n\nالمفوضية الأوروبية تطالب البوسنة والهرسك بإيقاف الإعفاء الموسمي من التأشيرة لمواطني:\n\n• السعودية 🇸🇦 \n• البحرين 🇧🇭 \n• عمان 🇴🇲 \n\nليش طيب؟\n\nبحجة أن الإعفاء ممكن يسهّل دخول أشخاص للبوسنة، ومنها يحاولون الوصول لدول الاتحاد الأوروبي بدون تأشيرة 🤦🏻‍♂️.\n\nيعني فوق ما انهم يماطلون في سالفة الإعفاء من الشنغن، المره هذي يطالبون البوسنة بإيقاف الإعفاء الموسمي!"
+        ],
+        "ar": [
+          "خبر مستفز 🚨✈️\n\nالمفوضية الأوروبية تطالب البوسنة والهرسك بإيقاف الإعفاء الموسمي من التأشيرة لمواطني:\n\n• السعودية 🇸🇦 \n• البحرين 🇧🇭 \n• عمان 🇴🇲 \n\nليش طيب؟\n\nبحجة أن الإعفاء ممكن يسهّل دخول أشخاص للبوسنة، ومنها يحاولون الوصول لدول الاتحاد الأوروبي بدون تأشيرة 🤦🏻‍♂️.\n\nيعني فوق ما انهم يماطلون في سالفة الإعفاء من الشنغن، المره هذي يطالبون البوسنة بإيقاف الإعفاء الموسمي!"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HaR8nHvXgAA8HrH.jpg"
+    },
+    {
+      "id": "s-2135968731813626195",
+      "category": "economy",
+      "title": {
+        "en": "US, China agree to extend trade truce for six months despite chip tensions https://t.co/i2dIgHC3oH",
+        "ar": "US, China agree to extend trade truce for six months despite chip tensions https://t.co/i2dIgHC3oH"
+      },
+      "summary": {
+        "en": "US, China agree to extend trade truce for six months despite chip tensions https://t.co/i2dIgHC3oH",
+        "ar": "US, China agree to extend trade truce for six months despite chip tensions https://t.co/i2dIgHC3oH"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2135968731813626195"
+      },
+      "publishedAt": "2026-12-24T05:20:04.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 22,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "US, China agree to extend trade truce for six months despite chip tensions https://t.co/i2dIgHC3oH"
+        ],
+        "ar": [
+          "US, China agree to extend trade truce for six months despite chip tensions https://t.co/i2dIgHC3oH"
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2135966844867768485",
+      "category": "ai",
+      "title": {
+        "en": "🎉 Day-0 support for @TencentHunyuan’s Hy4.1 flash in vLLM!\n\nTencent brought the WorkBuddy harness into the RL loop. Hy4.1 flash is better at editing slides and spreadsheets.\n\nOn OSWorld 2.1, Tencent reports 74.9% task success, up 6.8 percentage points from Hy4 flash. https://t.co/pd6Pa1v8AP https://t.co/ZXyFeTdP3C",
+        "ar": "🎉 Day-0 support for @TencentHunyuan’s Hy4.1 flash in vLLM!\n\nTencent brought the WorkBuddy harness into the RL loop. Hy4.1 flash is better at editing slides and spreadsheets.\n\nOn OSWorld 2.1, Tencent reports 74.9% task success, up 6.8 percentage points from Hy4 flash. https://t.co/pd6Pa1v8AP https://t.co/ZXyFeTdP3C"
+      },
+      "summary": {
+        "en": "🎉 Day-0 support for @TencentHunyuan’s Hy4.1 flash in vLLM!\n\nTencent brought the WorkBuddy harness into the RL loop. Hy4.1 flash is better at editing slides and spreadsheets.\n\nOn OSWorld 2.1, Tencent reports 74.9% task success, up 6.8 percentage points from Hy4 flash. https://t.co/pd6Pa1v8AP https://t.co/ZXyFeTdP3C",
+        "ar": "🎉 Day-0 support for @TencentHunyuan’s Hy4.1 flash in vLLM!\n\nTencent brought the WorkBuddy harness into the RL loop. Hy4.1 flash is better at editing slides and spreadsheets.\n\nOn OSWorld 2.1, Tencent reports 74.9% task success, up 6.8 percentage points from Hy4 flash. https://t.co/pd6Pa1v8AP https://t.co/ZXyFeTdP3C"
+      },
+      "source": {
+        "name": "@vllm_project",
+        "url": "https://x.com/vllm_project/status/2135966844867768485"
+      },
+      "publishedAt": "2026-12-24T05:12:34.000Z",
+      "author": "@vllm_project",
+      "isPopular": false,
+      "trending": false,
+      "likes": 16,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "🎉 Day-0 support for @TencentHunyuan’s Hy4.1 flash in vLLM!\n\nTencent brought the WorkBuddy harness into the RL loop. Hy4.1 flash is better at editing slides and spreadsheets.\n\nOn OSWorld 2.1, Tencent reports 74.9% task success, up 6.8 percentage points from Hy4 flash. https://t.co/pd6Pa1v8AP https://t.co/ZXyFeTdP3C"
+        ],
+        "ar": [
+          "🎉 Day-0 support for @TencentHunyuan’s Hy4.1 flash in vLLM!\n\nTencent brought the WorkBuddy harness into the RL loop. Hy4.1 flash is better at editing slides and spreadsheets.\n\nOn OSWorld 2.1, Tencent reports 74.9% task success, up 6.8 percentage points from Hy4 flash. https://t.co/pd6Pa1v8AP https://t.co/ZXyFeTdP3C"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HaR6hsSbQAETW3v.jpg"
+    },
+    {
+      "id": "s-2135940533310882090",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🚨🚨 تاريخي!!!!!\n\n🟡 الـنصــر — 50 بـطـولــة\n\n🟢 الاهــلـي — 54 بـطـولـة\n\n[حسب لجنة توثيق البطولات] 😱💣 https://t.co/L2SKcAy4kp",
+        "ar": "🚨🚨🚨🚨🚨🚨 تاريخي!!!!!\n\n🟡 الـنصــر — 50 بـطـولــة\n\n🟢 الاهــلـي — 54 بـطـولـة\n\n[حسب لجنة توثيق البطولات] 😱💣 https://t.co/L2SKcAy4kp"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🚨🚨 تاريخي!!!!!\n\n🟡 الـنصــر — 50 بـطـولــة\n\n🟢 الاهــلـي — 54 بـطـولـة\n\n[حسب لجنة توثيق البطولات] 😱💣 https://t.co/L2SKcAy4kp",
+        "ar": "🚨🚨🚨🚨🚨🚨 تاريخي!!!!!\n\n🟡 الـنصــر — 50 بـطـولــة\n\n🟢 الاهــلـي — 54 بـطـولـة\n\n[حسب لجنة توثيق البطولات] 😱💣 https://t.co/L2SKcAy4kp"
+      },
+      "source": {
+        "name": "@1SMi_",
+        "url": "https://x.com/1SMi_/status/2135940533310882090"
+      },
+      "publishedAt": "2026-12-24T03:28:01.000Z",
+      "author": "@1SMi_",
+      "isPopular": false,
+      "trending": false,
+      "likes": 241,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "🚨🚨🚨🚨🚨🚨 تاريخي!!!!!\n\n🟡 الـنصــر — 50 بـطـولــة\n\n🟢 الاهــلـي — 54 بـطـولـة\n\n[حسب لجنة توثيق البطولات] 😱💣 https://t.co/L2SKcAy4kp"
+        ],
+        "ar": [
+          "🚨🚨🚨🚨🚨🚨 تاريخي!!!!!\n\n🟡 الـنصــر — 50 بـطـولــة\n\n🟢 الاهــلـي — 54 بـطـولـة\n\n[حسب لجنة توثيق البطولات] 😱💣 https://t.co/L2SKcAy4kp"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HaRil4-bsAANrnz.jpg"
+    },
+    {
+      "id": "s-2135918255709769814",
+      "category": "saudi",
+      "title": {
+        "en": "وزير الدفاع الأمير خالد بن سلمان يصل إلى الصين في زيارة رسمية لبحث العلاقات بين البلدين، ومناقشة الموضوعات ذات الاهتمام المشترك.",
+        "ar": "وزير الدفاع الأمير خالد بن سلمان يصل إلى الصين في زيارة رسمية لبحث العلاقات بين البلدين، ومناقشة الموضوعات ذات الاهتمام المشترك."
+      },
+      "summary": {
+        "en": "وزير الدفاع الأمير خالد بن سلمان يصل إلى الصين في زيارة رسمية لبحث العلاقات بين البلدين، ومناقشة الموضوعات ذات الاهتمام المشترك.",
+        "ar": "وزير الدفاع الأمير خالد بن سلمان يصل إلى الصين في زيارة رسمية لبحث العلاقات بين البلدين، ومناقشة الموضوعات ذات الاهتمام المشترك."
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2135918255709769814"
+      },
+      "publishedAt": "2026-12-24T01:59:30.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 626,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "وزير الدفاع الأمير خالد بن سلمان يصل إلى الصين في زيارة رسمية لبحث العلاقات بين البلدين، ومناقشة الموضوعات ذات الاهتمام المشترك."
+        ],
+        "ar": [
+          "وزير الدفاع الأمير خالد بن سلمان يصل إلى الصين في زيارة رسمية لبحث العلاقات بين البلدين، ومناقشة الموضوعات ذات الاهتمام المشترك."
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2135915076603216022",
+      "category": "saudi",
+      "title": {
+        "en": "التحالف : \n\n- اعتراض وتدمير صاروخ باليستي أطلقته الميليشيا الحوثية الإرهابية باتجاه شرق المملكة.\n\n- سقوط شظايا الاعتراض دون وقوع إصابات. https://t.co/0RG1dJKSLF",
+        "ar": "التحالف : \n\n- اعتراض وتدمير صاروخ باليستي أطلقته الميليشيا الحوثية الإرهابية باتجاه شرق المملكة.\n\n- سقوط شظايا الاعتراض دون وقوع إصابات. https://t.co/0RG1dJKSLF"
+      },
+      "summary": {
+        "en": "التحالف : \n\n- اعتراض وتدمير صاروخ باليستي أطلقته الميليشيا الحوثية الإرهابية باتجاه شرق المملكة.\n\n- سقوط شظايا الاعتراض دون وقوع إصابات. https://t.co/0RG1dJKSLF",
+        "ar": "التحالف : \n\n- اعتراض وتدمير صاروخ باليستي أطلقته الميليشيا الحوثية الإرهابية باتجاه شرق المملكة.\n\n- سقوط شظايا الاعتراض دون وقوع إصابات. https://t.co/0RG1dJKSLF"
+      },
+      "source": {
+        "name": "@CJFCSpox",
+        "url": "https://x.com/CJFCSpox/status/2135915076603216022"
+      },
+      "publishedAt": "2026-12-24T01:46:52.000Z",
+      "author": "@CJFCSpox",
+      "isPopular": false,
+      "trending": false,
+      "likes": 3495,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "التحالف : \n\n- اعتراض وتدمير صاروخ باليستي أطلقته الميليشيا الحوثية الإرهابية باتجاه شرق المملكة.\n\n- سقوط شظايا الاعتراض دون وقوع إصابات. https://t.co/0RG1dJKSLF"
+        ],
+        "ar": [
+          "التحالف : \n\n- اعتراض وتدمير صاروخ باليستي أطلقته الميليشيا الحوثية الإرهابية باتجاه شرق المملكة.\n\n- سقوط شظايا الاعتراض دون وقوع إصابات. https://t.co/0RG1dJKSLF"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HaRLcFqW0AA_tQ8.jpg"
+    },
+    {
+      "id": "s-2135899769369423988",
+      "category": "tech",
+      "title": {
+        "en": "Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG's November 2025 lawsuit alleging it misrepresented its safety measures (@serrano / The Texas Tribune)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG's November 2025 lawsuit alleging it misrepresented its safety measures (@serrano / The Texas Tribune)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG's November 2025 lawsuit alleging it misrepresented its safety measures (@serrano / The Texas Tribune)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG's November 2025 lawsuit alleging it misrepresented its safety measures (@serrano / The Texas Tribune)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2135899769369423988"
+      },
+      "publishedAt": "2026-12-24T00:46:02.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 4,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG's November 2025 lawsuit alleging it misrepresented its safety measures (@serrano / The Texas Tribune)\n\n(Visit Techmeme dot com for the link and full context!)"
+        ],
+        "ar": [
+          "Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG's November 2025 lawsuit alleging it misrepresented its safety measures (@serrano / The Texas Tribune)\n\n(Visit Techmeme dot com for the link and full context!)"
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2135879694713294921",
+      "category": "tech",
+      "title": {
+        "en": "Tesla delivers its first Cybercab to a private customer, in Austin, as NHTSA investigates whether the $29,990 robotaxi meets federal vehicle safety standards (@aiishamalik1 / TechCrunch)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Tesla delivers its first Cybercab to a private customer, in Austin, as NHTSA investigates whether the $29,990 robotaxi meets federal vehicle safety standards (@aiishamalik1 / TechCrunch)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Tesla delivers its first Cybercab to a private customer, in Austin, as NHTSA investigates whether the $29,990 robotaxi meets federal vehicle safety standards (@aiishamalik1 / TechCrunch)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Tesla delivers its first Cybercab to a private customer, in Austin, as NHTSA investigates whether the $29,990 robotaxi meets federal vehicle safety standards (@aiishamalik1 / TechCrunch)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2135879694713294921"
+      },
+      "publishedAt": "2026-12-23T23:26:16.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "Tesla delivers its first Cybercab to a private customer, in Austin, as NHTSA investigates whether the $29,990 robotaxi meets federal vehicle safety standards (@aiishamalik1 / TechCrunch)\n\n(Visit Techmeme dot com for the link and full context!)"
+        ],
+        "ar": [
+          "Tesla delivers its first Cybercab to a private customer, in Austin, as NHTSA investigates whether the $29,990 robotaxi meets federal vehicle safety standards (@aiishamalik1 / TechCrunch)\n\n(Visit Techmeme dot com for the link and full context!)"
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2135847190467641383",
+      "category": "ai",
+      "title": {
+        "en": "Mathematician David Jordan has been working with us to formalize his field, quantum topology (which used to be almost entirely unrepresented in Lean).\n\nIn this post, he describes the methods that produced this library of high-quality formal mathematics.\n\nhttps://t.co/POe7de2Eqf",
+        "ar": "Mathematician David Jordan has been working with us to formalize his field, quantum topology (which used to be almost entirely unrepresented in Lean).\n\nIn this post, he describes the methods that produced this library of high-quality formal mathematics.\n\nhttps://t.co/POe7de2Eqf"
+      },
+      "summary": {
+        "en": "Mathematician David Jordan has been working with us to formalize his field, quantum topology (which used to be almost entirely unrepresented in Lean).\n\nIn this post, he describes the methods that produced this library of high-quality formal mathematics.\n\nhttps://t.co/POe7de2Eqf",
+        "ar": "Mathematician David Jordan has been working with us to formalize his field, quantum topology (which used to be almost entirely unrepresented in Lean).\n\nIn this post, he describes the methods that produced this library of high-quality formal mathematics.\n\nhttps://t.co/POe7de2Eqf"
+      },
+      "source": {
+        "name": "@AnthropicAI",
+        "url": "https://x.com/AnthropicAI/status/2135847190467641383"
+      },
+      "publishedAt": "2026-12-23T21:17:06.000Z",
+      "author": "@AnthropicAI",
+      "isPopular": false,
+      "trending": false,
+      "likes": 2453,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "Mathematician David Jordan has been working with us to formalize his field, quantum topology (which used to be almost entirely unrepresented in Lean).\n\nIn this post, he describes the methods that produced this library of high-quality formal mathematics.\n\nhttps://t.co/POe7de2Eqf"
+        ],
+        "ar": [
+          "Mathematician David Jordan has been working with us to formalize his field, quantum topology (which used to be almost entirely unrepresented in Lean).\n\nIn this post, he describes the methods that produced this library of high-quality formal mathematics.\n\nhttps://t.co/POe7de2Eqf"
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2135842894741451023",
+      "category": "ai",
+      "title": {
+        "en": "Workers AI team from @Cloudflare built TEPD disaggregation on top of vLLM, independently scaling Tokenize, Encode, Prefill, and Decode.\n\n⚡ 51.9% lower p95 TTFT\n📈 24.2% more prompt tokens/s\n\nAll in production with DeepSeek-V4.1-Flash-1214! Check it out👇\nhttps://t.co/XdYKXCcONt https://t.co/DoA3Uz0S7w",
+        "ar": "Workers AI team from @Cloudflare built TEPD disaggregation on top of vLLM, independently scaling Tokenize, Encode, Prefill, and Decode.\n\n⚡ 51.9% lower p95 TTFT\n📈 24.2% more prompt tokens/s\n\nAll in production with DeepSeek-V4.1-Flash-1214! Check it out👇\nhttps://t.co/XdYKXCcONt https://t.co/DoA3Uz0S7w"
+      },
+      "summary": {
+        "en": "Workers AI team from @Cloudflare built TEPD disaggregation on top of vLLM, independently scaling Tokenize, Encode, Prefill, and Decode.\n\n⚡ 51.9% lower p95 TTFT\n📈 24.2% more prompt tokens/s\n\nAll in production with DeepSeek-V4.1-Flash-1214! Check it out👇\nhttps://t.co/XdYKXCcONt https://t.co/DoA3Uz0S7w",
+        "ar": "Workers AI team from @Cloudflare built TEPD disaggregation on top of vLLM, independently scaling Tokenize, Encode, Prefill, and Decode.\n\n⚡ 51.9% lower p95 TTFT\n📈 24.2% more prompt tokens/s\n\nAll in production with DeepSeek-V4.1-Flash-1214! Check it out👇\nhttps://t.co/XdYKXCcONt https://t.co/DoA3Uz0S7w"
+      },
+      "source": {
+        "name": "@vllm_project",
+        "url": "https://x.com/vllm_project/status/2135842894741451023"
+      },
+      "publishedAt": "2026-12-23T21:00:02.000Z",
+      "author": "@vllm_project",
+      "isPopular": false,
+      "trending": false,
+      "likes": 97,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "Workers AI team from @Cloudflare built TEPD disaggregation on top of vLLM, independently scaling Tokenize, Encode, Prefill, and Decode.\n\n⚡ 51.9% lower p95 TTFT\n📈 24.2% more prompt tokens/s\n\nAll in production with DeepSeek-V4.1-Flash-1214! Check it out👇\nhttps://t.co/XdYKXCcONt https://t.co/DoA3Uz0S7w"
+        ],
+        "ar": [
+          "Workers AI team from @Cloudflare built TEPD disaggregation on top of vLLM, independently scaling Tokenize, Encode, Prefill, and Decode.\n\n⚡ 51.9% lower p95 TTFT\n📈 24.2% more prompt tokens/s\n\nAll in production with DeepSeek-V4.1-Flash-1214! Check it out👇\nhttps://t.co/XdYKXCcONt https://t.co/DoA3Uz0S7w"
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2135842795307065777",
+      "category": "politics",
+      "title": {
+        "en": "الأمم المتحدة تعتمد رسميًا تعيين \"كاثرينا بولارد\" أمينة عامة للمنظمة حتى نهاية فبراير المقبل.\n\n- https://t.co/cWetUFdscx",
+        "ar": "الأمم المتحدة تعتمد رسميًا تعيين \"كاثرينا بولارد\" أمينة عامة للمنظمة حتى نهاية فبراير المقبل.\n\n- https://t.co/cWetUFdscx"
+      },
+      "summary": {
+        "en": "الأمم المتحدة تعتمد رسميًا تعيين \"كاثرينا بولارد\" أمينة عامة للمنظمة حتى نهاية فبراير المقبل.\n\n- https://t.co/cWetUFdscx",
+        "ar": "الأمم المتحدة تعتمد رسميًا تعيين \"كاثرينا بولارد\" أمينة عامة للمنظمة حتى نهاية فبراير المقبل.\n\n- https://t.co/cWetUFdscx"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2135842795307065777"
+      },
+      "publishedAt": "2026-12-23T20:59:39.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 150,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "الأمم المتحدة تعتمد رسميًا تعيين \"كاثرينا بولارد\" أمينة عامة للمنظمة حتى نهاية فبراير المقبل.\n\n- https://t.co/cWetUFdscx"
+        ],
+        "ar": [
+          "الأمم المتحدة تعتمد رسميًا تعيين \"كاثرينا بولارد\" أمينة عامة للمنظمة حتى نهاية فبراير المقبل.\n\n- https://t.co/cWetUFdscx"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HaQJsPuXkAAnyFK.jpg"
+    },
+    {
+      "id": "s-2135837935245406504",
+      "category": "saudi",
+      "title": {
+        "en": "لا صحة حول ماتم تداوله عن طلب وزير التعليم استقدام معلمة من أحد الدول العربية للتدريس في المملكة.\n\n- https://t.co/5ASDJs0HE3",
+        "ar": "لا صحة حول ماتم تداوله عن طلب وزير التعليم استقدام معلمة من أحد الدول العربية للتدريس في المملكة.\n\n- https://t.co/5ASDJs0HE3"
+      },
+      "summary": {
+        "en": "لا صحة حول ماتم تداوله عن طلب وزير التعليم استقدام معلمة من أحد الدول العربية للتدريس في المملكة.\n\n- https://t.co/5ASDJs0HE3",
+        "ar": "لا صحة حول ماتم تداوله عن طلب وزير التعليم استقدام معلمة من أحد الدول العربية للتدريس في المملكة.\n\n- https://t.co/5ASDJs0HE3"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2135837935245406504"
+      },
+      "publishedAt": "2026-12-23T20:40:20.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 774,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "لا صحة حول ماتم تداوله عن طلب وزير التعليم استقدام معلمة من أحد الدول العربية للتدريس في المملكة.\n\n- https://t.co/5ASDJs0HE3"
+        ],
+        "ar": [
+          "لا صحة حول ماتم تداوله عن طلب وزير التعليم استقدام معلمة من أحد الدول العربية للتدريس في المملكة.\n\n- https://t.co/5ASDJs0HE3"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HaQFRyQWEAAmx-4.jpg"
+    },
+    {
+      "id": "s-2135828725987987575",
+      "category": "ai",
+      "title": {
+        "en": "New in Claude widgets on iPhone and Android:\n\n• Ask Claude Opus 5.6 for a style, and get a widget to match\n• Add them to your Lock Screen, Control Center, or the Action button on iPhone\n• Change their settings, like city or °F/°C\n\nUpdate the Claude app to try them. https://t.co/NMjuTSkEhH",
+        "ar": "New in Claude widgets on iPhone and Android:\n\n• Ask Claude Opus 5.6 for a style, and get a widget to match\n• Add them to your Lock Screen, Control Center, or the Action button on iPhone\n• Change their settings, like city or °F/°C\n\nUpdate the Claude app to try them. https://t.co/NMjuTSkEhH"
+      },
+      "summary": {
+        "en": "New in Claude widgets on iPhone and Android:\n\n• Ask Claude Opus 5.6 for a style, and get a widget to match\n• Add them to your Lock Screen, Control Center, or the Action button on iPhone\n• Change their settings, like city or °F/°C\n\nUpdate the Claude app to try them. https://t.co/NMjuTSkEhH",
+        "ar": "New in Claude widgets on iPhone and Android:\n\n• Ask Claude Opus 5.6 for a style, and get a widget to match\n• Add them to your Lock Screen, Control Center, or the Action button on iPhone\n• Change their settings, like city or °F/°C\n\nUpdate the Claude app to try them. https://t.co/NMjuTSkEhH"
+      },
+      "source": {
+        "name": "@claudeai",
+        "url": "https://x.com/claudeai/status/2135828725987987575"
+      },
+      "publishedAt": "2026-12-23T20:03:44.000Z",
+      "author": "@claudeai",
+      "isPopular": false,
+      "trending": false,
+      "likes": 6595,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "New in Claude widgets on iPhone and Android:\n\n• Ask Claude Opus 5.6 for a style, and get a widget to match\n• Add them to your Lock Screen, Control Center, or the Action button on iPhone\n• Change their settings, like city or °F/°C\n\nUpdate the Claude app to try them. https://t.co/NMjuTSkEhH"
+        ],
+        "ar": [
+          "New in Claude widgets on iPhone and Android:\n\n• Ask Claude Opus 5.6 for a style, and get a widget to match\n• Add them to your Lock Screen, Control Center, or the Action button on iPhone\n• Change their settings, like city or °F/°C\n\nUpdate the Claude app to try them. https://t.co/NMjuTSkEhH"
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2135827117980242404",
+      "category": "tech",
+      "title": {
+        "en": "شاومي 18 برو ماكس \n\nشاشة AMOLED 6.9 120Hz \nشاشة خلفية AMOLED 2.9 \nمعالج SD 8 Elite Extreme Gen 6\nرام 12 ذاكرة 256\nكاميرات 200MP-200MP-50MP\nسيلفي 50MP\nبطارية 7050mAh شاحن سلكي 100W\nواجهة HyperOS 4 ميزات HyperAI\nبصمة - ستريو - IP68 - بصمة - eSIM-IR\n5999 ريال\n\n#Xiaomi18ProMax https://t.co/6H8cLiPCPx https://t.co/IUUQ6mpWAh",
+        "ar": "شاومي 18 برو ماكس \n\nشاشة AMOLED 6.9 120Hz \nشاشة خلفية AMOLED 2.9 \nمعالج SD 8 Elite Extreme Gen 6\nرام 12 ذاكرة 256\nكاميرات 200MP-200MP-50MP\nسيلفي 50MP\nبطارية 7050mAh شاحن سلكي 100W\nواجهة HyperOS 4 ميزات HyperAI\nبصمة - ستريو - IP68 - بصمة - eSIM-IR\n5999 ريال\n\n#Xiaomi18ProMax https://t.co/6H8cLiPCPx https://t.co/IUUQ6mpWAh"
+      },
+      "summary": {
+        "en": "شاومي 18 برو ماكس \n\nشاشة AMOLED 6.9 120Hz \nشاشة خلفية AMOLED 2.9 \nمعالج SD 8 Elite Extreme Gen 6\nرام 12 ذاكرة 256\nكاميرات 200MP-200MP-50MP\nسيلفي 50MP\nبطارية 7050mAh شاحن سلكي 100W\nواجهة HyperOS 4 ميزات HyperAI\nبصمة - ستريو - IP68 - بصمة - eSIM-IR\n5999 ريال\n\n#Xiaomi18ProMax https://t.co/6H8cLiPCPx https://t.co/IUUQ6mpWAh",
+        "ar": "شاومي 18 برو ماكس \n\nشاشة AMOLED 6.9 120Hz \nشاشة خلفية AMOLED 2.9 \nمعالج SD 8 Elite Extreme Gen 6\nرام 12 ذاكرة 256\nكاميرات 200MP-200MP-50MP\nسيلفي 50MP\nبطارية 7050mAh شاحن سلكي 100W\nواجهة HyperOS 4 ميزات HyperAI\nبصمة - ستريو - IP68 - بصمة - eSIM-IR\n5999 ريال\n\n#Xiaomi18ProMax https://t.co/6H8cLiPCPx https://t.co/IUUQ6mpWAh"
+      },
+      "source": {
+        "name": "@SaudiAndroid",
+        "url": "https://x.com/SaudiAndroid/status/2135827117980242404"
+      },
+      "publishedAt": "2026-12-23T19:57:21.000Z",
+      "author": "@SaudiAndroid",
+      "isPopular": false,
+      "trending": false,
+      "likes": 34,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "شاومي 18 برو ماكس \n\nشاشة AMOLED 6.9 120Hz \nشاشة خلفية AMOLED 2.9 \nمعالج SD 8 Elite Extreme Gen 6\nرام 12 ذاكرة 256\nكاميرات 200MP-200MP-50MP\nسيلفي 50MP\nبطارية 7050mAh شاحن سلكي 100W\nواجهة HyperOS 4 ميزات HyperAI\nبصمة - ستريو - IP68 - بصمة - eSIM-IR\n5999 ريال\n\n#Xiaomi18ProMax https://t.co/6H8cLiPCPx https://t.co/IUUQ6mpWAh"
+        ],
+        "ar": [
+          "شاومي 18 برو ماكس \n\nشاشة AMOLED 6.9 120Hz \nشاشة خلفية AMOLED 2.9 \nمعالج SD 8 Elite Extreme Gen 6\nرام 12 ذاكرة 256\nكاميرات 200MP-200MP-50MP\nسيلفي 50MP\nبطارية 7050mAh شاحن سلكي 100W\nواجهة HyperOS 4 ميزات HyperAI\nبصمة - ستريو - IP68 - بصمة - eSIM-IR\n5999 ريال\n\n#Xiaomi18ProMax https://t.co/6H8cLiPCPx https://t.co/IUUQ6mpWAh"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HaP7G2jW4AAzlWz.jpg"
+    },
+    {
+      "id": "s-2135824870608879936",
+      "category": "saudi",
+      "title": {
+        "en": "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت (4) طائرات مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/waUUkPJct8",
+        "ar": "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت (4) طائرات مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/waUUkPJct8"
+      },
+      "summary": {
+        "en": "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت (4) طائرات مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/waUUkPJct8",
+        "ar": "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت (4) طائرات مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/waUUkPJct8"
+      },
+      "source": {
+        "name": "@CJFCSpox",
+        "url": "https://x.com/CJFCSpox/status/2135824870608879936"
+      },
+      "publishedAt": "2026-12-23T19:48:25.000Z",
+      "author": "@CJFCSpox",
+      "isPopular": false,
+      "trending": false,
+      "likes": 6990,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت (4) طائرات مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/waUUkPJct8"
+        ],
+        "ar": [
+          "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت (4) طائرات مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/waUUkPJct8"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HaP5ZXLWEAATZoh.jpg"
+    },
+    {
+      "id": "s-2135821593117090167",
+      "category": "ai",
+      "title": {
+        "en": "This is a pretty novel approach for a model!\n\nLaser Blue is a new model based on DeepSeek V4.1 Flash.\n\nHere's the kicker: It uses up to 90% fewer tokens per solved coding task than the original DeepSeek model!\n\nYou wanted cheaper models? Well, you got it!\n\nThe idea behind these savings is pretty simple:\n\nWhen a model makes a bad assumption early in its reasoning, it can waste a ton of tokens trying to recover from that mistake.\n\nLaser Blue continuously explores multiple reasoning paths during generation, catching mistakes early and steering itself toward a better solution.",
+        "ar": "This is a pretty novel approach for a model!\n\nLaser Blue is a new model based on DeepSeek V4.1 Flash.\n\nHere's the kicker: It uses up to 90% fewer tokens per solved coding task than the original DeepSeek model!\n\nYou wanted cheaper models? Well, you got it!\n\nThe idea behind these savings is pretty simple:\n\nWhen a model makes a bad assumption early in its reasoning, it can waste a ton of tokens trying to recover from that mistake.\n\nLaser Blue continuously explores multiple reasoning paths during generation, catching mistakes early and steering itself toward a better solution."
+      },
+      "summary": {
+        "en": "This is a pretty novel approach for a model!\n\nLaser Blue is a new model based on DeepSeek V4.1 Flash.\n\nHere's the kicker: It uses up to 90% fewer tokens per solved coding task than the original DeepSeek model!\n\nYou wanted cheaper models? Well, you got it!\n\nThe idea behind these savings is pretty simple:\n\nWhen a model makes a bad assumption early in its reasoning, it can waste a ton of tokens trying to recover from that mistake.\n\nLaser Blue continuously explores multiple reasoning paths during generation, catching mistakes early and steering itself toward a better solution.",
+        "ar": "This is a pretty novel approach for a model!\n\nLaser Blue is a new model based on DeepSeek V4.1 Flash.\n\nHere's the kicker: It uses up to 90% fewer tokens per solved coding task than the original DeepSeek model!\n\nYou wanted cheaper models? Well, you got it!\n\nThe idea behind these savings is pretty simple:\n\nWhen a model makes a bad assumption early in its reasoning, it can waste a ton of tokens trying to recover from that mistake.\n\nLaser Blue continuously explores multiple reasoning paths during generation, catching mistakes early and steering itself toward a better solution."
+      },
+      "source": {
+        "name": "@svpino",
+        "url": "https://x.com/svpino/status/2135821593117090167"
+      },
+      "publishedAt": "2026-12-23T19:35:24.000Z",
+      "author": "@svpino",
+      "isPopular": false,
+      "trending": false,
+      "likes": 118,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "This is a pretty novel approach for a model!\n\nLaser Blue is a new model based on DeepSeek V4.1 Flash.\n\nHere's the kicker: It uses up to 90% fewer tokens per solved coding task than the original DeepSeek model!\n\nYou wanted cheaper models? Well, you got it!\n\nThe idea behind these savings is pretty simple:\n\nWhen a model makes a bad assumption early in its reasoning, it can waste a ton of tokens trying to recover from that mistake.\n\nLaser Blue continuously explores multiple reasoning paths during generation, catching mistakes early and steering itself toward a better solution."
+        ],
+        "ar": [
+          "This is a pretty novel approach for a model!\n\nLaser Blue is a new model based on DeepSeek V4.1 Flash.\n\nHere's the kicker: It uses up to 90% fewer tokens per solved coding task than the original DeepSeek model!\n\nYou wanted cheaper models? Well, you got it!\n\nThe idea behind these savings is pretty simple:\n\nWhen a model makes a bad assumption early in its reasoning, it can waste a ton of tokens trying to recover from that mistake.\n\nLaser Blue continuously explores multiple reasoning paths during generation, catching mistakes early and steering itself toward a better solution."
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2135810365678092775",
+      "category": "forwife",
+      "title": {
+        "en": "🐼知足常乐🐻 https://t.co/FUh2NYZ6q5",
+        "ar": "🐼知足常乐🐻 https://t.co/FUh2NYZ6q5"
+      },
+      "summary": {
+        "en": "🐼知足常乐🐻 https://t.co/FUh2NYZ6q5",
+        "ar": "🐼知足常乐🐻 https://t.co/FUh2NYZ6q5"
+      },
+      "source": {
+        "name": "@zzpsr",
+        "url": "https://x.com/zzpsr/status/2135810365678092775"
+      },
+      "publishedAt": "2026-12-23T18:50:47.000Z",
+      "author": "@zzpsr",
+      "isPopular": false,
+      "trending": false,
+      "likes": 39,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "🐼知足常乐🐻 https://t.co/FUh2NYZ6q5"
+        ],
+        "ar": [
+          "🐼知足常乐🐻 https://t.co/FUh2NYZ6q5"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135810276003872770/img/P97Va6--Cb5bwrjt.jpg",
+      "video": "https://video.twimg.com/amplify_video/2135810276003872770/vid/avc1/720x960/qFUbCBddJ6bt1BNm.mp4"
+    },
+    {
+      "id": "s-2135803269599346711",
+      "category": "sports",
+      "title": {
+        "en": "🏆👏🏼 Cristiano Ronaldo leads Al Nassr squad at celebrating the trophy. ✨\n\n@Rtiban1 🎥 https://t.co/XpNcEPFgAD",
+        "ar": "🏆👏🏼 Cristiano Ronaldo leads Al Nassr squad at celebrating the trophy. ✨\n\n@Rtiban1 🎥 https://t.co/XpNcEPFgAD"
+      },
+      "summary": {
+        "en": "🏆👏🏼 Cristiano Ronaldo leads Al Nassr squad at celebrating the trophy. ✨\n\n@Rtiban1 🎥 https://t.co/XpNcEPFgAD",
+        "ar": "🏆👏🏼 Cristiano Ronaldo leads Al Nassr squad at celebrating the trophy. ✨\n\n@Rtiban1 🎥 https://t.co/XpNcEPFgAD"
+      },
+      "source": {
+        "name": "@FabrizioRomano",
+        "url": "https://x.com/FabrizioRomano/status/2135803269599346711"
+      },
+      "publishedAt": "2026-12-23T18:22:35.000Z",
+      "author": "@FabrizioRomano",
+      "isPopular": false,
+      "trending": false,
+      "likes": 46551,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "🏆👏🏼 Cristiano Ronaldo leads Al Nassr squad at celebrating the trophy. ✨\n\n@Rtiban1 🎥 https://t.co/XpNcEPFgAD"
+        ],
+        "ar": [
+          "🏆👏🏼 Cristiano Ronaldo leads Al Nassr squad at celebrating the trophy. ✨\n\n@Rtiban1 🎥 https://t.co/XpNcEPFgAD"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135803208731688960/img/aPebpsE4-cTuhLAn.jpg",
+      "video": "https://video.twimg.com/amplify_video/2135803208731688960/vid/avc1/720x1280/0BpjDclVcTsIY2Jg.mp4"
+    },
+    {
+      "id": "s-2135796275593298397",
+      "category": "sports",
+      "title": {
+        "en": "🏆💛💙 OFFICIAL: Al Nassr beat Al Ahli and win the Saudi Super Cup! 🇸🇦 https://t.co/M6WSPIELyX",
+        "ar": "🏆💛💙 OFFICIAL: Al Nassr beat Al Ahli and win the Saudi Super Cup! 🇸🇦 https://t.co/M6WSPIELyX"
+      },
+      "summary": {
+        "en": "🏆💛💙 OFFICIAL: Al Nassr beat Al Ahli and win the Saudi Super Cup! 🇸🇦 https://t.co/M6WSPIELyX",
+        "ar": "🏆💛💙 OFFICIAL: Al Nassr beat Al Ahli and win the Saudi Super Cup! 🇸🇦 https://t.co/M6WSPIELyX"
+      },
+      "source": {
+        "name": "@FabrizioRomano",
+        "url": "https://x.com/FabrizioRomano/status/2135796275593298397"
+      },
+      "publishedAt": "2026-12-23T17:54:47.000Z",
+      "author": "@FabrizioRomano",
+      "isPopular": false,
+      "trending": false,
+      "likes": 60015,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "🏆💛💙 OFFICIAL: Al Nassr beat Al Ahli and win the Saudi Super Cup! 🇸🇦 https://t.co/M6WSPIELyX"
+        ],
+        "ar": [
+          "🏆💛💙 OFFICIAL: Al Nassr beat Al Ahli and win the Saudi Super Cup! 🇸🇦 https://t.co/M6WSPIELyX"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/media/HaPfE86W0AEf93S.jpg"
+    },
+    {
+      "id": "s-2135793003688288338",
+      "category": "ai",
+      "title": {
+        "en": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\n\nhttps://t.co/RJcWuzqyjP https://t.co/0SALyl93PJ",
+        "ar": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\n\nhttps://t.co/RJcWuzqyjP https://t.co/0SALyl93PJ"
+      },
+      "summary": {
+        "en": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\n\nhttps://t.co/RJcWuzqyjP https://t.co/0SALyl93PJ",
+        "ar": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\n\nhttps://t.co/RJcWuzqyjP https://t.co/0SALyl93PJ"
+      },
+      "source": {
+        "name": "@OpenAI",
+        "url": "https://x.com/OpenAI/status/2135793003688288338"
+      },
+      "publishedAt": "2026-12-23T17:41:47.000Z",
+      "author": "@OpenAI",
+      "isPopular": false,
+      "trending": false,
+      "likes": 14137,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\n\nhttps://t.co/RJcWuzqyjP https://t.co/0SALyl93PJ"
+        ],
+        "ar": [
+          "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\n\nhttps://t.co/RJcWuzqyjP https://t.co/0SALyl93PJ"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135792941818134528/img/gFjYsEa3wAd_AzUA.jpg",
+      "video": "https://video.twimg.com/amplify_video/2135792941818134528/vid/avc1/1280x720/9vv5bBj4vJ08h_oO.mp4"
+    },
+    {
+      "id": "s-2135788726349688938",
+      "category": "politics",
+      "title": {
+        "en": "قطر تدين بأشد العبارات استهداف إيران لناقلة الغاز الطبيعي المسال القطرية \"الشمال\" أثناء إبحارها في الخليج العربي.",
+        "ar": "قطر تدين بأشد العبارات استهداف إيران لناقلة الغاز الطبيعي المسال القطرية \"الشمال\" أثناء إبحارها في الخليج العربي."
+      },
+      "summary": {
+        "en": "قطر تدين بأشد العبارات استهداف إيران لناقلة الغاز الطبيعي المسال القطرية \"الشمال\" أثناء إبحارها في الخليج العربي.",
+        "ar": "قطر تدين بأشد العبارات استهداف إيران لناقلة الغاز الطبيعي المسال القطرية \"الشمال\" أثناء إبحارها في الخليج العربي."
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2135788726349688938"
+      },
+      "publishedAt": "2026-12-23T17:24:48.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 155,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "قطر تدين بأشد العبارات استهداف إيران لناقلة الغاز الطبيعي المسال القطرية \"الشمال\" أثناء إبحارها في الخليج العربي."
+        ],
+        "ar": [
+          "قطر تدين بأشد العبارات استهداف إيران لناقلة الغاز الطبيعي المسال القطرية \"الشمال\" أثناء إبحارها في الخليج العربي."
+        ]
+      },
+      "comments": []
+    },
+    {
+      "id": "s-2135783873439031520",
+      "category": "forwife",
+      "title": {
+        "en": "🐻👉🏻👈🏻🐼 https://t.co/Lo2Ei02IH2",
+        "ar": "🐻👉🏻👈🏻🐼 https://t.co/Lo2Ei02IH2"
+      },
+      "summary": {
+        "en": "🐻👉🏻👈🏻🐼 https://t.co/Lo2Ei02IH2",
+        "ar": "🐻👉🏻👈🏻🐼 https://t.co/Lo2Ei02IH2"
+      },
+      "source": {
+        "name": "@zzpsr",
+        "url": "https://x.com/zzpsr/status/2135783873439031520"
+      },
+      "publishedAt": "2026-12-23T17:05:31.000Z",
+      "author": "@zzpsr",
+      "isPopular": false,
+      "trending": false,
+      "likes": 107,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "🐻👉🏻👈🏻🐼 https://t.co/Lo2Ei02IH2"
+        ],
+        "ar": [
+          "🐻👉🏻👈🏻🐼 https://t.co/Lo2Ei02IH2"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135783794128957440/img/5wmkl0ERglpa5yCZ.jpg",
+      "video": "https://video.twimg.com/amplify_video/2135783794128957440/vid/avc1/720x720/6Dcbxnen7SqD95q1.mp4"
+    },
+    {
+      "id": "s-2135783414573801548",
+      "category": "ai",
+      "title": {
+        "en": "Scientists are using Gemini models in @Antigravity to speed up everyday research across quantum physics, scientific software, and biology.\n\nSo, what do those advancements actually look like? \n\n— Protein mapping: Helping @GoogleDeepMind's AlphaFold 3 get better at mapping the https://t.co/UGJIuouLZf",
+        "ar": "Scientists are using Gemini models in @Antigravity to speed up everyday research across quantum physics, scientific software, and biology.\n\nSo, what do those advancements actually look like? \n\n— Protein mapping: Helping @GoogleDeepMind's AlphaFold 3 get better at mapping the https://t.co/UGJIuouLZf"
+      },
+      "summary": {
+        "en": "Scientists are using Gemini models in @Antigravity to speed up everyday research across quantum physics, scientific software, and biology.\n\nSo, what do those advancements actually look like? \n\n— Protein mapping: Helping @GoogleDeepMind's AlphaFold 3 get better at mapping the https://t.co/UGJIuouLZf",
+        "ar": "Scientists are using Gemini models in @Antigravity to speed up everyday research across quantum physics, scientific software, and biology.\n\nSo, what do those advancements actually look like? \n\n— Protein mapping: Helping @GoogleDeepMind's AlphaFold 3 get better at mapping the https://t.co/UGJIuouLZf"
+      },
+      "source": {
+        "name": "@GoogleAI",
+        "url": "https://x.com/GoogleAI/status/2135783414573801548"
+      },
+      "publishedAt": "2026-12-23T17:03:41.000Z",
+      "author": "@GoogleAI",
+      "isPopular": false,
+      "trending": false,
+      "likes": 820,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "Scientists are using Gemini models in @Antigravity to speed up everyday research across quantum physics, scientific software, and biology.\n\nSo, what do those advancements actually look like? \n\n— Protein mapping: Helping @GoogleDeepMind's AlphaFold 3 get better at mapping the https://t.co/UGJIuouLZf"
+        ],
+        "ar": [
+          "Scientists are using Gemini models in @Antigravity to speed up everyday research across quantum physics, scientific software, and biology.\n\nSo, what do those advancements actually look like? \n\n— Protein mapping: Helping @GoogleDeepMind's AlphaFold 3 get better at mapping the https://t.co/UGJIuouLZf"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135780036162539520/img/BZhpHjHW2sp_I0_X.jpg",
+      "video": "https://video.twimg.com/amplify_video/2135780036162539520/vid/avc1/1280x720/e8MRB3-JYryt0KTn.mp4"
+    },
+    {
+      "id": "s-2135124259358007628",
+      "category": "forwife",
+      "title": {
+        "en": "sushi date  https://t.co/gc0kKHfUnr",
+        "ar": "sushi date  https://t.co/gc0kKHfUnr"
+      },
+      "summary": {
+        "en": "sushi date  https://t.co/gc0kKHfUnr",
+        "ar": "sushi date  https://t.co/gc0kKHfUnr"
+      },
+      "source": {
+        "name": "@aureevielle",
+        "url": "https://x.com/aureevielle/status/2135124259358007628"
+      },
+      "publishedAt": "2026-12-21T21:24:26.000Z",
+      "author": "@aureevielle",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1010,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": {
+        "en": [
+          "sushi date  https://t.co/gc0kKHfUnr"
+        ],
+        "ar": [
+          "sushi date  https://t.co/gc0kKHfUnr"
+        ]
+      },
+      "comments": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2086450541610119168/img/RtIsEqf8-jdjPuf1.jpg",
+      "video": "https://video.twimg.com/amplify_video/2086450541610119168/vid/avc1/720x1280/93xjVw2nSFmfYDHS.mp4"
+    },
     {
       "id": "s-2135779733384069561",
       "category": "tech",
@@ -4535,795 +5630,6 @@
       },
       "comments": [],
       "image": "https://pbs.twimg.com/media/HaFlp0zW8AAdUTS.jpg"
-    },
-    {
-      "id": "s-2134585621469417837",
-      "category": "politics",
-      "title": {
-        "en": "ارتفاع حصيلة قتلى الاشتباكات في بنغلاديش إلى 9 أشخاص وإصابة أكثر من 61.. ومخاوف من تصاعد العنف مع اقتراب عودة الشيخة حسينة من المنفى\n\n============\n🔴 ارتفاع حصيلة قتلى الاشتباكات في بنغلاديش بين قوات الشرطة وأنصار حزب «رابطة عوامي» إلى 9 أشخاص.\n\n🔴 المواجهات أسفرت عن إصابة 61 شخصاً، مع تصاعد التوتر مع اقتراب عودة الشيخة حسينة من المنفى، حسب صحيفة «دكا تريبيون» البنغلاديشية.\n\n🔴 حسينة لجأت إلى الهند عقب انتفاضة طلابية في أغسطس 2024، وتعهدت بالعودة إلى بنغلاديش قبل نهاية ديسمبر الجاري.\n\n🔴 القضاء البنغلاديشي أصدر حكماً بالإعدام بحق حسينة غيابياً، بعد إدانتها بارتكاب جرائم ضد الإنسانية على خلفية حملة قمع الاحتجاجات، وهي تنفي الاتهامات.\n\n#العربية",
-        "ar": "ارتفاع حصيلة قتلى الاشتباكات في بنغلاديش إلى 9 أشخاص وإصابة أكثر من 61.. ومخاوف من تصاعد العنف مع اقتراب عودة الشيخة حسينة من المنفى\n\n============\n🔴 ارتفاع حصيلة قتلى الاشتباكات في بنغلاديش بين قوات الشرطة وأنصار حزب «رابطة عوامي» إلى 9 أشخاص.\n\n🔴 المواجهات أسفرت عن إصابة 61 شخصاً، مع تصاعد التوتر مع اقتراب عودة الشيخة حسينة من المنفى، حسب صحيفة «دكا تريبيون» البنغلاديشية.\n\n🔴 حسينة لجأت إلى الهند عقب انتفاضة طلابية في أغسطس 2024، وتعهدت بالعودة إلى بنغلاديش قبل نهاية ديسمبر الجاري.\n\n🔴 القضاء البنغلاديشي أصدر حكماً بالإعدام بحق حسينة غيابياً، بعد إدانتها بارتكاب جرائم ضد الإنسانية على خلفية حملة قمع الاحتجاجات، وهي تنفي الاتهامات.\n\n#العربية"
-      },
-      "summary": {
-        "en": "ارتفاع حصيلة قتلى الاشتباكات في بنغلاديش إلى 9 أشخاص وإصابة أكثر من 61.. ومخاوف من تصاعد العنف مع اقتراب عودة الشيخة حسينة من المنفى\n\n============\n🔴 ارتفاع حصيلة قتلى الاشتباكات في بنغلاديش بين قوات الشرطة وأنصار حزب «رابطة عوامي» إلى 9 أشخاص.\n\n🔴 المواجهات أسفرت عن إصابة 61 شخصاً، مع تصاعد التوتر مع اقتراب عودة الشيخة حسينة من المنفى، حسب صحيفة «دكا تريبيون» البنغلاديشية.\n\n🔴 حسينة لجأت إلى الهند عقب انتفاضة طلابية في أغسطس 2024، وتعهدت بالعودة إلى بنغلاديش قبل نهاية ديسمبر الجاري.\n\n🔴 القضاء البنغلاديشي أصدر حكماً بالإعدام بحق حسينة غيابياً، بعد إدانتها بارتكاب جرائم ضد الإنسانية على خلفية حملة قمع الاحتجاجات، وهي تنفي الاتهامات.\n\n#العربية",
-        "ar": "ارتفاع حصيلة قتلى الاشتباكات في بنغلاديش إلى 9 أشخاص وإصابة أكثر من 61.. ومخاوف من تصاعد العنف مع اقتراب عودة الشيخة حسينة من المنفى\n\n============\n🔴 ارتفاع حصيلة قتلى الاشتباكات في بنغلاديش بين قوات الشرطة وأنصار حزب «رابطة عوامي» إلى 9 أشخاص.\n\n🔴 المواجهات أسفرت عن إصابة 61 شخصاً، مع تصاعد التوتر مع اقتراب عودة الشيخة حسينة من المنفى، حسب صحيفة «دكا تريبيون» البنغلاديشية.\n\n🔴 حسينة لجأت إلى الهند عقب انتفاضة طلابية في أغسطس 2024، وتعهدت بالعودة إلى بنغلاديش قبل نهاية ديسمبر الجاري.\n\n🔴 القضاء البنغلاديشي أصدر حكماً بالإعدام بحق حسينة غيابياً، بعد إدانتها بارتكاب جرائم ضد الإنسانية على خلفية حملة قمع الاحتجاجات، وهي تنفي الاتهامات.\n\n#العربية"
-      },
-      "source": {
-        "name": "@AlArabiya",
-        "url": "https://x.com/AlArabiya/status/2134585621469417837"
-      },
-      "publishedAt": "2026-12-20T09:44:05.000Z",
-      "author": "العربية",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "ارتفاع حصيلة قتلى الاشتباكات في بنغلاديش إلى 9 أشخاص وإصابة أكثر من 61.. ومخاوف من تصاعد العنف مع اقتراب عودة الشيخة حسينة من المنفى\n\n============\n🔴 ارتفاع حصيلة قتلى الاشتباكات في بنغلاديش بين قوات الشرطة وأنصار حزب «رابطة عوامي» إلى 9 أشخاص.\n\n🔴 المواجهات أسفرت عن إصابة 61 شخصاً، مع تصاعد التوتر مع اقتراب عودة الشيخة حسينة من المنفى، حسب صحيفة «دكا تريبيون» البنغلاديشية.\n\n🔴 حسينة لجأت إلى الهند عقب انتفاضة طلابية في أغسطس 2024، وتعهدت بالعودة إلى بنغلاديش قبل نهاية ديسمبر الجاري.\n\n🔴 القضاء البنغلاديشي أصدر حكماً بالإعدام بحق حسينة غيابياً، بعد إدانتها بارتكاب جرائم ضد الإنسانية على خلفية حملة قمع الاحتجاجات، وهي تنفي الاتهامات.\n\n#العربية"
-        ],
-        "ar": [
-          "ارتفاع حصيلة قتلى الاشتباكات في بنغلاديش إلى 9 أشخاص وإصابة أكثر من 61.. ومخاوف من تصاعد العنف مع اقتراب عودة الشيخة حسينة من المنفى\n\n============\n🔴 ارتفاع حصيلة قتلى الاشتباكات في بنغلاديش بين قوات الشرطة وأنصار حزب «رابطة عوامي» إلى 9 أشخاص.\n\n🔴 المواجهات أسفرت عن إصابة 61 شخصاً، مع تصاعد التوتر مع اقتراب عودة الشيخة حسينة من المنفى، حسب صحيفة «دكا تريبيون» البنغلاديشية.\n\n🔴 حسينة لجأت إلى الهند عقب انتفاضة طلابية في أغسطس 2024، وتعهدت بالعودة إلى بنغلاديش قبل نهاية ديسمبر الجاري.\n\n🔴 القضاء البنغلاديشي أصدر حكماً بالإعدام بحق حسينة غيابياً، بعد إدانتها بارتكاب جرائم ضد الإنسانية على خلفية حملة قمع الاحتجاجات، وهي تنفي الاتهامات.\n\n#العربية"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZ-STzxXAAAA9Ba.jpg"
-    },
-    {
-      "id": "s-2134585586644046132",
-      "category": "politics",
-      "title": {
-        "en": "#الشرق_عاجل الوكالة اللبنانية: غارة إسرائيلية على محيط مرتفع علي الطاهر عند أطراف النبطية الفوقا في جنوب البلاد https://t.co/W7JQA0JMiu",
-        "ar": "#الشرق_عاجل الوكالة اللبنانية: غارة إسرائيلية على محيط مرتفع علي الطاهر عند أطراف النبطية الفوقا في جنوب البلاد https://t.co/W7JQA0JMiu"
-      },
-      "summary": {
-        "en": "#الشرق_عاجل الوكالة اللبنانية: غارة إسرائيلية على محيط مرتفع علي الطاهر عند أطراف النبطية الفوقا في جنوب البلاد https://t.co/W7JQA0JMiu",
-        "ar": "#الشرق_عاجل الوكالة اللبنانية: غارة إسرائيلية على محيط مرتفع علي الطاهر عند أطراف النبطية الفوقا في جنوب البلاد https://t.co/W7JQA0JMiu"
-      },
-      "source": {
-        "name": "@AsharqNewsBrk",
-        "url": "https://x.com/AsharqNewsBrk/status/2134585586644046132"
-      },
-      "publishedAt": "2026-12-20T09:43:57.000Z",
-      "author": "الشرق عاجل Asharq Breaking",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "#الشرق_عاجل الوكالة اللبنانية: غارة إسرائيلية على محيط مرتفع علي الطاهر عند أطراف النبطية الفوقا في جنوب البلاد https://t.co/W7JQA0JMiu"
-        ],
-        "ar": [
-          "#الشرق_عاجل الوكالة اللبنانية: غارة إسرائيلية على محيط مرتفع علي الطاهر عند أطراف النبطية الفوقا في جنوب البلاد https://t.co/W7JQA0JMiu"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZ-SR5HWcAAe1YJ.jpg"
-    },
-    {
-      "id": "s-2134583353764393157",
-      "category": "economy",
-      "title": {
-        "en": "China records first shipment of gallium to the US since 2023 https://t.co/rWPiSU5cBJ",
-        "ar": "China records first shipment of gallium to the US since 2023 https://t.co/rWPiSU5cBJ"
-      },
-      "summary": {
-        "en": "China records first shipment of gallium to the US since 2023 https://t.co/rWPiSU5cBJ",
-        "ar": "China records first shipment of gallium to the US since 2023 https://t.co/rWPiSU5cBJ"
-      },
-      "source": {
-        "name": "@Reuters",
-        "url": "https://x.com/Reuters/status/2134583353764393157"
-      },
-      "publishedAt": "2026-12-20T09:35:04.000Z",
-      "author": "Reuters",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "China records first shipment of gallium to the US since 2023 https://t.co/rWPiSU5cBJ"
-        ],
-        "ar": [
-          "China records first shipment of gallium to the US since 2023 https://t.co/rWPiSU5cBJ"
-        ]
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2134582667580465297",
-      "category": "politics",
-      "title": {
-        "en": "زيلينسكي: مقتل 4 وإصابة 65 في غارات روسية على زابوروجيا https://t.co/KJ3QGTyTpf",
-        "ar": "زيلينسكي: مقتل 4 وإصابة 65 في غارات روسية على زابوروجيا https://t.co/KJ3QGTyTpf"
-      },
-      "summary": {
-        "en": "زيلينسكي: مقتل 4 وإصابة 65 في غارات روسية على زابوروجيا https://t.co/KJ3QGTyTpf",
-        "ar": "زيلينسكي: مقتل 4 وإصابة 65 في غارات روسية على زابوروجيا https://t.co/KJ3QGTyTpf"
-      },
-      "source": {
-        "name": "@AlArabiya",
-        "url": "https://x.com/AlArabiya/status/2134582667580465297"
-      },
-      "publishedAt": "2026-12-20T09:32:21.000Z",
-      "author": "العربية",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "زيلينسكي: مقتل 4 وإصابة 65 في غارات روسية على زابوروجيا https://t.co/KJ3QGTyTpf"
-        ],
-        "ar": [
-          "زيلينسكي: مقتل 4 وإصابة 65 في غارات روسية على زابوروجيا https://t.co/KJ3QGTyTpf"
-        ]
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2134582321609109848",
-      "category": "economy",
-      "title": {
-        "en": "📌صعد مؤشر السوق السعودية الرئيسي \"تاسي\" بنسبة 1.3% إلى 9962 نقطة في التعاملات المبكرة اليوم الأحد\n\n📌هيمن اللون الأخضر على القطاعات الرئيسية\n\n📌دعم المؤشر صعود قطاع البنوك 1.5%، مع ارتفاع سهمي مصرف \"الراجحي\" و\"البنك الأهلي\"\n\n📌يترقب المستثمرون التطورات الجيوسياسية في المنطقة https://t.co/HYUa6I8OwA",
-        "ar": "📌صعد مؤشر السوق السعودية الرئيسي \"تاسي\" بنسبة 1.3% إلى 9962 نقطة في التعاملات المبكرة اليوم الأحد\n\n📌هيمن اللون الأخضر على القطاعات الرئيسية\n\n📌دعم المؤشر صعود قطاع البنوك 1.5%، مع ارتفاع سهمي مصرف \"الراجحي\" و\"البنك الأهلي\"\n\n📌يترقب المستثمرون التطورات الجيوسياسية في المنطقة https://t.co/HYUa6I8OwA"
-      },
-      "summary": {
-        "en": "📌صعد مؤشر السوق السعودية الرئيسي \"تاسي\" بنسبة 1.3% إلى 9962 نقطة في التعاملات المبكرة اليوم الأحد\n\n📌هيمن اللون الأخضر على القطاعات الرئيسية\n\n📌دعم المؤشر صعود قطاع البنوك 1.5%، مع ارتفاع سهمي مصرف \"الراجحي\" و\"البنك الأهلي\"\n\n📌يترقب المستثمرون التطورات الجيوسياسية في المنطقة https://t.co/HYUa6I8OwA",
-        "ar": "📌صعد مؤشر السوق السعودية الرئيسي \"تاسي\" بنسبة 1.3% إلى 9962 نقطة في التعاملات المبكرة اليوم الأحد\n\n📌هيمن اللون الأخضر على القطاعات الرئيسية\n\n📌دعم المؤشر صعود قطاع البنوك 1.5%، مع ارتفاع سهمي مصرف \"الراجحي\" و\"البنك الأهلي\"\n\n📌يترقب المستثمرون التطورات الجيوسياسية في المنطقة https://t.co/HYUa6I8OwA"
-      },
-      "source": {
-        "name": "@AsharqBusiness",
-        "url": "https://x.com/AsharqBusiness/status/2134582321609109848"
-      },
-      "publishedAt": "2026-12-20T09:30:58.000Z",
-      "author": "Asharq Bloomberg الشرق بلومبرغ",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "📌صعد مؤشر السوق السعودية الرئيسي \"تاسي\" بنسبة 1.3% إلى 9962 نقطة في التعاملات المبكرة اليوم الأحد\n\n📌هيمن اللون الأخضر على القطاعات الرئيسية\n\n📌دعم المؤشر صعود قطاع البنوك 1.5%، مع ارتفاع سهمي مصرف \"الراجحي\" و\"البنك الأهلي\"\n\n📌يترقب المستثمرون التطورات الجيوسياسية في المنطقة https://t.co/HYUa6I8OwA"
-        ],
-        "ar": [
-          "📌صعد مؤشر السوق السعودية الرئيسي \"تاسي\" بنسبة 1.3% إلى 9962 نقطة في التعاملات المبكرة اليوم الأحد\n\n📌هيمن اللون الأخضر على القطاعات الرئيسية\n\n📌دعم المؤشر صعود قطاع البنوك 1.5%، مع ارتفاع سهمي مصرف \"الراجحي\" و\"البنك الأهلي\"\n\n📌يترقب المستثمرون التطورات الجيوسياسية في المنطقة https://t.co/HYUa6I8OwA"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZ-PTwKXYAAdw7D.jpg"
-    },
-    {
-      "id": "s-2134581087607164982",
-      "category": "saudi",
-      "title": {
-        "en": "تجمد الماء شمال حائل 🧊🥶\nتصوير فارس الشمري @mssss913 https://t.co/iEtAqeV37O",
-        "ar": "تجمد الماء شمال حائل 🧊🥶\nتصوير فارس الشمري @mssss913 https://t.co/iEtAqeV37O"
-      },
-      "summary": {
-        "en": "تجمد الماء شمال حائل 🧊🥶\nتصوير فارس الشمري @mssss913 https://t.co/iEtAqeV37O",
-        "ar": "تجمد الماء شمال حائل 🧊🥶\nتصوير فارس الشمري @mssss913 https://t.co/iEtAqeV37O"
-      },
-      "source": {
-        "name": "@saudiweathergr",
-        "url": "https://x.com/saudiweathergr/status/2134581087607164982"
-      },
-      "publishedAt": "2026-12-20T09:26:04.000Z",
-      "author": "#فريق_طقس_المملكة 🇸🇦",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "تجمد الماء شمال حائل 🧊🥶\nتصوير فارس الشمري @mssss913 https://t.co/iEtAqeV37O"
-        ],
-        "ar": [
-          "تجمد الماء شمال حائل 🧊🥶\nتصوير فارس الشمري @mssss913 https://t.co/iEtAqeV37O"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZ-OBeOWIAAs1zL.jpg",
-      "video": "https://video.twimg.com/amplify_video/2134580920933810176/vid/avc1/480x848/-qclRTRVPuMEKqde.mp4?tag=29"
-    },
-    {
-      "id": "s-2134580117816922620",
-      "category": "politics",
-      "title": {
-        "en": "وصول أول رحلة تجريبية إلى مطار القليعات في عكار شمال لبنان \n\n#العربية https://t.co/0FLKjI8rWX",
-        "ar": "وصول أول رحلة تجريبية إلى مطار القليعات في عكار شمال لبنان \n\n#العربية https://t.co/0FLKjI8rWX"
-      },
-      "summary": {
-        "en": "وصول أول رحلة تجريبية إلى مطار القليعات في عكار شمال لبنان \n\n#العربية https://t.co/0FLKjI8rWX",
-        "ar": "وصول أول رحلة تجريبية إلى مطار القليعات في عكار شمال لبنان \n\n#العربية https://t.co/0FLKjI8rWX"
-      },
-      "source": {
-        "name": "@AlArabiya",
-        "url": "https://x.com/AlArabiya/status/2134580117816922620"
-      },
-      "publishedAt": "2026-12-20T09:22:13.000Z",
-      "author": "العربية",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "وصول أول رحلة تجريبية إلى مطار القليعات في عكار شمال لبنان \n\n#العربية https://t.co/0FLKjI8rWX"
-        ],
-        "ar": [
-          "وصول أول رحلة تجريبية إلى مطار القليعات في عكار شمال لبنان \n\n#العربية https://t.co/0FLKjI8rWX"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZ-NS53WcAAubl7.jpg"
-    },
-    {
-      "id": "s-2134579686269411350",
-      "category": "ai",
-      "title": {
-        "en": "Microsoft just proved your AI agent works better with less help. https://t.co/KmUbm9NIjV",
-        "ar": "Microsoft just proved your AI agent works better with less help. https://t.co/KmUbm9NIjV"
-      },
-      "summary": {
-        "en": "Microsoft just proved your AI agent works better with less help. https://t.co/KmUbm9NIjV",
-        "ar": "Microsoft just proved your AI agent works better with less help. https://t.co/KmUbm9NIjV"
-      },
-      "source": {
-        "name": "@charliejhills",
-        "url": "https://x.com/charliejhills/status/2134579686269411350"
-      },
-      "publishedAt": "2026-12-20T09:20:30.000Z",
-      "author": "Charlie Hills",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "Microsoft just proved your AI agent works better with less help. https://t.co/KmUbm9NIjV"
-        ],
-        "ar": [
-          "Microsoft just proved your AI agent works better with less help. https://t.co/KmUbm9NIjV"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZ-M3qFaMAA4_Lq.jpg"
-    },
-    {
-      "id": "s-2134574568366879012",
-      "category": "ai",
-      "title": {
-        "en": "جيفري هينتون، الملقب بـ\"عرّاب الذكاء الاصطناعي\"، يوزع  مدخراته واستثماراته على 3 بنوك مختلفة، خوفاً من مخاطر التكنولوجيا التي ساهم في تطويرها.\n\nفلماذا يتوقع أن يتسبب الذكاء الاصطناعي في انهيار بنوك كبرى؟\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/bNFUQADbpG",
-        "ar": "جيفري هينتون، الملقب بـ\"عرّاب الذكاء الاصطناعي\"، يوزع  مدخراته واستثماراته على 3 بنوك مختلفة، خوفاً من مخاطر التكنولوجيا التي ساهم في تطويرها.\n\nفلماذا يتوقع أن يتسبب الذكاء الاصطناعي في انهيار بنوك كبرى؟\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/bNFUQADbpG"
-      },
-      "summary": {
-        "en": "جيفري هينتون، الملقب بـ\"عرّاب الذكاء الاصطناعي\"، يوزع  مدخراته واستثماراته على 3 بنوك مختلفة، خوفاً من مخاطر التكنولوجيا التي ساهم في تطويرها.\n\nفلماذا يتوقع أن يتسبب الذكاء الاصطناعي في انهيار بنوك كبرى؟\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/bNFUQADbpG",
-        "ar": "جيفري هينتون، الملقب بـ\"عرّاب الذكاء الاصطناعي\"، يوزع  مدخراته واستثماراته على 3 بنوك مختلفة، خوفاً من مخاطر التكنولوجيا التي ساهم في تطويرها.\n\nفلماذا يتوقع أن يتسبب الذكاء الاصطناعي في انهيار بنوك كبرى؟\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/bNFUQADbpG"
-      },
-      "source": {
-        "name": "@AsharqBusiness",
-        "url": "https://x.com/AsharqBusiness/status/2134574568366879012"
-      },
-      "publishedAt": "2026-12-20T09:00:10.000Z",
-      "author": "Asharq Bloomberg الشرق بلومبرغ",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "جيفري هينتون، الملقب بـ\"عرّاب الذكاء الاصطناعي\"، يوزع  مدخراته واستثماراته على 3 بنوك مختلفة، خوفاً من مخاطر التكنولوجيا التي ساهم في تطويرها.\n\nفلماذا يتوقع أن يتسبب الذكاء الاصطناعي في انهيار بنوك كبرى؟\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/bNFUQADbpG"
-        ],
-        "ar": [
-          "جيفري هينتون، الملقب بـ\"عرّاب الذكاء الاصطناعي\"، يوزع  مدخراته واستثماراته على 3 بنوك مختلفة، خوفاً من مخاطر التكنولوجيا التي ساهم في تطويرها.\n\nفلماذا يتوقع أن يتسبب الذكاء الاصطناعي في انهيار بنوك كبرى؟\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/bNFUQADbpG"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2134574532807528448/img/FkgPotfNYYuZwzzT.jpg",
-      "video": "https://video.twimg.com/amplify_video/2134574532807528448/vid/avc1/720x1280/Q0ptuwMnwNVoO0Fb.mp4?tag=16"
-    },
-    {
-      "id": "s-2134569865893773734",
-      "category": "sports",
-      "title": {
-        "en": "Bayern Munich have sensationally identified Manchester United forward Joshua Zirkzee as a primary candidate to fill the void left by the injured Harry Kane 🔥👌\n\nKane sustained a torn ligament in his left ankle against Cologne in November, requiring surgery that leaves Bayern urgently seeking January cover 🤕\n\nAccording to CalcioMercato, their former striker Zirkzee has emerged on their shortlist despite rival interest from Como 💪",
-        "ar": "Bayern Munich have sensationally identified Manchester United forward Joshua Zirkzee as a primary candidate to fill the void left by the injured Harry Kane 🔥👌\n\nKane sustained a torn ligament in his left ankle against Cologne in November, requiring surgery that leaves Bayern urgently seeking January cover 🤕\n\nAccording to CalcioMercato, their former striker Zirkzee has emerged on their shortlist despite rival interest from Como 💪"
-      },
-      "summary": {
-        "en": "Bayern Munich have sensationally identified Manchester United forward Joshua Zirkzee as a primary candidate to fill the void left by the injured Harry Kane 🔥👌\n\nKane sustained a torn ligament in his left ankle against Cologne in November, requiring surgery that leaves Bayern urgently seeking January cover 🤕\n\nAccording to CalcioMercato, their former striker Zirkzee has emerged on their shortlist despite rival interest from Como 💪",
-        "ar": "Bayern Munich have sensationally identified Manchester United forward Joshua Zirkzee as a primary candidate to fill the void left by the injured Harry Kane 🔥👌\n\nKane sustained a torn ligament in his left ankle against Cologne in November, requiring surgery that leaves Bayern urgently seeking January cover 🤕\n\nAccording to CalcioMercato, their former striker Zirkzee has emerged on their shortlist despite rival interest from Como 💪"
-      },
-      "source": {
-        "name": "@goal",
-        "url": "https://x.com/goal/status/2134569865893773734"
-      },
-      "publishedAt": "2026-12-20T08:41:29.000Z",
-      "author": "GOAL",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "Bayern Munich have sensationally identified Manchester United forward Joshua Zirkzee as a primary candidate to fill the void left by the injured Harry Kane 🔥👌\n\nKane sustained a torn ligament in his left ankle against Cologne in November, requiring surgery that leaves Bayern urgently seeking January cover 🤕\n\nAccording to CalcioMercato, their former striker Zirkzee has emerged on their shortlist despite rival interest from Como 💪"
-        ],
-        "ar": [
-          "Bayern Munich have sensationally identified Manchester United forward Joshua Zirkzee as a primary candidate to fill the void left by the injured Harry Kane 🔥👌\n\nKane sustained a torn ligament in his left ankle against Cologne in November, requiring surgery that leaves Bayern urgently seeking January cover 🤕\n\nAccording to CalcioMercato, their former striker Zirkzee has emerged on their shortlist despite rival interest from Como 💪"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZ-D-TcaAAA3cEg.jpg"
-    },
-    {
-      "id": "s-2134569535982190962",
-      "category": "economy",
-      "title": {
-        "en": "\"فقيه الطبية\" توقع اتفاقية لمواصلة تشغيل المرافق الصحية في \"نيوم\" لـ4 سنوات\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n\n@mohamed_alselti https://t.co/TFUgX8uDHt",
-        "ar": "\"فقيه الطبية\" توقع اتفاقية لمواصلة تشغيل المرافق الصحية في \"نيوم\" لـ4 سنوات\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n\n@mohamed_alselti https://t.co/TFUgX8uDHt"
-      },
-      "summary": {
-        "en": "\"فقيه الطبية\" توقع اتفاقية لمواصلة تشغيل المرافق الصحية في \"نيوم\" لـ4 سنوات\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n\n@mohamed_alselti https://t.co/TFUgX8uDHt",
-        "ar": "\"فقيه الطبية\" توقع اتفاقية لمواصلة تشغيل المرافق الصحية في \"نيوم\" لـ4 سنوات\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n\n@mohamed_alselti https://t.co/TFUgX8uDHt"
-      },
-      "source": {
-        "name": "@AsharqBusiness",
-        "url": "https://x.com/AsharqBusiness/status/2134569535982190962"
-      },
-      "publishedAt": "2026-12-20T08:40:10.000Z",
-      "author": "Asharq Bloomberg الشرق بلومبرغ",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "\"فقيه الطبية\" توقع اتفاقية لمواصلة تشغيل المرافق الصحية في \"نيوم\" لـ4 سنوات\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n\n@mohamed_alselti https://t.co/TFUgX8uDHt"
-        ],
-        "ar": [
-          "\"فقيه الطبية\" توقع اتفاقية لمواصلة تشغيل المرافق الصحية في \"نيوم\" لـ4 سنوات\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n\n@mohamed_alselti https://t.co/TFUgX8uDHt"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2134569498384515073/img/WKNZJj9pShC9330p.jpg",
-      "video": "https://video.twimg.com/amplify_video/2134569498384515073/vid/avc1/1280x720/hql5B_4e3-dD5_GH.mp4?tag=16"
-    },
-    {
-      "id": "s-2134566369668776196",
-      "category": "saudi",
-      "title": {
-        "en": "قبل دخول الشتاء فلكيًا..\n\n11 مدينة سعودية تسجل اليوم أقل من 5 درجات مئوية:\n\n• القريات: -1\n• حائل: 1\n• طريف: 1\n• رفحاء: 2\n• سكاكا: 2\n• تبوك: 2\n• عرعر: 3\n• القصيم: 3\n• القيصومة: 4\n• الدوادمي: 4\n• الرياض: 5\n\n- https://t.co/pwtgA2zt6e",
-        "ar": "قبل دخول الشتاء فلكيًا..\n\n11 مدينة سعودية تسجل اليوم أقل من 5 درجات مئوية:\n\n• القريات: -1\n• حائل: 1\n• طريف: 1\n• رفحاء: 2\n• سكاكا: 2\n• تبوك: 2\n• عرعر: 3\n• القصيم: 3\n• القيصومة: 4\n• الدوادمي: 4\n• الرياض: 5\n\n- https://t.co/pwtgA2zt6e"
-      },
-      "summary": {
-        "en": "قبل دخول الشتاء فلكيًا..\n\n11 مدينة سعودية تسجل اليوم أقل من 5 درجات مئوية:\n\n• القريات: -1\n• حائل: 1\n• طريف: 1\n• رفحاء: 2\n• سكاكا: 2\n• تبوك: 2\n• عرعر: 3\n• القصيم: 3\n• القيصومة: 4\n• الدوادمي: 4\n• الرياض: 5\n\n- https://t.co/pwtgA2zt6e",
-        "ar": "قبل دخول الشتاء فلكيًا..\n\n11 مدينة سعودية تسجل اليوم أقل من 5 درجات مئوية:\n\n• القريات: -1\n• حائل: 1\n• طريف: 1\n• رفحاء: 2\n• سكاكا: 2\n• تبوك: 2\n• عرعر: 3\n• القصيم: 3\n• القيصومة: 4\n• الدوادمي: 4\n• الرياض: 5\n\n- https://t.co/pwtgA2zt6e"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2134566369668776196"
-      },
-      "publishedAt": "2026-12-20T08:27:35.000Z",
-      "author": "أخبار السعودية",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "قبل دخول الشتاء فلكيًا..\n\n11 مدينة سعودية تسجل اليوم أقل من 5 درجات مئوية:\n\n• القريات: -1\n• حائل: 1\n• طريف: 1\n• رفحاء: 2\n• سكاكا: 2\n• تبوك: 2\n• عرعر: 3\n• القصيم: 3\n• القيصومة: 4\n• الدوادمي: 4\n• الرياض: 5\n\n- https://t.co/pwtgA2zt6e"
-        ],
-        "ar": [
-          "قبل دخول الشتاء فلكيًا..\n\n11 مدينة سعودية تسجل اليوم أقل من 5 درجات مئوية:\n\n• القريات: -1\n• حائل: 1\n• طريف: 1\n• رفحاء: 2\n• سكاكا: 2\n• تبوك: 2\n• عرعر: 3\n• القصيم: 3\n• القيصومة: 4\n• الدوادمي: 4\n• الرياض: 5\n\n- https://t.co/pwtgA2zt6e"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZ93XigWMAA_V8Z.jpg"
-    },
-    {
-      "id": "s-2134564840727306340",
-      "category": "politics",
-      "title": {
-        "en": "دولة الكويت تحتفل بالذكرى الثالثة لتولي الشيخ مشعل الأحمد الجابر الصباح مقاليد الحكم في البلاد.\n\n- https://t.co/iCwv9zu7TT",
-        "ar": "دولة الكويت تحتفل بالذكرى الثالثة لتولي الشيخ مشعل الأحمد الجابر الصباح مقاليد الحكم في البلاد.\n\n- https://t.co/iCwv9zu7TT"
-      },
-      "summary": {
-        "en": "دولة الكويت تحتفل بالذكرى الثالثة لتولي الشيخ مشعل الأحمد الجابر الصباح مقاليد الحكم في البلاد.\n\n- https://t.co/iCwv9zu7TT",
-        "ar": "دولة الكويت تحتفل بالذكرى الثالثة لتولي الشيخ مشعل الأحمد الجابر الصباح مقاليد الحكم في البلاد.\n\n- https://t.co/iCwv9zu7TT"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2134564840727306340"
-      },
-      "publishedAt": "2026-12-20T08:21:30.000Z",
-      "author": "أخبار السعودية",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "دولة الكويت تحتفل بالذكرى الثالثة لتولي الشيخ مشعل الأحمد الجابر الصباح مقاليد الحكم في البلاد.\n\n- https://t.co/iCwv9zu7TT"
-        ],
-        "ar": [
-          "دولة الكويت تحتفل بالذكرى الثالثة لتولي الشيخ مشعل الأحمد الجابر الصباح مقاليد الحكم في البلاد.\n\n- https://t.co/iCwv9zu7TT"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZ9_aAbW4AAnXRQ.jpg"
-    },
-    {
-      "id": "s-2134563448528720068",
-      "category": "economy",
-      "title": {
-        "en": "وكالة فيتش العالمية:\n\nنتوقع نمو الاقتصاد السعودي بنسبة 8.7% خلال عام 2027.\n\n- https://t.co/p6bsgUeErs",
-        "ar": "وكالة فيتش العالمية:\n\nنتوقع نمو الاقتصاد السعودي بنسبة 8.7% خلال عام 2027.\n\n- https://t.co/p6bsgUeErs"
-      },
-      "summary": {
-        "en": "وكالة فيتش العالمية:\n\nنتوقع نمو الاقتصاد السعودي بنسبة 8.7% خلال عام 2027.\n\n- https://t.co/p6bsgUeErs",
-        "ar": "وكالة فيتش العالمية:\n\nنتوقع نمو الاقتصاد السعودي بنسبة 8.7% خلال عام 2027.\n\n- https://t.co/p6bsgUeErs"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2134563448528720068"
-      },
-      "publishedAt": "2026-12-20T08:15:59.000Z",
-      "author": "أخبار السعودية",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "وكالة فيتش العالمية:\n\nنتوقع نمو الاقتصاد السعودي بنسبة 8.7% خلال عام 2027.\n\n- https://t.co/p6bsgUeErs"
-        ],
-        "ar": [
-          "وكالة فيتش العالمية:\n\nنتوقع نمو الاقتصاد السعودي بنسبة 8.7% خلال عام 2027.\n\n- https://t.co/p6bsgUeErs"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZ9-I3XWkAA-Hlk.jpg"
-    },
-    {
-      "id": "s-2134559678948663530",
-      "category": "sports",
-      "title": {
-        "en": "💙❤️ Hansi Flick: “This is the team I loved the most. Yes, yes and yes”. https://t.co/2VUQ2Kasvc",
-        "ar": "💙❤️ Hansi Flick: “This is the team I loved the most. Yes, yes and yes”. https://t.co/2VUQ2Kasvc"
-      },
-      "summary": {
-        "en": "💙❤️ Hansi Flick: “This is the team I loved the most. Yes, yes and yes”. https://t.co/2VUQ2Kasvc",
-        "ar": "💙❤️ Hansi Flick: “This is the team I loved the most. Yes, yes and yes”. https://t.co/2VUQ2Kasvc"
-      },
-      "source": {
-        "name": "@FabrizioRomano",
-        "url": "https://x.com/FabrizioRomano/status/2134559678948663530"
-      },
-      "publishedAt": "2026-12-20T08:01:00.000Z",
-      "author": "Fabrizio Romano",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "💙❤️ Hansi Flick: “This is the team I loved the most. Yes, yes and yes”. https://t.co/2VUQ2Kasvc"
-        ],
-        "ar": [
-          "💙❤️ Hansi Flick: “This is the team I loved the most. Yes, yes and yes”. https://t.co/2VUQ2Kasvc"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2134468819556941824/img/llWGpIy7mNWmHKd9.jpg",
-      "video": "https://video.twimg.com/amplify_video/2134468819556941824/vid/avc1/720x1280/ipxL0do8Sjz_AV6p.mp4?tag=29"
-    },
-    {
-      "id": "s-2134551957889335400",
-      "category": "saudi",
-      "title": {
-        "en": "• إلزام 600 شركة ومؤسسة مخالفة بتوفير التأمين الصحي للعاملين وأسرهم.\n\n• فرض غرامات مالية بحق المنشآت المخالفة.\n\n• تمكين 27,271 مستفيدًا من الحصول على التغطية الصحية.\n\n(مجلس الضمان الصحي)\n\n- https://t.co/ZWOSaEgA1d",
-        "ar": "• إلزام 600 شركة ومؤسسة مخالفة بتوفير التأمين الصحي للعاملين وأسرهم.\n\n• فرض غرامات مالية بحق المنشآت المخالفة.\n\n• تمكين 27,271 مستفيدًا من الحصول على التغطية الصحية.\n\n(مجلس الضمان الصحي)\n\n- https://t.co/ZWOSaEgA1d"
-      },
-      "summary": {
-        "en": "• إلزام 600 شركة ومؤسسة مخالفة بتوفير التأمين الصحي للعاملين وأسرهم.\n\n• فرض غرامات مالية بحق المنشآت المخالفة.\n\n• تمكين 27,271 مستفيدًا من الحصول على التغطية الصحية.\n\n(مجلس الضمان الصحي)\n\n- https://t.co/ZWOSaEgA1d",
-        "ar": "• إلزام 600 شركة ومؤسسة مخالفة بتوفير التأمين الصحي للعاملين وأسرهم.\n\n• فرض غرامات مالية بحق المنشآت المخالفة.\n\n• تمكين 27,271 مستفيدًا من الحصول على التغطية الصحية.\n\n(مجلس الضمان الصحي)\n\n- https://t.co/ZWOSaEgA1d"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2134551957889335400"
-      },
-      "publishedAt": "2026-12-20T07:30:19.000Z",
-      "author": "أخبار السعودية",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "• إلزام 600 شركة ومؤسسة مخالفة بتوفير التأمين الصحي للعاملين وأسرهم.\n\n• فرض غرامات مالية بحق المنشآت المخالفة.\n\n• تمكين 27,271 مستفيدًا من الحصول على التغطية الصحية.\n\n(مجلس الضمان الصحي)\n\n- https://t.co/ZWOSaEgA1d"
-        ],
-        "ar": [
-          "• إلزام 600 شركة ومؤسسة مخالفة بتوفير التأمين الصحي للعاملين وأسرهم.\n\n• فرض غرامات مالية بحق المنشآت المخالفة.\n\n• تمكين 27,271 مستفيدًا من الحصول على التغطية الصحية.\n\n(مجلس الضمان الصحي)\n\n- https://t.co/ZWOSaEgA1d"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZ9zsLeWgAAAe7x.jpg"
-    },
-    {
-      "id": "s-2134544694499770527",
-      "category": "tech",
-      "title": {
-        "en": "S&P Global: 60% to 80% of data centers in India, Asia's second-largest data center market, could face high water stress this decade, as public backlash grows (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "S&P Global: 60% to 80% of data centers in India, Asia's second-largest data center market, could face high water stress this decade, as public backlash grows (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "summary": {
-        "en": "S&P Global: 60% to 80% of data centers in India, Asia's second-largest data center market, could face high water stress this decade, as public backlash grows (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "S&P Global: 60% to 80% of data centers in India, Asia's second-largest data center market, could face high water stress this decade, as public backlash grows (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "source": {
-        "name": "@Techmeme",
-        "url": "https://x.com/Techmeme/status/2134544694499770527"
-      },
-      "publishedAt": "2026-12-20T07:01:27.000Z",
-      "author": "Techmeme",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "S&P Global: 60% to 80% of data centers in India, Asia's second-largest data center market, could face high water stress this decade, as public backlash grows (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ],
-        "ar": [
-          "S&P Global: 60% to 80% of data centers in India, Asia's second-largest data center market, could face high water stress this decade, as public backlash grows (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ]
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2134541452021776594",
-      "category": "saudi",
-      "title": {
-        "en": "التحالف:\n\n- تعرض شركة خزين للغاز بمدينة جدة لإعتداء بطائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية وجار مباشرة الموقع من قبل جهات الإختصاص.\n\n- الاعتداءات الممنهجة من قبل الميليشيا الحوثية الإرهابية للمدنيين والأعيان المدنية سيتم الرد عليها بحزم. https://t.co/WnWPmE1efq",
-        "ar": "التحالف:\n\n- تعرض شركة خزين للغاز بمدينة جدة لإعتداء بطائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية وجار مباشرة الموقع من قبل جهات الإختصاص.\n\n- الاعتداءات الممنهجة من قبل الميليشيا الحوثية الإرهابية للمدنيين والأعيان المدنية سيتم الرد عليها بحزم. https://t.co/WnWPmE1efq"
-      },
-      "summary": {
-        "en": "التحالف:\n\n- تعرض شركة خزين للغاز بمدينة جدة لإعتداء بطائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية وجار مباشرة الموقع من قبل جهات الإختصاص.\n\n- الاعتداءات الممنهجة من قبل الميليشيا الحوثية الإرهابية للمدنيين والأعيان المدنية سيتم الرد عليها بحزم. https://t.co/WnWPmE1efq",
-        "ar": "التحالف:\n\n- تعرض شركة خزين للغاز بمدينة جدة لإعتداء بطائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية وجار مباشرة الموقع من قبل جهات الإختصاص.\n\n- الاعتداءات الممنهجة من قبل الميليشيا الحوثية الإرهابية للمدنيين والأعيان المدنية سيتم الرد عليها بحزم. https://t.co/WnWPmE1efq"
-      },
-      "source": {
-        "name": "@CJFCSpox",
-        "url": "https://x.com/CJFCSpox/status/2134541452021776594"
-      },
-      "publishedAt": "2026-12-20T06:48:34.000Z",
-      "author": "المتحدث الرسمي باسم قوات التحالف",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "التحالف:\n\n- تعرض شركة خزين للغاز بمدينة جدة لإعتداء بطائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية وجار مباشرة الموقع من قبل جهات الإختصاص.\n\n- الاعتداءات الممنهجة من قبل الميليشيا الحوثية الإرهابية للمدنيين والأعيان المدنية سيتم الرد عليها بحزم. https://t.co/WnWPmE1efq"
-        ],
-        "ar": [
-          "التحالف:\n\n- تعرض شركة خزين للغاز بمدينة جدة لإعتداء بطائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية وجار مباشرة الموقع من قبل جهات الإختصاص.\n\n- الاعتداءات الممنهجة من قبل الميليشيا الحوثية الإرهابية للمدنيين والأعيان المدنية سيتم الرد عليها بحزم. https://t.co/WnWPmE1efq"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZ9qIi_XQAAck1p.jpg"
-    },
-    {
-      "id": "s-2134540919789736293",
-      "category": "ai",
-      "title": {
-        "en": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney / Fierce Biotech)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney / Fierce Biotech)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "summary": {
-        "en": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney / Fierce Biotech)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney / Fierce Biotech)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "source": {
-        "name": "@Techmeme",
-        "url": "https://x.com/Techmeme/status/2134540919789736293"
-      },
-      "publishedAt": "2026-12-20T06:46:27.000Z",
-      "author": "Techmeme",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney / Fierce Biotech)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ],
-        "ar": [
-          "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney / Fierce Biotech)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ]
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2134536981837398394",
-      "category": "ai",
-      "title": {
-        "en": "Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3 (Nikkei Asia)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3 (Nikkei Asia)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "summary": {
-        "en": "Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3 (Nikkei Asia)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3 (Nikkei Asia)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "source": {
-        "name": "@Techmeme",
-        "url": "https://x.com/Techmeme/status/2134536981837398394"
-      },
-      "publishedAt": "2026-12-20T06:30:48.000Z",
-      "author": "Techmeme",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3 (Nikkei Asia)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ],
-        "ar": [
-          "Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3 (Nikkei Asia)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ]
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2134536795098685556",
-      "category": "sports",
-      "title": {
-        "en": "Ollie Watkins set for a Premier League return? \n\nArsenal, Man Utd, Spurs and Everton are all linked with a potential move 👀\n\nToday's gossip 👉 https://t.co/35FU2kpgO1 https://t.co/mhA4RKiO3r",
-        "ar": "Ollie Watkins set for a Premier League return? \n\nArsenal, Man Utd, Spurs and Everton are all linked with a potential move 👀\n\nToday's gossip 👉 https://t.co/35FU2kpgO1 https://t.co/mhA4RKiO3r"
-      },
-      "summary": {
-        "en": "Ollie Watkins set for a Premier League return? \n\nArsenal, Man Utd, Spurs and Everton are all linked with a potential move 👀\n\nToday's gossip 👉 https://t.co/35FU2kpgO1 https://t.co/mhA4RKiO3r",
-        "ar": "Ollie Watkins set for a Premier League return? \n\nArsenal, Man Utd, Spurs and Everton are all linked with a potential move 👀\n\nToday's gossip 👉 https://t.co/35FU2kpgO1 https://t.co/mhA4RKiO3r"
-      },
-      "source": {
-        "name": "@BBCSport",
-        "url": "https://x.com/BBCSport/status/2134536795098685556"
-      },
-      "publishedAt": "2026-12-20T06:30:04.000Z",
-      "author": "BBC Sport",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "Ollie Watkins set for a Premier League return? \n\nArsenal, Man Utd, Spurs and Everton are all linked with a potential move 👀\n\nToday's gossip 👉 https://t.co/35FU2kpgO1 https://t.co/mhA4RKiO3r"
-        ],
-        "ar": [
-          "Ollie Watkins set for a Premier League return? \n\nArsenal, Man Utd, Spurs and Everton are all linked with a potential move 👀\n\nToday's gossip 👉 https://t.co/35FU2kpgO1 https://t.co/mhA4RKiO3r"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZ9l5gobMAAW-Fa.jpg"
-    },
-    {
-      "id": "s-2134533219311894662",
-      "category": "tech",
-      "title": {
-        "en": "Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand (Nikkei Asia)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand (Nikkei Asia)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "summary": {
-        "en": "Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand (Nikkei Asia)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand (Nikkei Asia)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "source": {
-        "name": "@Techmeme",
-        "url": "https://x.com/Techmeme/status/2134533219311894662"
-      },
-      "publishedAt": "2026-12-20T06:15:51.000Z",
-      "author": "Techmeme",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand (Nikkei Asia)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ],
-        "ar": [
-          "Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand (Nikkei Asia)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ]
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2134532604300833205",
-      "category": "economy",
-      "title": {
-        "en": "نمو اقتصادي ضخم..\n\nارتفاع الإيرادات التشغيلية لأنشطة التعدين واستغلال المحاجر بنسبة 59%، والصناعة التحويلية بنسبة 17.7% خلال أكتوبر 2026م على أساس سنوي.\n\n- https://t.co/2Ss0yTJ4BI",
-        "ar": "نمو اقتصادي ضخم..\n\nارتفاع الإيرادات التشغيلية لأنشطة التعدين واستغلال المحاجر بنسبة 59%، والصناعة التحويلية بنسبة 17.7% خلال أكتوبر 2026م على أساس سنوي.\n\n- https://t.co/2Ss0yTJ4BI"
-      },
-      "summary": {
-        "en": "نمو اقتصادي ضخم..\n\nارتفاع الإيرادات التشغيلية لأنشطة التعدين واستغلال المحاجر بنسبة 59%، والصناعة التحويلية بنسبة 17.7% خلال أكتوبر 2026م على أساس سنوي.\n\n- https://t.co/2Ss0yTJ4BI",
-        "ar": "نمو اقتصادي ضخم..\n\nارتفاع الإيرادات التشغيلية لأنشطة التعدين واستغلال المحاجر بنسبة 59%، والصناعة التحويلية بنسبة 17.7% خلال أكتوبر 2026م على أساس سنوي.\n\n- https://t.co/2Ss0yTJ4BI"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2134532604300833205"
-      },
-      "publishedAt": "2026-12-20T06:13:25.000Z",
-      "author": "أخبار السعودية",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "نمو اقتصادي ضخم..\n\nارتفاع الإيرادات التشغيلية لأنشطة التعدين واستغلال المحاجر بنسبة 59%، والصناعة التحويلية بنسبة 17.7% خلال أكتوبر 2026م على أساس سنوي.\n\n- https://t.co/2Ss0yTJ4BI"
-        ],
-        "ar": [
-          "نمو اقتصادي ضخم..\n\nارتفاع الإيرادات التشغيلية لأنشطة التعدين واستغلال المحاجر بنسبة 59%، والصناعة التحويلية بنسبة 17.7% خلال أكتوبر 2026م على أساس سنوي.\n\n- https://t.co/2Ss0yTJ4BI"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HZ9iFoAWIAAU-FZ.jpg"
-    },
-    {
-      "id": "s-2134530721863946555",
-      "category": "tech",
-      "title": {
-        "en": "Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, reportedly for ~$500M (@meirorbach / CTech)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, reportedly for ~$500M (@meirorbach / CTech)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "summary": {
-        "en": "Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, reportedly for ~$500M (@meirorbach / CTech)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, reportedly for ~$500M (@meirorbach / CTech)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "source": {
-        "name": "@Techmeme",
-        "url": "https://x.com/Techmeme/status/2134530721863946555"
-      },
-      "publishedAt": "2026-12-20T06:05:56.000Z",
-      "author": "Techmeme",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, reportedly for ~$500M (@meirorbach / CTech)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ],
-        "ar": [
-          "Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, reportedly for ~$500M (@meirorbach / CTech)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ]
-      },
-      "comments": []
     }
   ]
 }
