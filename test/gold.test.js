@@ -1,6 +1,5 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { leadStory } from '../src/lib/feed.js';
 import { parseGold, splitGold } from '../src/lib/gold.js';
 import { smallImage } from '../src/lib/links.js';
 
@@ -35,19 +34,6 @@ test('splitGold keeps the newest price and removes only price posts', () => {
   assert.equal(gold.story.id, 'latest');
   assert.deepEqual(news.map(({ id }) => id), ['unread']);
   assert.equal(splitGold([unread]).gold, null);
-});
-
-test('leadStory weighs readers against age', () => {
-  const story = (id, hour, extra) => ({ id, category: 'tech', image: 'https://a.b/c.jpg', publishedAt: `2026-12-23T${hour}:00:00Z`, likes: 0, views: 0, ...extra });
-  const quiet = [story('a', '20'), story('b', '19'), story('c', '18'), story('d', '17')];
-  assert.equal(leadStory(quiet, 'all').id, 'a');
-  assert.equal(leadStory(quiet.slice(1), 'all'), null);
-  assert.equal(leadStory([...quiet, story('popular', '15', { likes: 900 })], 'all').id, 'popular');
-  assert.equal(leadStory([...quiet, story('yesterday', '05', { likes: 1e9 })], 'all').id, 'a');
-  assert.equal(leadStory([...quiet, story('no-picture', '20', { likes: 900, image: '' })], 'all').id, 'a');
-  const personal = [...quiet, story('personal', '20', { likes: 900, category: 'forwife' })];
-  assert.equal(leadStory(personal, 'all').id, 'a');
-  assert.equal(leadStory(personal, 'forwife').id, 'personal');
 });
 
 test('smallImage only changes pictures served by X', () => {

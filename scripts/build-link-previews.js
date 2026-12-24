@@ -6,7 +6,8 @@ import { isIP } from 'node:net';
 import { DomUtils, parseDocument } from 'htmlparser2';
 import ipaddr from 'ipaddr.js';
 import { fetchTweet } from 'react-tweet/api';
-import { VIDEO_POSTER, previewKey, storyLinks, webUrl, xPostId } from '../src/lib/links.js';
+import { VIDEO_POSTER, previewKey, smallImage, storyLinks, webUrl, xPostId } from '../src/lib/links.js';
+import { imageSize } from './image-size.js';
 
 const MAX_HTML_BYTES = 256 * 1024;
 const CONCURRENT_REQUESTS = 8;
@@ -182,6 +183,18 @@ await collect(posts, async ({ id, urls: postUrls, related, needsPhoto, needsVide
     results.set(href, entry);
   }
 });
+
+// The shape of each feed picture, so its card can hold the space before it loads.
+const pictures = new Set(stories.map((story) => story.image).filter((image) => webUrl(image)?.hostname === 'pbs.twimg.com'));
+let sized = 0;
+await collect(pictures, async (href) => {
+  const response = await fetch(smallImage(href), { signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS) });
+  const size = response.ok && imageSize(new Uint8Array(await response.arrayBuffer()));
+  if (!size) return;
+  results.set(href, { ...(results.get(href) || {}), ...size });
+  sized += 1;
+});
+console.log(`Measured ${sized} of ${pictures.size} feed pictures.`);
 
 if (postsRefused) console.log(`::warning::X refused ${postsRefused} of ${postsTried} post lookups, so their pictures and videos may be missing.`);
 await writeFile(outputPath, JSON.stringify(Object.fromEntries(results)));
