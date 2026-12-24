@@ -79,7 +79,7 @@ h1 { font-size: clamp(34px,4.2vw,53px); line-height: 1.22; letter-spacing: -.035
 .section-count { border-radius: 6px; padding: 2px 7px; background: var(--tint); color: var(--accent); font-size: 12px; font-weight: 650; }
 .sidebar, .state { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; }
 .story-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 0; background: transparent; border: 0; }
-.story-card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 16px 16px 18px; box-shadow: 0 12px 28px -20px #221c1533; }
+.story-card { scroll-margin-top: 62px; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 16px 16px 18px; box-shadow: 0 12px 28px -20px #221c1533; }
 .card-top { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .publisher { display: flex; flex: 1; align-items: center; gap: 10px; min-width: 0; }
 .publisher-mark { position: relative; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; flex-shrink: 0; color: #fff; font-size: 12px; font-weight: 700; letter-spacing: 0; }
@@ -91,38 +91,26 @@ h1 { font-size: clamp(34px,4.2vw,53px); line-height: 1.22; letter-spacing: -.035
 .publisher-name { display: flex; min-width: 0; align-items: center; gap: 4px; font-size: 13.5px; font-weight: 650; }
 .publisher-name bdi { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .publisher-meta { display: flex; gap: 7px; margin-top: 1px; font-size: 11.5px; white-space: nowrap; color: var(--muted); }
-.card-topic { overflow: hidden; text-overflow: ellipsis; font-weight: 650; color: var(--topic-ink, var(--accent)); }
-.dark .card-topic { color: var(--accent-ink); }
 .card-tools { display: flex; align-items: center; flex-shrink: 0; margin-inline-end: -8px; }
-[aria-pressed=true] > .lucide-bookmark { fill: currentColor; }
-.card-tool[aria-pressed=true] { color: var(--accent); }
 .card-tool { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; color: var(--muted); }
 .card-tool:hover { background: var(--hover); }
 .card-tool.is-copied { color: var(--accent); }
 .card-toast { position: absolute; inset-inline-end: 0; top: calc(100% + 4px); z-index: 3; padding: 5px 11px; border-radius: 999px; background: var(--ink); color: var(--surface); font-size: 12px; font-weight: 650; white-space: nowrap; pointer-events: none; box-shadow: 0 10px 22px -12px rgba(0,0,0,.55); }
 .story-card > .topic-tag { margin-top: 10px; }
-/* Every picture has a fixed frame, so the feed never moves as pictures load. Tap opens the full picture. */
-.card-main { display: flex; align-items: flex-start; gap: 14px; width: 100%; margin-top: 8px; padding: 0; text-align: start; background: transparent; }
-.card-main .story-title { display: -webkit-box; flex: 1; min-width: 0; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 4; line-height: 1.6; }
-.card-photo { flex: none; width: 150px; aspect-ratio: 3 / 2; border-radius: 12px; overflow: hidden; }
+.card-text { display: block; width: 100%; margin-top: 10px; padding: 0; text-align: start; background: transparent; }
+.card-more { display: inline-flex; align-items: center; min-height: 44px; margin-top: 2px; color: var(--accent); font-size: 13.5px; font-weight: 650; }
+.card-photo-hit { display: block; width: 100%; }
+/* Pictures fill the card; tall ones are cropped. The frame takes the picture's own shape
+   before it loads, so the feed does not move. Tap opens the full picture. */
+.card-photo { width: 100%; max-height: 440px; margin-top: 12px; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; }
 .card-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; }
-.is-lead .card-main { flex-direction: column-reverse; align-items: stretch; margin-top: 10px; }
-.is-lead .story-title { flex: none; font-size: 18px; font-weight: 600; -webkit-line-clamp: 5; }
-.is-lead .card-photo { width: 100%; aspect-ratio: 16 / 9; }
+.card-photo.is-loaded:not(.is-sized) { aspect-ratio: auto; }
+.card-photo.is-loaded:not(.is-sized) img { height: auto; max-height: inherit; }
 .photo-frame { position: relative; display: block; background: var(--hover); }
 .is-loaded:not(.card-photo) { background: none; }
 :is(.reader-photo, .thread-photo):not(.is-loaded) { aspect-ratio: 16 / 9; border-radius: 10px; }
-.card-photo .play-mark svg { width: 16px; height: 16px; padding: 10px 9px 10px 11px; }
-.is-lead .card-photo .play-mark svg { width: 24px; height: 24px; padding: 17px 15px 17px 19px; }
-/* 16px text keeps iPhones from zooming in on the field. */
-.search-field { display: flex; align-items: center; gap: 9px; min-height: 48px; margin-bottom: 16px; padding-inline: 14px 4px; border: 1px solid var(--line); border-radius: 13px; background: var(--surface); color: var(--muted); }
-.search-field:focus-within { border-color: var(--accent); }
-.search-field input { flex: 1; min-width: 0; height: 46px; border: 0; outline: 0; background: none; color: var(--ink); font-size: 16px; appearance: none; }
-.search-field input::-webkit-search-cancel-button { display: none; }
-.search-field button { display: grid; place-items: center; width: 44px; height: 44px; }
 .translated-mark { align-self: center; }
 .translation-toggle { display: flex; align-items: center; gap: 7px; min-height: 44px; margin-bottom: 6px; color: var(--accent); font-size: 13.5px; font-weight: 650; }
-.saved-note { margin-top: 14px; text-align: center; font-size: 12.5px; color: var(--muted); }
 .load-more { display: block; width: 100%; min-height: 48px; margin-top: 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--accent); font-size: 14px; font-weight: 650; }
 .gold-tile { display: flex; align-items: center; gap: 11px; width: 100%; margin-bottom: 16px; padding: 11px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); text-align: start; font-size: 12px; color: var(--muted); }
 .gold-tile b { font-size: 14px; font-weight: 700; color: var(--ink); }
@@ -216,9 +204,7 @@ h1 { font-size: clamp(34px,4.2vw,53px); line-height: 1.22; letter-spacing: -.035
   .topic-chips button[aria-pressed=true] > span { background: var(--ink); border-color: var(--ink); color: var(--surface); }
   .topic-chips button[aria-pressed=true] svg { color: inherit; }
   .new-stories { top: 60px; }
-  .story-card { padding: 12px 14px 14px; border-radius: 16px; }
-  .story-list { gap: 10px; }
-  .card-photo { width: 96px; aspect-ratio: 1; }
+  .card-photo { max-height: 380px; }
   .section-heading { gap: 8px; margin-bottom: 10px; }
   .section-heading h2 { font-size: 21px; }
   .mobile-nav { display: flex; justify-content: space-evenly; position: fixed; z-index: 3; inset-inline: 0; bottom: 0; padding: 5px var(--gutter) calc(5px + env(safe-area-inset-bottom)); background: var(--surface); border-top: 1px solid var(--line); }
