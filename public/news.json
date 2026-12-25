@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-25T09:00:00+03:00",
+  "lastUpdated": "2026-12-25T13:00:00+03:00",
   "alerts": [
+    {
+      "id": "alert-2136373717106069537",
+      "title": {
+        "en": "الحرس الثوري الإيراني: انفجار ناقلتي نفط شرقي مضيق هرمز وشمال جزيرة غنم \n#العربية https://t.co/qKJUXPPNPj",
+        "ar": "الحرس الثوري الإيراني: انفجار ناقلتي نفط شرقي مضيق هرمز وشمال جزيرة غنم \n#العربية https://t.co/qKJUXPPNPj"
+      },
+      "publishedAt": "2026-12-25T08:09:20.000Z"
+    },
+    {
+      "id": "alert-2136366216163844345",
+      "title": {
+        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/mFrGhOt8Dn",
+        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/mFrGhOt8Dn"
+      },
+      "publishedAt": "2026-12-25T07:39:32.000Z"
+    },
     {
       "id": "alert-2136239484421157016",
       "title": {
@@ -107,6 +123,936 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-2136399870869065754",
+      "category": "politics",
+      "title": {
+        "en": "روسيا تتهم أوكرانيا بانتهاك هدنة الميلاد 3000 مرة\n#العربية https://t.co/GMKjXNHGtl",
+        "ar": "روسيا تتهم أوكرانيا بانتهاك هدنة الميلاد 3000 مرة\n#العربية https://t.co/GMKjXNHGtl"
+      },
+      "summary": {
+        "en": "روسيا تتهم أوكرانيا بانتهاك هدنة الميلاد 3000 مرة\n#العربية https://t.co/GMKjXNHGtl",
+        "ar": "روسيا تتهم أوكرانيا بانتهاك هدنة الميلاد 3000 مرة\n#العربية https://t.co/GMKjXNHGtl"
+      },
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2136399870869065754"
+      },
+      "publishedAt": "2026-12-25T09:53:16.000Z",
+      "author": "@AlArabiya",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 1874,
+      "paragraphs": [
+        {
+          "en": "روسيا تتهم أوكرانيا بانتهاك هدنة الميلاد 3000 مرة\n#العربية https://t.co/GMKjXNHGtl",
+          "ar": "روسيا تتهم أوكرانيا بانتهاك هدنة الميلاد 3000 مرة\n#العربية https://t.co/GMKjXNHGtl"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaYEXHfWsAAffR-.jpg"
+    },
+    {
+      "id": "s-2136397816280854607",
+      "category": "ai",
+      "title": {
+        "en": "Pope Leo sounds alarm about AI in Christmas sermon https://t.co/n0V7jZ3SoT",
+        "ar": "Pope Leo sounds alarm about AI in Christmas sermon https://t.co/n0V7jZ3SoT"
+      },
+      "summary": {
+        "en": "Pope Leo sounds alarm about AI in Christmas sermon https://t.co/n0V7jZ3SoT",
+        "ar": "Pope Leo sounds alarm about AI in Christmas sermon https://t.co/n0V7jZ3SoT"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2136397816280854607"
+      },
+      "publishedAt": "2026-12-25T09:45:06.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 11,
+      "commentsCount": 1,
+      "views": 12389,
+      "paragraphs": [
+        {
+          "en": "Pope Leo sounds alarm about AI in Christmas sermon https://t.co/n0V7jZ3SoT",
+          "ar": "Pope Leo sounds alarm about AI in Christmas sermon https://t.co/n0V7jZ3SoT"
+        }
+      ],
+      "image": "https://pbs.twimg.com/news_img/2136397827227959296/6gVVXNWQ?format=jpg&name=orig"
+    },
+    {
+      "id": "s-2136395361237205497",
+      "category": "economy",
+      "title": {
+        "en": "صعود أم تراجع.. كيف ترسم البنوك العالمية مسار الدولار في 2027؟ https://t.co/OmXqFtXBB8",
+        "ar": "صعود أم تراجع.. كيف ترسم البنوك العالمية مسار الدولار في 2027؟ https://t.co/OmXqFtXBB8"
+      },
+      "summary": {
+        "en": "صعود أم تراجع.. كيف ترسم البنوك العالمية مسار الدولار في 2027؟ https://t.co/OmXqFtXBB8",
+        "ar": "صعود أم تراجع.. كيف ترسم البنوك العالمية مسار الدولار في 2027؟ https://t.co/OmXqFtXBB8"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2136395361237205497"
+      },
+      "publishedAt": "2026-12-25T09:35:21.000Z",
+      "author": "@AsharqBusiness",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 333,
+      "paragraphs": [
+        {
+          "en": "صعود أم تراجع.. كيف ترسم البنوك العالمية مسار الدولار في 2027؟ https://t.co/OmXqFtXBB8",
+          "ar": "صعود أم تراجع.. كيف ترسم البنوك العالمية مسار الدولار في 2027؟ https://t.co/OmXqFtXBB8"
+        }
+      ],
+      "image": "https://pbs.twimg.com/news_img/2136395363061813248/lJ4K9jAE?format=jpg&name=orig"
+    },
+    {
+      "id": "s-2136394869417587060",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🚨— الميدان:\n\nالهلال يقترب من كسب قضيته ضد اللاعب البرازيلي لودي 🇧🇷\n\nوالفيفا يعلن عن تعديلات مرتقبة على بعض أحكام التقاضي قريبًا https://t.co/yOq4E5nYI7",
+        "ar": "🚨🚨🚨🚨🚨— الميدان:\n\nالهلال يقترب من كسب قضيته ضد اللاعب البرازيلي لودي 🇧🇷\n\nوالفيفا يعلن عن تعديلات مرتقبة على بعض أحكام التقاضي قريبًا https://t.co/yOq4E5nYI7"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🚨— الميدان:\n\nالهلال يقترب من كسب قضيته ضد اللاعب البرازيلي لودي 🇧🇷\n\nوالفيفا يعلن عن تعديلات مرتقبة على بعض أحكام التقاضي قريبًا https://t.co/yOq4E5nYI7",
+        "ar": "🚨🚨🚨🚨🚨— الميدان:\n\nالهلال يقترب من كسب قضيته ضد اللاعب البرازيلي لودي 🇧🇷\n\nوالفيفا يعلن عن تعديلات مرتقبة على بعض أحكام التقاضي قريبًا https://t.co/yOq4E5nYI7"
+      },
+      "source": {
+        "name": "@1SMi_",
+        "url": "https://x.com/1SMi_/status/2136394869417587060"
+      },
+      "publishedAt": "2026-12-25T09:33:23.000Z",
+      "author": "@1SMi_",
+      "isPopular": false,
+      "trending": false,
+      "likes": 71,
+      "commentsCount": 10,
+      "views": 14651,
+      "paragraphs": [
+        {
+          "en": "🚨🚨🚨🚨🚨— الميدان:\n\nالهلال يقترب من كسب قضيته ضد اللاعب البرازيلي لودي 🇧🇷\n\nوالفيفا يعلن عن تعديلات مرتقبة على بعض أحكام التقاضي قريبًا https://t.co/yOq4E5nYI7",
+          "ar": "🚨🚨🚨🚨🚨— الميدان:\n\nالهلال يقترب من كسب قضيته ضد اللاعب البرازيلي لودي 🇧🇷\n\nوالفيفا يعلن عن تعديلات مرتقبة على بعض أحكام التقاضي قريبًا https://t.co/yOq4E5nYI7"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaX_yMsWwAAM6wW.jpg"
+    },
+    {
+      "id": "s-2136389916497969172",
+      "category": "saudi",
+      "title": {
+        "en": "معدل الشكاوى على طيران الرياض يرتفع من 270 إلى 518.5 شكوى لكل 100 ألف مسافر خلال شهر، وطيران ناس الأقل ✈️ https://t.co/1B7yK7g9dN",
+        "ar": "معدل الشكاوى على طيران الرياض يرتفع من 270 إلى 518.5 شكوى لكل 100 ألف مسافر خلال شهر، وطيران ناس الأقل ✈️ https://t.co/1B7yK7g9dN"
+      },
+      "summary": {
+        "en": "معدل الشكاوى على طيران الرياض يرتفع من 270 إلى 518.5 شكوى لكل 100 ألف مسافر خلال شهر، وطيران ناس الأقل ✈️ https://t.co/1B7yK7g9dN",
+        "ar": "معدل الشكاوى على طيران الرياض يرتفع من 270 إلى 518.5 شكوى لكل 100 ألف مسافر خلال شهر، وطيران ناس الأقل ✈️ https://t.co/1B7yK7g9dN"
+      },
+      "source": {
+        "name": "@sabqorg",
+        "url": "https://x.com/sabqorg/status/2136389916497969172"
+      },
+      "publishedAt": "2026-12-25T09:13:42.000Z",
+      "author": "@sabqorg",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 7498,
+      "paragraphs": [
+        {
+          "en": "معدل الشكاوى على طيران الرياض يرتفع من 270 إلى 518.5 شكوى لكل 100 ألف مسافر خلال شهر، وطيران ناس الأقل ✈️ https://t.co/1B7yK7g9dN",
+          "ar": "معدل الشكاوى على طيران الرياض يرتفع من 270 إلى 518.5 شكوى لكل 100 ألف مسافر خلال شهر، وطيران ناس الأقل ✈️ https://t.co/1B7yK7g9dN"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaX7OyOX0AEHpRL.jpg"
+    },
+    {
+      "id": "s-2136383263706939583",
+      "category": "politics",
+      "title": {
+        "en": "أكسيوس: مبعوث خاص للرئيس ترامب أجرى مفاوضات سرية مع طالبان https://t.co/IhDu4fBEFd",
+        "ar": "أكسيوس: مبعوث خاص للرئيس ترامب أجرى مفاوضات سرية مع طالبان https://t.co/IhDu4fBEFd"
+      },
+      "summary": {
+        "en": "أكسيوس: مبعوث خاص للرئيس ترامب أجرى مفاوضات سرية مع طالبان https://t.co/IhDu4fBEFd",
+        "ar": "أكسيوس: مبعوث خاص للرئيس ترامب أجرى مفاوضات سرية مع طالبان https://t.co/IhDu4fBEFd"
+      },
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2136383263706939583"
+      },
+      "publishedAt": "2026-12-25T08:47:16.000Z",
+      "author": "@AlArabiya",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 6743,
+      "paragraphs": [
+        {
+          "en": "أكسيوس: مبعوث خاص للرئيس ترامب أجرى مفاوضات سرية مع طالبان https://t.co/IhDu4fBEFd",
+          "ar": "أكسيوس: مبعوث خاص للرئيس ترامب أجرى مفاوضات سرية مع طالبان https://t.co/IhDu4fBEFd"
+        }
+      ]
+    },
+    {
+      "id": "s-2136381185794134218",
+      "category": "economy",
+      "title": {
+        "en": "الصين تتعهد بتسريع الإنفاق الحكومي لإنعاش اقتصادها في 2027 https://t.co/gxpZnCZf09",
+        "ar": "الصين تتعهد بتسريع الإنفاق الحكومي لإنعاش اقتصادها في 2027 https://t.co/gxpZnCZf09"
+      },
+      "summary": {
+        "en": "الصين تتعهد بتسريع الإنفاق الحكومي لإنعاش اقتصادها في 2027 https://t.co/gxpZnCZf09",
+        "ar": "الصين تتعهد بتسريع الإنفاق الحكومي لإنعاش اقتصادها في 2027 https://t.co/gxpZnCZf09"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2136381185794134218"
+      },
+      "publishedAt": "2026-12-25T08:39:01.000Z",
+      "author": "@AsharqBusiness",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 592,
+      "paragraphs": [
+        {
+          "en": "الصين تتعهد بتسريع الإنفاق الحكومي لإنعاش اقتصادها في 2027 https://t.co/gxpZnCZf09",
+          "ar": "الصين تتعهد بتسريع الإنفاق الحكومي لإنعاش اقتصادها في 2027 https://t.co/gxpZnCZf09"
+        }
+      ],
+      "image": "https://pbs.twimg.com/news_img/2136381188017135616/EYA9q5Qk?format=jpg&name=orig"
+    },
+    {
+      "id": "s-2136380954981609543",
+      "category": "politics",
+      "title": {
+        "en": "عاجل | بعثة #السودان بالأمم المتحدة: ندعو لاجتماع فوري لمجلس الأمن ووضع حد للتدخل العسكري الإثيوبي في #السودان",
+        "ar": "عاجل | بعثة #السودان بالأمم المتحدة: ندعو لاجتماع فوري لمجلس الأمن ووضع حد للتدخل العسكري الإثيوبي في #السودان"
+      },
+      "summary": {
+        "en": "عاجل | بعثة #السودان بالأمم المتحدة: ندعو لاجتماع فوري لمجلس الأمن ووضع حد للتدخل العسكري الإثيوبي في #السودان",
+        "ar": "عاجل | بعثة #السودان بالأمم المتحدة: ندعو لاجتماع فوري لمجلس الأمن ووضع حد للتدخل العسكري الإثيوبي في #السودان"
+      },
+      "source": {
+        "name": "@AJABreaking",
+        "url": "https://x.com/AJABreaking/status/2136380954981609543"
+      },
+      "publishedAt": "2026-12-25T08:38:06.000Z",
+      "author": "@AJABreaking",
+      "isPopular": false,
+      "trending": false,
+      "likes": 81,
+      "commentsCount": 1,
+      "views": 14629,
+      "paragraphs": [
+        {
+          "en": "عاجل | بعثة #السودان بالأمم المتحدة: ندعو لاجتماع فوري لمجلس الأمن ووضع حد للتدخل العسكري الإثيوبي في #السودان",
+          "ar": "عاجل | بعثة #السودان بالأمم المتحدة: ندعو لاجتماع فوري لمجلس الأمن ووضع حد للتدخل العسكري الإثيوبي في #السودان"
+        }
+      ]
+    },
+    {
+      "id": "s-2136380558871814608",
+      "category": "tech",
+      "title": {
+        "en": "South Korea's customs agency said that ​a suspected AI-powered hack had breached its online ‌declaration system for travelers, exposing the personal data of an estimated 860,000 people https://t.co/x97JAX5zyN",
+        "ar": "South Korea's customs agency said that ​a suspected AI-powered hack had breached its online ‌declaration system for travelers, exposing the personal data of an estimated 860,000 people https://t.co/x97JAX5zyN"
+      },
+      "summary": {
+        "en": "South Korea's customs agency said that ​a suspected AI-powered hack had breached its online ‌declaration system for travelers, exposing the personal data of an estimated 860,000 people https://t.co/x97JAX5zyN",
+        "ar": "South Korea's customs agency said that ​a suspected AI-powered hack had breached its online ‌declaration system for travelers, exposing the personal data of an estimated 860,000 people https://t.co/x97JAX5zyN"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2136380558871814608"
+      },
+      "publishedAt": "2026-12-25T08:36:31.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 31,
+      "commentsCount": 3,
+      "views": 28550,
+      "paragraphs": [
+        {
+          "en": "South Korea's customs agency said that ​a suspected AI-powered hack had breached its online ‌declaration system for travelers, exposing the personal data of an estimated 860,000 people https://t.co/x97JAX5zyN",
+          "ar": "South Korea's customs agency said that ​a suspected AI-powered hack had breached its online ‌declaration system for travelers, exposing the personal data of an estimated 860,000 people https://t.co/x97JAX5zyN"
+        }
+      ]
+    },
+    {
+      "id": "s-2136375615737786449",
+      "category": "ai",
+      "title": {
+        "en": "Agent V, take a bow 🫡\n\nThat green curve is @inferact’s Agent V going toe to toe with @OpenAI’s GPT-Ada on @AIatAMD MI355X and pulling ahead in places.\n\nAgent V rewrote vLLM kernels in FlyDSL. @benenzhu’s early AgentX runs span c=4–48, all at native precision. https://t.co/bWYkKAjxDH",
+        "ar": "Agent V, take a bow 🫡\n\nThat green curve is @inferact’s Agent V going toe to toe with @OpenAI’s GPT-Ada on @AIatAMD MI355X and pulling ahead in places.\n\nAgent V rewrote vLLM kernels in FlyDSL. @benenzhu’s early AgentX runs span c=4–48, all at native precision. https://t.co/bWYkKAjxDH"
+      },
+      "summary": {
+        "en": "Agent V, take a bow 🫡\n\nThat green curve is @inferact’s Agent V going toe to toe with @OpenAI’s GPT-Ada on @AIatAMD MI355X and pulling ahead in places.\n\nAgent V rewrote vLLM kernels in FlyDSL. @benenzhu’s early AgentX runs span c=4–48, all at native precision. https://t.co/bWYkKAjxDH",
+        "ar": "Agent V, take a bow 🫡\n\nThat green curve is @inferact’s Agent V going toe to toe with @OpenAI’s GPT-Ada on @AIatAMD MI355X and pulling ahead in places.\n\nAgent V rewrote vLLM kernels in FlyDSL. @benenzhu’s early AgentX runs span c=4–48, all at native precision. https://t.co/bWYkKAjxDH"
+      },
+      "source": {
+        "name": "@vllm_project",
+        "url": "https://x.com/vllm_project/status/2136375615737786449"
+      },
+      "publishedAt": "2026-12-25T08:16:53.000Z",
+      "author": "@vllm_project",
+      "isPopular": false,
+      "trending": false,
+      "likes": 49,
+      "commentsCount": 5,
+      "views": 3248,
+      "paragraphs": [
+        {
+          "en": "Agent V, take a bow 🫡\n\nThat green curve is @inferact’s Agent V going toe to toe with @OpenAI’s GPT-Ada on @AIatAMD MI355X and pulling ahead in places.\n\nAgent V rewrote vLLM kernels in FlyDSL. @benenzhu’s early AgentX runs span c=4–48, all at native precision. https://t.co/bWYkKAjxDH",
+          "ar": "Agent V, take a bow 🫡\n\nThat green curve is @inferact’s Agent V going toe to toe with @OpenAI’s GPT-Ada on @AIatAMD MI355X and pulling ahead in places.\n\nAgent V rewrote vLLM kernels in FlyDSL. @benenzhu’s early AgentX runs span c=4–48, all at native precision. https://t.co/bWYkKAjxDH"
+        }
+      ]
+    },
+    {
+      "id": "s-2136373772923851092",
+      "category": "economy",
+      "title": {
+        "en": "الحصاد الأسبوعي للسوق السعودي\n\nتراجع مؤشر السوق الرئيسية -تاسي بشكل طفيف بنسبة 0.01% خلال الأسبوع المنتهي يوم أمس، ليغلق عند 9830 نقطة، فيما انخفض متوسط قيمة التداولات اليومية بنسبة 22% إلى 2.29 مليار ريال.\n \nوارتفعت مؤشرات 12 قطاعاً مقابل انخفاض 10 قطاعات، وتصدر قطاع المنتجات المنزلية والشخصية القطاعات المرتفعة بنسبة 11.1%، فيما تصدر قطاع الرعاية الصحية القطاعات المنخفضة بنسبة 4.6%.\n\nلمزيد من التفاصيل: https://t.co/XkC5ZbRh1Q",
+        "ar": "الحصاد الأسبوعي للسوق السعودي\n\nتراجع مؤشر السوق الرئيسية -تاسي بشكل طفيف بنسبة 0.01% خلال الأسبوع المنتهي يوم أمس، ليغلق عند 9830 نقطة، فيما انخفض متوسط قيمة التداولات اليومية بنسبة 22% إلى 2.29 مليار ريال.\n \nوارتفعت مؤشرات 12 قطاعاً مقابل انخفاض 10 قطاعات، وتصدر قطاع المنتجات المنزلية والشخصية القطاعات المرتفعة بنسبة 11.1%، فيما تصدر قطاع الرعاية الصحية القطاعات المنخفضة بنسبة 4.6%.\n\nلمزيد من التفاصيل: https://t.co/XkC5ZbRh1Q"
+      },
+      "summary": {
+        "en": "الحصاد الأسبوعي للسوق السعودي\n\nتراجع مؤشر السوق الرئيسية -تاسي بشكل طفيف بنسبة 0.01% خلال الأسبوع المنتهي يوم أمس، ليغلق عند 9830 نقطة، فيما انخفض متوسط قيمة التداولات اليومية بنسبة 22% إلى 2.29 مليار ريال.\n \nوارتفعت مؤشرات 12 قطاعاً مقابل انخفاض 10 قطاعات، وتصدر قطاع المنتجات المنزلية والشخصية القطاعات المرتفعة بنسبة 11.1%، فيما تصدر قطاع الرعاية الصحية القطاعات المنخفضة بنسبة 4.6%.\n\nلمزيد من التفاصيل: https://t.co/XkC5ZbRh1Q",
+        "ar": "الحصاد الأسبوعي للسوق السعودي\n\nتراجع مؤشر السوق الرئيسية -تاسي بشكل طفيف بنسبة 0.01% خلال الأسبوع المنتهي يوم أمس، ليغلق عند 9830 نقطة، فيما انخفض متوسط قيمة التداولات اليومية بنسبة 22% إلى 2.29 مليار ريال.\n \nوارتفعت مؤشرات 12 قطاعاً مقابل انخفاض 10 قطاعات، وتصدر قطاع المنتجات المنزلية والشخصية القطاعات المرتفعة بنسبة 11.1%، فيما تصدر قطاع الرعاية الصحية القطاعات المنخفضة بنسبة 4.6%.\n\nلمزيد من التفاصيل: https://t.co/XkC5ZbRh1Q"
+      },
+      "source": {
+        "name": "@Argaam",
+        "url": "https://x.com/Argaam/status/2136373772923851092"
+      },
+      "publishedAt": "2026-12-25T08:09:34.000Z",
+      "author": "@Argaam",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 1,
+      "views": 5941,
+      "paragraphs": [
+        {
+          "en": "الحصاد الأسبوعي للسوق السعودي\n\nتراجع مؤشر السوق الرئيسية -تاسي بشكل طفيف بنسبة 0.01% خلال الأسبوع المنتهي يوم أمس، ليغلق عند 9830 نقطة، فيما انخفض متوسط قيمة التداولات اليومية بنسبة 22% إلى 2.29 مليار ريال.\n \nوارتفعت مؤشرات 12 قطاعاً مقابل انخفاض 10 قطاعات، وتصدر قطاع المنتجات المنزلية والشخصية القطاعات المرتفعة بنسبة 11.1%، فيما تصدر قطاع الرعاية الصحية القطاعات المنخفضة بنسبة 4.6%.\n\nلمزيد من التفاصيل: https://t.co/XkC5ZbRh1Q",
+          "ar": "الحصاد الأسبوعي للسوق السعودي\n\nتراجع مؤشر السوق الرئيسية -تاسي بشكل طفيف بنسبة 0.01% خلال الأسبوع المنتهي يوم أمس، ليغلق عند 9830 نقطة، فيما انخفض متوسط قيمة التداولات اليومية بنسبة 22% إلى 2.29 مليار ريال.\n \nوارتفعت مؤشرات 12 قطاعاً مقابل انخفاض 10 قطاعات، وتصدر قطاع المنتجات المنزلية والشخصية القطاعات المرتفعة بنسبة 11.1%، فيما تصدر قطاع الرعاية الصحية القطاعات المنخفضة بنسبة 4.6%.\n\nلمزيد من التفاصيل: https://t.co/XkC5ZbRh1Q"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaXsoAFWgAAsBaJ.jpg"
+    },
+    {
+      "id": "s-2136373717106069537",
+      "category": "politics",
+      "title": {
+        "en": "الحرس الثوري الإيراني: انفجار ناقلتي نفط شرقي مضيق هرمز وشمال جزيرة غنم \n#العربية https://t.co/qKJUXPPNPj",
+        "ar": "الحرس الثوري الإيراني: انفجار ناقلتي نفط شرقي مضيق هرمز وشمال جزيرة غنم \n#العربية https://t.co/qKJUXPPNPj"
+      },
+      "summary": {
+        "en": "الحرس الثوري الإيراني: انفجار ناقلتي نفط شرقي مضيق هرمز وشمال جزيرة غنم \n#العربية https://t.co/qKJUXPPNPj",
+        "ar": "الحرس الثوري الإيراني: انفجار ناقلتي نفط شرقي مضيق هرمز وشمال جزيرة غنم \n#العربية https://t.co/qKJUXPPNPj"
+      },
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2136373717106069537"
+      },
+      "publishedAt": "2026-12-25T08:09:20.000Z",
+      "author": "@AlArabiya",
+      "isPopular": false,
+      "trending": false,
+      "likes": 7,
+      "commentsCount": 1,
+      "views": 6763,
+      "paragraphs": [
+        {
+          "en": "الحرس الثوري الإيراني: انفجار ناقلتي نفط شرقي مضيق هرمز وشمال جزيرة غنم \n#العربية https://t.co/qKJUXPPNPj",
+          "ar": "الحرس الثوري الإيراني: انفجار ناقلتي نفط شرقي مضيق هرمز وشمال جزيرة غنم \n#العربية https://t.co/qKJUXPPNPj"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaXskVAX0AAw3wt.png"
+    },
+    {
+      "id": "s-2136373580791267716",
+      "category": "politics",
+      "title": {
+        "en": "الرئيس اللبناني: اتفاق الطائف خط أحمر ونحن منفتحون على الحوار \n\n============\nالرئيس اللبناني جوزيف عون:\n🔴 اتفاق الطائف خط أحمر ونحن منفتحون على الحوار \n \n🔴 أقول لحزب الله إنه آن الأوان لتغليب المنطق على القوة\n\n#العربية https://t.co/6YOrbp0BEq",
+        "ar": "الرئيس اللبناني: اتفاق الطائف خط أحمر ونحن منفتحون على الحوار \n\n============\nالرئيس اللبناني جوزيف عون:\n🔴 اتفاق الطائف خط أحمر ونحن منفتحون على الحوار \n \n🔴 أقول لحزب الله إنه آن الأوان لتغليب المنطق على القوة\n\n#العربية https://t.co/6YOrbp0BEq"
+      },
+      "summary": {
+        "en": "الرئيس اللبناني: اتفاق الطائف خط أحمر ونحن منفتحون على الحوار \n\n============\nالرئيس اللبناني جوزيف عون:\n🔴 اتفاق الطائف خط أحمر ونحن منفتحون على الحوار \n \n🔴 أقول لحزب الله إنه آن الأوان لتغليب المنطق على القوة\n\n#العربية https://t.co/6YOrbp0BEq",
+        "ar": "الرئيس اللبناني: اتفاق الطائف خط أحمر ونحن منفتحون على الحوار \n\n============\nالرئيس اللبناني جوزيف عون:\n🔴 اتفاق الطائف خط أحمر ونحن منفتحون على الحوار \n \n🔴 أقول لحزب الله إنه آن الأوان لتغليب المنطق على القوة\n\n#العربية https://t.co/6YOrbp0BEq"
+      },
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2136373580791267716"
+      },
+      "publishedAt": "2026-12-25T08:08:48.000Z",
+      "author": "@AlArabiya",
+      "isPopular": false,
+      "trending": false,
+      "likes": 5,
+      "commentsCount": 2,
+      "views": 8457,
+      "paragraphs": [
+        {
+          "en": "الرئيس اللبناني: اتفاق الطائف خط أحمر ونحن منفتحون على الحوار \n\n============\nالرئيس اللبناني جوزيف عون:\n🔴 اتفاق الطائف خط أحمر ونحن منفتحون على الحوار \n \n🔴 أقول لحزب الله إنه آن الأوان لتغليب المنطق على القوة\n\n#العربية https://t.co/6YOrbp0BEq",
+          "ar": "الرئيس اللبناني: اتفاق الطائف خط أحمر ونحن منفتحون على الحوار \n\n============\nالرئيس اللبناني جوزيف عون:\n🔴 اتفاق الطائف خط أحمر ونحن منفتحون على الحوار \n \n🔴 أقول لحزب الله إنه آن الأوان لتغليب المنطق على القوة\n\n#العربية https://t.co/6YOrbp0BEq"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaXsczjWEAAqY4l.jpg"
+    },
+    {
+      "id": "s-2136366216163844345",
+      "category": "saudi",
+      "title": {
+        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/mFrGhOt8Dn",
+        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/mFrGhOt8Dn"
+      },
+      "summary": {
+        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/mFrGhOt8Dn",
+        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/mFrGhOt8Dn"
+      },
+      "source": {
+        "name": "@CJFCSpox",
+        "url": "https://x.com/CJFCSpox/status/2136366216163844345"
+      },
+      "publishedAt": "2026-12-25T07:39:32.000Z",
+      "author": "@CJFCSpox",
+      "isPopular": false,
+      "trending": false,
+      "likes": 2992,
+      "commentsCount": 0,
+      "views": 136773,
+      "paragraphs": [
+        {
+          "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/mFrGhOt8Dn",
+          "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/mFrGhOt8Dn"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaXlv5MXcAA1M62.jpg"
+    },
+    {
+      "id": "s-2136365339805917334",
+      "category": "tech",
+      "title": {
+        "en": "National ID numbers, bank account details or other personal information on about 300,000 people in Japan may have leaked during a hack of a government portal site, the country’s Digital Agency said. https://t.co/Y5J0kjK4Mx",
+        "ar": "National ID numbers, bank account details or other personal information on about 300,000 people in Japan may have leaked during a hack of a government portal site, the country’s Digital Agency said. https://t.co/Y5J0kjK4Mx"
+      },
+      "summary": {
+        "en": "National ID numbers, bank account details or other personal information on about 300,000 people in Japan may have leaked during a hack of a government portal site, the country’s Digital Agency said. https://t.co/Y5J0kjK4Mx",
+        "ar": "National ID numbers, bank account details or other personal information on about 300,000 people in Japan may have leaked during a hack of a government portal site, the country’s Digital Agency said. https://t.co/Y5J0kjK4Mx"
+      },
+      "source": {
+        "name": "@business",
+        "url": "https://x.com/business/status/2136365339805917334"
+      },
+      "publishedAt": "2026-12-25T07:36:03.000Z",
+      "author": "@business",
+      "isPopular": false,
+      "trending": false,
+      "likes": 83,
+      "commentsCount": 5,
+      "views": 26013,
+      "paragraphs": [
+        {
+          "en": "National ID numbers, bank account details or other personal information on about 300,000 people in Japan may have leaked during a hack of a government portal site, the country’s Digital Agency said. https://t.co/Y5J0kjK4Mx",
+          "ar": "National ID numbers, bank account details or other personal information on about 300,000 people in Japan may have leaked during a hack of a government portal site, the country’s Digital Agency said. https://t.co/Y5J0kjK4Mx"
+        }
+      ],
+      "image": "https://pbs.twimg.com/news_img/2136365341794091008/HEIJuiXv?format=jpg&name=orig"
+    },
+    {
+      "id": "s-2136360371380228192",
+      "category": "economy",
+      "title": {
+        "en": "أعلن الصندوق العقاري إيداع 13.02 مليار ريال في حسابات مستفيدي الدعم السكني خلال عام 2026، منها 1.1 مليار ريال خلال شهر ديسمبر.\n\nلمزيد من التفاصيل: https://t.co/jb9gpajdgg https://t.co/HxuvvpsEiU",
+        "ar": "أعلن الصندوق العقاري إيداع 13.02 مليار ريال في حسابات مستفيدي الدعم السكني خلال عام 2026، منها 1.1 مليار ريال خلال شهر ديسمبر.\n\nلمزيد من التفاصيل: https://t.co/jb9gpajdgg https://t.co/HxuvvpsEiU"
+      },
+      "summary": {
+        "en": "أعلن الصندوق العقاري إيداع 13.02 مليار ريال في حسابات مستفيدي الدعم السكني خلال عام 2026، منها 1.1 مليار ريال خلال شهر ديسمبر.\n\nلمزيد من التفاصيل: https://t.co/jb9gpajdgg https://t.co/HxuvvpsEiU",
+        "ar": "أعلن الصندوق العقاري إيداع 13.02 مليار ريال في حسابات مستفيدي الدعم السكني خلال عام 2026، منها 1.1 مليار ريال خلال شهر ديسمبر.\n\nلمزيد من التفاصيل: https://t.co/jb9gpajdgg https://t.co/HxuvvpsEiU"
+      },
+      "source": {
+        "name": "@Argaam",
+        "url": "https://x.com/Argaam/status/2136360371380228192"
+      },
+      "publishedAt": "2026-12-25T07:16:18.000Z",
+      "author": "@Argaam",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 2,
+      "views": 7176,
+      "paragraphs": [
+        {
+          "en": "أعلن الصندوق العقاري إيداع 13.02 مليار ريال في حسابات مستفيدي الدعم السكني خلال عام 2026، منها 1.1 مليار ريال خلال شهر ديسمبر.\n\nلمزيد من التفاصيل: https://t.co/jb9gpajdgg https://t.co/HxuvvpsEiU",
+          "ar": "أعلن الصندوق العقاري إيداع 13.02 مليار ريال في حسابات مستفيدي الدعم السكني خلال عام 2026، منها 1.1 مليار ريال خلال شهر ديسمبر.\n\nلمزيد من التفاصيل: https://t.co/jb9gpajdgg https://t.co/HxuvvpsEiU"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaXgb-kWoAEtxWq.png"
+    },
+    {
+      "id": "s-2136360199187583188",
+      "category": "tech",
+      "title": {
+        "en": "X opens article publishing, previously exclusive to Premium users, to all users and rolls out a redesigned viewer and editor on iOS, with Android to follow soon (@dcubbins / Digital Trends)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "X opens article publishing, previously exclusive to Premium users, to all users and rolls out a redesigned viewer and editor on iOS, with Android to follow soon (@dcubbins / Digital Trends)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "X opens article publishing, previously exclusive to Premium users, to all users and rolls out a redesigned viewer and editor on iOS, with Android to follow soon (@dcubbins / Digital Trends)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "X opens article publishing, previously exclusive to Premium users, to all users and rolls out a redesigned viewer and editor on iOS, with Android to follow soon (@dcubbins / Digital Trends)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2136360199187583188"
+      },
+      "publishedAt": "2026-12-25T07:15:37.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 2,
+      "commentsCount": 1,
+      "views": 2118,
+      "paragraphs": [
+        {
+          "en": "X opens article publishing, previously exclusive to Premium users, to all users and rolls out a redesigned viewer and editor on iOS, with Android to follow soon (@dcubbins / Digital Trends)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "X opens article publishing, previously exclusive to Premium users, to all users and rolls out a redesigned viewer and editor on iOS, with Android to follow soon (@dcubbins / Digital Trends)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2136353810398540213",
+      "category": "sports",
+      "title": {
+        "en": "Manchester United wideman Patrick Dorgu could be set for a swift return to Serie A as Roma prepare a January move for the Denmark international, according to talkSPORT ✊️\n\nThe versatile 22-year-old has struggled for consistency and fitness since joining the Red Devils nearly two years ago 🧐",
+        "ar": "Manchester United wideman Patrick Dorgu could be set for a swift return to Serie A as Roma prepare a January move for the Denmark international, according to talkSPORT ✊️\n\nThe versatile 22-year-old has struggled for consistency and fitness since joining the Red Devils nearly two years ago 🧐"
+      },
+      "summary": {
+        "en": "Manchester United wideman Patrick Dorgu could be set for a swift return to Serie A as Roma prepare a January move for the Denmark international, according to talkSPORT ✊️\n\nThe versatile 22-year-old has struggled for consistency and fitness since joining the Red Devils nearly two years ago 🧐",
+        "ar": "Manchester United wideman Patrick Dorgu could be set for a swift return to Serie A as Roma prepare a January move for the Denmark international, according to talkSPORT ✊️\n\nThe versatile 22-year-old has struggled for consistency and fitness since joining the Red Devils nearly two years ago 🧐"
+      },
+      "source": {
+        "name": "@goal",
+        "url": "https://x.com/goal/status/2136353810398540213"
+      },
+      "publishedAt": "2026-12-25T06:50:14.000Z",
+      "author": "@goal",
+      "isPopular": false,
+      "trending": false,
+      "likes": 247,
+      "commentsCount": 9,
+      "views": 34132,
+      "paragraphs": [
+        {
+          "en": "Manchester United wideman Patrick Dorgu could be set for a swift return to Serie A as Roma prepare a January move for the Denmark international, according to talkSPORT ✊️\n\nThe versatile 22-year-old has struggled for consistency and fitness since joining the Red Devils nearly two years ago 🧐",
+          "ar": "Manchester United wideman Patrick Dorgu could be set for a swift return to Serie A as Roma prepare a January move for the Denmark international, according to talkSPORT ✊️\n\nThe versatile 22-year-old has struggled for consistency and fitness since joining the Red Devils nearly two years ago 🧐"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaXadtCbsAAIqrj.jpg"
+    },
+    {
+      "id": "s-2136353322076643684",
+      "category": "ai",
+      "title": {
+        "en": "One more gift 🎁\n\nWe know this has been a big ask so now Antigravity app is localized to 30 languages and automatically syncs to your system language.\n\nAGY has grown tremendously across the world so Santa is going global!\n\nIncredibly grateful for all our users ❤️",
+        "ar": "One more gift 🎁\n\nWe know this has been a big ask so now Antigravity app is localized to 30 languages and automatically syncs to your system language.\n\nAGY has grown tremendously across the world so Santa is going global!\n\nIncredibly grateful for all our users ❤️"
+      },
+      "summary": {
+        "en": "One more gift 🎁\n\nWe know this has been a big ask so now Antigravity app is localized to 30 languages and automatically syncs to your system language.\n\nAGY has grown tremendously across the world so Santa is going global!\n\nIncredibly grateful for all our users ❤️",
+        "ar": "One more gift 🎁\n\nWe know this has been a big ask so now Antigravity app is localized to 30 languages and automatically syncs to your system language.\n\nAGY has grown tremendously across the world so Santa is going global!\n\nIncredibly grateful for all our users ❤️"
+      },
+      "source": {
+        "name": "@_mohansolo",
+        "url": "https://x.com/_mohansolo/status/2136353322076643684"
+      },
+      "publishedAt": "2026-12-25T06:48:18.000Z",
+      "author": "@_mohansolo",
+      "isPopular": false,
+      "trending": false,
+      "likes": 3388,
+      "commentsCount": 365,
+      "views": 128684,
+      "paragraphs": [
+        {
+          "en": "One more gift 🎁\n\nWe know this has been a big ask so now Antigravity app is localized to 30 languages and automatically syncs to your system language.\n\nAGY has grown tremendously across the world so Santa is going global!\n\nIncredibly grateful for all our users ❤️",
+          "ar": "One more gift 🎁\n\nWe know this has been a big ask so now Antigravity app is localized to 30 languages and automatically syncs to your system language.\n\nAGY has grown tremendously across the world so Santa is going global!\n\nIncredibly grateful for all our users ❤️"
+        }
+      ]
+    },
+    {
+      "id": "s-2136353228937658496",
+      "category": "economy",
+      "title": {
+        "en": "\"أدنوك\" توسّع أسطولها بشراء 4 ناقلات غاز عملاقة بـ525 مليون دولار https://t.co/qFoY3wQDnU",
+        "ar": "\"أدنوك\" توسّع أسطولها بشراء 4 ناقلات غاز عملاقة بـ525 مليون دولار https://t.co/qFoY3wQDnU"
+      },
+      "summary": {
+        "en": "\"أدنوك\" توسّع أسطولها بشراء 4 ناقلات غاز عملاقة بـ525 مليون دولار https://t.co/qFoY3wQDnU",
+        "ar": "\"أدنوك\" توسّع أسطولها بشراء 4 ناقلات غاز عملاقة بـ525 مليون دولار https://t.co/qFoY3wQDnU"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2136353228937658496"
+      },
+      "publishedAt": "2026-12-25T06:47:55.000Z",
+      "author": "@AsharqBusiness",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 787,
+      "paragraphs": [
+        {
+          "en": "\"أدنوك\" توسّع أسطولها بشراء 4 ناقلات غاز عملاقة بـ525 مليون دولار https://t.co/qFoY3wQDnU",
+          "ar": "\"أدنوك\" توسّع أسطولها بشراء 4 ناقلات غاز عملاقة بـ525 مليون دولار https://t.co/qFoY3wQDnU"
+        }
+      ],
+      "image": "https://pbs.twimg.com/news_img/2136353230653120512/kIVfsC-B?format=jpg&name=orig"
+    },
+    {
+      "id": "s-2136352235751715278",
+      "category": "tech",
+      "title": {
+        "en": "تعتبر الصين القيود الأمريكية الجديدة على صادرات الرقائق تهديدا لطموحاتها التكنولوجية، فيما ترى صحيفة \"الشعب اليومية\" أن ضغوط واشنطن ستنعكس عكسيا عبر تسريع الابتكار المحلي وإبعاد حلفائها عنها.\n\n- تحذيرات بكين من إجراءات مضادة قد تعيد تصعيد التوتر التجاري بين البلدين\n\nمزيد من التفاصيل في التعليقات 👇",
+        "ar": "تعتبر الصين القيود الأمريكية الجديدة على صادرات الرقائق تهديدا لطموحاتها التكنولوجية، فيما ترى صحيفة \"الشعب اليومية\" أن ضغوط واشنطن ستنعكس عكسيا عبر تسريع الابتكار المحلي وإبعاد حلفائها عنها.\n\n- تحذيرات بكين من إجراءات مضادة قد تعيد تصعيد التوتر التجاري بين البلدين\n\nمزيد من التفاصيل في التعليقات 👇"
+      },
+      "summary": {
+        "en": "تعتبر الصين القيود الأمريكية الجديدة على صادرات الرقائق تهديدا لطموحاتها التكنولوجية، فيما ترى صحيفة \"الشعب اليومية\" أن ضغوط واشنطن ستنعكس عكسيا عبر تسريع الابتكار المحلي وإبعاد حلفائها عنها.\n\n- تحذيرات بكين من إجراءات مضادة قد تعيد تصعيد التوتر التجاري بين البلدين\n\nمزيد من التفاصيل في التعليقات 👇",
+        "ar": "تعتبر الصين القيود الأمريكية الجديدة على صادرات الرقائق تهديدا لطموحاتها التكنولوجية، فيما ترى صحيفة \"الشعب اليومية\" أن ضغوط واشنطن ستنعكس عكسيا عبر تسريع الابتكار المحلي وإبعاد حلفائها عنها.\n\n- تحذيرات بكين من إجراءات مضادة قد تعيد تصعيد التوتر التجاري بين البلدين\n\nمزيد من التفاصيل في التعليقات 👇"
+      },
+      "source": {
+        "name": "@aleqtisadiah",
+        "url": "https://x.com/aleqtisadiah/status/2136352235751715278"
+      },
+      "publishedAt": "2026-12-25T06:43:59.000Z",
+      "author": "@aleqtisadiah",
+      "isPopular": false,
+      "trending": false,
+      "likes": 2,
+      "commentsCount": 1,
+      "views": 2051,
+      "paragraphs": [
+        {
+          "en": "تعتبر الصين القيود الأمريكية الجديدة على صادرات الرقائق تهديدا لطموحاتها التكنولوجية، فيما ترى صحيفة \"الشعب اليومية\" أن ضغوط واشنطن ستنعكس عكسيا عبر تسريع الابتكار المحلي وإبعاد حلفائها عنها.\n\n- تحذيرات بكين من إجراءات مضادة قد تعيد تصعيد التوتر التجاري بين البلدين\n\nمزيد من التفاصيل في التعليقات 👇",
+          "ar": "تعتبر الصين القيود الأمريكية الجديدة على صادرات الرقائق تهديدا لطموحاتها التكنولوجية، فيما ترى صحيفة \"الشعب اليومية\" أن ضغوط واشنطن ستنعكس عكسيا عبر تسريع الابتكار المحلي وإبعاد حلفائها عنها.\n\n- تحذيرات بكين من إجراءات مضادة قد تعيد تصعيد التوتر التجاري بين البلدين\n\nمزيد من التفاصيل في التعليقات 👇"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaXZCV5XAAARcS8.jpg"
+    },
+    {
+      "id": "s-2136351623790416069",
+      "category": "forwife",
+      "title": {
+        "en": "my greatest weakness is that once my heart chooses you, I naturally start doing too much.",
+        "ar": "my greatest weakness is that once my heart chooses you, I naturally start doing too much."
+      },
+      "summary": {
+        "en": "my greatest weakness is that once my heart chooses you, I naturally start doing too much.",
+        "ar": "my greatest weakness is that once my heart chooses you, I naturally start doing too much."
+      },
+      "source": {
+        "name": "@nayreeves70",
+        "url": "https://x.com/nayreeves70/status/2136351623790416069"
+      },
+      "publishedAt": "2026-12-25T06:41:33.000Z",
+      "author": "@nayreeves70",
+      "isPopular": false,
+      "trending": false,
+      "likes": 104,
+      "commentsCount": 50,
+      "views": 1004,
+      "paragraphs": [
+        {
+          "en": "my greatest weakness is that once my heart chooses you, I naturally start doing too much.",
+          "ar": "my greatest weakness is that once my heart chooses you, I naturally start doing too much."
+        }
+      ]
+    },
+    {
+      "id": "s-2136348368670445630",
+      "category": "politics",
+      "title": {
+        "en": "#الشرق_عاجل التلفزيون الإيراني: عراقجي يقول إن إعادة فتح مضيق هرمز مرهونة بوقف الهجمات الأميركية وإنهاء الحرب https://t.co/VWJTEjFrkq",
+        "ar": "#الشرق_عاجل التلفزيون الإيراني: عراقجي يقول إن إعادة فتح مضيق هرمز مرهونة بوقف الهجمات الأميركية وإنهاء الحرب https://t.co/VWJTEjFrkq"
+      },
+      "summary": {
+        "en": "#الشرق_عاجل التلفزيون الإيراني: عراقجي يقول إن إعادة فتح مضيق هرمز مرهونة بوقف الهجمات الأميركية وإنهاء الحرب https://t.co/VWJTEjFrkq",
+        "ar": "#الشرق_عاجل التلفزيون الإيراني: عراقجي يقول إن إعادة فتح مضيق هرمز مرهونة بوقف الهجمات الأميركية وإنهاء الحرب https://t.co/VWJTEjFrkq"
+      },
+      "source": {
+        "name": "@AsharqNewsBrk",
+        "url": "https://x.com/AsharqNewsBrk/status/2136348368670445630"
+      },
+      "publishedAt": "2026-12-25T06:28:37.000Z",
+      "author": "@AsharqNewsBrk",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 2720,
+      "paragraphs": [
+        {
+          "en": "#الشرق_عاجل التلفزيون الإيراني: عراقجي يقول إن إعادة فتح مضيق هرمز مرهونة بوقف الهجمات الأميركية وإنهاء الحرب https://t.co/VWJTEjFrkq",
+          "ar": "#الشرق_عاجل التلفزيون الإيراني: عراقجي يقول إن إعادة فتح مضيق هرمز مرهونة بوقف الهجمات الأميركية وإنهاء الحرب https://t.co/VWJTEjFrkq"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaXVhSkXUAAspPE.jpg"
+    },
+    {
+      "id": "s-2136341173166084160",
+      "category": "ai",
+      "title": {
+        "en": "New Google+Oxford + Caltech and other top labs paper from top labs finds that AI agents can rebuild many website pages but few of the features behind them.\n\n shows that seeing a feature work is not enough, because agents failed to rebuild 89.7% of the data-changing actions they explored.\n\nEarlier tests handed agents screenshots or a written spec. Real websites also have rules for logins, orders, and saved data, and you only find many of them by using the site.\n\nThe researchers built WebsiteBench, with 70 working copies of sites like Amazon, LinkedIn, and Notion. Each agent got 16 hours to explore a site in a browser and rebuild it without seeing the source code.\n\nClaude Opus 5.5 scored highest of 8 models, passing 26.1% of all hidden tests. It passed 71.2% of tests for single page responses, but only 21.8% of tests for multi-step actions such as saving a record.\n\nWhen you review an agent-built app, test full user actions, restart it, and check that the data is still there before you accept the work.",
+        "ar": "New Google+Oxford + Caltech and other top labs paper from top labs finds that AI agents can rebuild many website pages but few of the features behind them.\n\n shows that seeing a feature work is not enough, because agents failed to rebuild 89.7% of the data-changing actions they explored.\n\nEarlier tests handed agents screenshots or a written spec. Real websites also have rules for logins, orders, and saved data, and you only find many of them by using the site.\n\nThe researchers built WebsiteBench, with 70 working copies of sites like Amazon, LinkedIn, and Notion. Each agent got 16 hours to explore a site in a browser and rebuild it without seeing the source code.\n\nClaude Opus 5.5 scored highest of 8 models, passing 26.1% of all hidden tests. It passed 71.2% of tests for single page responses, but only 21.8% of tests for multi-step actions such as saving a record.\n\nWhen you review an agent-built app, test full user actions, restart it, and check that the data is still there before you accept the work."
+      },
+      "summary": {
+        "en": "New Google+Oxford + Caltech and other top labs paper from top labs finds that AI agents can rebuild many website pages but few of the features behind them.\n\n shows that seeing a feature work is not enough, because agents failed to rebuild 89.7% of the data-changing actions they explored.\n\nEarlier tests handed agents screenshots or a written spec. Real websites also have rules for logins, orders, and saved data, and you only find many of them by using the site.\n\nThe researchers built WebsiteBench, with 70 working copies of sites like Amazon, LinkedIn, and Notion. Each agent got 16 hours to explore a site in a browser and rebuild it without seeing the source code.\n\nClaude Opus 5.5 scored highest of 8 models, passing 26.1% of all hidden tests. It passed 71.2% of tests for single page responses, but only 21.8% of tests for multi-step actions such as saving a record.\n\nWhen you review an agent-built app, test full user actions, restart it, and check that the data is still there before you accept the work.",
+        "ar": "New Google+Oxford + Caltech and other top labs paper from top labs finds that AI agents can rebuild many website pages but few of the features behind them.\n\n shows that seeing a feature work is not enough, because agents failed to rebuild 89.7% of the data-changing actions they explored.\n\nEarlier tests handed agents screenshots or a written spec. Real websites also have rules for logins, orders, and saved data, and you only find many of them by using the site.\n\nThe researchers built WebsiteBench, with 70 working copies of sites like Amazon, LinkedIn, and Notion. Each agent got 16 hours to explore a site in a browser and rebuild it without seeing the source code.\n\nClaude Opus 5.5 scored highest of 8 models, passing 26.1% of all hidden tests. It passed 71.2% of tests for single page responses, but only 21.8% of tests for multi-step actions such as saving a record.\n\nWhen you review an agent-built app, test full user actions, restart it, and check that the data is still there before you accept the work."
+      },
+      "source": {
+        "name": "@rohanpaul_ai",
+        "url": "https://x.com/rohanpaul_ai/status/2136341173166084160"
+      },
+      "publishedAt": "2026-12-25T06:00:01.000Z",
+      "author": "@rohanpaul_ai",
+      "isPopular": false,
+      "trending": false,
+      "likes": 12,
+      "commentsCount": 15,
+      "views": 2630,
+      "paragraphs": [
+        {
+          "en": "New Google+Oxford + Caltech and other top labs paper from top labs finds that AI agents can rebuild many website pages but few of the features behind them.\n\n shows that seeing a feature work is not enough, because agents failed to rebuild 89.7% of the data-changing actions they explored.\n\nEarlier tests handed agents screenshots or a written spec. Real websites also have rules for logins, orders, and saved data, and you only find many of them by using the site.\n\nThe researchers built WebsiteBench, with 70 working copies of sites like Amazon, LinkedIn, and Notion. Each agent got 16 hours to explore a site in a browser and rebuild it without seeing the source code.\n\nClaude Opus 5.5 scored highest of 8 models, passing 26.1% of all hidden tests. It passed 71.2% of tests for single page responses, but only 21.8% of tests for multi-step actions such as saving a record.\n\nWhen you review an agent-built app, test full user actions, restart it, and check that the data is still there before you accept the work.",
+          "ar": "New Google+Oxford + Caltech and other top labs paper from top labs finds that AI agents can rebuild many website pages but few of the features behind them.\n\n shows that seeing a feature work is not enough, because agents failed to rebuild 89.7% of the data-changing actions they explored.\n\nEarlier tests handed agents screenshots or a written spec. Real websites also have rules for logins, orders, and saved data, and you only find many of them by using the site.\n\nThe researchers built WebsiteBench, with 70 working copies of sites like Amazon, LinkedIn, and Notion. Each agent got 16 hours to explore a site in a browser and rebuild it without seeing the source code.\n\nClaude Opus 5.5 scored highest of 8 models, passing 26.1% of all hidden tests. It passed 71.2% of tests for single page responses, but only 21.8% of tests for multi-step actions such as saving a record.\n\nWhen you review an agent-built app, test full user actions, restart it, and check that the data is still there before you accept the work."
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaWr0lZagAA_Ntk.jpg"
+    },
+    {
+      "id": "s-2136233307503525904",
+      "category": "ai",
+      "title": {
+        "en": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️",
+        "ar": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️"
+      },
+      "summary": {
+        "en": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️",
+        "ar": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️"
+      },
+      "source": {
+        "name": "@_mohansolo",
+        "url": "https://x.com/_mohansolo/status/2136233307503525904"
+      },
+      "publishedAt": "2026-12-24T22:51:24.000Z",
+      "author": "@_mohansolo",
+      "isPopular": false,
+      "trending": false,
+      "likes": 15120,
+      "commentsCount": 1635,
+      "views": 1094953,
+      "paragraphs": [
+        {
+          "en": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️",
+          "ar": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️"
+        }
+      ]
+    },
+    {
+      "id": "s-2136193041606353258",
+      "category": "forwife",
+      "title": {
+        "en": "you know they love you when they kiss you while you sleep>>>>>>",
+        "ar": "you know they love you when they kiss you while you sleep>>>>>>"
+      },
+      "summary": {
+        "en": "you know they love you when they kiss you while you sleep>>>>>>",
+        "ar": "you know they love you when they kiss you while you sleep>>>>>>"
+      },
+      "source": {
+        "name": "@nayreeves70",
+        "url": "https://x.com/nayreeves70/status/2136193041606353258"
+      },
+      "publishedAt": "2026-12-24T20:11:24.000Z",
+      "author": "@nayreeves70",
+      "isPopular": false,
+      "trending": false,
+      "likes": 109,
+      "commentsCount": 45,
+      "views": 1726,
+      "paragraphs": [
+        {
+          "en": "you know they love you when they kiss you while you sleep>>>>>>",
+          "ar": "you know they love you when they kiss you while you sleep>>>>>>"
+        }
+      ]
+    },
+    {
+      "id": "s-2136187395603128641",
+      "category": "saudi",
+      "title": {
+        "en": "ضمن استعدادك لأداء مناسك الحج، احجز موعدك عبر تطبيق «صحتي» لتلقّي التطعيمات؛ حفاظًا على صحتك وسلامة ضيوف الرحمن. https://t.co/HOfxP3QCyx",
+        "ar": "ضمن استعدادك لأداء مناسك الحج، احجز موعدك عبر تطبيق «صحتي» لتلقّي التطعيمات؛ حفاظًا على صحتك وسلامة ضيوف الرحمن. https://t.co/HOfxP3QCyx"
+      },
+      "summary": {
+        "en": "ضمن استعدادك لأداء مناسك الحج، احجز موعدك عبر تطبيق «صحتي» لتلقّي التطعيمات؛ حفاظًا على صحتك وسلامة ضيوف الرحمن. https://t.co/HOfxP3QCyx",
+        "ar": "ضمن استعدادك لأداء مناسك الحج، احجز موعدك عبر تطبيق «صحتي» لتلقّي التطعيمات؛ حفاظًا على صحتك وسلامة ضيوف الرحمن. https://t.co/HOfxP3QCyx"
+      },
+      "source": {
+        "name": "@SaudiMOH",
+        "url": "https://x.com/SaudiMOH/status/2136187395603128641"
+      },
+      "publishedAt": "2026-12-24T19:48:58.000Z",
+      "author": "@SaudiMOH",
+      "isPopular": false,
+      "trending": false,
+      "likes": 83,
+      "commentsCount": 17,
+      "views": 71943,
+      "paragraphs": [
+        {
+          "en": "ضمن استعدادك لأداء مناسك الحج، احجز موعدك عبر تطبيق «صحتي» لتلقّي التطعيمات؛ حفاظًا على صحتك وسلامة ضيوف الرحمن. https://t.co/HOfxP3QCyx",
+          "ar": "ضمن استعدادك لأداء مناسك الحج، احجز موعدك عبر تطبيق «صحتي» لتلقّي التطعيمات؛ حفاظًا على صحتك وسلامة ضيوف الرحمن. https://t.co/HOfxP3QCyx"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaVDGMqW0AA1hoD.jpg"
+    },
+    {
+      "id": "s-2136175072679518465",
+      "category": "saudi",
+      "title": {
+        "en": "أبرز ما تحتاجون إلى معرفته قبل التسجيل لأداء الحج من داخل المملكة، استعدادًا لموسم #حج_1448هـ.\n\n#حياكم_الله https://t.co/54rok4tl4X",
+        "ar": "أبرز ما تحتاجون إلى معرفته قبل التسجيل لأداء الحج من داخل المملكة، استعدادًا لموسم #حج_1448هـ.\n\n#حياكم_الله https://t.co/54rok4tl4X"
+      },
+      "summary": {
+        "en": "أبرز ما تحتاجون إلى معرفته قبل التسجيل لأداء الحج من داخل المملكة، استعدادًا لموسم #حج_1448هـ.\n\n#حياكم_الله https://t.co/54rok4tl4X",
+        "ar": "أبرز ما تحتاجون إلى معرفته قبل التسجيل لأداء الحج من داخل المملكة، استعدادًا لموسم #حج_1448هـ.\n\n#حياكم_الله https://t.co/54rok4tl4X"
+      },
+      "source": {
+        "name": "@HajMinistry",
+        "url": "https://x.com/HajMinistry/status/2136175072679518465"
+      },
+      "publishedAt": "2026-12-24T19:00:00.000Z",
+      "author": "@HajMinistry",
+      "isPopular": false,
+      "trending": false,
+      "likes": 48,
+      "commentsCount": 8,
+      "views": 20686,
+      "paragraphs": [
+        {
+          "en": "أبرز ما تحتاجون إلى معرفته قبل التسجيل لأداء الحج من داخل المملكة، استعدادًا لموسم #حج_1448هـ.\n\n#حياكم_الله https://t.co/54rok4tl4X",
+          "ar": "أبرز ما تحتاجون إلى معرفته قبل التسجيل لأداء الحج من داخل المملكة، استعدادًا لموسم #حج_1448هـ.\n\n#حياكم_الله https://t.co/54rok4tl4X"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaU1foYWoAAM_T2.jpg"
+    },
+    {
+      "id": "s-20261225-1300-spa-hajj-registration",
+      "category": "saudi",
+      "title": {
+        "en": "عام / وزارة الحج والعمرة تعلن بدء تسجيل بيانات الراغبين في الحج من داخل المملكة",
+        "ar": "عام / وزارة الحج والعمرة تعلن بدء تسجيل بيانات الراغبين في الحج من داخل المملكة"
+      },
+      "summary": {
+        "en": "جدة 15 رجب 1448 هـ الموافق 24 ديسمبر 2026 م واس\nأعلنت وزارة الحج والعمرة اليوم، إطلاق التسجيل للراغبين في الحج من داخل المملكة من المواطنين والمقيمين نظاميًّا، لموسم حج ١٤٤٨هـ حصريًّا عبر تطبيق نسك، وذلك على مرحلتين، تبدأ المرحلة الأولى (التهيئة وتسجيل البيانات) اليوم الخميس ١٥ رجب ١٤٤٨هـ (٢٤ ديسمبر ٢٠٢٦م)، فيما تنطلق المرحلة الثانية (إتاحة حجز الباقات) يوم الأربعاء ٢١ رجب ١٤٤٨هـ (٣٠ ديسمبر ٢٠٢٦م)، وتستمر حتى يوم ٧ ذي الحجة ١٤٤٨هـ.",
+        "ar": "جدة 15 رجب 1448 هـ الموافق 24 ديسمبر 2026 م واس\nأعلنت وزارة الحج والعمرة اليوم، إطلاق التسجيل للراغبين في الحج من داخل المملكة من المواطنين والمقيمين نظاميًّا، لموسم حج ١٤٤٨هـ حصريًّا عبر تطبيق نسك، وذلك على مرحلتين، تبدأ المرحلة الأولى (التهيئة وتسجيل البيانات) اليوم الخميس ١٥ رجب ١٤٤٨هـ (٢٤ ديسمبر ٢٠٢٦م)، فيما تنطلق المرحلة الثانية (إتاحة حجز الباقات) يوم الأربعاء ٢١ رجب ١٤٤٨هـ (٣٠ ديسمبر ٢٠٢٦م)، وتستمر حتى يوم ٧ ذي الحجة ١٤٤٨هـ."
+      },
+      "source": {
+        "name": "SPA",
+        "url": "https://www.spa.gov.sa/N2764312"
+      },
+      "publishedAt": "2026-12-24T14:22:00.000Z",
+      "author": "واس",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "جدة 15 رجب 1448 هـ الموافق 24 ديسمبر 2026 م واس",
+          "ar": "جدة 15 رجب 1448 هـ الموافق 24 ديسمبر 2026 م واس"
+        },
+        {
+          "en": "أعلنت وزارة الحج والعمرة اليوم، إطلاق التسجيل للراغبين في الحج من داخل المملكة من المواطنين والمقيمين نظاميًّا، لموسم حج ١٤٤٨هـ حصريًّا عبر تطبيق نسك، وذلك على مرحلتين، تبدأ المرحلة الأولى (التهيئة وتسجيل البيانات) اليوم الخميس ١٥ رجب ١٤٤٨هـ (٢٤ ديسمبر ٢٠٢٦م)، فيما تنطلق المرحلة الثانية (إتاحة حجز الباقات) يوم الأربعاء ٢١ رجب ١٤٤٨هـ (٣٠ ديسمبر ٢٠٢٦م)، وتستمر حتى يوم ٧ ذي الحجة ١٤٤٨هـ.",
+          "ar": "أعلنت وزارة الحج والعمرة اليوم، إطلاق التسجيل للراغبين في الحج من داخل المملكة من المواطنين والمقيمين نظاميًّا، لموسم حج ١٤٤٨هـ حصريًّا عبر تطبيق نسك، وذلك على مرحلتين، تبدأ المرحلة الأولى (التهيئة وتسجيل البيانات) اليوم الخميس ١٥ رجب ١٤٤٨هـ (٢٤ ديسمبر ٢٠٢٦م)، فيما تنطلق المرحلة الثانية (إتاحة حجز الباقات) يوم الأربعاء ٢١ رجب ١٤٤٨هـ (٣٠ ديسمبر ٢٠٢٦م)، وتستمر حتى يوم ٧ ذي الحجة ١٤٤٨هـ."
+        },
+        {
+          "en": "وأكدت الوزارة أن تسجيل البيانات لا يعني حجز الباقة أو ضمان مقعد للحج، موضحة أن الأولوية في أداء الحج ستكون لمن لم يسبق له أداء الفريضة، على أن يتاح التسجيل لمن لم يؤدِّ الحج خلال السنوات الخمس الماضية في ٢٥ شوال ١٤٤٨هـ متى ما كان مستوفيًا لجميع الشروط الأخرى وبحسب توفر المقاعد، ويُستثنى من ذلك المحرم، مضيفة أنه يُشترط لأداء الحج سريان الهوية الوطنية أو الإقامة حتى نهاية شهر ذي الحجة، مع مضيّ سنة على صدور الإقامة للمقيمين، وألا يقل عمر المتقدم عن ١٥ عامًا ميلاديًا، والالتزام بالاشتراطات الصحية واللقاحات التي تعلنها وزارة الصحة، مع إمكانية تقديم طلبات الاستثناء للفئة العمرية أو المحرم وفق الضوابط المعتمدة.",
+          "ar": "وأكدت الوزارة أن تسجيل البيانات لا يعني حجز الباقة أو ضمان مقعد للحج، موضحة أن الأولوية في أداء الحج ستكون لمن لم يسبق له أداء الفريضة، على أن يتاح التسجيل لمن لم يؤدِّ الحج خلال السنوات الخمس الماضية في ٢٥ شوال ١٤٤٨هـ متى ما كان مستوفيًا لجميع الشروط الأخرى وبحسب توفر المقاعد، ويُستثنى من ذلك المحرم، مضيفة أنه يُشترط لأداء الحج سريان الهوية الوطنية أو الإقامة حتى نهاية شهر ذي الحجة، مع مضيّ سنة على صدور الإقامة للمقيمين، وألا يقل عمر المتقدم عن ١٥ عامًا ميلاديًا، والالتزام بالاشتراطات الصحية واللقاحات التي تعلنها وزارة الصحة، مع إمكانية تقديم طلبات الاستثناء للفئة العمرية أو المحرم وفق الضوابط المعتمدة."
+        },
+        {
+          "en": "ونوهت الوزارة بأن التعاقد على خدمات الحج يتم من خلال الشركات المرخص لها والمدرجة في تطبيق نسك فقط، على أن يكون التسجيل من خلال الحاج نفسه، محذرة من التعامل مع أي حملات أو شركات غير مرخصة أو روابط غير رسمية.",
+          "ar": "ونوهت الوزارة بأن التعاقد على خدمات الحج يتم من خلال الشركات المرخص لها والمدرجة في تطبيق نسك فقط، على أن يكون التسجيل من خلال الحاج نفسه، محذرة من التعامل مع أي حملات أو شركات غير مرخصة أو روابط غير رسمية."
+        },
+        {
+          "en": "وأشارت الوزارة إلى أن سداد مستحقات الحجز يتم إلكترونيًّا عبر نظام «سداد» وفق مهلة محددة، وأن إلغاء الحجز واسترداد المبالغ يخضعان لسياسة تنظيمية معتمدة ويتمّان من خلال تطبيق نسك.",
+          "ar": "وأشارت الوزارة إلى أن سداد مستحقات الحجز يتم إلكترونيًّا عبر نظام «سداد» وفق مهلة محددة، وأن إلغاء الحجز واسترداد المبالغ يخضعان لسياسة تنظيمية معتمدة ويتمّان من خلال تطبيق نسك."
+        },
+        {
+          "en": "وأوضحت الوزارة أنه جرى في هذا العام استحداث نقاط تجمع للحجاج في مكة المكرمة والمدينة المنورة وجدة والطائف، مشددة على أن قيمة الباقة لا تشمل تكلفة الوصول إلى هذه النقاط، مع إمكانية إضافة خدمة الوصول من مكان إقامة الحاج إلى مكان التجمع عبر الطيران باعتبارها خدمة إضافية غير مشمولة بقيمة الباقة.",
+          "ar": "وأوضحت الوزارة أنه جرى في هذا العام استحداث نقاط تجمع للحجاج في مكة المكرمة والمدينة المنورة وجدة والطائف، مشددة على أن قيمة الباقة لا تشمل تكلفة الوصول إلى هذه النقاط، مع إمكانية إضافة خدمة الوصول من مكان إقامة الحاج إلى مكان التجمع عبر الطيران باعتبارها خدمة إضافية غير مشمولة بقيمة الباقة."
+        },
+        {
+          "en": "ودعت الوزارة الراغبين في أداء الفريضة من المواطنين والمقيمين النظاميين إلى المبادرة بالتسجيل عبر تطبيق نسك من خلال الرابط: <a href=\"http://onelink.to/nusuk\" target=\"_blank\" style=\"color:#0000c0\" title=\"\">http://onelink.to/nusuk</a>، وللاستفسار التواصل على الرقم ١٩٦٦.",
+          "ar": "ودعت الوزارة الراغبين في أداء الفريضة من المواطنين والمقيمين النظاميين إلى المبادرة بالتسجيل عبر تطبيق نسك من خلال الرابط: <a href=\"http://onelink.to/nusuk\" target=\"_blank\" style=\"color:#0000c0\" title=\"\">http://onelink.to/nusuk</a>، وللاستفسار التواصل على الرقم ١٩٦٦."
+        },
+        {
+          "en": "وأكدت الوزارة استمرارها في تطوير منظومة الحج وفق توجيهات القيادة الرشيدة -حفظها الله- عبر تعزيز التحول الرقمي وتحسين تجربة الحاج منذ التسجيل وحتى أداء النسك، بما يحقق مستهدفات برنامج خدمة ضيوف الرحمن المنبثق من رؤية السعودية ٢٠٣٠.",
+          "ar": "وأكدت الوزارة استمرارها في تطوير منظومة الحج وفق توجيهات القيادة الرشيدة -حفظها الله- عبر تعزيز التحول الرقمي وتحسين تجربة الحاج منذ التسجيل وحتى أداء النسك، بما يحقق مستهدفات برنامج خدمة ضيوف الرحمن المنبثق من رؤية السعودية ٢٠٣٠."
+        },
+        {
+          "en": "// انتهى //",
+          "ar": "// انتهى //"
+        },
+        {
+          "en": "17:22 ت مـ",
+          "ar": "17:22 ت مـ"
+        },
+        {
+          "en": "0135",
+          "ar": "0135"
+        }
+      ],
+      "image": "https://portalcdn.spa.gov.sa/backend/original/202612/F11538984.jpg"
+    },
+    {
+      "id": "s-2135950609862037546",
+      "category": "ai",
+      "title": {
+        "en": "Great work from @XunzhuoLiu and @SemanticRouter on MOBIUS-1!\n\nOne input read answers multiple core questions with calibrated probabilities. New capabilities get their own adapters and heads, so adding extraction or verification leaves the core’s answers unchanged.\n\nTrained on @AMD Instinct, with Apache-2.0 weights on @huggingface.",
+        "ar": "Great work from @XunzhuoLiu and @SemanticRouter on MOBIUS-1!\n\nOne input read answers multiple core questions with calibrated probabilities. New capabilities get their own adapters and heads, so adding extraction or verification leaves the core’s answers unchanged.\n\nTrained on @AMD Instinct, with Apache-2.0 weights on @huggingface."
+      },
+      "summary": {
+        "en": "Great work from @XunzhuoLiu and @SemanticRouter on MOBIUS-1!\n\nOne input read answers multiple core questions with calibrated probabilities. New capabilities get their own adapters and heads, so adding extraction or verification leaves the core’s answers unchanged.\n\nTrained on @AMD Instinct, with Apache-2.0 weights on @huggingface.",
+        "ar": "Great work from @XunzhuoLiu and @SemanticRouter on MOBIUS-1!\n\nOne input read answers multiple core questions with calibrated probabilities. New capabilities get their own adapters and heads, so adding extraction or verification leaves the core’s answers unchanged.\n\nTrained on @AMD Instinct, with Apache-2.0 weights on @huggingface."
+      },
+      "source": {
+        "name": "@vllm_project",
+        "url": "https://x.com/vllm_project/status/2135950609862037546"
+      },
+      "publishedAt": "2026-12-24T04:08:04.000Z",
+      "author": "@vllm_project",
+      "isPopular": false,
+      "trending": false,
+      "likes": 45,
+      "commentsCount": 8,
+      "views": 3673,
+      "paragraphs": [
+        {
+          "en": "Great work from @XunzhuoLiu and @SemanticRouter on MOBIUS-1!\n\nOne input read answers multiple core questions with calibrated probabilities. New capabilities get their own adapters and heads, so adding extraction or verification leaves the core’s answers unchanged.\n\nTrained on @AMD Instinct, with Apache-2.0 weights on @huggingface.",
+          "ar": "Great work from @XunzhuoLiu and @SemanticRouter on MOBIUS-1!\n\nOne input read answers multiple core questions with calibrated probabilities. New capabilities get their own adapters and heads, so adding extraction or verification leaves the core’s answers unchanged.\n\nTrained on @AMD Instinct, with Apache-2.0 weights on @huggingface."
+        }
+      ]
+    },
     {
       "id": "s-2136338909424394488",
       "category": "politics",
