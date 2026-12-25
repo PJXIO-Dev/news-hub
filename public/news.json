@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-25T16:00:00+03:00",
+  "lastUpdated": "2026-12-25T20:00:00+03:00",
   "alerts": [
+    {
+      "id": "alert-2136497463578230938",
+      "title": {
+        "en": "عاجل:\n\nالكويت تعلن تعرضها أمس الخميس لاعتداءات بطائرات مسيّرة انطلقت من الأراضي العراقية.",
+        "ar": "عاجل:\n\nالكويت تعلن تعرضها أمس الخميس لاعتداءات بطائرات مسيّرة انطلقت من الأراضي العراقية."
+      },
+      "publishedAt": "2026-12-25T16:21:04.000Z"
+    },
+    {
+      "id": "alert-2136477753419461069",
+      "title": {
+        "en": "عاجل | هيئة التجارة البحرية البريطانية: ناقلة استهدفت بمقذوف مجهول قبالة الجبيل بالسعودية أدى إلى اندلاع حريق",
+        "ar": "عاجل | هيئة التجارة البحرية البريطانية: ناقلة استهدفت بمقذوف مجهول قبالة الجبيل بالسعودية أدى إلى اندلاع حريق"
+      },
+      "publishedAt": "2026-12-25T15:02:44.000Z"
+    },
     {
       "id": "alert-2136440592607391849",
       "title": {
@@ -139,6 +155,1025 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-2136505503110824424",
+      "category": "tech",
+      "title": {
+        "en": "‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks https://t.co/BWx4jlAW0U",
+        "ar": "‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks https://t.co/BWx4jlAW0U"
+      },
+      "summary": {
+        "en": "‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks https://t.co/BWx4jlAW0U",
+        "ar": "‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks https://t.co/BWx4jlAW0U"
+      },
+      "source": {
+        "name": "@FT",
+        "url": "https://x.com/FT/status/2136505503110824424"
+      },
+      "publishedAt": "2026-12-25T16:53:00.000Z",
+      "author": "@FT",
+      "isPopular": false,
+      "trending": false,
+      "likes": 4,
+      "commentsCount": 3,
+      "views": 6422,
+      "paragraphs": [
+        {
+          "en": "‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks https://t.co/BWx4jlAW0U",
+          "ar": "‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks https://t.co/BWx4jlAW0U"
+        }
+      ],
+      "image": "https://pbs.twimg.com/news_img/2136505505971380224/bDeIPHaN?format=jpg&name=orig"
+    },
+    {
+      "id": "s-2136503517342797925",
+      "category": "tech",
+      "title": {
+        "en": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says https://t.co/DnBNahSYTJ",
+        "ar": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says https://t.co/DnBNahSYTJ"
+      },
+      "summary": {
+        "en": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says https://t.co/DnBNahSYTJ",
+        "ar": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says https://t.co/DnBNahSYTJ"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2136503517342797925"
+      },
+      "publishedAt": "2026-12-25T16:45:07.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 7,
+      "commentsCount": 1,
+      "views": 20370,
+      "paragraphs": [
+        {
+          "en": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says https://t.co/DnBNahSYTJ",
+          "ar": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says https://t.co/DnBNahSYTJ"
+        }
+      ],
+      "image": "https://pbs.twimg.com/news_img/2136503518840143872/_AilLWfr?format=jpg&name=orig"
+    },
+    {
+      "id": "s-2136502518553198731",
+      "category": "economy",
+      "title": {
+        "en": "على مساحة 5.6 مليون متر مربع، يتشكل «وسط جدة» كوجهة بحرية متكاملة، تضم أول دار أوبرا في السعودية، ومنتجع «أتلانتس»، ومدينة ترفيهية، واستادًا رياضيًا لاستضافة مباريات كأس العالم 2034\n\n@Basem_Bawazeer \n\nمزيد من التفاصيل في التعليقات 👇 https://t.co/WWSHf8cBXX",
+        "ar": "على مساحة 5.6 مليون متر مربع، يتشكل «وسط جدة» كوجهة بحرية متكاملة، تضم أول دار أوبرا في السعودية، ومنتجع «أتلانتس»، ومدينة ترفيهية، واستادًا رياضيًا لاستضافة مباريات كأس العالم 2034\n\n@Basem_Bawazeer \n\nمزيد من التفاصيل في التعليقات 👇 https://t.co/WWSHf8cBXX"
+      },
+      "summary": {
+        "en": "على مساحة 5.6 مليون متر مربع، يتشكل «وسط جدة» كوجهة بحرية متكاملة، تضم أول دار أوبرا في السعودية، ومنتجع «أتلانتس»، ومدينة ترفيهية، واستادًا رياضيًا لاستضافة مباريات كأس العالم 2034\n\n@Basem_Bawazeer \n\nمزيد من التفاصيل في التعليقات 👇 https://t.co/WWSHf8cBXX",
+        "ar": "على مساحة 5.6 مليون متر مربع، يتشكل «وسط جدة» كوجهة بحرية متكاملة، تضم أول دار أوبرا في السعودية، ومنتجع «أتلانتس»، ومدينة ترفيهية، واستادًا رياضيًا لاستضافة مباريات كأس العالم 2034\n\n@Basem_Bawazeer \n\nمزيد من التفاصيل في التعليقات 👇 https://t.co/WWSHf8cBXX"
+      },
+      "source": {
+        "name": "@aleqtisadiah",
+        "url": "https://x.com/aleqtisadiah/status/2136502518553198731"
+      },
+      "publishedAt": "2026-12-25T16:41:09.000Z",
+      "author": "@aleqtisadiah",
+      "isPopular": false,
+      "trending": false,
+      "likes": 4,
+      "commentsCount": 1,
+      "views": 1492,
+      "paragraphs": [
+        {
+          "en": "على مساحة 5.6 مليون متر مربع، يتشكل «وسط جدة» كوجهة بحرية متكاملة، تضم أول دار أوبرا في السعودية، ومنتجع «أتلانتس»، ومدينة ترفيهية، واستادًا رياضيًا لاستضافة مباريات كأس العالم 2034\n\n@Basem_Bawazeer \n\nمزيد من التفاصيل في التعليقات 👇 https://t.co/WWSHf8cBXX",
+          "ar": "على مساحة 5.6 مليون متر مربع، يتشكل «وسط جدة» كوجهة بحرية متكاملة، تضم أول دار أوبرا في السعودية، ومنتجع «أتلانتس»، ومدينة ترفيهية، واستادًا رياضيًا لاستضافة مباريات كأس العالم 2034\n\n@Basem_Bawazeer \n\nمزيد من التفاصيل في التعليقات 👇 https://t.co/WWSHf8cBXX"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136502425049571329/img/wLmso6zlr5-aMWK4.jpg",
+      "video": "https://video.twimg.com/amplify_video/2136502425049571329/vid/avc1/720x1280/1l6E3uA_lyV52NeE.mp4?tag=16"
+    },
+    {
+      "id": "s-2136501569889653057",
+      "category": "politics",
+      "title": {
+        "en": "الدعم السريع يقول إنه سيطر على القلابات بالقضارف والجيش السوداني يؤكد أنه طرده من هناك #العربية_عاجل",
+        "ar": "الدعم السريع يقول إنه سيطر على القلابات بالقضارف والجيش السوداني يؤكد أنه طرده من هناك #العربية_عاجل"
+      },
+      "summary": {
+        "en": "الدعم السريع يقول إنه سيطر على القلابات بالقضارف والجيش السوداني يؤكد أنه طرده من هناك #العربية_عاجل",
+        "ar": "الدعم السريع يقول إنه سيطر على القلابات بالقضارف والجيش السوداني يؤكد أنه طرده من هناك #العربية_عاجل"
+      },
+      "source": {
+        "name": "@AlArabiya_Brk",
+        "url": "https://x.com/AlArabiya_Brk/status/2136501569889653057"
+      },
+      "publishedAt": "2026-12-25T16:37:23.000Z",
+      "author": "@AlArabiya_Brk",
+      "isPopular": false,
+      "trending": false,
+      "likes": 30,
+      "commentsCount": 1,
+      "views": 10967,
+      "paragraphs": [
+        {
+          "en": "الدعم السريع يقول إنه سيطر على القلابات بالقضارف والجيش السوداني يؤكد أنه طرده من هناك #العربية_عاجل",
+          "ar": "الدعم السريع يقول إنه سيطر على القلابات بالقضارف والجيش السوداني يؤكد أنه طرده من هناك #العربية_عاجل"
+        }
+      ]
+    },
+    {
+      "id": "s-2136501430966005926",
+      "category": "politics",
+      "title": {
+        "en": "الكويت: ندين الاعتداءات التي شنتها فصائل ومليشيات عراقية مسلحة ضد البلاد بمسيرات.. ونحث الحكومة العراقية على اتخاذ الإجراءات اللازمة لوقف الاعتداءات\n \n======\n\nالكويت: \n\n🔴 ندين الاعتداءات التي شنتها فصائل ومليشيات عراقية مسلحة ضد البلاد مساء أمس بمسيرات.\n\n🔴 الاعتداءات من أراضي العراق تشكل تصعيدا خطيرا يقوض أمن واستقرار المنطقة. \n\n🔴 نثني على جهود رئيس وزراء العراق لتعزيز سلطة الدولة وحصر السلاح بيدها.\n \n🔴 نحث الحكومة العراقية على اتخاذ الإجراءات اللازمة لوقف هذه الاعتداءات ومنع تكرارها.\n\n🔴 نحث الحكومة العراقية على ضمان عدم استخدام أراضيها منطلقا لأعمال عدائية ضد الكويت.\n\n#العربية",
+        "ar": "الكويت: ندين الاعتداءات التي شنتها فصائل ومليشيات عراقية مسلحة ضد البلاد بمسيرات.. ونحث الحكومة العراقية على اتخاذ الإجراءات اللازمة لوقف الاعتداءات\n \n======\n\nالكويت: \n\n🔴 ندين الاعتداءات التي شنتها فصائل ومليشيات عراقية مسلحة ضد البلاد مساء أمس بمسيرات.\n\n🔴 الاعتداءات من أراضي العراق تشكل تصعيدا خطيرا يقوض أمن واستقرار المنطقة. \n\n🔴 نثني على جهود رئيس وزراء العراق لتعزيز سلطة الدولة وحصر السلاح بيدها.\n \n🔴 نحث الحكومة العراقية على اتخاذ الإجراءات اللازمة لوقف هذه الاعتداءات ومنع تكرارها.\n\n🔴 نحث الحكومة العراقية على ضمان عدم استخدام أراضيها منطلقا لأعمال عدائية ضد الكويت.\n\n#العربية"
+      },
+      "summary": {
+        "en": "الكويت: ندين الاعتداءات التي شنتها فصائل ومليشيات عراقية مسلحة ضد البلاد بمسيرات.. ونحث الحكومة العراقية على اتخاذ الإجراءات اللازمة لوقف الاعتداءات\n \n======\n\nالكويت: \n\n🔴 ندين الاعتداءات التي شنتها فصائل ومليشيات عراقية مسلحة ضد البلاد مساء أمس بمسيرات.\n\n🔴 الاعتداءات من أراضي العراق تشكل تصعيدا خطيرا يقوض أمن واستقرار المنطقة. \n\n🔴 نثني على جهود رئيس وزراء العراق لتعزيز سلطة الدولة وحصر السلاح بيدها.\n \n🔴 نحث الحكومة العراقية على اتخاذ الإجراءات اللازمة لوقف هذه الاعتداءات ومنع تكرارها.\n\n🔴 نحث الحكومة العراقية على ضمان عدم استخدام أراضيها منطلقا لأعمال عدائية ضد الكويت.\n\n#العربية",
+        "ar": "الكويت: ندين الاعتداءات التي شنتها فصائل ومليشيات عراقية مسلحة ضد البلاد بمسيرات.. ونحث الحكومة العراقية على اتخاذ الإجراءات اللازمة لوقف الاعتداءات\n \n======\n\nالكويت: \n\n🔴 ندين الاعتداءات التي شنتها فصائل ومليشيات عراقية مسلحة ضد البلاد مساء أمس بمسيرات.\n\n🔴 الاعتداءات من أراضي العراق تشكل تصعيدا خطيرا يقوض أمن واستقرار المنطقة. \n\n🔴 نثني على جهود رئيس وزراء العراق لتعزيز سلطة الدولة وحصر السلاح بيدها.\n \n🔴 نحث الحكومة العراقية على اتخاذ الإجراءات اللازمة لوقف هذه الاعتداءات ومنع تكرارها.\n\n🔴 نحث الحكومة العراقية على ضمان عدم استخدام أراضيها منطلقا لأعمال عدائية ضد الكويت.\n\n#العربية"
+      },
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2136501430966005926"
+      },
+      "publishedAt": "2026-12-25T16:36:50.000Z",
+      "author": "@AlArabiya",
+      "isPopular": false,
+      "trending": false,
+      "likes": 2,
+      "commentsCount": 0,
+      "views": 5464,
+      "paragraphs": [
+        {
+          "en": "الكويت: ندين الاعتداءات التي شنتها فصائل ومليشيات عراقية مسلحة ضد البلاد بمسيرات.. ونحث الحكومة العراقية على اتخاذ الإجراءات اللازمة لوقف الاعتداءات\n \n======\n\nالكويت: \n\n🔴 ندين الاعتداءات التي شنتها فصائل ومليشيات عراقية مسلحة ضد البلاد مساء أمس بمسيرات.\n\n🔴 الاعتداءات من أراضي العراق تشكل تصعيدا خطيرا يقوض أمن واستقرار المنطقة. \n\n🔴 نثني على جهود رئيس وزراء العراق لتعزيز سلطة الدولة وحصر السلاح بيدها.\n \n🔴 نحث الحكومة العراقية على اتخاذ الإجراءات اللازمة لوقف هذه الاعتداءات ومنع تكرارها.\n\n🔴 نحث الحكومة العراقية على ضمان عدم استخدام أراضيها منطلقا لأعمال عدائية ضد الكويت.\n\n#العربية",
+          "ar": "الكويت: ندين الاعتداءات التي شنتها فصائل ومليشيات عراقية مسلحة ضد البلاد بمسيرات.. ونحث الحكومة العراقية على اتخاذ الإجراءات اللازمة لوقف الاعتداءات\n \n======\n\nالكويت: \n\n🔴 ندين الاعتداءات التي شنتها فصائل ومليشيات عراقية مسلحة ضد البلاد مساء أمس بمسيرات.\n\n🔴 الاعتداءات من أراضي العراق تشكل تصعيدا خطيرا يقوض أمن واستقرار المنطقة. \n\n🔴 نثني على جهود رئيس وزراء العراق لتعزيز سلطة الدولة وحصر السلاح بيدها.\n \n🔴 نحث الحكومة العراقية على اتخاذ الإجراءات اللازمة لوقف هذه الاعتداءات ومنع تكرارها.\n\n🔴 نحث الحكومة العراقية على ضمان عدم استخدام أراضيها منطلقا لأعمال عدائية ضد الكويت.\n\n#العربية"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaZgt9WW0AAFDYE.jpg"
+    },
+    {
+      "id": "s-2136496891210674659",
+      "category": "economy",
+      "title": {
+        "en": "🔸 مؤشر أسهم أشباه الموصلات في وول ستريت يشهد هذا العام 33 جلسة تداول شهدت تحركات بنسبة لا تقل عن 5% صعودًا أو هبوطًا، وهو أعلى عدد منذ عام 2002\n\n🔸 هذا يعادل أكثر من ثلاثة أمثال عدد الجلسات التي شهدت هذا التحرك في عام 2025، بحسب The Kobeissi Letter\n\n🔸 وبالمقارنة، سجّل المؤشر 64 و66 جلسة من هذا النوع في عامي 2000 و2001، على التوالي، خلال انفجار فقاعة الدوت كوم\n\n🔸 حتى الآن في عام 2026، سجّل المؤشر 18 جلسة ارتفعت فيها أسهمه بنسبة لا تقل عن 5%، و15 جلسة انخفضت فيها بنسبة لا تقل عن 5%\n\n🔸 كما شهد المؤشر هذا العام أربع جلسات تداول تحرك فيها بنسبة لا تقل عن 10% صعودًا أو هبوطًا",
+        "ar": "🔸 مؤشر أسهم أشباه الموصلات في وول ستريت يشهد هذا العام 33 جلسة تداول شهدت تحركات بنسبة لا تقل عن 5% صعودًا أو هبوطًا، وهو أعلى عدد منذ عام 2002\n\n🔸 هذا يعادل أكثر من ثلاثة أمثال عدد الجلسات التي شهدت هذا التحرك في عام 2025، بحسب The Kobeissi Letter\n\n🔸 وبالمقارنة، سجّل المؤشر 64 و66 جلسة من هذا النوع في عامي 2000 و2001، على التوالي، خلال انفجار فقاعة الدوت كوم\n\n🔸 حتى الآن في عام 2026، سجّل المؤشر 18 جلسة ارتفعت فيها أسهمه بنسبة لا تقل عن 5%، و15 جلسة انخفضت فيها بنسبة لا تقل عن 5%\n\n🔸 كما شهد المؤشر هذا العام أربع جلسات تداول تحرك فيها بنسبة لا تقل عن 10% صعودًا أو هبوطًا"
+      },
+      "summary": {
+        "en": "🔸 مؤشر أسهم أشباه الموصلات في وول ستريت يشهد هذا العام 33 جلسة تداول شهدت تحركات بنسبة لا تقل عن 5% صعودًا أو هبوطًا، وهو أعلى عدد منذ عام 2002\n\n🔸 هذا يعادل أكثر من ثلاثة أمثال عدد الجلسات التي شهدت هذا التحرك في عام 2025، بحسب The Kobeissi Letter\n\n🔸 وبالمقارنة، سجّل المؤشر 64 و66 جلسة من هذا النوع في عامي 2000 و2001، على التوالي، خلال انفجار فقاعة الدوت كوم\n\n🔸 حتى الآن في عام 2026، سجّل المؤشر 18 جلسة ارتفعت فيها أسهمه بنسبة لا تقل عن 5%، و15 جلسة انخفضت فيها بنسبة لا تقل عن 5%\n\n🔸 كما شهد المؤشر هذا العام أربع جلسات تداول تحرك فيها بنسبة لا تقل عن 10% صعودًا أو هبوطًا",
+        "ar": "🔸 مؤشر أسهم أشباه الموصلات في وول ستريت يشهد هذا العام 33 جلسة تداول شهدت تحركات بنسبة لا تقل عن 5% صعودًا أو هبوطًا، وهو أعلى عدد منذ عام 2002\n\n🔸 هذا يعادل أكثر من ثلاثة أمثال عدد الجلسات التي شهدت هذا التحرك في عام 2025، بحسب The Kobeissi Letter\n\n🔸 وبالمقارنة، سجّل المؤشر 64 و66 جلسة من هذا النوع في عامي 2000 و2001، على التوالي، خلال انفجار فقاعة الدوت كوم\n\n🔸 حتى الآن في عام 2026، سجّل المؤشر 18 جلسة ارتفعت فيها أسهمه بنسبة لا تقل عن 5%، و15 جلسة انخفضت فيها بنسبة لا تقل عن 5%\n\n🔸 كما شهد المؤشر هذا العام أربع جلسات تداول تحرك فيها بنسبة لا تقل عن 10% صعودًا أو هبوطًا"
+      },
+      "source": {
+        "name": "@CNBCArabia",
+        "url": "https://x.com/CNBCArabia/status/2136496891210674659"
+      },
+      "publishedAt": "2026-12-25T16:18:47.000Z",
+      "author": "@CNBCArabia",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 2648,
+      "paragraphs": [
+        {
+          "en": "🔸 مؤشر أسهم أشباه الموصلات في وول ستريت يشهد هذا العام 33 جلسة تداول شهدت تحركات بنسبة لا تقل عن 5% صعودًا أو هبوطًا، وهو أعلى عدد منذ عام 2002\n\n🔸 هذا يعادل أكثر من ثلاثة أمثال عدد الجلسات التي شهدت هذا التحرك في عام 2025، بحسب The Kobeissi Letter\n\n🔸 وبالمقارنة، سجّل المؤشر 64 و66 جلسة من هذا النوع في عامي 2000 و2001، على التوالي، خلال انفجار فقاعة الدوت كوم\n\n🔸 حتى الآن في عام 2026، سجّل المؤشر 18 جلسة ارتفعت فيها أسهمه بنسبة لا تقل عن 5%، و15 جلسة انخفضت فيها بنسبة لا تقل عن 5%\n\n🔸 كما شهد المؤشر هذا العام أربع جلسات تداول تحرك فيها بنسبة لا تقل عن 10% صعودًا أو هبوطًا",
+          "ar": "🔸 مؤشر أسهم أشباه الموصلات في وول ستريت يشهد هذا العام 33 جلسة تداول شهدت تحركات بنسبة لا تقل عن 5% صعودًا أو هبوطًا، وهو أعلى عدد منذ عام 2002\n\n🔸 هذا يعادل أكثر من ثلاثة أمثال عدد الجلسات التي شهدت هذا التحرك في عام 2025، بحسب The Kobeissi Letter\n\n🔸 وبالمقارنة، سجّل المؤشر 64 و66 جلسة من هذا النوع في عامي 2000 و2001، على التوالي، خلال انفجار فقاعة الدوت كوم\n\n🔸 حتى الآن في عام 2026، سجّل المؤشر 18 جلسة ارتفعت فيها أسهمه بنسبة لا تقل عن 5%، و15 جلسة انخفضت فيها بنسبة لا تقل عن 5%\n\n🔸 كما شهد المؤشر هذا العام أربع جلسات تداول تحرك فيها بنسبة لا تقل عن 10% صعودًا أو هبوطًا"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaZcmXrXIAAHw1i.jpg"
+    },
+    {
+      "id": "s-2136496028560076968",
+      "category": "forwife",
+      "title": {
+        "en": "dream  https://t.co/OLexWsvDqw",
+        "ar": "dream  https://t.co/OLexWsvDqw"
+      },
+      "summary": {
+        "en": "dream  https://t.co/OLexWsvDqw",
+        "ar": "dream  https://t.co/OLexWsvDqw"
+      },
+      "source": {
+        "name": "@aureevielle",
+        "url": "https://x.com/aureevielle/status/2136496028560076968"
+      },
+      "publishedAt": "2026-12-25T16:15:22.000Z",
+      "author": "@aureevielle",
+      "isPopular": false,
+      "trending": false,
+      "likes": 11,
+      "commentsCount": 0,
+      "views": 441,
+      "paragraphs": [
+        {
+          "en": "dream  https://t.co/OLexWsvDqw",
+          "ar": "dream  https://t.co/OLexWsvDqw"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135806720316207104/img/D1C5m1Fwvkp1vTz5.jpg",
+      "video": "https://video.twimg.com/amplify_video/2135806720316207104/vid/avc1/638x360/ZYGohmYAu0OY1XFS.mp4"
+    },
+    {
+      "id": "s-2136491003419017600",
+      "category": "tech",
+      "title": {
+        "en": "‼️ Adminer just patched a critical 9.8-rated RCE flaw that lets attackers execute code without logging in.\n\nThe catch? Its official Docker image (100M+ pulls) still ships a vulnerable version.\n\nEven strong passwords won't protect you.\n\nCheck your exposure: https://t.co/S9EpKiL2uM https://t.co/2hsomeHNCt",
+        "ar": "‼️ Adminer just patched a critical 9.8-rated RCE flaw that lets attackers execute code without logging in.\n\nThe catch? Its official Docker image (100M+ pulls) still ships a vulnerable version.\n\nEven strong passwords won't protect you.\n\nCheck your exposure: https://t.co/S9EpKiL2uM https://t.co/2hsomeHNCt"
+      },
+      "summary": {
+        "en": "‼️ Adminer just patched a critical 9.8-rated RCE flaw that lets attackers execute code without logging in.\n\nThe catch? Its official Docker image (100M+ pulls) still ships a vulnerable version.\n\nEven strong passwords won't protect you.\n\nCheck your exposure: https://t.co/S9EpKiL2uM https://t.co/2hsomeHNCt",
+        "ar": "‼️ Adminer just patched a critical 9.8-rated RCE flaw that lets attackers execute code without logging in.\n\nThe catch? Its official Docker image (100M+ pulls) still ships a vulnerable version.\n\nEven strong passwords won't protect you.\n\nCheck your exposure: https://t.co/S9EpKiL2uM https://t.co/2hsomeHNCt"
+      },
+      "source": {
+        "name": "@TheHackersNews",
+        "url": "https://x.com/TheHackersNews/status/2136491003419017600"
+      },
+      "publishedAt": "2026-12-25T15:55:23.000Z",
+      "author": "@TheHackersNews",
+      "isPopular": false,
+      "trending": false,
+      "likes": 42,
+      "commentsCount": 10,
+      "views": 12292,
+      "paragraphs": [
+        {
+          "en": "‼️ Adminer just patched a critical 9.8-rated RCE flaw that lets attackers execute code without logging in.\n\nThe catch? Its official Docker image (100M+ pulls) still ships a vulnerable version.\n\nEven strong passwords won't protect you.\n\nCheck your exposure: https://t.co/S9EpKiL2uM https://t.co/2hsomeHNCt",
+          "ar": "‼️ Adminer just patched a critical 9.8-rated RCE flaw that lets attackers execute code without logging in.\n\nThe catch? Its official Docker image (100M+ pulls) still ships a vulnerable version.\n\nEven strong passwords won't protect you.\n\nCheck your exposure: https://t.co/S9EpKiL2uM https://t.co/2hsomeHNCt"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaZXPNyb0AEVmhW.jpg"
+    },
+    {
+      "id": "s-2136487154658226394",
+      "category": "politics",
+      "title": {
+        "en": "Finland says object it shot down was likely to have been a Russian cruise missile https://t.co/vOr8AxUxKc",
+        "ar": "Finland says object it shot down was likely to have been a Russian cruise missile https://t.co/vOr8AxUxKc"
+      },
+      "summary": {
+        "en": "Finland says object it shot down was likely to have been a Russian cruise missile https://t.co/vOr8AxUxKc",
+        "ar": "Finland says object it shot down was likely to have been a Russian cruise missile https://t.co/vOr8AxUxKc"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2136487154658226394"
+      },
+      "publishedAt": "2026-12-25T15:40:06.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 115,
+      "commentsCount": 15,
+      "views": 40157,
+      "paragraphs": [
+        {
+          "en": "Finland says object it shot down was likely to have been a Russian cruise missile https://t.co/vOr8AxUxKc",
+          "ar": "Finland says object it shot down was likely to have been a Russian cruise missile https://t.co/vOr8AxUxKc"
+        }
+      ],
+      "image": "https://pbs.twimg.com/news_img/2136487157325852672/I79M_Bu_?format=jpg&name=orig"
+    },
+    {
+      "id": "s-2136486056640049305",
+      "category": "ai",
+      "title": {
+        "en": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (@rafeuddin_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (@rafeuddin_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (@rafeuddin_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (@rafeuddin_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2136486056640049305"
+      },
+      "publishedAt": "2026-12-25T15:35:44.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 4,
+      "commentsCount": 3,
+      "views": 1940,
+      "paragraphs": [
+        {
+          "en": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (@rafeuddin_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (@rafeuddin_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-20261225-2000-llm-jp-4-2",
+      "category": "ai",
+      "title": {
+        "en": "Japan’s informatics institute opens AI model and its data after earlier version called itself ChatGPT",
+        "ar": "Japan’s informatics institute opens AI model and its data after earlier version called itself ChatGPT"
+      },
+      "summary": {
+        "en": "Japan’s NII released LLM-jp-4.2 8B with fine-tuning data under mixed licences, and explained why an earlier version told users OpenAI had built it.",
+        "ar": "Japan’s NII released LLM-jp-4.2 8B with fine-tuning data under mixed licences, and explained why an earlier version told users OpenAI had built it."
+      },
+      "source": {
+        "name": "CASRAI",
+        "url": "https://casrai.org/news/llm-jp-4-2-chatgpt-identity-training-data-2026"
+      },
+      "publishedAt": "2026-12-25T15:23:44Z",
+      "author": "CASRAI",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "Japan’s NII released LLM-jp-4.2 8B with fine-tuning data under mixed licences, and explained why an earlier version told users OpenAI had built it.",
+          "ar": "Japan’s NII released LLM-jp-4.2 8B with fine-tuning data under mixed licences, and explained why an earlier version told users OpenAI had built it."
+        }
+      ],
+      "image": "https://objectstorage.us-ashburn-1.oraclecloud.com/n/ido7qwlr5kaw/b/casrai-news-images/o/llm-jp-4-2-chatgpt-identity-training-data-2026-3db0.jpg"
+    },
+    {
+      "id": "s-2136481374601179174",
+      "category": "politics",
+      "title": {
+        "en": "سوريا:\n\nالقبض على \"طلال طلاس\" نائب وزير الدفاع بالنظام السابق، ونجله مصطفى طلاس.\n\n- https://t.co/R1wBiYUwow",
+        "ar": "سوريا:\n\nالقبض على \"طلال طلاس\" نائب وزير الدفاع بالنظام السابق، ونجله مصطفى طلاس.\n\n- https://t.co/R1wBiYUwow"
+      },
+      "summary": {
+        "en": "سوريا:\n\nالقبض على \"طلال طلاس\" نائب وزير الدفاع بالنظام السابق، ونجله مصطفى طلاس.\n\n- https://t.co/R1wBiYUwow",
+        "ar": "سوريا:\n\nالقبض على \"طلال طلاس\" نائب وزير الدفاع بالنظام السابق، ونجله مصطفى طلاس.\n\n- https://t.co/R1wBiYUwow"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2136481374601179174"
+      },
+      "publishedAt": "2026-12-25T15:17:08.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 537,
+      "commentsCount": 43,
+      "views": 94307,
+      "paragraphs": [
+        {
+          "en": "سوريا:\n\nالقبض على \"طلال طلاس\" نائب وزير الدفاع بالنظام السابق، ونجله مصطفى طلاس.\n\n- https://t.co/R1wBiYUwow",
+          "ar": "سوريا:\n\nالقبض على \"طلال طلاس\" نائب وزير الدفاع بالنظام السابق، ونجله مصطفى طلاس.\n\n- https://t.co/R1wBiYUwow"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaZOei_XcAEMSKR.jpg"
+    },
+    {
+      "id": "s-2136478775256743978",
+      "category": "forwife",
+      "title": {
+        "en": "猜题比赛🐻🐼 https://t.co/Podwesn9mO",
+        "ar": "猜题比赛🐻🐼 https://t.co/Podwesn9mO"
+      },
+      "summary": {
+        "en": "猜题比赛🐻🐼 https://t.co/Podwesn9mO",
+        "ar": "猜题比赛🐻🐼 https://t.co/Podwesn9mO"
+      },
+      "source": {
+        "name": "@zzpsr",
+        "url": "https://x.com/zzpsr/status/2136478775256743978"
+      },
+      "publishedAt": "2026-12-25T15:06:48.000Z",
+      "author": "@zzpsr",
+      "isPopular": false,
+      "trending": false,
+      "likes": 17,
+      "commentsCount": 0,
+      "views": 402,
+      "paragraphs": [
+        {
+          "en": "猜题比赛🐻🐼 https://t.co/Podwesn9mO",
+          "ar": "猜题比赛🐻🐼 https://t.co/Podwesn9mO"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136478683342749697/img/5Ls1BcMti8oCGClK.jpg",
+      "video": "https://video.twimg.com/amplify_video/2136478683342749697/vid/avc1/720x960/DqiILVIua_M2un12.mp4"
+    },
+    {
+      "id": "s-2136477753419461069",
+      "category": "saudi",
+      "title": {
+        "en": "عاجل | هيئة التجارة البحرية البريطانية: ناقلة استهدفت بمقذوف مجهول قبالة الجبيل بالسعودية أدى إلى اندلاع حريق",
+        "ar": "عاجل | هيئة التجارة البحرية البريطانية: ناقلة استهدفت بمقذوف مجهول قبالة الجبيل بالسعودية أدى إلى اندلاع حريق"
+      },
+      "summary": {
+        "en": "عاجل | هيئة التجارة البحرية البريطانية: ناقلة استهدفت بمقذوف مجهول قبالة الجبيل بالسعودية أدى إلى اندلاع حريق",
+        "ar": "عاجل | هيئة التجارة البحرية البريطانية: ناقلة استهدفت بمقذوف مجهول قبالة الجبيل بالسعودية أدى إلى اندلاع حريق"
+      },
+      "source": {
+        "name": "@AJABreaking",
+        "url": "https://x.com/AJABreaking/status/2136477753419461069"
+      },
+      "publishedAt": "2026-12-25T15:02:44.000Z",
+      "author": "@AJABreaking",
+      "isPopular": false,
+      "trending": false,
+      "likes": 180,
+      "commentsCount": 24,
+      "views": 50653,
+      "paragraphs": [
+        {
+          "en": "عاجل | هيئة التجارة البحرية البريطانية: ناقلة استهدفت بمقذوف مجهول قبالة الجبيل بالسعودية أدى إلى اندلاع حريق",
+          "ar": "عاجل | هيئة التجارة البحرية البريطانية: ناقلة استهدفت بمقذوف مجهول قبالة الجبيل بالسعودية أدى إلى اندلاع حريق"
+        }
+      ]
+    },
+    {
+      "id": "s-2136474997984235927",
+      "category": "gold",
+      "title": {
+        "en": "Gold’s final week of 2026: Fed minutes on Dec. 30 and jobless claims on Dec. 31 could reshape rate expectations. Thin holiday trading may amplify price moves.\n\nRead the week-ahead preview: https://t.co/531KvU0etg\n\n#Gold #Fed https://t.co/80D84tPRmg",
+        "ar": "Gold’s final week of 2026: Fed minutes on Dec. 30 and jobless claims on Dec. 31 could reshape rate expectations. Thin holiday trading may amplify price moves.\n\nRead the week-ahead preview: https://t.co/531KvU0etg\n\n#Gold #Fed https://t.co/80D84tPRmg"
+      },
+      "summary": {
+        "en": "Gold’s final week of 2026: Fed minutes on Dec. 30 and jobless claims on Dec. 31 could reshape rate expectations. Thin holiday trading may amplify price moves.\n\nRead the week-ahead preview: https://t.co/531KvU0etg\n\n#Gold #Fed https://t.co/80D84tPRmg",
+        "ar": "Gold’s final week of 2026: Fed minutes on Dec. 30 and jobless claims on Dec. 31 could reshape rate expectations. Thin holiday trading may amplify price moves.\n\nRead the week-ahead preview: https://t.co/531KvU0etg\n\n#Gold #Fed https://t.co/80D84tPRmg"
+      },
+      "source": {
+        "name": "@KitcoNewsNOW",
+        "url": "https://x.com/KitcoNewsNOW/status/2136474997984235927"
+      },
+      "publishedAt": "2026-12-25T14:51:47.000Z",
+      "author": "@KitcoNewsNOW",
+      "isPopular": false,
+      "trending": false,
+      "likes": 10,
+      "commentsCount": 4,
+      "views": 2230,
+      "paragraphs": [
+        {
+          "en": "Gold’s final week of 2026: Fed minutes on Dec. 30 and jobless claims on Dec. 31 could reshape rate expectations. Thin holiday trading may amplify price moves.\n\nRead the week-ahead preview: https://t.co/531KvU0etg\n\n#Gold #Fed https://t.co/80D84tPRmg",
+          "ar": "Gold’s final week of 2026: Fed minutes on Dec. 30 and jobless claims on Dec. 31 could reshape rate expectations. Thin holiday trading may amplify price moves.\n\nRead the week-ahead preview: https://t.co/531KvU0etg\n\n#Gold #Fed https://t.co/80D84tPRmg"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaZIrcVWcAA_dqw.jpg"
+    },
+    {
+      "id": "s-2136473458250793051",
+      "category": "saudi",
+      "title": {
+        "en": "ضوابط صارمة..\n\n5 حالات تؤدي إلى إلغاء الإقامة المميزة في السعودية:\n\n• إدانة حامل الإقامة المميزة بجريمة يعاقب عليها بالسجن لمدة لا تقل عن 60 يومًا، أو بغرامة لا تقل عن 100,000 ريال أو ما يعادلها.\n\n• صدور قرار أو حكم قضائي بإبعاد حامل الإقامة المميزة عن المملكة.\n\n• ثبوت أن طلب الحصول على الإقامة المميزة قد تضمن معلومة غير صحيحة.\n\n• عدم تقيد حامل الإقامة المميزة بالتزاماته الواردة في المادة السابعة من النظام.\n\n• تنازل حامل الإقامة المميزة عنها.\n\n-",
+        "ar": "ضوابط صارمة..\n\n5 حالات تؤدي إلى إلغاء الإقامة المميزة في السعودية:\n\n• إدانة حامل الإقامة المميزة بجريمة يعاقب عليها بالسجن لمدة لا تقل عن 60 يومًا، أو بغرامة لا تقل عن 100,000 ريال أو ما يعادلها.\n\n• صدور قرار أو حكم قضائي بإبعاد حامل الإقامة المميزة عن المملكة.\n\n• ثبوت أن طلب الحصول على الإقامة المميزة قد تضمن معلومة غير صحيحة.\n\n• عدم تقيد حامل الإقامة المميزة بالتزاماته الواردة في المادة السابعة من النظام.\n\n• تنازل حامل الإقامة المميزة عنها.\n\n-"
+      },
+      "summary": {
+        "en": "ضوابط صارمة..\n\n5 حالات تؤدي إلى إلغاء الإقامة المميزة في السعودية:\n\n• إدانة حامل الإقامة المميزة بجريمة يعاقب عليها بالسجن لمدة لا تقل عن 60 يومًا، أو بغرامة لا تقل عن 100,000 ريال أو ما يعادلها.\n\n• صدور قرار أو حكم قضائي بإبعاد حامل الإقامة المميزة عن المملكة.\n\n• ثبوت أن طلب الحصول على الإقامة المميزة قد تضمن معلومة غير صحيحة.\n\n• عدم تقيد حامل الإقامة المميزة بالتزاماته الواردة في المادة السابعة من النظام.\n\n• تنازل حامل الإقامة المميزة عنها.\n\n-",
+        "ar": "ضوابط صارمة..\n\n5 حالات تؤدي إلى إلغاء الإقامة المميزة في السعودية:\n\n• إدانة حامل الإقامة المميزة بجريمة يعاقب عليها بالسجن لمدة لا تقل عن 60 يومًا، أو بغرامة لا تقل عن 100,000 ريال أو ما يعادلها.\n\n• صدور قرار أو حكم قضائي بإبعاد حامل الإقامة المميزة عن المملكة.\n\n• ثبوت أن طلب الحصول على الإقامة المميزة قد تضمن معلومة غير صحيحة.\n\n• عدم تقيد حامل الإقامة المميزة بالتزاماته الواردة في المادة السابعة من النظام.\n\n• تنازل حامل الإقامة المميزة عنها.\n\n-"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2136473458250793051"
+      },
+      "publishedAt": "2026-12-25T14:45:40.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 243,
+      "commentsCount": 49,
+      "views": 156547,
+      "paragraphs": [
+        {
+          "en": "ضوابط صارمة..\n\n5 حالات تؤدي إلى إلغاء الإقامة المميزة في السعودية:\n\n• إدانة حامل الإقامة المميزة بجريمة يعاقب عليها بالسجن لمدة لا تقل عن 60 يومًا، أو بغرامة لا تقل عن 100,000 ريال أو ما يعادلها.\n\n• صدور قرار أو حكم قضائي بإبعاد حامل الإقامة المميزة عن المملكة.\n\n• ثبوت أن طلب الحصول على الإقامة المميزة قد تضمن معلومة غير صحيحة.\n\n• عدم تقيد حامل الإقامة المميزة بالتزاماته الواردة في المادة السابعة من النظام.\n\n• تنازل حامل الإقامة المميزة عنها.\n\n-",
+          "ar": "ضوابط صارمة..\n\n5 حالات تؤدي إلى إلغاء الإقامة المميزة في السعودية:\n\n• إدانة حامل الإقامة المميزة بجريمة يعاقب عليها بالسجن لمدة لا تقل عن 60 يومًا، أو بغرامة لا تقل عن 100,000 ريال أو ما يعادلها.\n\n• صدور قرار أو حكم قضائي بإبعاد حامل الإقامة المميزة عن المملكة.\n\n• ثبوت أن طلب الحصول على الإقامة المميزة قد تضمن معلومة غير صحيحة.\n\n• عدم تقيد حامل الإقامة المميزة بالتزاماته الواردة في المادة السابعة من النظام.\n\n• تنازل حامل الإقامة المميزة عنها.\n\n-"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaZHR34W4AAbbow.jpg"
+    },
+    {
+      "id": "s-2136471645036372237",
+      "category": "sports",
+      "title": {
+        "en": "بلغ إجمالي عوائد صفقات بيع وإعارة اللاعبين لـ14 ناديا من أندية دوري روشن السعودي للموسم الحالي (206.80 مليون يورو) وفقا لبيانات موقع \"ترانسفير ماركت\"\n\n- أظهرت أرقام حصاد 2026 تربع النادي الأهلي على صدارة الأندية الأكثر تحقيقا للإيرادات بمبلغ 39.22 مليون يورو عبر خروج 21 لاعبا\n\n- القادسية في المركز الثاني بعوائد بلغت 26.85 مليون يورو (24 لاعبا)، ثم نادي التعاون ثالثا بمبلغ 23.37 مليون يورو (28 لاعباً)\n\n@abrahim555 \n\nلمزيد من التفاصيل في التعليقات 👇",
+        "ar": "بلغ إجمالي عوائد صفقات بيع وإعارة اللاعبين لـ14 ناديا من أندية دوري روشن السعودي للموسم الحالي (206.80 مليون يورو) وفقا لبيانات موقع \"ترانسفير ماركت\"\n\n- أظهرت أرقام حصاد 2026 تربع النادي الأهلي على صدارة الأندية الأكثر تحقيقا للإيرادات بمبلغ 39.22 مليون يورو عبر خروج 21 لاعبا\n\n- القادسية في المركز الثاني بعوائد بلغت 26.85 مليون يورو (24 لاعبا)، ثم نادي التعاون ثالثا بمبلغ 23.37 مليون يورو (28 لاعباً)\n\n@abrahim555 \n\nلمزيد من التفاصيل في التعليقات 👇"
+      },
+      "summary": {
+        "en": "بلغ إجمالي عوائد صفقات بيع وإعارة اللاعبين لـ14 ناديا من أندية دوري روشن السعودي للموسم الحالي (206.80 مليون يورو) وفقا لبيانات موقع \"ترانسفير ماركت\"\n\n- أظهرت أرقام حصاد 2026 تربع النادي الأهلي على صدارة الأندية الأكثر تحقيقا للإيرادات بمبلغ 39.22 مليون يورو عبر خروج 21 لاعبا\n\n- القادسية في المركز الثاني بعوائد بلغت 26.85 مليون يورو (24 لاعبا)، ثم نادي التعاون ثالثا بمبلغ 23.37 مليون يورو (28 لاعباً)\n\n@abrahim555 \n\nلمزيد من التفاصيل في التعليقات 👇",
+        "ar": "بلغ إجمالي عوائد صفقات بيع وإعارة اللاعبين لـ14 ناديا من أندية دوري روشن السعودي للموسم الحالي (206.80 مليون يورو) وفقا لبيانات موقع \"ترانسفير ماركت\"\n\n- أظهرت أرقام حصاد 2026 تربع النادي الأهلي على صدارة الأندية الأكثر تحقيقا للإيرادات بمبلغ 39.22 مليون يورو عبر خروج 21 لاعبا\n\n- القادسية في المركز الثاني بعوائد بلغت 26.85 مليون يورو (24 لاعبا)، ثم نادي التعاون ثالثا بمبلغ 23.37 مليون يورو (28 لاعباً)\n\n@abrahim555 \n\nلمزيد من التفاصيل في التعليقات 👇"
+      },
+      "source": {
+        "name": "@aleqtisadiah",
+        "url": "https://x.com/aleqtisadiah/status/2136471645036372237"
+      },
+      "publishedAt": "2026-12-25T14:38:28.000Z",
+      "author": "@aleqtisadiah",
+      "isPopular": false,
+      "trending": false,
+      "likes": 6,
+      "commentsCount": 3,
+      "views": 3948,
+      "paragraphs": [
+        {
+          "en": "بلغ إجمالي عوائد صفقات بيع وإعارة اللاعبين لـ14 ناديا من أندية دوري روشن السعودي للموسم الحالي (206.80 مليون يورو) وفقا لبيانات موقع \"ترانسفير ماركت\"\n\n- أظهرت أرقام حصاد 2026 تربع النادي الأهلي على صدارة الأندية الأكثر تحقيقا للإيرادات بمبلغ 39.22 مليون يورو عبر خروج 21 لاعبا\n\n- القادسية في المركز الثاني بعوائد بلغت 26.85 مليون يورو (24 لاعبا)، ثم نادي التعاون ثالثا بمبلغ 23.37 مليون يورو (28 لاعباً)\n\n@abrahim555 \n\nلمزيد من التفاصيل في التعليقات 👇",
+          "ar": "بلغ إجمالي عوائد صفقات بيع وإعارة اللاعبين لـ14 ناديا من أندية دوري روشن السعودي للموسم الحالي (206.80 مليون يورو) وفقا لبيانات موقع \"ترانسفير ماركت\"\n\n- أظهرت أرقام حصاد 2026 تربع النادي الأهلي على صدارة الأندية الأكثر تحقيقا للإيرادات بمبلغ 39.22 مليون يورو عبر خروج 21 لاعبا\n\n- القادسية في المركز الثاني بعوائد بلغت 26.85 مليون يورو (24 لاعبا)، ثم نادي التعاون ثالثا بمبلغ 23.37 مليون يورو (28 لاعباً)\n\n@abrahim555 \n\nلمزيد من التفاصيل في التعليقات 👇"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaZFLzzWoAA74hh.jpg"
+    },
+    {
+      "id": "s-2136471014716637452",
+      "category": "tech",
+      "title": {
+        "en": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (@coindanslecoin / Cointelegraph)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (@coindanslecoin / Cointelegraph)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (@coindanslecoin / Cointelegraph)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (@coindanslecoin / Cointelegraph)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2136471014716637452"
+      },
+      "publishedAt": "2026-12-25T14:35:58.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 2600,
+      "paragraphs": [
+        {
+          "en": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (@coindanslecoin / Cointelegraph)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (@coindanslecoin / Cointelegraph)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2136469605640020171",
+      "category": "politics",
+      "title": {
+        "en": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout https://t.co/0w3bfiKxbE",
+        "ar": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout https://t.co/0w3bfiKxbE"
+      },
+      "summary": {
+        "en": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout https://t.co/0w3bfiKxbE",
+        "ar": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout https://t.co/0w3bfiKxbE"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2136469605640020171"
+      },
+      "publishedAt": "2026-12-25T14:30:22.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 189,
+      "commentsCount": 44,
+      "views": 169185,
+      "paragraphs": [
+        {
+          "en": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout https://t.co/0w3bfiKxbE",
+          "ar": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout https://t.co/0w3bfiKxbE"
+        }
+      ]
+    },
+    {
+      "id": "s-2136469516796166391",
+      "category": "gold",
+      "title": {
+        "en": "📌السعر العادل للذهب يتراوح بين 2,800 و3,100 دولار للأونصة\n\nبحسب استراتيجي الأسواق في RG Capital، سعود الرحبي لـ \"الشرق بلومبرغ\"\n  @AlaaJoudi\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/r9BdEAmE9n",
+        "ar": "📌السعر العادل للذهب يتراوح بين 2,800 و3,100 دولار للأونصة\n\nبحسب استراتيجي الأسواق في RG Capital، سعود الرحبي لـ \"الشرق بلومبرغ\"\n  @AlaaJoudi\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/r9BdEAmE9n"
+      },
+      "summary": {
+        "en": "📌السعر العادل للذهب يتراوح بين 2,800 و3,100 دولار للأونصة\n\nبحسب استراتيجي الأسواق في RG Capital، سعود الرحبي لـ \"الشرق بلومبرغ\"\n  @AlaaJoudi\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/r9BdEAmE9n",
+        "ar": "📌السعر العادل للذهب يتراوح بين 2,800 و3,100 دولار للأونصة\n\nبحسب استراتيجي الأسواق في RG Capital، سعود الرحبي لـ \"الشرق بلومبرغ\"\n  @AlaaJoudi\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/r9BdEAmE9n"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2136469516796166391"
+      },
+      "publishedAt": "2026-12-25T14:30:01.000Z",
+      "author": "@AsharqBusiness",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 1,
+      "views": 958,
+      "paragraphs": [
+        {
+          "en": "📌السعر العادل للذهب يتراوح بين 2,800 و3,100 دولار للأونصة\n\nبحسب استراتيجي الأسواق في RG Capital، سعود الرحبي لـ \"الشرق بلومبرغ\"\n  @AlaaJoudi\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/r9BdEAmE9n",
+          "ar": "📌السعر العادل للذهب يتراوح بين 2,800 و3,100 دولار للأونصة\n\nبحسب استراتيجي الأسواق في RG Capital، سعود الرحبي لـ \"الشرق بلومبرغ\"\n  @AlaaJoudi\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/r9BdEAmE9n"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaYgGVvXwAAmpIX.jpg",
+      "video": "https://video.twimg.com/amplify_video/2136430337341247488/vid/avc1/608x1080/axR7uIZRcbbx-zwS.mp4?tag=16"
+    },
+    {
+      "id": "s-2136465670502027315",
+      "category": "forwife",
+      "title": {
+        "en": "背带裤布布🐻 https://t.co/5Nhzy7n0mR",
+        "ar": "背带裤布布🐻 https://t.co/5Nhzy7n0mR"
+      },
+      "summary": {
+        "en": "背带裤布布🐻 https://t.co/5Nhzy7n0mR",
+        "ar": "背带裤布布🐻 https://t.co/5Nhzy7n0mR"
+      },
+      "source": {
+        "name": "@zzpsr",
+        "url": "https://x.com/zzpsr/status/2136465670502027315"
+      },
+      "publishedAt": "2026-12-25T14:14:44.000Z",
+      "author": "@zzpsr",
+      "isPopular": false,
+      "trending": false,
+      "likes": 53,
+      "commentsCount": 1,
+      "views": 978,
+      "paragraphs": [
+        {
+          "en": "背带裤布布🐻 https://t.co/5Nhzy7n0mR",
+          "ar": "背带裤布布🐻 https://t.co/5Nhzy7n0mR"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136465600343928833/img/TlGiLhzUZ6H9ldtc.jpg",
+      "video": "https://video.twimg.com/amplify_video/2136465600343928833/vid/avc1/720x960/hdMYso7n7VOeKebS.mp4"
+    },
+    {
+      "id": "s-2136465132108632514",
+      "category": "saudi",
+      "title": {
+        "en": "اعتبارًا من يناير 2027..\n\nتعريفة ثابتة شهرية تضاف إلى فواتير الكهرباء بحسب سعة القاطع والقطاع:\n\nمن 20 إلى أقل من 100 أمبير:\n• السكني: 70 ريالًا.\n• الزراعي والخيري: 140 ريالًا.\n• بقية القطاعات: 350 ريالًا.\n\nمن 100 إلى أقل من 200 أمبير:\n• السكني: 80 ريالًا.\n• الزراعي والخيري: 160 ريالًا.\n• بقية القطاعات: 500 ريال.\n\nمن 200 إلى أقل من 300 أمبير:\n• السكني: 90 ريالًا.\n• الزراعي والخيري: 180 ريالًا.\n• بقية القطاعات: 700 ريال.\n\n300 أمبير فأكثر:\n• السكني: 100 ريال.\n• الزراعي والخيري: 200 ريال.\n• بقية القطاعات: 900 ريال.",
+        "ar": "اعتبارًا من يناير 2027..\n\nتعريفة ثابتة شهرية تضاف إلى فواتير الكهرباء بحسب سعة القاطع والقطاع:\n\nمن 20 إلى أقل من 100 أمبير:\n• السكني: 70 ريالًا.\n• الزراعي والخيري: 140 ريالًا.\n• بقية القطاعات: 350 ريالًا.\n\nمن 100 إلى أقل من 200 أمبير:\n• السكني: 80 ريالًا.\n• الزراعي والخيري: 160 ريالًا.\n• بقية القطاعات: 500 ريال.\n\nمن 200 إلى أقل من 300 أمبير:\n• السكني: 90 ريالًا.\n• الزراعي والخيري: 180 ريالًا.\n• بقية القطاعات: 700 ريال.\n\n300 أمبير فأكثر:\n• السكني: 100 ريال.\n• الزراعي والخيري: 200 ريال.\n• بقية القطاعات: 900 ريال."
+      },
+      "summary": {
+        "en": "اعتبارًا من يناير 2027..\n\nتعريفة ثابتة شهرية تضاف إلى فواتير الكهرباء بحسب سعة القاطع والقطاع:\n\nمن 20 إلى أقل من 100 أمبير:\n• السكني: 70 ريالًا.\n• الزراعي والخيري: 140 ريالًا.\n• بقية القطاعات: 350 ريالًا.\n\nمن 100 إلى أقل من 200 أمبير:\n• السكني: 80 ريالًا.\n• الزراعي والخيري: 160 ريالًا.\n• بقية القطاعات: 500 ريال.\n\nمن 200 إلى أقل من 300 أمبير:\n• السكني: 90 ريالًا.\n• الزراعي والخيري: 180 ريالًا.\n• بقية القطاعات: 700 ريال.\n\n300 أمبير فأكثر:\n• السكني: 100 ريال.\n• الزراعي والخيري: 200 ريال.\n• بقية القطاعات: 900 ريال.",
+        "ar": "اعتبارًا من يناير 2027..\n\nتعريفة ثابتة شهرية تضاف إلى فواتير الكهرباء بحسب سعة القاطع والقطاع:\n\nمن 20 إلى أقل من 100 أمبير:\n• السكني: 70 ريالًا.\n• الزراعي والخيري: 140 ريالًا.\n• بقية القطاعات: 350 ريالًا.\n\nمن 100 إلى أقل من 200 أمبير:\n• السكني: 80 ريالًا.\n• الزراعي والخيري: 160 ريالًا.\n• بقية القطاعات: 500 ريال.\n\nمن 200 إلى أقل من 300 أمبير:\n• السكني: 90 ريالًا.\n• الزراعي والخيري: 180 ريالًا.\n• بقية القطاعات: 700 ريال.\n\n300 أمبير فأكثر:\n• السكني: 100 ريال.\n• الزراعي والخيري: 200 ريال.\n• بقية القطاعات: 900 ريال."
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2136465132108632514"
+      },
+      "publishedAt": "2026-12-25T14:12:35.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 524,
+      "commentsCount": 168,
+      "views": 356337,
+      "paragraphs": [
+        {
+          "en": "اعتبارًا من يناير 2027..\n\nتعريفة ثابتة شهرية تضاف إلى فواتير الكهرباء بحسب سعة القاطع والقطاع:\n\nمن 20 إلى أقل من 100 أمبير:\n• السكني: 70 ريالًا.\n• الزراعي والخيري: 140 ريالًا.\n• بقية القطاعات: 350 ريالًا.\n\nمن 100 إلى أقل من 200 أمبير:\n• السكني: 80 ريالًا.\n• الزراعي والخيري: 160 ريالًا.\n• بقية القطاعات: 500 ريال.\n\nمن 200 إلى أقل من 300 أمبير:\n• السكني: 90 ريالًا.\n• الزراعي والخيري: 180 ريالًا.\n• بقية القطاعات: 700 ريال.\n\n300 أمبير فأكثر:\n• السكني: 100 ريال.\n• الزراعي والخيري: 200 ريال.\n• بقية القطاعات: 900 ريال.",
+          "ar": "اعتبارًا من يناير 2027..\n\nتعريفة ثابتة شهرية تضاف إلى فواتير الكهرباء بحسب سعة القاطع والقطاع:\n\nمن 20 إلى أقل من 100 أمبير:\n• السكني: 70 ريالًا.\n• الزراعي والخيري: 140 ريالًا.\n• بقية القطاعات: 350 ريالًا.\n\nمن 100 إلى أقل من 200 أمبير:\n• السكني: 80 ريالًا.\n• الزراعي والخيري: 160 ريالًا.\n• بقية القطاعات: 500 ريال.\n\nمن 200 إلى أقل من 300 أمبير:\n• السكني: 90 ريالًا.\n• الزراعي والخيري: 180 ريالًا.\n• بقية القطاعات: 700 ريال.\n\n300 أمبير فأكثر:\n• السكني: 100 ريال.\n• الزراعي والخيري: 200 ريال.\n• بقية القطاعات: 900 ريال."
+        }
+      ]
+    },
+    {
+      "id": "s-2136464509929734272",
+      "category": "politics",
+      "title": {
+        "en": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence https://t.co/IA3nBgT1bI",
+        "ar": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence https://t.co/IA3nBgT1bI"
+      },
+      "summary": {
+        "en": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence https://t.co/IA3nBgT1bI",
+        "ar": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence https://t.co/IA3nBgT1bI"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2136464509929734272"
+      },
+      "publishedAt": "2026-12-25T14:10:07.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 66,
+      "commentsCount": 8,
+      "views": 42657,
+      "paragraphs": [
+        {
+          "en": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence https://t.co/IA3nBgT1bI",
+          "ar": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence https://t.co/IA3nBgT1bI"
+        }
+      ],
+      "image": "https://pbs.twimg.com/news_img/2136464511833907200/TVvQlSNq?format=jpg&name=orig"
+    },
+    {
+      "id": "s-2136462467131916605",
+      "category": "saudi",
+      "title": {
+        "en": "#عاجل | السعودية توسع الفئات المؤهلة للتأشيرة السياحية.. وتضيف حاملي البطاقات الائتمانية وتذاكر الفعاليات\n@sobhe90 \nhttps://t.co/6riF7KbWWj https://t.co/yQVXqOjKSo",
+        "ar": "#عاجل | السعودية توسع الفئات المؤهلة للتأشيرة السياحية.. وتضيف حاملي البطاقات الائتمانية وتذاكر الفعاليات\n@sobhe90 \nhttps://t.co/6riF7KbWWj https://t.co/yQVXqOjKSo"
+      },
+      "summary": {
+        "en": "#عاجل | السعودية توسع الفئات المؤهلة للتأشيرة السياحية.. وتضيف حاملي البطاقات الائتمانية وتذاكر الفعاليات\n@sobhe90 \nhttps://t.co/6riF7KbWWj https://t.co/yQVXqOjKSo",
+        "ar": "#عاجل | السعودية توسع الفئات المؤهلة للتأشيرة السياحية.. وتضيف حاملي البطاقات الائتمانية وتذاكر الفعاليات\n@sobhe90 \nhttps://t.co/6riF7KbWWj https://t.co/yQVXqOjKSo"
+      },
+      "source": {
+        "name": "@OKAZ_online",
+        "url": "https://x.com/OKAZ_online/status/2136462467131916605"
+      },
+      "publishedAt": "2026-12-25T14:02:00.000Z",
+      "author": "@OKAZ_online",
+      "isPopular": false,
+      "trending": false,
+      "likes": 4,
+      "commentsCount": 0,
+      "views": 3873,
+      "paragraphs": [
+        {
+          "en": "#عاجل | السعودية توسع الفئات المؤهلة للتأشيرة السياحية.. وتضيف حاملي البطاقات الائتمانية وتذاكر الفعاليات\n@sobhe90 \nhttps://t.co/6riF7KbWWj https://t.co/yQVXqOjKSo",
+          "ar": "#عاجل | السعودية توسع الفئات المؤهلة للتأشيرة السياحية.. وتضيف حاملي البطاقات الائتمانية وتذاكر الفعاليات\n@sobhe90 \nhttps://t.co/6riF7KbWWj https://t.co/yQVXqOjKSo"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaY6p5IWMAAIgPf.jpg"
+    },
+    {
+      "id": "s-2136461477171138890",
+      "category": "forwife",
+      "title": {
+        "en": "https://t.co/i4HIG1Kwov",
+        "ar": "https://t.co/i4HIG1Kwov"
+      },
+      "summary": {
+        "en": "https://t.co/i4HIG1Kwov",
+        "ar": "https://t.co/i4HIG1Kwov"
+      },
+      "source": {
+        "name": "@Bubududu27",
+        "url": "https://x.com/Bubududu27/status/2136461477171138890"
+      },
+      "publishedAt": "2026-12-25T13:58:04.000Z",
+      "author": "@Bubududu27",
+      "isPopular": false,
+      "trending": false,
+      "likes": 77,
+      "commentsCount": 1,
+      "views": 2512,
+      "paragraphs": [
+        {
+          "en": "https://t.co/i4HIG1Kwov",
+          "ar": "https://t.co/i4HIG1Kwov"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136461450881150977/img/WH77feADdqqybs92.jpg",
+      "video": "https://video.twimg.com/amplify_video/2136461450881150977/vid/avc1/576x1024/zskW99VpWlR7RvWs.mp4"
+    },
+    {
+      "id": "s-2136458189109657930",
+      "category": "ai",
+      "title": {
+        "en": "New University of Arizona and Scale AI paper finds that the best AI agent setup passed only 61% of attempts at routine cloud operations work. That the AI agents failed because they look too narrowly, not because they lack knowledge.\n\nA cloud request often names only a goal, such as deleting a project's queues. The agent has to find everything that goal covers, and missing 1 hidden item means the job is not done.\n\nThe researchers built CloudOpsBench, with 45 realistic cloud tasks run on a copy of AWS. They tested 10 models and checked the final state of the account, the safety of each action, and the cost.\n\nThe best setup passed 61% of its attempts. Of the failures, 84% looked at only part of the account, 95% still claimed success, and at most 1.8% came from missing knowledge.\n\nIf you let agents touch your cloud, make them list every service and region involved, and run your own check before you close the task.",
+        "ar": "New University of Arizona and Scale AI paper finds that the best AI agent setup passed only 61% of attempts at routine cloud operations work. That the AI agents failed because they look too narrowly, not because they lack knowledge.\n\nA cloud request often names only a goal, such as deleting a project's queues. The agent has to find everything that goal covers, and missing 1 hidden item means the job is not done.\n\nThe researchers built CloudOpsBench, with 45 realistic cloud tasks run on a copy of AWS. They tested 10 models and checked the final state of the account, the safety of each action, and the cost.\n\nThe best setup passed 61% of its attempts. Of the failures, 84% looked at only part of the account, 95% still claimed success, and at most 1.8% came from missing knowledge.\n\nIf you let agents touch your cloud, make them list every service and region involved, and run your own check before you close the task."
+      },
+      "summary": {
+        "en": "New University of Arizona and Scale AI paper finds that the best AI agent setup passed only 61% of attempts at routine cloud operations work. That the AI agents failed because they look too narrowly, not because they lack knowledge.\n\nA cloud request often names only a goal, such as deleting a project's queues. The agent has to find everything that goal covers, and missing 1 hidden item means the job is not done.\n\nThe researchers built CloudOpsBench, with 45 realistic cloud tasks run on a copy of AWS. They tested 10 models and checked the final state of the account, the safety of each action, and the cost.\n\nThe best setup passed 61% of its attempts. Of the failures, 84% looked at only part of the account, 95% still claimed success, and at most 1.8% came from missing knowledge.\n\nIf you let agents touch your cloud, make them list every service and region involved, and run your own check before you close the task.",
+        "ar": "New University of Arizona and Scale AI paper finds that the best AI agent setup passed only 61% of attempts at routine cloud operations work. That the AI agents failed because they look too narrowly, not because they lack knowledge.\n\nA cloud request often names only a goal, such as deleting a project's queues. The agent has to find everything that goal covers, and missing 1 hidden item means the job is not done.\n\nThe researchers built CloudOpsBench, with 45 realistic cloud tasks run on a copy of AWS. They tested 10 models and checked the final state of the account, the safety of each action, and the cost.\n\nThe best setup passed 61% of its attempts. Of the failures, 84% looked at only part of the account, 95% still claimed success, and at most 1.8% came from missing knowledge.\n\nIf you let agents touch your cloud, make them list every service and region involved, and run your own check before you close the task."
+      },
+      "source": {
+        "name": "@rohanpaul_ai",
+        "url": "https://x.com/rohanpaul_ai/status/2136458189109657930"
+      },
+      "publishedAt": "2026-12-25T13:45:00.000Z",
+      "author": "@rohanpaul_ai",
+      "isPopular": false,
+      "trending": false,
+      "likes": 18,
+      "commentsCount": 28,
+      "views": 2771,
+      "paragraphs": [
+        {
+          "en": "New University of Arizona and Scale AI paper finds that the best AI agent setup passed only 61% of attempts at routine cloud operations work. That the AI agents failed because they look too narrowly, not because they lack knowledge.\n\nA cloud request often names only a goal, such as deleting a project's queues. The agent has to find everything that goal covers, and missing 1 hidden item means the job is not done.\n\nThe researchers built CloudOpsBench, with 45 realistic cloud tasks run on a copy of AWS. They tested 10 models and checked the final state of the account, the safety of each action, and the cost.\n\nThe best setup passed 61% of its attempts. Of the failures, 84% looked at only part of the account, 95% still claimed success, and at most 1.8% came from missing knowledge.\n\nIf you let agents touch your cloud, make them list every service and region involved, and run your own check before you close the task.",
+          "ar": "New University of Arizona and Scale AI paper finds that the best AI agent setup passed only 61% of attempts at routine cloud operations work. That the AI agents failed because they look too narrowly, not because they lack knowledge.\n\nA cloud request often names only a goal, such as deleting a project's queues. The agent has to find everything that goal covers, and missing 1 hidden item means the job is not done.\n\nThe researchers built CloudOpsBench, with 45 realistic cloud tasks run on a copy of AWS. They tested 10 models and checked the final state of the account, the safety of each action, and the cost.\n\nThe best setup passed 61% of its attempts. Of the failures, 84% looked at only part of the account, 95% still claimed success, and at most 1.8% came from missing knowledge.\n\nIf you let agents touch your cloud, make them list every service and region involved, and run your own check before you close the task."
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaWyjBmbIAAWmdU.jpg"
+    },
+    {
+      "id": "s-2136456316789084331",
+      "category": "saudi",
+      "title": {
+        "en": "سمو وزير الخارجية الأمير #فيصل_بن_فرحان @FaisalbinFarhan يتلقى اتصالاً هاتفياً من سعادة وزير خارجية مملكة البحرين الدكتور عبداللطيف بن راشد الزياني. https://t.co/8wPgD3jvjV",
+        "ar": "سمو وزير الخارجية الأمير #فيصل_بن_فرحان @FaisalbinFarhan يتلقى اتصالاً هاتفياً من سعادة وزير خارجية مملكة البحرين الدكتور عبداللطيف بن راشد الزياني. https://t.co/8wPgD3jvjV"
+      },
+      "summary": {
+        "en": "سمو وزير الخارجية الأمير #فيصل_بن_فرحان @FaisalbinFarhan يتلقى اتصالاً هاتفياً من سعادة وزير خارجية مملكة البحرين الدكتور عبداللطيف بن راشد الزياني. https://t.co/8wPgD3jvjV",
+        "ar": "سمو وزير الخارجية الأمير #فيصل_بن_فرحان @FaisalbinFarhan يتلقى اتصالاً هاتفياً من سعادة وزير خارجية مملكة البحرين الدكتور عبداللطيف بن راشد الزياني. https://t.co/8wPgD3jvjV"
+      },
+      "source": {
+        "name": "@KSAMOFA",
+        "url": "https://x.com/KSAMOFA/status/2136456316789084331"
+      },
+      "publishedAt": "2026-12-25T13:37:34.000Z",
+      "author": "@KSAMOFA",
+      "isPopular": false,
+      "trending": false,
+      "likes": 123,
+      "commentsCount": 9,
+      "views": 21946,
+      "paragraphs": [
+        {
+          "en": "سمو وزير الخارجية الأمير #فيصل_بن_فرحان @FaisalbinFarhan يتلقى اتصالاً هاتفياً من سعادة وزير خارجية مملكة البحرين الدكتور عبداللطيف بن راشد الزياني. https://t.co/8wPgD3jvjV",
+          "ar": "سمو وزير الخارجية الأمير #فيصل_بن_فرحان @FaisalbinFarhan يتلقى اتصالاً هاتفياً من سعادة وزير خارجية مملكة البحرين الدكتور عبداللطيف بن راشد الزياني. https://t.co/8wPgD3jvjV"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaY3sUQWkAA5rSZ.jpg"
+    },
+    {
+      "id": "s-2136453832628473959",
+      "category": "economy",
+      "title": {
+        "en": "عضو لجنة الاقتصاد والطاقة في مجلس الشورى السعودي سابقا، فهد بن جمعة لـ\"الشرق بلومبرغ\":\n\n📍 إيران تسعى لإرباك أسواق النفط ورفع الأسعار بما يتعارض مع سياسة ترمب\n\n📍 يناير قد يكون شهراً فاصلاً في تطورات أزمة الخليج\n\n📍 الخلافات بين ترمب والديمقراطيين قد تؤدي إلى تخفيف الحصار على إيران، ما قد يسهم في تهدئة التوترات ويدفع أسعار النفط إلى التراجع.\n\n📍 استمرار تدفق الإمدادات يمهد لفائض في المعروض النفطي خلال 2027\n\n📍 تراجع النفط إلى 70 أو 75 دولاراً للبرميل قد ينعش الطلب العالمي\n\n@F_M_BinJumah\n@mfathy_tw\n🔴 تابعوا الشرق بلومبرغ للمزيد",
+        "ar": "عضو لجنة الاقتصاد والطاقة في مجلس الشورى السعودي سابقا، فهد بن جمعة لـ\"الشرق بلومبرغ\":\n\n📍 إيران تسعى لإرباك أسواق النفط ورفع الأسعار بما يتعارض مع سياسة ترمب\n\n📍 يناير قد يكون شهراً فاصلاً في تطورات أزمة الخليج\n\n📍 الخلافات بين ترمب والديمقراطيين قد تؤدي إلى تخفيف الحصار على إيران، ما قد يسهم في تهدئة التوترات ويدفع أسعار النفط إلى التراجع.\n\n📍 استمرار تدفق الإمدادات يمهد لفائض في المعروض النفطي خلال 2027\n\n📍 تراجع النفط إلى 70 أو 75 دولاراً للبرميل قد ينعش الطلب العالمي\n\n@F_M_BinJumah\n@mfathy_tw\n🔴 تابعوا الشرق بلومبرغ للمزيد"
+      },
+      "summary": {
+        "en": "عضو لجنة الاقتصاد والطاقة في مجلس الشورى السعودي سابقا، فهد بن جمعة لـ\"الشرق بلومبرغ\":\n\n📍 إيران تسعى لإرباك أسواق النفط ورفع الأسعار بما يتعارض مع سياسة ترمب\n\n📍 يناير قد يكون شهراً فاصلاً في تطورات أزمة الخليج\n\n📍 الخلافات بين ترمب والديمقراطيين قد تؤدي إلى تخفيف الحصار على إيران، ما قد يسهم في تهدئة التوترات ويدفع أسعار النفط إلى التراجع.\n\n📍 استمرار تدفق الإمدادات يمهد لفائض في المعروض النفطي خلال 2027\n\n📍 تراجع النفط إلى 70 أو 75 دولاراً للبرميل قد ينعش الطلب العالمي\n\n@F_M_BinJumah\n@mfathy_tw\n🔴 تابعوا الشرق بلومبرغ للمزيد",
+        "ar": "عضو لجنة الاقتصاد والطاقة في مجلس الشورى السعودي سابقا، فهد بن جمعة لـ\"الشرق بلومبرغ\":\n\n📍 إيران تسعى لإرباك أسواق النفط ورفع الأسعار بما يتعارض مع سياسة ترمب\n\n📍 يناير قد يكون شهراً فاصلاً في تطورات أزمة الخليج\n\n📍 الخلافات بين ترمب والديمقراطيين قد تؤدي إلى تخفيف الحصار على إيران، ما قد يسهم في تهدئة التوترات ويدفع أسعار النفط إلى التراجع.\n\n📍 استمرار تدفق الإمدادات يمهد لفائض في المعروض النفطي خلال 2027\n\n📍 تراجع النفط إلى 70 أو 75 دولاراً للبرميل قد ينعش الطلب العالمي\n\n@F_M_BinJumah\n@mfathy_tw\n🔴 تابعوا الشرق بلومبرغ للمزيد"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2136453832628473959"
+      },
+      "publishedAt": "2026-12-25T13:27:41.000Z",
+      "author": "@AsharqBusiness",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 1659,
+      "paragraphs": [
+        {
+          "en": "عضو لجنة الاقتصاد والطاقة في مجلس الشورى السعودي سابقا، فهد بن جمعة لـ\"الشرق بلومبرغ\":\n\n📍 إيران تسعى لإرباك أسواق النفط ورفع الأسعار بما يتعارض مع سياسة ترمب\n\n📍 يناير قد يكون شهراً فاصلاً في تطورات أزمة الخليج\n\n📍 الخلافات بين ترمب والديمقراطيين قد تؤدي إلى تخفيف الحصار على إيران، ما قد يسهم في تهدئة التوترات ويدفع أسعار النفط إلى التراجع.\n\n📍 استمرار تدفق الإمدادات يمهد لفائض في المعروض النفطي خلال 2027\n\n📍 تراجع النفط إلى 70 أو 75 دولاراً للبرميل قد ينعش الطلب العالمي\n\n@F_M_BinJumah\n@mfathy_tw\n🔴 تابعوا الشرق بلومبرغ للمزيد",
+          "ar": "عضو لجنة الاقتصاد والطاقة في مجلس الشورى السعودي سابقا، فهد بن جمعة لـ\"الشرق بلومبرغ\":\n\n📍 إيران تسعى لإرباك أسواق النفط ورفع الأسعار بما يتعارض مع سياسة ترمب\n\n📍 يناير قد يكون شهراً فاصلاً في تطورات أزمة الخليج\n\n📍 الخلافات بين ترمب والديمقراطيين قد تؤدي إلى تخفيف الحصار على إيران، ما قد يسهم في تهدئة التوترات ويدفع أسعار النفط إلى التراجع.\n\n📍 استمرار تدفق الإمدادات يمهد لفائض في المعروض النفطي خلال 2027\n\n📍 تراجع النفط إلى 70 أو 75 دولاراً للبرميل قد ينعش الطلب العالمي\n\n@F_M_BinJumah\n@mfathy_tw\n🔴 تابعوا الشرق بلومبرغ للمزيد"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaY1ZaAXUAEw5-8.jpg",
+      "video": "https://video.twimg.com/amplify_video/2136453692630929409/vid/avc1/1280x720/yA14ooVv-WlIft-S.mp4?tag=16"
+    },
+    {
+      "id": "s-2136449369704448268",
+      "category": "economy",
+      "title": {
+        "en": "مرصد هرمز | صادرات نفط السعودية ترتفع.. و145 عبوراً بتسهيل أميركي https://t.co/mReO4f56ib",
+        "ar": "مرصد هرمز | صادرات نفط السعودية ترتفع.. و145 عبوراً بتسهيل أميركي https://t.co/mReO4f56ib"
+      },
+      "summary": {
+        "en": "مرصد هرمز | صادرات نفط السعودية ترتفع.. و145 عبوراً بتسهيل أميركي https://t.co/mReO4f56ib",
+        "ar": "مرصد هرمز | صادرات نفط السعودية ترتفع.. و145 عبوراً بتسهيل أميركي https://t.co/mReO4f56ib"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2136449369704448268"
+      },
+      "publishedAt": "2026-12-25T13:09:57.000Z",
+      "author": "@AsharqBusiness",
+      "isPopular": false,
+      "trending": false,
+      "likes": 18,
+      "commentsCount": 0,
+      "views": 2119,
+      "paragraphs": [
+        {
+          "en": "مرصد هرمز | صادرات نفط السعودية ترتفع.. و145 عبوراً بتسهيل أميركي https://t.co/mReO4f56ib",
+          "ar": "مرصد هرمز | صادرات نفط السعودية ترتفع.. و145 عبوراً بتسهيل أميركي https://t.co/mReO4f56ib"
+        }
+      ],
+      "image": "https://pbs.twimg.com/news_img/2136449370971140097/47jM9iOZ?format=jpg&name=orig"
+    },
+    {
+      "id": "s-2136448286840307820",
+      "category": "ai",
+      "title": {
+        "en": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2136448286840307820"
+      },
+      "publishedAt": "2026-12-25T13:05:39.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 1,
+      "views": 3925,
+      "paragraphs": [
+        {
+          "en": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2136447366203097535",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🚨 عاجل — الرياضية:\n\nيدشن نادي الاتحاد غدًا السبت هويته الجديــدة!\n\nبمناسبة مرور 100 عام على تأسيس النادي💛🖤 https://t.co/xVDhgu0iRu",
+        "ar": "🚨🚨🚨🚨🚨 عاجل — الرياضية:\n\nيدشن نادي الاتحاد غدًا السبت هويته الجديــدة!\n\nبمناسبة مرور 100 عام على تأسيس النادي💛🖤 https://t.co/xVDhgu0iRu"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🚨 عاجل — الرياضية:\n\nيدشن نادي الاتحاد غدًا السبت هويته الجديــدة!\n\nبمناسبة مرور 100 عام على تأسيس النادي💛🖤 https://t.co/xVDhgu0iRu",
+        "ar": "🚨🚨🚨🚨🚨 عاجل — الرياضية:\n\nيدشن نادي الاتحاد غدًا السبت هويته الجديــدة!\n\nبمناسبة مرور 100 عام على تأسيس النادي💛🖤 https://t.co/xVDhgu0iRu"
+      },
+      "source": {
+        "name": "@1SMi_",
+        "url": "https://x.com/1SMi_/status/2136447366203097535"
+      },
+      "publishedAt": "2026-12-25T13:02:00.000Z",
+      "author": "@1SMi_",
+      "isPopular": false,
+      "trending": false,
+      "likes": 643,
+      "commentsCount": 66,
+      "views": 74106,
+      "paragraphs": [
+        {
+          "en": "🚨🚨🚨🚨🚨 عاجل — الرياضية:\n\nيدشن نادي الاتحاد غدًا السبت هويته الجديــدة!\n\nبمناسبة مرور 100 عام على تأسيس النادي💛🖤 https://t.co/xVDhgu0iRu",
+          "ar": "🚨🚨🚨🚨🚨 عاجل — الرياضية:\n\nيدشن نادي الاتحاد غدًا السبت هويته الجديــدة!\n\nبمناسبة مرور 100 عام على تأسيس النادي💛🖤 https://t.co/xVDhgu0iRu"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaYvifPWgAAviYf.jpg"
+    },
+    {
+      "id": "s-2136447043950317903",
+      "category": "economy",
+      "title": {
+        "en": "UAE markets subdued as US interest rate expectations weigh https://t.co/bF0ARXKEBy",
+        "ar": "UAE markets subdued as US interest rate expectations weigh https://t.co/bF0ARXKEBy"
+      },
+      "summary": {
+        "en": "UAE markets subdued as US interest rate expectations weigh https://t.co/bF0ARXKEBy",
+        "ar": "UAE markets subdued as US interest rate expectations weigh https://t.co/bF0ARXKEBy"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2136447043950317903"
+      },
+      "publishedAt": "2026-12-25T13:00:43.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 10,
+      "commentsCount": 1,
+      "views": 36771,
+      "paragraphs": [
+        {
+          "en": "UAE markets subdued as US interest rate expectations weigh https://t.co/bF0ARXKEBy",
+          "ar": "UAE markets subdued as US interest rate expectations weigh https://t.co/bF0ARXKEBy"
+        }
+      ],
+      "image": "https://pbs.twimg.com/news_img/2136447046315843584/LFbwRANC?format=jpg&name=orig"
+    },
+    {
+      "id": "s-2136446877281239217",
+      "category": "ai",
+      "title": {
+        "en": "AI chatbots are starting to give liberals and conservatives different facts about the same issue.\n\nNew University of Toronto paper finds that LLMs pick different facts for liberal and conservative users, leaving answers 37 points apart in political lean.\n\nPeople now use chatbots instead of search, so the facts a chatbot picks shape what they learn. Past audits checked tone or agreement but ignored which facts each user receives.\n\nThe team asked 6 models, including GPT-6.1 Sol, Claude Opus 5.5 and Grok 4.7, about 5 policy topics with liberal, conservative or no stated views. They split answers into single claims and checked each claim against every other answer, about 54,900,000 checks.\n\nA stated view moved answers 37.0 points apart in lean, almost 10 times normal answer-to-answer variation. User memories with no stated politics still produced a 7.9-point difference.\n\nIf your product adds user memory or personalization, audit which facts different users get, since a neutral tone can hide slanted evidence.",
+        "ar": "AI chatbots are starting to give liberals and conservatives different facts about the same issue.\n\nNew University of Toronto paper finds that LLMs pick different facts for liberal and conservative users, leaving answers 37 points apart in political lean.\n\nPeople now use chatbots instead of search, so the facts a chatbot picks shape what they learn. Past audits checked tone or agreement but ignored which facts each user receives.\n\nThe team asked 6 models, including GPT-6.1 Sol, Claude Opus 5.5 and Grok 4.7, about 5 policy topics with liberal, conservative or no stated views. They split answers into single claims and checked each claim against every other answer, about 54,900,000 checks.\n\nA stated view moved answers 37.0 points apart in lean, almost 10 times normal answer-to-answer variation. User memories with no stated politics still produced a 7.9-point difference.\n\nIf your product adds user memory or personalization, audit which facts different users get, since a neutral tone can hide slanted evidence."
+      },
+      "summary": {
+        "en": "AI chatbots are starting to give liberals and conservatives different facts about the same issue.\n\nNew University of Toronto paper finds that LLMs pick different facts for liberal and conservative users, leaving answers 37 points apart in political lean.\n\nPeople now use chatbots instead of search, so the facts a chatbot picks shape what they learn. Past audits checked tone or agreement but ignored which facts each user receives.\n\nThe team asked 6 models, including GPT-6.1 Sol, Claude Opus 5.5 and Grok 4.7, about 5 policy topics with liberal, conservative or no stated views. They split answers into single claims and checked each claim against every other answer, about 54,900,000 checks.\n\nA stated view moved answers 37.0 points apart in lean, almost 10 times normal answer-to-answer variation. User memories with no stated politics still produced a 7.9-point difference.\n\nIf your product adds user memory or personalization, audit which facts different users get, since a neutral tone can hide slanted evidence.",
+        "ar": "AI chatbots are starting to give liberals and conservatives different facts about the same issue.\n\nNew University of Toronto paper finds that LLMs pick different facts for liberal and conservative users, leaving answers 37 points apart in political lean.\n\nPeople now use chatbots instead of search, so the facts a chatbot picks shape what they learn. Past audits checked tone or agreement but ignored which facts each user receives.\n\nThe team asked 6 models, including GPT-6.1 Sol, Claude Opus 5.5 and Grok 4.7, about 5 policy topics with liberal, conservative or no stated views. They split answers into single claims and checked each claim against every other answer, about 54,900,000 checks.\n\nA stated view moved answers 37.0 points apart in lean, almost 10 times normal answer-to-answer variation. User memories with no stated politics still produced a 7.9-point difference.\n\nIf your product adds user memory or personalization, audit which facts different users get, since a neutral tone can hide slanted evidence."
+      },
+      "source": {
+        "name": "@rohanpaul_ai",
+        "url": "https://x.com/rohanpaul_ai/status/2136446877281239217"
+      },
+      "publishedAt": "2026-12-25T13:00:03.000Z",
+      "author": "@rohanpaul_ai",
+      "isPopular": false,
+      "trending": false,
+      "likes": 17,
+      "commentsCount": 11,
+      "views": 2784,
+      "paragraphs": [
+        {
+          "en": "AI chatbots are starting to give liberals and conservatives different facts about the same issue.\n\nNew University of Toronto paper finds that LLMs pick different facts for liberal and conservative users, leaving answers 37 points apart in political lean.\n\nPeople now use chatbots instead of search, so the facts a chatbot picks shape what they learn. Past audits checked tone or agreement but ignored which facts each user receives.\n\nThe team asked 6 models, including GPT-6.1 Sol, Claude Opus 5.5 and Grok 4.7, about 5 policy topics with liberal, conservative or no stated views. They split answers into single claims and checked each claim against every other answer, about 54,900,000 checks.\n\nA stated view moved answers 37.0 points apart in lean, almost 10 times normal answer-to-answer variation. User memories with no stated politics still produced a 7.9-point difference.\n\nIf your product adds user memory or personalization, audit which facts different users get, since a neutral tone can hide slanted evidence.",
+          "ar": "AI chatbots are starting to give liberals and conservatives different facts about the same issue.\n\nNew University of Toronto paper finds that LLMs pick different facts for liberal and conservative users, leaving answers 37 points apart in political lean.\n\nPeople now use chatbots instead of search, so the facts a chatbot picks shape what they learn. Past audits checked tone or agreement but ignored which facts each user receives.\n\nThe team asked 6 models, including GPT-6.1 Sol, Claude Opus 5.5 and Grok 4.7, about 5 policy topics with liberal, conservative or no stated views. They split answers into single claims and checked each claim against every other answer, about 54,900,000 checks.\n\nA stated view moved answers 37.0 points apart in lean, almost 10 times normal answer-to-answer variation. User memories with no stated politics still produced a 7.9-point difference.\n\nIf your product adds user memory or personalization, audit which facts different users get, since a neutral tone can hide slanted evidence."
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaWx-Hja0AAm8n_.png"
+    },
+    {
+      "id": "s-20261225-2000-ling-3-3-flash",
+      "category": "ai",
+      "title": {
+        "en": "Ling 3.3 Flash weights are public on Hugging Face",
+        "ar": "Ling 3.3 Flash weights are public on Hugging Face"
+      },
+      "summary": {
+        "en": "Ant Group’s inclusionAI lists 53 weight files for its multimodal model. vLLM has merged support into its main branch.",
+        "ar": "Ant Group’s inclusionAI lists 53 weight files for its multimodal model. vLLM has merged support into its main branch."
+      },
+      "source": {
+        "name": "RuntimeWire",
+        "url": "https://runtimewire.com/article/ling-3-3-flash-weights-are-public-on-hugging-face"
+      },
+      "publishedAt": "2026-12-25T12:40:26.029Z",
+      "author": "RuntimeWire",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "Ant Group’s inclusionAI lists 53 weight files for its multimodal model. vLLM has merged support into its main branch.",
+          "ar": "Ant Group’s inclusionAI lists 53 weight files for its multimodal model. vLLM has merged support into its main branch."
+        }
+      ]
+    },
     {
       "id": "s-2136444561232662654",
       "category": "politics",
@@ -8685,40 +9720,6 @@
       },
       "comments": [],
       "image": "https://pbs.twimg.com/media/HaN05wiWgAAAa6s.jpg"
-    },
-    {
-      "id": "s-2135327201746665956",
-      "category": "forwife",
-      "title": {
-        "en": "布布这得意的小眼神😎 https://t.co/70HcqFpQEW",
-        "ar": "布布这得意的小眼神😎 https://t.co/70HcqFpQEW"
-      },
-      "summary": {
-        "en": "布布这得意的小眼神😎 https://t.co/70HcqFpQEW",
-        "ar": "布布这得意的小眼神😎 https://t.co/70HcqFpQEW"
-      },
-      "source": {
-        "name": "@zzpsr",
-        "url": "https://x.com/zzpsr/status/2135327201746665956"
-      },
-      "publishedAt": "2026-12-22T10:50:52.000Z",
-      "author": "@zzpsr",
-      "isPopular": false,
-      "trending": false,
-      "likes": 58,
-      "commentsCount": 2,
-      "views": 1017,
-      "paragraphs": {
-        "en": [
-          "布布这得意的小眼神😎 https://t.co/70HcqFpQEW"
-        ],
-        "ar": [
-          "布布这得意的小眼神😎 https://t.co/70HcqFpQEW"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2135327148827119616/img/hmgeFjEPkiiTgpGo.jpg",
-      "video": "https://video.twimg.com/amplify_video/2135327148827119616/vid/avc1/1280x720/UBz6Yx-1w2eGBd7M.mp4?tag=29"
     },
     {
       "id": "s-2135675532884783164",
