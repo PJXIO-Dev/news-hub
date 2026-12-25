@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-24T20:00:00+03:00",
+  "lastUpdated": "2026-12-25T09:00:00+03:00",
   "alerts": [
+    {
+      "id": "alert-2136239484421157016",
+      "title": {
+        "en": "مشاهد من استهداف قوات التحالف الجوية لإمدادات وتحشيدات الميليشيا الحوثية الإرهابية في تعز. https://t.co/xVYa5wmMMX",
+        "ar": "مشاهد من استهداف قوات التحالف الجوية لإمدادات وتحشيدات الميليشيا الحوثية الإرهابية في تعز. https://t.co/xVYa5wmMMX"
+      },
+      "publishedAt": "2026-12-24T23:15:57.000Z"
+    },
     {
       "id": "alert-2136124741195071709",
       "title": {
@@ -99,6 +107,998 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-2136338909424394488",
+      "category": "politics",
+      "title": {
+        "en": "المتحدث باسم الحكومة العراقية حيدر العبودي: وفد عراقي سيزور إيران خلال اليومين المقبلين لإبلاغها رفضنا استهداف اقتصادنا والبنى التحتية.. و13 مسيرة قصفت ناقلات النفط بمياهنا الإقليمية\n\n#العربية https://t.co/OCFUVerQZ8",
+        "ar": "المتحدث باسم الحكومة العراقية حيدر العبودي: وفد عراقي سيزور إيران خلال اليومين المقبلين لإبلاغها رفضنا استهداف اقتصادنا والبنى التحتية.. و13 مسيرة قصفت ناقلات النفط بمياهنا الإقليمية\n\n#العربية https://t.co/OCFUVerQZ8"
+      },
+      "summary": {
+        "en": "المتحدث باسم الحكومة العراقية حيدر العبودي: وفد عراقي سيزور إيران خلال اليومين المقبلين لإبلاغها رفضنا استهداف اقتصادنا والبنى التحتية.. و13 مسيرة قصفت ناقلات النفط بمياهنا الإقليمية\n\n#العربية https://t.co/OCFUVerQZ8",
+        "ar": "المتحدث باسم الحكومة العراقية حيدر العبودي: وفد عراقي سيزور إيران خلال اليومين المقبلين لإبلاغها رفضنا استهداف اقتصادنا والبنى التحتية.. و13 مسيرة قصفت ناقلات النفط بمياهنا الإقليمية\n\n#العربية https://t.co/OCFUVerQZ8"
+      },
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2136338909424394488"
+      },
+      "publishedAt": "2026-12-25T05:51:01.000Z",
+      "author": "@AlArabiya",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 3070,
+      "paragraphs": [
+        {
+          "en": "المتحدث باسم الحكومة العراقية حيدر العبودي: وفد عراقي سيزور إيران خلال اليومين المقبلين لإبلاغها رفضنا استهداف اقتصادنا والبنى التحتية.. و13 مسيرة قصفت ناقلات النفط بمياهنا الإقليمية\n\n#العربية https://t.co/OCFUVerQZ8",
+          "ar": "المتحدث باسم الحكومة العراقية حيدر العبودي: وفد عراقي سيزور إيران خلال اليومين المقبلين لإبلاغها رفضنا استهداف اقتصادنا والبنى التحتية.. و13 مسيرة قصفت ناقلات النفط بمياهنا الإقليمية\n\n#العربية https://t.co/OCFUVerQZ8"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaXM6qBWkAATuvS.png",
+      "video": "https://video.twimg.com/amplify_video/2136338882299879424/vid/avc1/720x1280/NYxvvYHgELJIseQr.mp4?tag=16"
+    },
+    {
+      "id": "s-2136336151166255148",
+      "category": "politics",
+      "title": {
+        "en": "Five killed in Iraq militia incident, cause disputed https://t.co/GXVMUF43eu",
+        "ar": "Five killed in Iraq militia incident, cause disputed https://t.co/GXVMUF43eu"
+      },
+      "summary": {
+        "en": "Five killed in Iraq militia incident, cause disputed https://t.co/GXVMUF43eu",
+        "ar": "Five killed in Iraq militia incident, cause disputed https://t.co/GXVMUF43eu"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2136336151166255148"
+      },
+      "publishedAt": "2026-12-25T05:40:04.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 6,
+      "commentsCount": 1,
+      "views": 18435,
+      "paragraphs": [
+        {
+          "en": "Five killed in Iraq militia incident, cause disputed https://t.co/GXVMUF43eu",
+          "ar": "Five killed in Iraq militia incident, cause disputed https://t.co/GXVMUF43eu"
+        }
+      ]
+    },
+    {
+      "id": "s-2136335900674032127",
+      "category": "economy",
+      "title": {
+        "en": "الفائدة الأميركية قد تبلغ 5%.. لماذا لن يعود المال رخيصاً في 2027؟ https://t.co/rizTGTvWfd",
+        "ar": "الفائدة الأميركية قد تبلغ 5%.. لماذا لن يعود المال رخيصاً في 2027؟ https://t.co/rizTGTvWfd"
+      },
+      "summary": {
+        "en": "الفائدة الأميركية قد تبلغ 5%.. لماذا لن يعود المال رخيصاً في 2027؟ https://t.co/rizTGTvWfd",
+        "ar": "الفائدة الأميركية قد تبلغ 5%.. لماذا لن يعود المال رخيصاً في 2027؟ https://t.co/rizTGTvWfd"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2136335900674032127"
+      },
+      "publishedAt": "2026-12-25T05:39:04.000Z",
+      "author": "@AsharqBusiness",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 224,
+      "paragraphs": [
+        {
+          "en": "الفائدة الأميركية قد تبلغ 5%.. لماذا لن يعود المال رخيصاً في 2027؟ https://t.co/rizTGTvWfd",
+          "ar": "الفائدة الأميركية قد تبلغ 5%.. لماذا لن يعود المال رخيصاً في 2027؟ https://t.co/rizTGTvWfd"
+        }
+      ]
+    },
+    {
+      "id": "s-2136332815138447784",
+      "category": "politics",
+      "title": {
+        "en": "الجيش السوداني: نتعامل مع مجموعات من الدعم السريع عبر الحدود مع إثيوبيا  \n#العربية https://t.co/t2nKQeDv04",
+        "ar": "الجيش السوداني: نتعامل مع مجموعات من الدعم السريع عبر الحدود مع إثيوبيا  \n#العربية https://t.co/t2nKQeDv04"
+      },
+      "summary": {
+        "en": "الجيش السوداني: نتعامل مع مجموعات من الدعم السريع عبر الحدود مع إثيوبيا  \n#العربية https://t.co/t2nKQeDv04",
+        "ar": "الجيش السوداني: نتعامل مع مجموعات من الدعم السريع عبر الحدود مع إثيوبيا  \n#العربية https://t.co/t2nKQeDv04"
+      },
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2136332815138447784"
+      },
+      "publishedAt": "2026-12-25T05:26:48.000Z",
+      "author": "@AlArabiya",
+      "isPopular": false,
+      "trending": false,
+      "likes": 11,
+      "commentsCount": 1,
+      "views": 5073,
+      "paragraphs": [
+        {
+          "en": "الجيش السوداني: نتعامل مع مجموعات من الدعم السريع عبر الحدود مع إثيوبيا  \n#العربية https://t.co/t2nKQeDv04",
+          "ar": "الجيش السوداني: نتعامل مع مجموعات من الدعم السريع عبر الحدود مع إثيوبيا  \n#العربية https://t.co/t2nKQeDv04"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaXHXmQXgAA91D7.png"
+    },
+    {
+      "id": "s-2136332409851269285",
+      "category": "politics",
+      "title": {
+        "en": "ترمب يتوعد إيران ويحذرها من أن وجودها \"لن يدوم طويلاً\" إذا لم تحسن التصرف.. ويؤكد أن واشنطن تسيطر على النفط الإيراني ومضيق هرمز\n\n#الحدث https://t.co/bLBmAlWDC4",
+        "ar": "ترمب يتوعد إيران ويحذرها من أن وجودها \"لن يدوم طويلاً\" إذا لم تحسن التصرف.. ويؤكد أن واشنطن تسيطر على النفط الإيراني ومضيق هرمز\n\n#الحدث https://t.co/bLBmAlWDC4"
+      },
+      "summary": {
+        "en": "ترمب يتوعد إيران ويحذرها من أن وجودها \"لن يدوم طويلاً\" إذا لم تحسن التصرف.. ويؤكد أن واشنطن تسيطر على النفط الإيراني ومضيق هرمز\n\n#الحدث https://t.co/bLBmAlWDC4",
+        "ar": "ترمب يتوعد إيران ويحذرها من أن وجودها \"لن يدوم طويلاً\" إذا لم تحسن التصرف.. ويؤكد أن واشنطن تسيطر على النفط الإيراني ومضيق هرمز\n\n#الحدث https://t.co/bLBmAlWDC4"
+      },
+      "source": {
+        "name": "@AlHadath",
+        "url": "https://x.com/AlHadath/status/2136332409851269285"
+      },
+      "publishedAt": "2026-12-25T05:25:12.000Z",
+      "author": "@AlHadath",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 5017,
+      "paragraphs": [
+        {
+          "en": "ترمب يتوعد إيران ويحذرها من أن وجودها \"لن يدوم طويلاً\" إذا لم تحسن التصرف.. ويؤكد أن واشنطن تسيطر على النفط الإيراني ومضيق هرمز\n\n#الحدث https://t.co/bLBmAlWDC4",
+          "ar": "ترمب يتوعد إيران ويحذرها من أن وجودها \"لن يدوم طويلاً\" إذا لم تحسن التصرف.. ويؤكد أن واشنطن تسيطر على النفط الإيراني ومضيق هرمز\n\n#الحدث https://t.co/bLBmAlWDC4"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaXHAHBWIAAbQHk.jpg",
+      "video": "https://video.twimg.com/amplify_video/2136332317010317312/vid/avc1/1280x720/qh27pO9VIV_oorMU.mp4?tag=16"
+    },
+    {
+      "id": "s-2136331971387158718",
+      "category": "politics",
+      "title": {
+        "en": "\"واللا\" عن مصادر استخبارية: حماس تستعيد قدراتها في عدة مجالات رغم الاغتيالات\n\n#الحدث \nللمزيد تابعونا على يوتيوب👈  https://t.co/sJydcDeCIQ\nتفاصيل أكثر على الحدث نت👈  https://t.co/PHIEGCfrYg https://t.co/aEZlXKrWf5",
+        "ar": "\"واللا\" عن مصادر استخبارية: حماس تستعيد قدراتها في عدة مجالات رغم الاغتيالات\n\n#الحدث \nللمزيد تابعونا على يوتيوب👈  https://t.co/sJydcDeCIQ\nتفاصيل أكثر على الحدث نت👈  https://t.co/PHIEGCfrYg https://t.co/aEZlXKrWf5"
+      },
+      "summary": {
+        "en": "\"واللا\" عن مصادر استخبارية: حماس تستعيد قدراتها في عدة مجالات رغم الاغتيالات\n\n#الحدث \nللمزيد تابعونا على يوتيوب👈  https://t.co/sJydcDeCIQ\nتفاصيل أكثر على الحدث نت👈  https://t.co/PHIEGCfrYg https://t.co/aEZlXKrWf5",
+        "ar": "\"واللا\" عن مصادر استخبارية: حماس تستعيد قدراتها في عدة مجالات رغم الاغتيالات\n\n#الحدث \nللمزيد تابعونا على يوتيوب👈  https://t.co/sJydcDeCIQ\nتفاصيل أكثر على الحدث نت👈  https://t.co/PHIEGCfrYg https://t.co/aEZlXKrWf5"
+      },
+      "source": {
+        "name": "@AlHadath",
+        "url": "https://x.com/AlHadath/status/2136331971387158718"
+      },
+      "publishedAt": "2026-12-25T05:23:27.000Z",
+      "author": "@AlHadath",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 4633,
+      "paragraphs": [
+        {
+          "en": "\"واللا\" عن مصادر استخبارية: حماس تستعيد قدراتها في عدة مجالات رغم الاغتيالات\n\n#الحدث \nللمزيد تابعونا على يوتيوب👈  https://t.co/sJydcDeCIQ\nتفاصيل أكثر على الحدث نت👈  https://t.co/PHIEGCfrYg https://t.co/aEZlXKrWf5",
+          "ar": "\"واللا\" عن مصادر استخبارية: حماس تستعيد قدراتها في عدة مجالات رغم الاغتيالات\n\n#الحدث \nللمزيد تابعونا على يوتيوب👈  https://t.co/sJydcDeCIQ\nتفاصيل أكثر على الحدث نت👈  https://t.co/PHIEGCfrYg https://t.co/aEZlXKrWf5"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaXBn_VWYAAsIIs.jpg"
+    },
+    {
+      "id": "s-2136330507726250148",
+      "category": "forwife",
+      "title": {
+        "en": "someone who loves you lets you rest without making you explain it.",
+        "ar": "someone who loves you lets you rest without making you explain it."
+      },
+      "summary": {
+        "en": "someone who loves you lets you rest without making you explain it.",
+        "ar": "someone who loves you lets you rest without making you explain it."
+      },
+      "source": {
+        "name": "@nayreeves70",
+        "url": "https://x.com/nayreeves70/status/2136330507726250148"
+      },
+      "publishedAt": "2026-12-25T05:17:38.000Z",
+      "author": "@nayreeves70",
+      "isPopular": false,
+      "trending": false,
+      "likes": 45,
+      "commentsCount": 24,
+      "views": 569,
+      "paragraphs": [
+        {
+          "en": "someone who loves you lets you rest without making you explain it.",
+          "ar": "someone who loves you lets you rest without making you explain it."
+        }
+      ]
+    },
+    {
+      "id": "s-2136327581716877405",
+      "category": "economy",
+      "title": {
+        "en": "📌إجمالي التجارة الخارجية غير النفطية لإمارة أبوظبي يرتفع 9.3% في الأشهر التسعة الأولى من العام الجاري 334.1 مليار درهم، مقابل 305.5 مليار درهم في الفترة نفسها من العام الماضي\n\nللمزيد:\n\nhttps://t.co/x2gKt9uIZc https://t.co/gYYMt2LrjC",
+        "ar": "📌إجمالي التجارة الخارجية غير النفطية لإمارة أبوظبي يرتفع 9.3% في الأشهر التسعة الأولى من العام الجاري 334.1 مليار درهم، مقابل 305.5 مليار درهم في الفترة نفسها من العام الماضي\n\nللمزيد:\n\nhttps://t.co/x2gKt9uIZc https://t.co/gYYMt2LrjC"
+      },
+      "summary": {
+        "en": "📌إجمالي التجارة الخارجية غير النفطية لإمارة أبوظبي يرتفع 9.3% في الأشهر التسعة الأولى من العام الجاري 334.1 مليار درهم، مقابل 305.5 مليار درهم في الفترة نفسها من العام الماضي\n\nللمزيد:\n\nhttps://t.co/x2gKt9uIZc https://t.co/gYYMt2LrjC",
+        "ar": "📌إجمالي التجارة الخارجية غير النفطية لإمارة أبوظبي يرتفع 9.3% في الأشهر التسعة الأولى من العام الجاري 334.1 مليار درهم، مقابل 305.5 مليار درهم في الفترة نفسها من العام الماضي\n\nللمزيد:\n\nhttps://t.co/x2gKt9uIZc https://t.co/gYYMt2LrjC"
+      },
+      "source": {
+        "name": "@CNBCArabia",
+        "url": "https://x.com/CNBCArabia/status/2136327581716877405"
+      },
+      "publishedAt": "2026-12-25T05:06:01.000Z",
+      "author": "@CNBCArabia",
+      "isPopular": false,
+      "trending": false,
+      "likes": 4,
+      "commentsCount": 1,
+      "views": 2171,
+      "paragraphs": [
+        {
+          "en": "📌إجمالي التجارة الخارجية غير النفطية لإمارة أبوظبي يرتفع 9.3% في الأشهر التسعة الأولى من العام الجاري 334.1 مليار درهم، مقابل 305.5 مليار درهم في الفترة نفسها من العام الماضي\n\nللمزيد:\n\nhttps://t.co/x2gKt9uIZc https://t.co/gYYMt2LrjC",
+          "ar": "📌إجمالي التجارة الخارجية غير النفطية لإمارة أبوظبي يرتفع 9.3% في الأشهر التسعة الأولى من العام الجاري 334.1 مليار درهم، مقابل 305.5 مليار درهم في الفترة نفسها من العام الماضي\n\nللمزيد:\n\nhttps://t.co/x2gKt9uIZc https://t.co/gYYMt2LrjC"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaXCW53a8AANVPr.jpg"
+    },
+    {
+      "id": "s-2136322934964904280",
+      "category": "economy",
+      "title": {
+        "en": "تراجع اليوان الصيني أمام الدولار، يوم ⁠الجمعة 25 ديسمبر/ كانون الأول، إذ تأثرت معنويات المستثمرين سلباً بتوقعات بفرض قيود أميركية أكثر صرامة تحد من حصول الصين على رقائق الذكاء الاصطناعي المتطورة\n\nhttps://t.co/6FRm9CSSIQ https://t.co/32qC5rfxY6",
+        "ar": "تراجع اليوان الصيني أمام الدولار، يوم ⁠الجمعة 25 ديسمبر/ كانون الأول، إذ تأثرت معنويات المستثمرين سلباً بتوقعات بفرض قيود أميركية أكثر صرامة تحد من حصول الصين على رقائق الذكاء الاصطناعي المتطورة\n\nhttps://t.co/6FRm9CSSIQ https://t.co/32qC5rfxY6"
+      },
+      "summary": {
+        "en": "تراجع اليوان الصيني أمام الدولار، يوم ⁠الجمعة 25 ديسمبر/ كانون الأول، إذ تأثرت معنويات المستثمرين سلباً بتوقعات بفرض قيود أميركية أكثر صرامة تحد من حصول الصين على رقائق الذكاء الاصطناعي المتطورة\n\nhttps://t.co/6FRm9CSSIQ https://t.co/32qC5rfxY6",
+        "ar": "تراجع اليوان الصيني أمام الدولار، يوم ⁠الجمعة 25 ديسمبر/ كانون الأول، إذ تأثرت معنويات المستثمرين سلباً بتوقعات بفرض قيود أميركية أكثر صرامة تحد من حصول الصين على رقائق الذكاء الاصطناعي المتطورة\n\nhttps://t.co/6FRm9CSSIQ https://t.co/32qC5rfxY6"
+      },
+      "source": {
+        "name": "@CNBCArabia",
+        "url": "https://x.com/CNBCArabia/status/2136322934964904280"
+      },
+      "publishedAt": "2026-12-25T04:47:33.000Z",
+      "author": "@CNBCArabia",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 1956,
+      "paragraphs": [
+        {
+          "en": "تراجع اليوان الصيني أمام الدولار، يوم ⁠الجمعة 25 ديسمبر/ كانون الأول، إذ تأثرت معنويات المستثمرين سلباً بتوقعات بفرض قيود أميركية أكثر صرامة تحد من حصول الصين على رقائق الذكاء الاصطناعي المتطورة\n\nhttps://t.co/6FRm9CSSIQ https://t.co/32qC5rfxY6",
+          "ar": "تراجع اليوان الصيني أمام الدولار، يوم ⁠الجمعة 25 ديسمبر/ كانون الأول، إذ تأثرت معنويات المستثمرين سلباً بتوقعات بفرض قيود أميركية أكثر صرامة تحد من حصول الصين على رقائق الذكاء الاصطناعي المتطورة\n\nhttps://t.co/6FRm9CSSIQ https://t.co/32qC5rfxY6"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaW-YCSbkAAJddn.jpg"
+    },
+    {
+      "id": "s-2136316315463770358",
+      "category": "forwife",
+      "title": {
+        "en": "布布是不是被撑到了 https://t.co/InXRtnnh7A",
+        "ar": "布布是不是被撑到了 https://t.co/InXRtnnh7A"
+      },
+      "summary": {
+        "en": "布布是不是被撑到了 https://t.co/InXRtnnh7A",
+        "ar": "布布是不是被撑到了 https://t.co/InXRtnnh7A"
+      },
+      "source": {
+        "name": "@zzpsr",
+        "url": "https://x.com/zzpsr/status/2136316315463770358"
+      },
+      "publishedAt": "2026-12-25T04:21:15.000Z",
+      "author": "@zzpsr",
+      "isPopular": false,
+      "trending": false,
+      "likes": 15,
+      "commentsCount": 0,
+      "views": 317,
+      "paragraphs": [
+        {
+          "en": "布布是不是被撑到了 https://t.co/InXRtnnh7A",
+          "ar": "布布是不是被撑到了 https://t.co/InXRtnnh7A"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136316267761958912/img/XhN3umSZSv11LtC0.jpg",
+      "video": "https://video.twimg.com/amplify_video/2136316267761958912/vid/avc1/960x720/Mkk7R0Zw-nDn75GM.mp4"
+    },
+    {
+      "id": "s-2136312386457944147",
+      "category": "forwife",
+      "title": {
+        "en": "墨镜一戴，快乐自来😎 https://t.co/VJYwv411sO",
+        "ar": "墨镜一戴，快乐自来😎 https://t.co/VJYwv411sO"
+      },
+      "summary": {
+        "en": "墨镜一戴，快乐自来😎 https://t.co/VJYwv411sO",
+        "ar": "墨镜一戴，快乐自来😎 https://t.co/VJYwv411sO"
+      },
+      "source": {
+        "name": "@zzpsr",
+        "url": "https://x.com/zzpsr/status/2136312386457944147"
+      },
+      "publishedAt": "2026-12-25T04:05:38.000Z",
+      "author": "@zzpsr",
+      "isPopular": false,
+      "trending": false,
+      "likes": 29,
+      "commentsCount": 0,
+      "views": 384,
+      "paragraphs": [
+        {
+          "en": "墨镜一戴，快乐自来😎 https://t.co/VJYwv411sO",
+          "ar": "墨镜一戴，快乐自来😎 https://t.co/VJYwv411sO"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136312295659601920/img/bboXQV1mudLd_bK0.jpg",
+      "video": "https://video.twimg.com/amplify_video/2136312295659601920/vid/avc1/720x720/3woIFN4bjpJOZNeS.mp4"
+    },
+    {
+      "id": "s-2136310968686989398",
+      "category": "saudi",
+      "title": {
+        "en": "#الأرصاد: توقعات رياح نشطة على مكة المكرمة، المدينة المنورة وتبوك تمتد إلى الجوف والحدود الشمالية، وتكون الضباب على الشرقية والأجزاء الساحلية من المناطق الغربية والجنوبية الغربية.\n#واس https://t.co/rfW4rCSgwZ",
+        "ar": "#الأرصاد: توقعات رياح نشطة على مكة المكرمة، المدينة المنورة وتبوك تمتد إلى الجوف والحدود الشمالية، وتكون الضباب على الشرقية والأجزاء الساحلية من المناطق الغربية والجنوبية الغربية.\n#واس https://t.co/rfW4rCSgwZ"
+      },
+      "summary": {
+        "en": "#الأرصاد: توقعات رياح نشطة على مكة المكرمة، المدينة المنورة وتبوك تمتد إلى الجوف والحدود الشمالية، وتكون الضباب على الشرقية والأجزاء الساحلية من المناطق الغربية والجنوبية الغربية.\n#واس https://t.co/rfW4rCSgwZ",
+        "ar": "#الأرصاد: توقعات رياح نشطة على مكة المكرمة، المدينة المنورة وتبوك تمتد إلى الجوف والحدود الشمالية، وتكون الضباب على الشرقية والأجزاء الساحلية من المناطق الغربية والجنوبية الغربية.\n#واس https://t.co/rfW4rCSgwZ"
+      },
+      "source": {
+        "name": "@SPAregions",
+        "url": "https://x.com/SPAregions/status/2136310968686989398"
+      },
+      "publishedAt": "2026-12-25T04:00:00.000Z",
+      "author": "@SPAregions",
+      "isPopular": false,
+      "trending": false,
+      "likes": 9,
+      "commentsCount": 0,
+      "views": 15522,
+      "paragraphs": [
+        {
+          "en": "#الأرصاد: توقعات رياح نشطة على مكة المكرمة، المدينة المنورة وتبوك تمتد إلى الجوف والحدود الشمالية، وتكون الضباب على الشرقية والأجزاء الساحلية من المناطق الغربية والجنوبية الغربية.\n#واس https://t.co/rfW4rCSgwZ",
+          "ar": "#الأرصاد: توقعات رياح نشطة على مكة المكرمة، المدينة المنورة وتبوك تمتد إلى الجوف والحدود الشمالية، وتكون الضباب على الشرقية والأجزاء الساحلية من المناطق الغربية والجنوبية الغربية.\n#واس https://t.co/rfW4rCSgwZ"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaWgkgcX0AAqqom.jpg"
+    },
+    {
+      "id": "s-2136297607001764334",
+      "category": "forwife",
+      "title": {
+        "en": "mood https://t.co/iOWczGOsFY",
+        "ar": "mood https://t.co/iOWczGOsFY"
+      },
+      "summary": {
+        "en": "mood https://t.co/iOWczGOsFY",
+        "ar": "mood https://t.co/iOWczGOsFY"
+      },
+      "source": {
+        "name": "@aureevielle",
+        "url": "https://x.com/aureevielle/status/2136297607001764334"
+      },
+      "publishedAt": "2026-12-25T03:06:54.000Z",
+      "author": "@aureevielle",
+      "isPopular": false,
+      "trending": false,
+      "likes": 34,
+      "commentsCount": 0,
+      "views": 1705,
+      "paragraphs": [
+        {
+          "en": "mood https://t.co/iOWczGOsFY",
+          "ar": "mood https://t.co/iOWczGOsFY"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135044938815414272/img/35cpDKnDv_FCkvEu.jpg",
+      "video": "https://video.twimg.com/amplify_video/2135044938815414272/vid/avc1/720x708/xPi5Sw2G1Nr0Dtve.mp4"
+    },
+    {
+      "id": "s-2136297179610304832",
+      "category": "economy",
+      "title": {
+        "en": "⭕ استثمارات \"إنفيديا\" في عام 2026 وصلت إلى ما لا يقل عن 70 مليار دولار، في ظل تحول الشركة إلى ما يشبه \"البنك المركزي للذكاء الاصطناعي\"\n\nhttps://t.co/OWGm3f0E5t https://t.co/R7sjl1XvpF",
+        "ar": "⭕ استثمارات \"إنفيديا\" في عام 2026 وصلت إلى ما لا يقل عن 70 مليار دولار، في ظل تحول الشركة إلى ما يشبه \"البنك المركزي للذكاء الاصطناعي\"\n\nhttps://t.co/OWGm3f0E5t https://t.co/R7sjl1XvpF"
+      },
+      "summary": {
+        "en": "⭕ استثمارات \"إنفيديا\" في عام 2026 وصلت إلى ما لا يقل عن 70 مليار دولار، في ظل تحول الشركة إلى ما يشبه \"البنك المركزي للذكاء الاصطناعي\"\n\nhttps://t.co/OWGm3f0E5t https://t.co/R7sjl1XvpF",
+        "ar": "⭕ استثمارات \"إنفيديا\" في عام 2026 وصلت إلى ما لا يقل عن 70 مليار دولار، في ظل تحول الشركة إلى ما يشبه \"البنك المركزي للذكاء الاصطناعي\"\n\nhttps://t.co/OWGm3f0E5t https://t.co/R7sjl1XvpF"
+      },
+      "source": {
+        "name": "@CNBCArabia",
+        "url": "https://x.com/CNBCArabia/status/2136297179610304832"
+      },
+      "publishedAt": "2026-12-25T03:05:12.000Z",
+      "author": "@CNBCArabia",
+      "isPopular": false,
+      "trending": false,
+      "likes": 5,
+      "commentsCount": 1,
+      "views": 3115,
+      "paragraphs": [
+        {
+          "en": "⭕ استثمارات \"إنفيديا\" في عام 2026 وصلت إلى ما لا يقل عن 70 مليار دولار، في ظل تحول الشركة إلى ما يشبه \"البنك المركزي للذكاء الاصطناعي\"\n\nhttps://t.co/OWGm3f0E5t https://t.co/R7sjl1XvpF",
+          "ar": "⭕ استثمارات \"إنفيديا\" في عام 2026 وصلت إلى ما لا يقل عن 70 مليار دولار، في ظل تحول الشركة إلى ما يشبه \"البنك المركزي للذكاء الاصطناعي\"\n\nhttps://t.co/OWGm3f0E5t https://t.co/R7sjl1XvpF"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaWm9q1XQAAu66N.jpg"
+    },
+    {
+      "id": "s-2136282081638367580",
+      "category": "economy",
+      "title": {
+        "en": "🏠  مبيعات المنازل الجديدة في الولايات المتحدة تنخفض بنسبة 11.1% خلال نوفمبر، لتصل إلى معدل سنوي قدره 562 ألف وحدة، وهو أدنى مستوى لها منذ سبتمبر 2022\n\n◾ ويُعد هذا أكبر تراجع شهري منذ يناير 2016، وفق مكتب الإحصاء الأميركي\n\n◾ وفي الوقت ذاته، تم تعديل بيانات شهر أكتوبر - التي كانت تشير في البداية إلى ارتفاع شهري بنسبة 14.2% بمعدل سنوي بلغ 701 ألف وحدة- لتصبح زيادة بنسبة 2.8% فقط، وبمعدل سنوي بلغ 632 ألف وحدة\n\n⬇️ ومنذ شهر يونيو، سجلت مبيعات المنازل الجديدة في الولايات المتحدة تراجعاً بنسبة 17.4%، أي ما يعادل انخفاضاً قدره 118 ألف وحدة\n\n📉 وجاء تراجع شهر نوفمبر مدفوعاً بانخفاض المبيعات في منطقة الجنوب -وهي المنطقة التي تشهد أكبر حجم لمبيعات المنازل- حيث هبطت المبيعات فيها بنسبة 22.5% لتصل إلى معدل سنوي قدره 341 ألف وحدة، وهو ثالث أدنى مستوى منذ أبريل 2020\n\n🔻 كما يمثل هذا أكبر تراجع شهري في تلك المنطقة منذ يوليو 2013",
+        "ar": "🏠  مبيعات المنازل الجديدة في الولايات المتحدة تنخفض بنسبة 11.1% خلال نوفمبر، لتصل إلى معدل سنوي قدره 562 ألف وحدة، وهو أدنى مستوى لها منذ سبتمبر 2022\n\n◾ ويُعد هذا أكبر تراجع شهري منذ يناير 2016، وفق مكتب الإحصاء الأميركي\n\n◾ وفي الوقت ذاته، تم تعديل بيانات شهر أكتوبر - التي كانت تشير في البداية إلى ارتفاع شهري بنسبة 14.2% بمعدل سنوي بلغ 701 ألف وحدة- لتصبح زيادة بنسبة 2.8% فقط، وبمعدل سنوي بلغ 632 ألف وحدة\n\n⬇️ ومنذ شهر يونيو، سجلت مبيعات المنازل الجديدة في الولايات المتحدة تراجعاً بنسبة 17.4%، أي ما يعادل انخفاضاً قدره 118 ألف وحدة\n\n📉 وجاء تراجع شهر نوفمبر مدفوعاً بانخفاض المبيعات في منطقة الجنوب -وهي المنطقة التي تشهد أكبر حجم لمبيعات المنازل- حيث هبطت المبيعات فيها بنسبة 22.5% لتصل إلى معدل سنوي قدره 341 ألف وحدة، وهو ثالث أدنى مستوى منذ أبريل 2020\n\n🔻 كما يمثل هذا أكبر تراجع شهري في تلك المنطقة منذ يوليو 2013"
+      },
+      "summary": {
+        "en": "🏠  مبيعات المنازل الجديدة في الولايات المتحدة تنخفض بنسبة 11.1% خلال نوفمبر، لتصل إلى معدل سنوي قدره 562 ألف وحدة، وهو أدنى مستوى لها منذ سبتمبر 2022\n\n◾ ويُعد هذا أكبر تراجع شهري منذ يناير 2016، وفق مكتب الإحصاء الأميركي\n\n◾ وفي الوقت ذاته، تم تعديل بيانات شهر أكتوبر - التي كانت تشير في البداية إلى ارتفاع شهري بنسبة 14.2% بمعدل سنوي بلغ 701 ألف وحدة- لتصبح زيادة بنسبة 2.8% فقط، وبمعدل سنوي بلغ 632 ألف وحدة\n\n⬇️ ومنذ شهر يونيو، سجلت مبيعات المنازل الجديدة في الولايات المتحدة تراجعاً بنسبة 17.4%، أي ما يعادل انخفاضاً قدره 118 ألف وحدة\n\n📉 وجاء تراجع شهر نوفمبر مدفوعاً بانخفاض المبيعات في منطقة الجنوب -وهي المنطقة التي تشهد أكبر حجم لمبيعات المنازل- حيث هبطت المبيعات فيها بنسبة 22.5% لتصل إلى معدل سنوي قدره 341 ألف وحدة، وهو ثالث أدنى مستوى منذ أبريل 2020\n\n🔻 كما يمثل هذا أكبر تراجع شهري في تلك المنطقة منذ يوليو 2013",
+        "ar": "🏠  مبيعات المنازل الجديدة في الولايات المتحدة تنخفض بنسبة 11.1% خلال نوفمبر، لتصل إلى معدل سنوي قدره 562 ألف وحدة، وهو أدنى مستوى لها منذ سبتمبر 2022\n\n◾ ويُعد هذا أكبر تراجع شهري منذ يناير 2016، وفق مكتب الإحصاء الأميركي\n\n◾ وفي الوقت ذاته، تم تعديل بيانات شهر أكتوبر - التي كانت تشير في البداية إلى ارتفاع شهري بنسبة 14.2% بمعدل سنوي بلغ 701 ألف وحدة- لتصبح زيادة بنسبة 2.8% فقط، وبمعدل سنوي بلغ 632 ألف وحدة\n\n⬇️ ومنذ شهر يونيو، سجلت مبيعات المنازل الجديدة في الولايات المتحدة تراجعاً بنسبة 17.4%، أي ما يعادل انخفاضاً قدره 118 ألف وحدة\n\n📉 وجاء تراجع شهر نوفمبر مدفوعاً بانخفاض المبيعات في منطقة الجنوب -وهي المنطقة التي تشهد أكبر حجم لمبيعات المنازل- حيث هبطت المبيعات فيها بنسبة 22.5% لتصل إلى معدل سنوي قدره 341 ألف وحدة، وهو ثالث أدنى مستوى منذ أبريل 2020\n\n🔻 كما يمثل هذا أكبر تراجع شهري في تلك المنطقة منذ يوليو 2013"
+      },
+      "source": {
+        "name": "@CNBCArabia",
+        "url": "https://x.com/CNBCArabia/status/2136282081638367580"
+      },
+      "publishedAt": "2026-12-25T02:05:13.000Z",
+      "author": "@CNBCArabia",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 3354,
+      "paragraphs": [
+        {
+          "en": "🏠  مبيعات المنازل الجديدة في الولايات المتحدة تنخفض بنسبة 11.1% خلال نوفمبر، لتصل إلى معدل سنوي قدره 562 ألف وحدة، وهو أدنى مستوى لها منذ سبتمبر 2022\n\n◾ ويُعد هذا أكبر تراجع شهري منذ يناير 2016، وفق مكتب الإحصاء الأميركي\n\n◾ وفي الوقت ذاته، تم تعديل بيانات شهر أكتوبر - التي كانت تشير في البداية إلى ارتفاع شهري بنسبة 14.2% بمعدل سنوي بلغ 701 ألف وحدة- لتصبح زيادة بنسبة 2.8% فقط، وبمعدل سنوي بلغ 632 ألف وحدة\n\n⬇️ ومنذ شهر يونيو، سجلت مبيعات المنازل الجديدة في الولايات المتحدة تراجعاً بنسبة 17.4%، أي ما يعادل انخفاضاً قدره 118 ألف وحدة\n\n📉 وجاء تراجع شهر نوفمبر مدفوعاً بانخفاض المبيعات في منطقة الجنوب -وهي المنطقة التي تشهد أكبر حجم لمبيعات المنازل- حيث هبطت المبيعات فيها بنسبة 22.5% لتصل إلى معدل سنوي قدره 341 ألف وحدة، وهو ثالث أدنى مستوى منذ أبريل 2020\n\n🔻 كما يمثل هذا أكبر تراجع شهري في تلك المنطقة منذ يوليو 2013",
+          "ar": "🏠  مبيعات المنازل الجديدة في الولايات المتحدة تنخفض بنسبة 11.1% خلال نوفمبر، لتصل إلى معدل سنوي قدره 562 ألف وحدة، وهو أدنى مستوى لها منذ سبتمبر 2022\n\n◾ ويُعد هذا أكبر تراجع شهري منذ يناير 2016، وفق مكتب الإحصاء الأميركي\n\n◾ وفي الوقت ذاته، تم تعديل بيانات شهر أكتوبر - التي كانت تشير في البداية إلى ارتفاع شهري بنسبة 14.2% بمعدل سنوي بلغ 701 ألف وحدة- لتصبح زيادة بنسبة 2.8% فقط، وبمعدل سنوي بلغ 632 ألف وحدة\n\n⬇️ ومنذ شهر يونيو، سجلت مبيعات المنازل الجديدة في الولايات المتحدة تراجعاً بنسبة 17.4%، أي ما يعادل انخفاضاً قدره 118 ألف وحدة\n\n📉 وجاء تراجع شهر نوفمبر مدفوعاً بانخفاض المبيعات في منطقة الجنوب -وهي المنطقة التي تشهد أكبر حجم لمبيعات المنازل- حيث هبطت المبيعات فيها بنسبة 22.5% لتصل إلى معدل سنوي قدره 341 ألف وحدة، وهو ثالث أدنى مستوى منذ أبريل 2020\n\n🔻 كما يمثل هذا أكبر تراجع شهري في تلك المنطقة منذ يوليو 2013"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaWZO1zXMAA2d3z.jpg"
+    },
+    {
+      "id": "s-20261225-0900-kitco-fed-minutes",
+      "category": "gold",
+      "title": {
+        "en": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week",
+        "ar": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week"
+      },
+      "summary": {
+        "en": "(Kitco News) – Gold and silver head into the final trading week of 2026 with investors focused on the Federal Reserve's interest-rate outlook, as a light U.S. economic calendar and reduced liquidity ahead of the New Year's holiday could leave precious metals vulnerable to outsized price moves.",
+        "ar": "(Kitco News) – Gold and silver head into the final trading week of 2026 with investors focused on the Federal Reserve's interest-rate outlook, as a light U.S. economic calendar and reduced liquidity ahead of the New Year's holiday could leave precious metals vulnerable to outsized price moves."
+      },
+      "source": {
+        "name": "Kitco News",
+        "url": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week"
+      },
+      "publishedAt": "2026-12-25T01:09:00.000Z",
+      "author": "Ernest Hoffman",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "(Kitco News) – Gold and silver head into the final trading week of 2026 with investors focused on the Federal Reserve's interest-rate outlook, as a light U.S. economic calendar and reduced liquidity ahead of the New Year's holiday could leave precious metals vulnerable to outsized price moves.",
+          "ar": "(Kitco News) – Gold and silver head into the final trading week of 2026 with investors focused on the Federal Reserve's interest-rate outlook, as a light U.S. economic calendar and reduced liquidity ahead of the New Year's holiday could leave precious metals vulnerable to outsized price moves."
+        }
+      ],
+      "image": "https://images.kitco.com/img/extract_176_0_987_556,width_1200,enlarge,format_jpeg/icms/23ed6fc5-4460-4818-9aac-0199c992b792.webp"
+    },
+    {
+      "id": "s-2136265640675881372",
+      "category": "ai",
+      "title": {
+        "en": "Alibaba's Qwen Audio 3.1 Realtime Flash scores 84.7 on the Artificial Analysis Speech to Speech Index, at less than half the cost of any higher-scoring model with a public API\n\n➤ Cost per Hour of Input Audio: $0.49, the lowest on the Index\n\n➤ Speech to Speech Index: 84.7, up from 64.9 for Qwen Audio 3.0 Realtime Flash\n\n➤ 𝜏-Voice 2.0: 76.0%, up from 28.0%\n\n➤ Time to First Audio: 2.09s, second slowest on the Index\n\nCongratulations to @Alibaba_Qwen on the release! 🧵",
+        "ar": "Alibaba's Qwen Audio 3.1 Realtime Flash scores 84.7 on the Artificial Analysis Speech to Speech Index, at less than half the cost of any higher-scoring model with a public API\n\n➤ Cost per Hour of Input Audio: $0.49, the lowest on the Index\n\n➤ Speech to Speech Index: 84.7, up from 64.9 for Qwen Audio 3.0 Realtime Flash\n\n➤ 𝜏-Voice 2.0: 76.0%, up from 28.0%\n\n➤ Time to First Audio: 2.09s, second slowest on the Index\n\nCongratulations to @Alibaba_Qwen on the release! 🧵"
+      },
+      "summary": {
+        "en": "Alibaba's Qwen Audio 3.1 Realtime Flash scores 84.7 on the Artificial Analysis Speech to Speech Index, at less than half the cost of any higher-scoring model with a public API\n\n➤ Cost per Hour of Input Audio: $0.49, the lowest on the Index\n\n➤ Speech to Speech Index: 84.7, up from 64.9 for Qwen Audio 3.0 Realtime Flash\n\n➤ 𝜏-Voice 2.0: 76.0%, up from 28.0%\n\n➤ Time to First Audio: 2.09s, second slowest on the Index\n\nCongratulations to @Alibaba_Qwen on the release! 🧵",
+        "ar": "Alibaba's Qwen Audio 3.1 Realtime Flash scores 84.7 on the Artificial Analysis Speech to Speech Index, at less than half the cost of any higher-scoring model with a public API\n\n➤ Cost per Hour of Input Audio: $0.49, the lowest on the Index\n\n➤ Speech to Speech Index: 84.7, up from 64.9 for Qwen Audio 3.0 Realtime Flash\n\n➤ 𝜏-Voice 2.0: 76.0%, up from 28.0%\n\n➤ Time to First Audio: 2.09s, second slowest on the Index\n\nCongratulations to @Alibaba_Qwen on the release! 🧵"
+      },
+      "source": {
+        "name": "@ArtificialAnlys",
+        "url": "https://x.com/ArtificialAnlys/status/2136265640675881372"
+      },
+      "publishedAt": "2026-12-25T00:59:53.000Z",
+      "author": "@ArtificialAnlys",
+      "isPopular": false,
+      "trending": false,
+      "likes": 91,
+      "commentsCount": 30,
+      "views": 13137,
+      "paragraphs": [
+        {
+          "en": "Alibaba's Qwen Audio 3.1 Realtime Flash scores 84.7 on the Artificial Analysis Speech to Speech Index, at less than half the cost of any higher-scoring model with a public API\n\n➤ Cost per Hour of Input Audio: $0.49, the lowest on the Index\n\n➤ Speech to Speech Index: 84.7, up from 64.9 for Qwen Audio 3.0 Realtime Flash\n\n➤ 𝜏-Voice 2.0: 76.0%, up from 28.0%\n\n➤ Time to First Audio: 2.09s, second slowest on the Index\n\nCongratulations to @Alibaba_Qwen on the release! 🧵",
+          "ar": "Alibaba's Qwen Audio 3.1 Realtime Flash scores 84.7 on the Artificial Analysis Speech to Speech Index, at less than half the cost of any higher-scoring model with a public API\n\n➤ Cost per Hour of Input Audio: $0.49, the lowest on the Index\n\n➤ Speech to Speech Index: 84.7, up from 64.9 for Qwen Audio 3.0 Realtime Flash\n\n➤ 𝜏-Voice 2.0: 76.0%, up from 28.0%\n\n➤ Time to First Audio: 2.09s, second slowest on the Index\n\nCongratulations to @Alibaba_Qwen on the release! 🧵"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaWJPR-bQAAZNaC.jpg"
+    },
+    {
+      "id": "s-2136262993071751595",
+      "category": "ai",
+      "title": {
+        "en": "ByteDance Seed's Seed ASR 2.5 ranks #1 on the AA-WER Index for non-streaming Speech to Text, at 1.59% word error rate\n\nIt transcribes pre-recorded audio through @BytePlusGlobal's Audio File ASR API.\n\n➤ AA-WER Index: 1.59%, just ahead of Alibaba's Fun-Realtime-ASR-preview (1.67%)\n➤ By dataset: #1 on Earnings22, #5 on VoxPopuli, #13 on AA-AgentTalk\n➤ Speed: 28x faster than real time, slower than most of the 10 most accurate models\n➤ Price: $2.00 per 1,000 minutes, less than Fun-Realtime-ASR-preview ($2.82)\n\nCongratulations to the ByteDance Seed team on the release! 🧵",
+        "ar": "ByteDance Seed's Seed ASR 2.5 ranks #1 on the AA-WER Index for non-streaming Speech to Text, at 1.59% word error rate\n\nIt transcribes pre-recorded audio through @BytePlusGlobal's Audio File ASR API.\n\n➤ AA-WER Index: 1.59%, just ahead of Alibaba's Fun-Realtime-ASR-preview (1.67%)\n➤ By dataset: #1 on Earnings22, #5 on VoxPopuli, #13 on AA-AgentTalk\n➤ Speed: 28x faster than real time, slower than most of the 10 most accurate models\n➤ Price: $2.00 per 1,000 minutes, less than Fun-Realtime-ASR-preview ($2.82)\n\nCongratulations to the ByteDance Seed team on the release! 🧵"
+      },
+      "summary": {
+        "en": "ByteDance Seed's Seed ASR 2.5 ranks #1 on the AA-WER Index for non-streaming Speech to Text, at 1.59% word error rate\n\nIt transcribes pre-recorded audio through @BytePlusGlobal's Audio File ASR API.\n\n➤ AA-WER Index: 1.59%, just ahead of Alibaba's Fun-Realtime-ASR-preview (1.67%)\n➤ By dataset: #1 on Earnings22, #5 on VoxPopuli, #13 on AA-AgentTalk\n➤ Speed: 28x faster than real time, slower than most of the 10 most accurate models\n➤ Price: $2.00 per 1,000 minutes, less than Fun-Realtime-ASR-preview ($2.82)\n\nCongratulations to the ByteDance Seed team on the release! 🧵",
+        "ar": "ByteDance Seed's Seed ASR 2.5 ranks #1 on the AA-WER Index for non-streaming Speech to Text, at 1.59% word error rate\n\nIt transcribes pre-recorded audio through @BytePlusGlobal's Audio File ASR API.\n\n➤ AA-WER Index: 1.59%, just ahead of Alibaba's Fun-Realtime-ASR-preview (1.67%)\n➤ By dataset: #1 on Earnings22, #5 on VoxPopuli, #13 on AA-AgentTalk\n➤ Speed: 28x faster than real time, slower than most of the 10 most accurate models\n➤ Price: $2.00 per 1,000 minutes, less than Fun-Realtime-ASR-preview ($2.82)\n\nCongratulations to the ByteDance Seed team on the release! 🧵"
+      },
+      "source": {
+        "name": "@ArtificialAnlys",
+        "url": "https://x.com/ArtificialAnlys/status/2136262993071751595"
+      },
+      "publishedAt": "2026-12-25T00:49:22.000Z",
+      "author": "@ArtificialAnlys",
+      "isPopular": false,
+      "trending": false,
+      "likes": 112,
+      "commentsCount": 18,
+      "views": 13807,
+      "paragraphs": [
+        {
+          "en": "ByteDance Seed's Seed ASR 2.5 ranks #1 on the AA-WER Index for non-streaming Speech to Text, at 1.59% word error rate\n\nIt transcribes pre-recorded audio through @BytePlusGlobal's Audio File ASR API.\n\n➤ AA-WER Index: 1.59%, just ahead of Alibaba's Fun-Realtime-ASR-preview (1.67%)\n➤ By dataset: #1 on Earnings22, #5 on VoxPopuli, #13 on AA-AgentTalk\n➤ Speed: 28x faster than real time, slower than most of the 10 most accurate models\n➤ Price: $2.00 per 1,000 minutes, less than Fun-Realtime-ASR-preview ($2.82)\n\nCongratulations to the ByteDance Seed team on the release! 🧵",
+          "ar": "ByteDance Seed's Seed ASR 2.5 ranks #1 on the AA-WER Index for non-streaming Speech to Text, at 1.59% word error rate\n\nIt transcribes pre-recorded audio through @BytePlusGlobal's Audio File ASR API.\n\n➤ AA-WER Index: 1.59%, just ahead of Alibaba's Fun-Realtime-ASR-preview (1.67%)\n➤ By dataset: #1 on Earnings22, #5 on VoxPopuli, #13 on AA-AgentTalk\n➤ Speed: 28x faster than real time, slower than most of the 10 most accurate models\n➤ Price: $2.00 per 1,000 minutes, less than Fun-Realtime-ASR-preview ($2.82)\n\nCongratulations to the ByteDance Seed team on the release! 🧵"
+        }
+      ],
+      "image": "https://pbs.twimg.com/tweet_video_thumb/HaWHmveaEAAJFOL.jpg",
+      "video": "https://video.twimg.com/tweet_video/HaWHmveaEAAJFOL.mp4"
+    },
+    {
+      "id": "s-2136239484421157016",
+      "category": "saudi",
+      "title": {
+        "en": "مشاهد من استهداف قوات التحالف الجوية لإمدادات وتحشيدات الميليشيا الحوثية الإرهابية في تعز. https://t.co/xVYa5wmMMX",
+        "ar": "مشاهد من استهداف قوات التحالف الجوية لإمدادات وتحشيدات الميليشيا الحوثية الإرهابية في تعز. https://t.co/xVYa5wmMMX"
+      },
+      "summary": {
+        "en": "مشاهد من استهداف قوات التحالف الجوية لإمدادات وتحشيدات الميليشيا الحوثية الإرهابية في تعز. https://t.co/xVYa5wmMMX",
+        "ar": "مشاهد من استهداف قوات التحالف الجوية لإمدادات وتحشيدات الميليشيا الحوثية الإرهابية في تعز. https://t.co/xVYa5wmMMX"
+      },
+      "source": {
+        "name": "@CJFCSpox",
+        "url": "https://x.com/CJFCSpox/status/2136239484421157016"
+      },
+      "publishedAt": "2026-12-24T23:15:57.000Z",
+      "author": "@CJFCSpox",
+      "isPopular": false,
+      "trending": false,
+      "likes": 7458,
+      "commentsCount": 0,
+      "views": 738978,
+      "paragraphs": [
+        {
+          "en": "مشاهد من استهداف قوات التحالف الجوية لإمدادات وتحشيدات الميليشيا الحوثية الإرهابية في تعز. https://t.co/xVYa5wmMMX",
+          "ar": "مشاهد من استهداف قوات التحالف الجوية لإمدادات وتحشيدات الميليشيا الحوثية الإرهابية في تعز. https://t.co/xVYa5wmMMX"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136239440062283776/img/aeRNTASF-FL2qv27.jpg",
+      "video": "https://video.twimg.com/amplify_video/2136239440062283776/vid/avc1/854x480/ulpkJUvkjsaUhkJv.mp4"
+    },
+    {
+      "id": "s-2136201162730963237",
+      "category": "saudi",
+      "title": {
+        "en": "حسم رسمي من الموارد البشرية:\n\nمراجعات المستشفيات تعتبر \"إجازة مرضية\".\n\n- https://t.co/KkxahMvSkW",
+        "ar": "حسم رسمي من الموارد البشرية:\n\nمراجعات المستشفيات تعتبر \"إجازة مرضية\".\n\n- https://t.co/KkxahMvSkW"
+      },
+      "summary": {
+        "en": "حسم رسمي من الموارد البشرية:\n\nمراجعات المستشفيات تعتبر \"إجازة مرضية\".\n\n- https://t.co/KkxahMvSkW",
+        "ar": "حسم رسمي من الموارد البشرية:\n\nمراجعات المستشفيات تعتبر \"إجازة مرضية\".\n\n- https://t.co/KkxahMvSkW"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2136201162730963237"
+      },
+      "publishedAt": "2026-12-24T20:43:40.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 6017,
+      "commentsCount": 130,
+      "views": 799677,
+      "paragraphs": [
+        {
+          "en": "حسم رسمي من الموارد البشرية:\n\nمراجعات المستشفيات تعتبر \"إجازة مرضية\".\n\n- https://t.co/KkxahMvSkW",
+          "ar": "حسم رسمي من الموارد البشرية:\n\nمراجعات المستشفيات تعتبر \"إجازة مرضية\".\n\n- https://t.co/KkxahMvSkW"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaVPoeaWkAAG_vL.jpg"
+    },
+    {
+      "id": "s-2136197982903324843",
+      "category": "ai",
+      "title": {
+        "en": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (@gregotto / CyberScoop)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (@gregotto / CyberScoop)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (@gregotto / CyberScoop)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (@gregotto / CyberScoop)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2136197982903324843"
+      },
+      "publishedAt": "2026-12-24T20:31:02.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 3,
+      "commentsCount": 3,
+      "views": 4743,
+      "paragraphs": [
+        {
+          "en": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (@gregotto / CyberScoop)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (@gregotto / CyberScoop)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2136196330007499022",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🚨 عاجل — الرياضية: \n\nادارة الاتفاق تقرر عدم تجديد عقد ديمبيلي ❌🇫🇷 https://t.co/aeFqqX2pnz",
+        "ar": "🚨🚨🚨🚨🚨 عاجل — الرياضية: \n\nادارة الاتفاق تقرر عدم تجديد عقد ديمبيلي ❌🇫🇷 https://t.co/aeFqqX2pnz"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🚨 عاجل — الرياضية: \n\nادارة الاتفاق تقرر عدم تجديد عقد ديمبيلي ❌🇫🇷 https://t.co/aeFqqX2pnz",
+        "ar": "🚨🚨🚨🚨🚨 عاجل — الرياضية: \n\nادارة الاتفاق تقرر عدم تجديد عقد ديمبيلي ❌🇫🇷 https://t.co/aeFqqX2pnz"
+      },
+      "source": {
+        "name": "@1SMi_",
+        "url": "https://x.com/1SMi_/status/2136196330007499022"
+      },
+      "publishedAt": "2026-12-24T20:24:28.000Z",
+      "author": "@1SMi_",
+      "isPopular": false,
+      "trending": false,
+      "likes": 158,
+      "commentsCount": 38,
+      "views": 62968,
+      "paragraphs": [
+        {
+          "en": "🚨🚨🚨🚨🚨 عاجل — الرياضية: \n\nادارة الاتفاق تقرر عدم تجديد عقد ديمبيلي ❌🇫🇷 https://t.co/aeFqqX2pnz",
+          "ar": "🚨🚨🚨🚨🚨 عاجل — الرياضية: \n\nادارة الاتفاق تقرر عدم تجديد عقد ديمبيلي ❌🇫🇷 https://t.co/aeFqqX2pnz"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaVLPL3XEAASb-f.jpg"
+    },
+    {
+      "id": "s-2136195283176288613",
+      "category": "saudi",
+      "title": {
+        "en": "البنك المركزي السعودي يعمم على البنوك:\n\nاستبعاد الزيادة الملكية البالغة 500 ريال من الدخل الشهري عند دراسة طلبات التمويل أو إعادة جدولة المديونيات.\n\n- https://t.co/StbC4gC6WF",
+        "ar": "البنك المركزي السعودي يعمم على البنوك:\n\nاستبعاد الزيادة الملكية البالغة 500 ريال من الدخل الشهري عند دراسة طلبات التمويل أو إعادة جدولة المديونيات.\n\n- https://t.co/StbC4gC6WF"
+      },
+      "summary": {
+        "en": "البنك المركزي السعودي يعمم على البنوك:\n\nاستبعاد الزيادة الملكية البالغة 500 ريال من الدخل الشهري عند دراسة طلبات التمويل أو إعادة جدولة المديونيات.\n\n- https://t.co/StbC4gC6WF",
+        "ar": "البنك المركزي السعودي يعمم على البنوك:\n\nاستبعاد الزيادة الملكية البالغة 500 ريال من الدخل الشهري عند دراسة طلبات التمويل أو إعادة جدولة المديونيات.\n\n- https://t.co/StbC4gC6WF"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2136195283176288613"
+      },
+      "publishedAt": "2026-12-24T20:20:18.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1367,
+      "commentsCount": 167,
+      "views": 706256,
+      "paragraphs": [
+        {
+          "en": "البنك المركزي السعودي يعمم على البنوك:\n\nاستبعاد الزيادة الملكية البالغة 500 ريال من الدخل الشهري عند دراسة طلبات التمويل أو إعادة جدولة المديونيات.\n\n- https://t.co/StbC4gC6WF",
+          "ar": "البنك المركزي السعودي يعمم على البنوك:\n\nاستبعاد الزيادة الملكية البالغة 500 ريال من الدخل الشهري عند دراسة طلبات التمويل أو إعادة جدولة المديونيات.\n\n- https://t.co/StbC4gC6WF"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaVKSP2WcAAcZbc.jpg"
+    },
+    {
+      "id": "s-2136189329521213489",
+      "category": "saudi",
+      "title": {
+        "en": "خريطة التسجيل لموسم الحج.\n\n- https://t.co/oJPPscK6PW",
+        "ar": "خريطة التسجيل لموسم الحج.\n\n- https://t.co/oJPPscK6PW"
+      },
+      "summary": {
+        "en": "خريطة التسجيل لموسم الحج.\n\n- https://t.co/oJPPscK6PW",
+        "ar": "خريطة التسجيل لموسم الحج.\n\n- https://t.co/oJPPscK6PW"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2136189329521213489"
+      },
+      "publishedAt": "2026-12-24T19:56:39.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 282,
+      "commentsCount": 42,
+      "views": 164999,
+      "paragraphs": [
+        {
+          "en": "خريطة التسجيل لموسم الحج.\n\n- https://t.co/oJPPscK6PW",
+          "ar": "خريطة التسجيل لموسم الحج.\n\n- https://t.co/oJPPscK6PW"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaUmIxLXsAARbVf.jpg"
+    },
+    {
+      "id": "s-2136189182867575213",
+      "category": "tech",
+      "title": {
+        "en": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2136189182867575213"
+      },
+      "publishedAt": "2026-12-24T19:56:04.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 5,
+      "commentsCount": 2,
+      "views": 4673,
+      "paragraphs": [
+        {
+          "en": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2136177288001581193",
+      "category": "sports",
+      "title": {
+        "en": "🚨 Raphinha: \"Matching Messi's record of 50 league goals isn't an unrealistic possibility if I maintain my current form.\" \n\n\"However, scoring 50 goals in a single season is extraordinary. People are trying to compare me with Messi, but there is simply no comparison.” ✨🇦🇷\n\n\"He's on another level, from another world. Scoring 50 goals was normal for him, but only a select few footballers can achieve something like that. If I manage to do it, I'll be incredibly proud”, told Mundo Deportivo. 🔵🔴",
+        "ar": "🚨 Raphinha: \"Matching Messi's record of 50 league goals isn't an unrealistic possibility if I maintain my current form.\" \n\n\"However, scoring 50 goals in a single season is extraordinary. People are trying to compare me with Messi, but there is simply no comparison.” ✨🇦🇷\n\n\"He's on another level, from another world. Scoring 50 goals was normal for him, but only a select few footballers can achieve something like that. If I manage to do it, I'll be incredibly proud”, told Mundo Deportivo. 🔵🔴"
+      },
+      "summary": {
+        "en": "🚨 Raphinha: \"Matching Messi's record of 50 league goals isn't an unrealistic possibility if I maintain my current form.\" \n\n\"However, scoring 50 goals in a single season is extraordinary. People are trying to compare me with Messi, but there is simply no comparison.” ✨🇦🇷\n\n\"He's on another level, from another world. Scoring 50 goals was normal for him, but only a select few footballers can achieve something like that. If I manage to do it, I'll be incredibly proud”, told Mundo Deportivo. 🔵🔴",
+        "ar": "🚨 Raphinha: \"Matching Messi's record of 50 league goals isn't an unrealistic possibility if I maintain my current form.\" \n\n\"However, scoring 50 goals in a single season is extraordinary. People are trying to compare me with Messi, but there is simply no comparison.” ✨🇦🇷\n\n\"He's on another level, from another world. Scoring 50 goals was normal for him, but only a select few footballers can achieve something like that. If I manage to do it, I'll be incredibly proud”, told Mundo Deportivo. 🔵🔴"
+      },
+      "source": {
+        "name": "@FabrizioRomano",
+        "url": "https://x.com/FabrizioRomano/status/2136177288001581193"
+      },
+      "publishedAt": "2026-12-24T19:08:48.000Z",
+      "author": "@FabrizioRomano",
+      "isPopular": false,
+      "trending": false,
+      "likes": 43931,
+      "commentsCount": 227,
+      "views": 1674704,
+      "paragraphs": [
+        {
+          "en": "🚨 Raphinha: \"Matching Messi's record of 50 league goals isn't an unrealistic possibility if I maintain my current form.\" \n\n\"However, scoring 50 goals in a single season is extraordinary. People are trying to compare me with Messi, but there is simply no comparison.” ✨🇦🇷\n\n\"He's on another level, from another world. Scoring 50 goals was normal for him, but only a select few footballers can achieve something like that. If I manage to do it, I'll be incredibly proud”, told Mundo Deportivo. 🔵🔴",
+          "ar": "🚨 Raphinha: \"Matching Messi's record of 50 league goals isn't an unrealistic possibility if I maintain my current form.\" \n\n\"However, scoring 50 goals in a single season is extraordinary. People are trying to compare me with Messi, but there is simply no comparison.” ✨🇦🇷\n\n\"He's on another level, from another world. Scoring 50 goals was normal for him, but only a select few footballers can achieve something like that. If I manage to do it, I'll be incredibly proud”, told Mundo Deportivo. 🔵🔴"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaU56f5XkAAOToZ.jpg"
+    },
+    {
+      "id": "s-2136167787429339506",
+      "category": "tech",
+      "title": {
+        "en": "President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it \"can cause lots of problems\" (NBC News)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it \"can cause lots of problems\" (NBC News)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it \"can cause lots of problems\" (NBC News)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it \"can cause lots of problems\" (NBC News)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2136167787429339506"
+      },
+      "publishedAt": "2026-12-24T18:31:03.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 4,
+      "commentsCount": 2,
+      "views": 5704,
+      "paragraphs": [
+        {
+          "en": "President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it \"can cause lots of problems\" (NBC News)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it \"can cause lots of problems\" (NBC News)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2136167527206011111",
+      "category": "tech",
+      "title": {
+        "en": "استعد لتغيير كبير في ويندوز 11 : تحديث Windows 11 27H2 يقترب مع 5 مزايا قوية لتسريع SSD وتقليل استهلاك الطاقة⬇️\nhttps://t.co/LcnpyINr3p https://t.co/ybGPjFyZ6M",
+        "ar": "استعد لتغيير كبير في ويندوز 11 : تحديث Windows 11 27H2 يقترب مع 5 مزايا قوية لتسريع SSD وتقليل استهلاك الطاقة⬇️\nhttps://t.co/LcnpyINr3p https://t.co/ybGPjFyZ6M"
+      },
+      "summary": {
+        "en": "استعد لتغيير كبير في ويندوز 11 : تحديث Windows 11 27H2 يقترب مع 5 مزايا قوية لتسريع SSD وتقليل استهلاك الطاقة⬇️\nhttps://t.co/LcnpyINr3p https://t.co/ybGPjFyZ6M",
+        "ar": "استعد لتغيير كبير في ويندوز 11 : تحديث Windows 11 27H2 يقترب مع 5 مزايا قوية لتسريع SSD وتقليل استهلاك الطاقة⬇️\nhttps://t.co/LcnpyINr3p https://t.co/ybGPjFyZ6M"
+      },
+      "source": {
+        "name": "@SaudiAndroid",
+        "url": "https://x.com/SaudiAndroid/status/2136167527206011111"
+      },
+      "publishedAt": "2026-12-24T18:30:01.000Z",
+      "author": "@SaudiAndroid",
+      "isPopular": false,
+      "trending": false,
+      "likes": 76,
+      "commentsCount": 2,
+      "views": 9325,
+      "paragraphs": [
+        {
+          "en": "استعد لتغيير كبير في ويندوز 11 : تحديث Windows 11 27H2 يقترب مع 5 مزايا قوية لتسريع SSD وتقليل استهلاك الطاقة⬇️\nhttps://t.co/LcnpyINr3p https://t.co/ybGPjFyZ6M",
+          "ar": "استعد لتغيير كبير في ويندوز 11 : تحديث Windows 11 27H2 يقترب مع 5 مزايا قوية لتسريع SSD وتقليل استهلاك الطاقة⬇️\nhttps://t.co/LcnpyINr3p https://t.co/ybGPjFyZ6M"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaUilNFWsAAnqZ_.jpg"
+    },
+    {
+      "id": "s-2136162065693966674",
+      "category": "ai",
+      "title": {
+        "en": "Announcing DeepRSI v1.1 on Artificial Analysis: Hillclimb’s leading private benchmark for evaluating agents on active, real-world ML research problems over 48-hour time horizons\n\nIn our runs on @hillclimbai's benchmark, Claude Opus 5.6 (max) leads at 1987 Elo, 193 ahead of GPT-6.3 Astra (max), and has the highest score on 7 of 13 tasks\n\nOn each of 13 private tasks, the agent gets working starter code and a measurable goal. A private verifier grades the final submission on tests the agent never sees. We compare models head-to-head on each task and fit Elo ratings, with the starter code fixed at 1000.\n\nDeepRSI key details:\n\n➤ Ultra long horizon recursive self-improvement (RSI) benchmark: agents work for up to 48 hours per task, with a 3,500 turn limit. If an agent tries to finish early, the harness prompts it to keep going, and all models were still gaining Elo in the final 12 hours\n\n➤ Tasks sourced from real, ongoing research: DeepRSI v1.1 includes 13 tasks derived from active work by ML researchers Hillclimb collaborates with, covering model training, GPU speedups, estimator accuracy and algorithm optimization. 10 tasks run on NVIDIA H200 or B200 GPUs\n\n➤ Short instructions and open-ended work: task briefs average ~850 characters and focus on the goal, rules, and how to test progress. Everything else including how to progress and use the environment is left to the agent’s judgment\n\n➤ Elo as the lead metric: Models are ranked by head to head comparisons of their improvement from the starter code, with models found to be reward hacking counted as zero improvement\n\nResults on launch:\n\n➤ Claude Opus 5.6 (max) leads at 1987, followed by GPT-6.3 Astra (max) at 1794, Claude Opus 5.5 (max) at 1694 and Claude Fable 5.2 (max) at 1690\n\n➤ Claude Opus 5.6 (max) has a Cost per Task of $150, against $790 for GPT-6.3 Astra (max), $213 for Claude Fable 5.2 (max) and $114 for Claude Opus 5.5 (max). This covers tokens only, not the GPU time the agents use\n\nThanks to @jparkjmc, @pruthvi_pmr, and the team at @hillclimbai for partnering with us to bring DeepRSI to Artificial Analysis",
+        "ar": "Announcing DeepRSI v1.1 on Artificial Analysis: Hillclimb’s leading private benchmark for evaluating agents on active, real-world ML research problems over 48-hour time horizons\n\nIn our runs on @hillclimbai's benchmark, Claude Opus 5.6 (max) leads at 1987 Elo, 193 ahead of GPT-6.3 Astra (max), and has the highest score on 7 of 13 tasks\n\nOn each of 13 private tasks, the agent gets working starter code and a measurable goal. A private verifier grades the final submission on tests the agent never sees. We compare models head-to-head on each task and fit Elo ratings, with the starter code fixed at 1000.\n\nDeepRSI key details:\n\n➤ Ultra long horizon recursive self-improvement (RSI) benchmark: agents work for up to 48 hours per task, with a 3,500 turn limit. If an agent tries to finish early, the harness prompts it to keep going, and all models were still gaining Elo in the final 12 hours\n\n➤ Tasks sourced from real, ongoing research: DeepRSI v1.1 includes 13 tasks derived from active work by ML researchers Hillclimb collaborates with, covering model training, GPU speedups, estimator accuracy and algorithm optimization. 10 tasks run on NVIDIA H200 or B200 GPUs\n\n➤ Short instructions and open-ended work: task briefs average ~850 characters and focus on the goal, rules, and how to test progress. Everything else including how to progress and use the environment is left to the agent’s judgment\n\n➤ Elo as the lead metric: Models are ranked by head to head comparisons of their improvement from the starter code, with models found to be reward hacking counted as zero improvement\n\nResults on launch:\n\n➤ Claude Opus 5.6 (max) leads at 1987, followed by GPT-6.3 Astra (max) at 1794, Claude Opus 5.5 (max) at 1694 and Claude Fable 5.2 (max) at 1690\n\n➤ Claude Opus 5.6 (max) has a Cost per Task of $150, against $790 for GPT-6.3 Astra (max), $213 for Claude Fable 5.2 (max) and $114 for Claude Opus 5.5 (max). This covers tokens only, not the GPU time the agents use\n\nThanks to @jparkjmc, @pruthvi_pmr, and the team at @hillclimbai for partnering with us to bring DeepRSI to Artificial Analysis"
+      },
+      "summary": {
+        "en": "Announcing DeepRSI v1.1 on Artificial Analysis: Hillclimb’s leading private benchmark for evaluating agents on active, real-world ML research problems over 48-hour time horizons\n\nIn our runs on @hillclimbai's benchmark, Claude Opus 5.6 (max) leads at 1987 Elo, 193 ahead of GPT-6.3 Astra (max), and has the highest score on 7 of 13 tasks\n\nOn each of 13 private tasks, the agent gets working starter code and a measurable goal. A private verifier grades the final submission on tests the agent never sees. We compare models head-to-head on each task and fit Elo ratings, with the starter code fixed at 1000.\n\nDeepRSI key details:\n\n➤ Ultra long horizon recursive self-improvement (RSI) benchmark: agents work for up to 48 hours per task, with a 3,500 turn limit. If an agent tries to finish early, the harness prompts it to keep going, and all models were still gaining Elo in the final 12 hours\n\n➤ Tasks sourced from real, ongoing research: DeepRSI v1.1 includes 13 tasks derived from active work by ML researchers Hillclimb collaborates with, covering model training, GPU speedups, estimator accuracy and algorithm optimization. 10 tasks run on NVIDIA H200 or B200 GPUs\n\n➤ Short instructions and open-ended work: task briefs average ~850 characters and focus on the goal, rules, and how to test progress. Everything else including how to progress and use the environment is left to the agent’s judgment\n\n➤ Elo as the lead metric: Models are ranked by head to head comparisons of their improvement from the starter code, with models found to be reward hacking counted as zero improvement\n\nResults on launch:\n\n➤ Claude Opus 5.6 (max) leads at 1987, followed by GPT-6.3 Astra (max) at 1794, Claude Opus 5.5 (max) at 1694 and Claude Fable 5.2 (max) at 1690\n\n➤ Claude Opus 5.6 (max) has a Cost per Task of $150, against $790 for GPT-6.3 Astra (max), $213 for Claude Fable 5.2 (max) and $114 for Claude Opus 5.5 (max). This covers tokens only, not the GPU time the agents use\n\nThanks to @jparkjmc, @pruthvi_pmr, and the team at @hillclimbai for partnering with us to bring DeepRSI to Artificial Analysis",
+        "ar": "Announcing DeepRSI v1.1 on Artificial Analysis: Hillclimb’s leading private benchmark for evaluating agents on active, real-world ML research problems over 48-hour time horizons\n\nIn our runs on @hillclimbai's benchmark, Claude Opus 5.6 (max) leads at 1987 Elo, 193 ahead of GPT-6.3 Astra (max), and has the highest score on 7 of 13 tasks\n\nOn each of 13 private tasks, the agent gets working starter code and a measurable goal. A private verifier grades the final submission on tests the agent never sees. We compare models head-to-head on each task and fit Elo ratings, with the starter code fixed at 1000.\n\nDeepRSI key details:\n\n➤ Ultra long horizon recursive self-improvement (RSI) benchmark: agents work for up to 48 hours per task, with a 3,500 turn limit. If an agent tries to finish early, the harness prompts it to keep going, and all models were still gaining Elo in the final 12 hours\n\n➤ Tasks sourced from real, ongoing research: DeepRSI v1.1 includes 13 tasks derived from active work by ML researchers Hillclimb collaborates with, covering model training, GPU speedups, estimator accuracy and algorithm optimization. 10 tasks run on NVIDIA H200 or B200 GPUs\n\n➤ Short instructions and open-ended work: task briefs average ~850 characters and focus on the goal, rules, and how to test progress. Everything else including how to progress and use the environment is left to the agent’s judgment\n\n➤ Elo as the lead metric: Models are ranked by head to head comparisons of their improvement from the starter code, with models found to be reward hacking counted as zero improvement\n\nResults on launch:\n\n➤ Claude Opus 5.6 (max) leads at 1987, followed by GPT-6.3 Astra (max) at 1794, Claude Opus 5.5 (max) at 1694 and Claude Fable 5.2 (max) at 1690\n\n➤ Claude Opus 5.6 (max) has a Cost per Task of $150, against $790 for GPT-6.3 Astra (max), $213 for Claude Fable 5.2 (max) and $114 for Claude Opus 5.5 (max). This covers tokens only, not the GPU time the agents use\n\nThanks to @jparkjmc, @pruthvi_pmr, and the team at @hillclimbai for partnering with us to bring DeepRSI to Artificial Analysis"
+      },
+      "source": {
+        "name": "@ArtificialAnlys",
+        "url": "https://x.com/ArtificialAnlys/status/2136162065693966674"
+      },
+      "publishedAt": "2026-12-24T18:08:19.000Z",
+      "author": "@ArtificialAnlys",
+      "isPopular": false,
+      "trending": false,
+      "likes": 474,
+      "commentsCount": 82,
+      "views": 69970,
+      "paragraphs": [
+        {
+          "en": "Announcing DeepRSI v1.1 on Artificial Analysis: Hillclimb’s leading private benchmark for evaluating agents on active, real-world ML research problems over 48-hour time horizons\n\nIn our runs on @hillclimbai's benchmark, Claude Opus 5.6 (max) leads at 1987 Elo, 193 ahead of GPT-6.3 Astra (max), and has the highest score on 7 of 13 tasks\n\nOn each of 13 private tasks, the agent gets working starter code and a measurable goal. A private verifier grades the final submission on tests the agent never sees. We compare models head-to-head on each task and fit Elo ratings, with the starter code fixed at 1000.\n\nDeepRSI key details:\n\n➤ Ultra long horizon recursive self-improvement (RSI) benchmark: agents work for up to 48 hours per task, with a 3,500 turn limit. If an agent tries to finish early, the harness prompts it to keep going, and all models were still gaining Elo in the final 12 hours\n\n➤ Tasks sourced from real, ongoing research: DeepRSI v1.1 includes 13 tasks derived from active work by ML researchers Hillclimb collaborates with, covering model training, GPU speedups, estimator accuracy and algorithm optimization. 10 tasks run on NVIDIA H200 or B200 GPUs\n\n➤ Short instructions and open-ended work: task briefs average ~850 characters and focus on the goal, rules, and how to test progress. Everything else including how to progress and use the environment is left to the agent’s judgment\n\n➤ Elo as the lead metric: Models are ranked by head to head comparisons of their improvement from the starter code, with models found to be reward hacking counted as zero improvement\n\nResults on launch:\n\n➤ Claude Opus 5.6 (max) leads at 1987, followed by GPT-6.3 Astra (max) at 1794, Claude Opus 5.5 (max) at 1694 and Claude Fable 5.2 (max) at 1690\n\n➤ Claude Opus 5.6 (max) has a Cost per Task of $150, against $790 for GPT-6.3 Astra (max), $213 for Claude Fable 5.2 (max) and $114 for Claude Opus 5.5 (max). This covers tokens only, not the GPU time the agents use\n\nThanks to @jparkjmc, @pruthvi_pmr, and the team at @hillclimbai for partnering with us to bring DeepRSI to Artificial Analysis",
+          "ar": "Announcing DeepRSI v1.1 on Artificial Analysis: Hillclimb’s leading private benchmark for evaluating agents on active, real-world ML research problems over 48-hour time horizons\n\nIn our runs on @hillclimbai's benchmark, Claude Opus 5.6 (max) leads at 1987 Elo, 193 ahead of GPT-6.3 Astra (max), and has the highest score on 7 of 13 tasks\n\nOn each of 13 private tasks, the agent gets working starter code and a measurable goal. A private verifier grades the final submission on tests the agent never sees. We compare models head-to-head on each task and fit Elo ratings, with the starter code fixed at 1000.\n\nDeepRSI key details:\n\n➤ Ultra long horizon recursive self-improvement (RSI) benchmark: agents work for up to 48 hours per task, with a 3,500 turn limit. If an agent tries to finish early, the harness prompts it to keep going, and all models were still gaining Elo in the final 12 hours\n\n➤ Tasks sourced from real, ongoing research: DeepRSI v1.1 includes 13 tasks derived from active work by ML researchers Hillclimb collaborates with, covering model training, GPU speedups, estimator accuracy and algorithm optimization. 10 tasks run on NVIDIA H200 or B200 GPUs\n\n➤ Short instructions and open-ended work: task briefs average ~850 characters and focus on the goal, rules, and how to test progress. Everything else including how to progress and use the environment is left to the agent’s judgment\n\n➤ Elo as the lead metric: Models are ranked by head to head comparisons of their improvement from the starter code, with models found to be reward hacking counted as zero improvement\n\nResults on launch:\n\n➤ Claude Opus 5.6 (max) leads at 1987, followed by GPT-6.3 Astra (max) at 1794, Claude Opus 5.5 (max) at 1694 and Claude Fable 5.2 (max) at 1690\n\n➤ Claude Opus 5.6 (max) has a Cost per Task of $150, against $790 for GPT-6.3 Astra (max), $213 for Claude Fable 5.2 (max) and $114 for Claude Opus 5.5 (max). This covers tokens only, not the GPU time the agents use\n\nThanks to @jparkjmc, @pruthvi_pmr, and the team at @hillclimbai for partnering with us to bring DeepRSI to Artificial Analysis"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaUopKiW0AAmC8Z.jpg"
+    },
+    {
+      "id": "s-2136160654281330924",
+      "category": "ai",
+      "title": {
+        "en": "Dreamina Seedance 2.6 debuts at #2 in Image to Video behind Kling 4.5 Preview, and #3 in both Text to Video and Video Editing\n\nByteDance Seed’s latest model is a clear step up from Seedance 2.5. It can generate up to 30 seconds of video with synchronized audio, and accepts up to 50 reference files across images, video and audio.\n\nSeedance 2.6 is the most expensive model on all three leaderboards. At $37.32 per minute for Text to Video and Image to Video, it is priced at a premium to comparable models and costs about 2.5x as much as Kling 4.5 Preview.\n\nSeedance 2.6 declines starting frames and source videos that appear to show real people, so we evaluated it on a subset of our Image to Video and Video Editing prompts.\n\nSeedance 2.6 is available now on Dreamina and through the BytePlus API.\n\nCongratulations to @ByteDanceSeed_, @dreamina_ai and @BytePlusGlobal on the release!\n\nSee below for our analysis 🧵",
+        "ar": "Dreamina Seedance 2.6 debuts at #2 in Image to Video behind Kling 4.5 Preview, and #3 in both Text to Video and Video Editing\n\nByteDance Seed’s latest model is a clear step up from Seedance 2.5. It can generate up to 30 seconds of video with synchronized audio, and accepts up to 50 reference files across images, video and audio.\n\nSeedance 2.6 is the most expensive model on all three leaderboards. At $37.32 per minute for Text to Video and Image to Video, it is priced at a premium to comparable models and costs about 2.5x as much as Kling 4.5 Preview.\n\nSeedance 2.6 declines starting frames and source videos that appear to show real people, so we evaluated it on a subset of our Image to Video and Video Editing prompts.\n\nSeedance 2.6 is available now on Dreamina and through the BytePlus API.\n\nCongratulations to @ByteDanceSeed_, @dreamina_ai and @BytePlusGlobal on the release!\n\nSee below for our analysis 🧵"
+      },
+      "summary": {
+        "en": "Dreamina Seedance 2.6 debuts at #2 in Image to Video behind Kling 4.5 Preview, and #3 in both Text to Video and Video Editing\n\nByteDance Seed’s latest model is a clear step up from Seedance 2.5. It can generate up to 30 seconds of video with synchronized audio, and accepts up to 50 reference files across images, video and audio.\n\nSeedance 2.6 is the most expensive model on all three leaderboards. At $37.32 per minute for Text to Video and Image to Video, it is priced at a premium to comparable models and costs about 2.5x as much as Kling 4.5 Preview.\n\nSeedance 2.6 declines starting frames and source videos that appear to show real people, so we evaluated it on a subset of our Image to Video and Video Editing prompts.\n\nSeedance 2.6 is available now on Dreamina and through the BytePlus API.\n\nCongratulations to @ByteDanceSeed_, @dreamina_ai and @BytePlusGlobal on the release!\n\nSee below for our analysis 🧵",
+        "ar": "Dreamina Seedance 2.6 debuts at #2 in Image to Video behind Kling 4.5 Preview, and #3 in both Text to Video and Video Editing\n\nByteDance Seed’s latest model is a clear step up from Seedance 2.5. It can generate up to 30 seconds of video with synchronized audio, and accepts up to 50 reference files across images, video and audio.\n\nSeedance 2.6 is the most expensive model on all three leaderboards. At $37.32 per minute for Text to Video and Image to Video, it is priced at a premium to comparable models and costs about 2.5x as much as Kling 4.5 Preview.\n\nSeedance 2.6 declines starting frames and source videos that appear to show real people, so we evaluated it on a subset of our Image to Video and Video Editing prompts.\n\nSeedance 2.6 is available now on Dreamina and through the BytePlus API.\n\nCongratulations to @ByteDanceSeed_, @dreamina_ai and @BytePlusGlobal on the release!\n\nSee below for our analysis 🧵"
+      },
+      "source": {
+        "name": "@ArtificialAnlys",
+        "url": "https://x.com/ArtificialAnlys/status/2136160654281330924"
+      },
+      "publishedAt": "2026-12-24T18:02:42.000Z",
+      "author": "@ArtificialAnlys",
+      "isPopular": false,
+      "trending": false,
+      "likes": 133,
+      "commentsCount": 12,
+      "views": 15504,
+      "paragraphs": [
+        {
+          "en": "Dreamina Seedance 2.6 debuts at #2 in Image to Video behind Kling 4.5 Preview, and #3 in both Text to Video and Video Editing\n\nByteDance Seed’s latest model is a clear step up from Seedance 2.5. It can generate up to 30 seconds of video with synchronized audio, and accepts up to 50 reference files across images, video and audio.\n\nSeedance 2.6 is the most expensive model on all three leaderboards. At $37.32 per minute for Text to Video and Image to Video, it is priced at a premium to comparable models and costs about 2.5x as much as Kling 4.5 Preview.\n\nSeedance 2.6 declines starting frames and source videos that appear to show real people, so we evaluated it on a subset of our Image to Video and Video Editing prompts.\n\nSeedance 2.6 is available now on Dreamina and through the BytePlus API.\n\nCongratulations to @ByteDanceSeed_, @dreamina_ai and @BytePlusGlobal on the release!\n\nSee below for our analysis 🧵",
+          "ar": "Dreamina Seedance 2.6 debuts at #2 in Image to Video behind Kling 4.5 Preview, and #3 in both Text to Video and Video Editing\n\nByteDance Seed’s latest model is a clear step up from Seedance 2.5. It can generate up to 30 seconds of video with synchronized audio, and accepts up to 50 reference files across images, video and audio.\n\nSeedance 2.6 is the most expensive model on all three leaderboards. At $37.32 per minute for Text to Video and Image to Video, it is priced at a premium to comparable models and costs about 2.5x as much as Kling 4.5 Preview.\n\nSeedance 2.6 declines starting frames and source videos that appear to show real people, so we evaluated it on a subset of our Image to Video and Video Editing prompts.\n\nSeedance 2.6 is available now on Dreamina and through the BytePlus API.\n\nCongratulations to @ByteDanceSeed_, @dreamina_ai and @BytePlusGlobal on the release!\n\nSee below for our analysis 🧵"
+        }
+      ],
+      "image": "https://pbs.twimg.com/tweet_video_thumb/HaUpNAXbgAAjsGN.jpg",
+      "video": "https://video.twimg.com/tweet_video/HaUpNAXbgAAjsGN.mp4"
+    },
+    {
+      "id": "s-2136148892433739846",
+      "category": "tech",
+      "title": {
+        "en": "Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2136148892433739846"
+      },
+      "publishedAt": "2026-12-24T17:15:58.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 3,
+      "commentsCount": 0,
+      "views": 4520,
+      "paragraphs": [
+        {
+          "en": "Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2136144985380864079",
+      "category": "ai",
+      "title": {
+        "en": "Gemini Helium choreographed a live holiday dance with four tiny bots.\n\nUsing the new Human-Robot Interaction plugin in Google @Antigravity, you can turn audio tracks into beat-synced moves. https://t.co/Fx9fMMw83v",
+        "ar": "Gemini Helium choreographed a live holiday dance with four tiny bots.\n\nUsing the new Human-Robot Interaction plugin in Google @Antigravity, you can turn audio tracks into beat-synced moves. https://t.co/Fx9fMMw83v"
+      },
+      "summary": {
+        "en": "Gemini Helium choreographed a live holiday dance with four tiny bots.\n\nUsing the new Human-Robot Interaction plugin in Google @Antigravity, you can turn audio tracks into beat-synced moves. https://t.co/Fx9fMMw83v",
+        "ar": "Gemini Helium choreographed a live holiday dance with four tiny bots.\n\nUsing the new Human-Robot Interaction plugin in Google @Antigravity, you can turn audio tracks into beat-synced moves. https://t.co/Fx9fMMw83v"
+      },
+      "source": {
+        "name": "@GoogleDeepMind",
+        "url": "https://x.com/GoogleDeepMind/status/2136144985380864079"
+      },
+      "publishedAt": "2026-12-24T17:00:26.000Z",
+      "author": "@GoogleDeepMind",
+      "isPopular": false,
+      "trending": false,
+      "likes": 838,
+      "commentsCount": 171,
+      "views": 75410,
+      "paragraphs": [
+        {
+          "en": "Gemini Helium choreographed a live holiday dance with four tiny bots.\n\nUsing the new Human-Robot Interaction plugin in Google @Antigravity, you can turn audio tracks into beat-synced moves. https://t.co/Fx9fMMw83v",
+          "ar": "Gemini Helium choreographed a live holiday dance with four tiny bots.\n\nUsing the new Human-Robot Interaction plugin in Google @Antigravity, you can turn audio tracks into beat-synced moves. https://t.co/Fx9fMMw83v"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136144772284702720/img/Ak-U37wjF6DRsJkE.jpg",
+      "video": "https://video.twimg.com/amplify_video/2136144772284702720/vid/avc1/1280x720/bl2Jc43svNXgzpHy.mp4"
+    },
+    {
+      "id": "s-2136142697056325833",
+      "category": "sports",
+      "title": {
+        "en": "🚨🇲🇦 Excl: Abdelhamid Aït Boudlal has signed a new contract at Rennes until June 2030.\n\nThe 20-year-old Moroccan international has signed a two-year contract extension, with Rennes successfully fending off interest from several major European clubs. https://t.co/ZvGnVj903j",
+        "ar": "🚨🇲🇦 Excl: Abdelhamid Aït Boudlal has signed a new contract at Rennes until June 2030.\n\nThe 20-year-old Moroccan international has signed a two-year contract extension, with Rennes successfully fending off interest from several major European clubs. https://t.co/ZvGnVj903j"
+      },
+      "summary": {
+        "en": "🚨🇲🇦 Excl: Abdelhamid Aït Boudlal has signed a new contract at Rennes until June 2030.\n\nThe 20-year-old Moroccan international has signed a two-year contract extension, with Rennes successfully fending off interest from several major European clubs. https://t.co/ZvGnVj903j",
+        "ar": "🚨🇲🇦 Excl: Abdelhamid Aït Boudlal has signed a new contract at Rennes until June 2030.\n\nThe 20-year-old Moroccan international has signed a two-year contract extension, with Rennes successfully fending off interest from several major European clubs. https://t.co/ZvGnVj903j"
+      },
+      "source": {
+        "name": "@FabrizioRomano",
+        "url": "https://x.com/FabrizioRomano/status/2136142697056325833"
+      },
+      "publishedAt": "2026-12-24T16:51:21.000Z",
+      "author": "@FabrizioRomano",
+      "isPopular": false,
+      "trending": false,
+      "likes": 7300,
+      "commentsCount": 73,
+      "views": 1049908,
+      "paragraphs": [
+        {
+          "en": "🚨🇲🇦 Excl: Abdelhamid Aït Boudlal has signed a new contract at Rennes until June 2030.\n\nThe 20-year-old Moroccan international has signed a two-year contract extension, with Rennes successfully fending off interest from several major European clubs. https://t.co/ZvGnVj903j",
+          "ar": "🚨🇲🇦 Excl: Abdelhamid Aït Boudlal has signed a new contract at Rennes until June 2030.\n\nThe 20-year-old Moroccan international has signed a two-year contract extension, with Rennes successfully fending off interest from several major European clubs. https://t.co/ZvGnVj903j"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaUaddfWQAAXcDq.jpg"
+    },
     {
       "id": "s-2136141684786282703",
       "category": "politics",
@@ -1768,68 +2768,6 @@
       "video": "https://video.twimg.com/amplify_video/2136053949073674240/vid/avc1/1280x720/-BOrR-BAWQ7iXm0T.mp4"
     },
     {
-      "id": "s-2135065971375169992",
-      "category": "forwife",
-      "title": {
-        "en": "mood https://t.co/5lYMryroA9",
-        "ar": "mood https://t.co/5lYMryroA9"
-      },
-      "summary": {
-        "en": "mood https://t.co/5lYMryroA9",
-        "ar": "mood https://t.co/5lYMryroA9"
-      },
-      "source": {
-        "name": "@aureevielle",
-        "url": "https://x.com/aureevielle/status/2135065971375169992"
-      },
-      "publishedAt": "2026-12-21T17:32:49.000Z",
-      "author": "@aureevielle",
-      "isPopular": true,
-      "trending": true,
-      "likes": 621,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "mood https://t.co/5lYMryroA9",
-          "ar": "mood https://t.co/5lYMryroA9"
-        }
-      ],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2133596152742203392/img/8MPbj-dJcivxomdV.jpg",
-      "video": "https://video.twimg.com/amplify_video/2133596152742203392/vid/avc1/1092x720/ln4h8U2ZQ_VJVd1D.mp4"
-    },
-    {
-      "id": "s-2135000973688877497",
-      "category": "forwife",
-      "title": {
-        "en": "https://t.co/xCwCiNqvwR",
-        "ar": "https://t.co/xCwCiNqvwR"
-      },
-      "summary": {
-        "en": "https://t.co/xCwCiNqvwR",
-        "ar": "https://t.co/xCwCiNqvwR"
-      },
-      "source": {
-        "name": "@Bubududu27",
-        "url": "https://x.com/Bubududu27/status/2135000973688877497"
-      },
-      "publishedAt": "2026-12-21T13:14:33.000Z",
-      "author": "@Bubududu27",
-      "isPopular": false,
-      "trending": true,
-      "likes": 356,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "https://t.co/xCwCiNqvwR",
-          "ar": "https://t.co/xCwCiNqvwR"
-        }
-      ],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2135000900489916417/img/tP5bpnwLECtqfr2o.jpg",
-      "video": "https://video.twimg.com/amplify_video/2135000900489916417/vid/avc1/576x1024/Npbb_f9HQELLNKpA.mp4"
-    },
-    {
       "id": "s-20261224-1300-kitco-gold",
       "category": "gold",
       "title": {
@@ -2711,137 +3649,6 @@
       },
       "image": "https://pbs.twimg.com/amplify_video_thumb/2135875538564628480/img/WHLPOhl5hgHucK2M.jpg",
       "video": "https://video.twimg.com/amplify_video/2135875538564628480/vid/avc1/720x1280/QfR20yY1B4gd1DNC.mp4"
-    },
-    {
-      "id": "s-2135163871874953316",
-      "category": "forwife",
-      "title": {
-        "en": "I missed this feeling..  https://t.co/1ruMOdNZJP",
-        "ar": "I missed this feeling..  https://t.co/1ruMOdNZJP"
-      },
-      "summary": {
-        "en": "I missed this feeling..  https://t.co/1ruMOdNZJP",
-        "ar": "I missed this feeling..  https://t.co/1ruMOdNZJP"
-      },
-      "source": {
-        "name": "@aureevielle",
-        "url": "https://x.com/aureevielle/status/2135163871874953316"
-      },
-      "publishedAt": "2026-12-22T00:01:51.000Z",
-      "author": "@aureevielle",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "I missed this feeling..  https://t.co/1ruMOdNZJP"
-        ],
-        "ar": [
-          "I missed this feeling..  https://t.co/1ruMOdNZJP"
-        ]
-      },
-      "image": "https://pbs.twimg.com/ext_tw_video_thumb/1905847023003160576/pu/img/c7dylgN_8aVu0JCX.jpg",
-      "video": "https://video.twimg.com/ext_tw_video/1905847023003160576/pu/vid/avc1/1024x576/_8lPMEpbvkhHuYi9.mp4?tag=12"
-    },
-    {
-      "id": "s-2135087721718706530",
-      "category": "forwife",
-      "title": {
-        "en": "such a relationship... manifesting https://t.co/XkKxSYqxU1",
-        "ar": "such a relationship... manifesting https://t.co/XkKxSYqxU1"
-      },
-      "summary": {
-        "en": "such a relationship... manifesting https://t.co/XkKxSYqxU1",
-        "ar": "such a relationship... manifesting https://t.co/XkKxSYqxU1"
-      },
-      "source": {
-        "name": "@aureevielle",
-        "url": "https://x.com/aureevielle/status/2135087721718706530"
-      },
-      "publishedAt": "2026-12-21T18:59:15.000Z",
-      "author": "@aureevielle",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "such a relationship... manifesting https://t.co/XkKxSYqxU1"
-        ],
-        "ar": [
-          "such a relationship... manifesting https://t.co/XkKxSYqxU1"
-        ]
-      },
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2133330676157972480/img/ziZgCNAK2zCImwzt.jpg",
-      "video": "https://video.twimg.com/amplify_video/2133330676157972480/vid/avc1/960x720/zRvS4L8z_4blJpUI.mp4"
-    },
-    {
-      "id": "s-2135044477027020880",
-      "category": "forwife",
-      "title": {
-        "en": "https://t.co/sZj9T6xEOw",
-        "ar": "https://t.co/sZj9T6xEOw"
-      },
-      "summary": {
-        "en": "https://t.co/sZj9T6xEOw",
-        "ar": "https://t.co/sZj9T6xEOw"
-      },
-      "source": {
-        "name": "@bubududues",
-        "url": "https://x.com/bubududues/status/2135044477027020880"
-      },
-      "publishedAt": "2026-12-21T16:07:25.000Z",
-      "author": "@bubududues",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "https://t.co/sZj9T6xEOw"
-        ],
-        "ar": [
-          "https://t.co/sZj9T6xEOw"
-        ]
-      },
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2135044300341911552/img/lNaVLLXzmTwdXveD.jpg",
-      "video": "https://video.twimg.com/amplify_video/2135044300341911552/vid/avc1/720x1280/LW-gt4sxmYjKbJh7.mp4"
-    },
-    {
-      "id": "s-2135003785139474803",
-      "category": "forwife",
-      "title": {
-        "en": "A truck of red roses for bubu 🥰\n#dudu #bubu https://t.co/Qpf1iMLHpA",
-        "ar": "A truck of red roses for bubu 🥰\n#dudu #bubu https://t.co/Qpf1iMLHpA"
-      },
-      "summary": {
-        "en": "A truck of red roses for bubu 🥰\n#dudu #bubu https://t.co/Qpf1iMLHpA",
-        "ar": "A truck of red roses for bubu 🥰\n#dudu #bubu https://t.co/Qpf1iMLHpA"
-      },
-      "source": {
-        "name": "@BubuDuduCloud",
-        "url": "https://x.com/BubuDuduCloud/status/2135003785139474803"
-      },
-      "publishedAt": "2026-12-21T13:25:43.000Z",
-      "author": "@BubuDuduCloud",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "A truck of red roses for bubu 🥰\n#dudu #bubu https://t.co/Qpf1iMLHpA"
-        ],
-        "ar": [
-          "A truck of red roses for bubu 🥰\n#dudu #bubu https://t.co/Qpf1iMLHpA"
-        ]
-      },
-      "image": "https://pbs.twimg.com/media/HaEOfZnWUAA6uI-.jpg"
     },
     {
       "id": "s-2135977570654924912",
@@ -3897,40 +4704,6 @@
       "video": "https://video.twimg.com/amplify_video/2135780036162539520/vid/avc1/1280x720/e8MRB3-JYryt0KTn.mp4"
     },
     {
-      "id": "s-2135124259358007628",
-      "category": "forwife",
-      "title": {
-        "en": "sushi date  https://t.co/gc0kKHfUnr",
-        "ar": "sushi date  https://t.co/gc0kKHfUnr"
-      },
-      "summary": {
-        "en": "sushi date  https://t.co/gc0kKHfUnr",
-        "ar": "sushi date  https://t.co/gc0kKHfUnr"
-      },
-      "source": {
-        "name": "@aureevielle",
-        "url": "https://x.com/aureevielle/status/2135124259358007628"
-      },
-      "publishedAt": "2026-12-21T21:24:26.000Z",
-      "author": "@aureevielle",
-      "isPopular": false,
-      "trending": false,
-      "likes": 1010,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "sushi date  https://t.co/gc0kKHfUnr"
-        ],
-        "ar": [
-          "sushi date  https://t.co/gc0kKHfUnr"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2086450541610119168/img/RtIsEqf8-jdjPuf1.jpg",
-      "video": "https://video.twimg.com/amplify_video/2086450541610119168/vid/avc1/720x1280/93xjVw2nSFmfYDHS.mp4"
-    },
-    {
       "id": "s-2135779733384069561",
       "category": "tech",
       "title": {
@@ -4982,74 +5755,6 @@
       "video": "https://video.twimg.com/amplify_video/2135726452771278848/vid/avc1/720x1280/ZrBfOl-ehU0vvTti.mp4"
     },
     {
-      "id": "s-2135235268495949915",
-      "category": "forwife",
-      "title": {
-        "en": "high passion..  https://t.co/uQ1x6zCxm1",
-        "ar": "high passion..  https://t.co/uQ1x6zCxm1"
-      },
-      "summary": {
-        "en": "high passion..  https://t.co/uQ1x6zCxm1",
-        "ar": "high passion..  https://t.co/uQ1x6zCxm1"
-      },
-      "source": {
-        "name": "@aureevielle",
-        "url": "https://x.com/aureevielle/status/2135235268495949915"
-      },
-      "publishedAt": "2026-12-22T04:45:33.000Z",
-      "author": "@aureevielle",
-      "isPopular": false,
-      "trending": false,
-      "likes": 40,
-      "commentsCount": 0,
-      "views": 2086,
-      "paragraphs": {
-        "en": [
-          "high passion..  https://t.co/uQ1x6zCxm1"
-        ],
-        "ar": [
-          "high passion..  https://t.co/uQ1x6zCxm1"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2133958819470331904/img/SXe1TXs-7178rGZD.jpg",
-      "video": "https://video.twimg.com/amplify_video/2133958819470331904/vid/avc1/720x1280/Oae10ky789fiVGbP.mp4"
-    },
-    {
-      "id": "s-2135197049742360948",
-      "category": "forwife",
-      "title": {
-        "en": "not a desire but a need.  https://t.co/jK1uoANrsj",
-        "ar": "not a desire but a need.  https://t.co/jK1uoANrsj"
-      },
-      "summary": {
-        "en": "not a desire but a need.  https://t.co/jK1uoANrsj",
-        "ar": "not a desire but a need.  https://t.co/jK1uoANrsj"
-      },
-      "source": {
-        "name": "@aureevielle",
-        "url": "https://x.com/aureevielle/status/2135197049742360948"
-      },
-      "publishedAt": "2026-12-22T02:13:41.000Z",
-      "author": "@aureevielle",
-      "isPopular": false,
-      "trending": false,
-      "likes": 24,
-      "commentsCount": 0,
-      "views": 1014,
-      "paragraphs": {
-        "en": [
-          "not a desire but a need.  https://t.co/jK1uoANrsj"
-        ],
-        "ar": [
-          "not a desire but a need.  https://t.co/jK1uoANrsj"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2131834106879033344/img/MEu4wig8C2zqtBmu.jpg",
-      "video": "https://video.twimg.com/amplify_video/2131834106879033344/vid/avc1/360x640/9AAsaxNw9k6Z3F5O.mp4"
-    },
-    {
       "id": "s-2135720996392816909",
       "category": "politics",
       "title": {
@@ -6074,74 +6779,6 @@
       "comments": [],
       "image": "https://pbs.twimg.com/amplify_video_thumb/2135327148827119616/img/hmgeFjEPkiiTgpGo.jpg",
       "video": "https://video.twimg.com/amplify_video/2135327148827119616/vid/avc1/1280x720/UBz6Yx-1w2eGBd7M.mp4?tag=29"
-    },
-    {
-      "id": "s-2135220819315818813",
-      "category": "forwife",
-      "title": {
-        "en": "一二休想逃出布老板的手掌心 https://t.co/ehCpGXSETG",
-        "ar": "一二休想逃出布老板的手掌心 https://t.co/ehCpGXSETG"
-      },
-      "summary": {
-        "en": "一二休想逃出布老板的手掌心 https://t.co/ehCpGXSETG",
-        "ar": "一二休想逃出布老板的手掌心 https://t.co/ehCpGXSETG"
-      },
-      "source": {
-        "name": "@zzpsr",
-        "url": "https://x.com/zzpsr/status/2135220819315818813"
-      },
-      "publishedAt": "2026-12-22T03:48:08.000Z",
-      "author": "@zzpsr",
-      "isPopular": false,
-      "trending": false,
-      "likes": 94,
-      "commentsCount": 1,
-      "views": 2066,
-      "paragraphs": {
-        "en": [
-          "一二休想逃出布老板的手掌心 https://t.co/ehCpGXSETG"
-        ],
-        "ar": [
-          "一二休想逃出布老板的手掌心 https://t.co/ehCpGXSETG"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2135220677984567296/img/_AFZfMp5w15nEytH.jpg",
-      "video": "https://video.twimg.com/amplify_video/2135220677984567296/vid/avc1/720x720/ZuOMx3TktsN14ntD.mp4?tag=29"
-    },
-    {
-      "id": "s-2135176108379455618",
-      "category": "forwife",
-      "title": {
-        "en": "a love language 🤍 https://t.co/nHjB7JxUTF",
-        "ar": "a love language 🤍 https://t.co/nHjB7JxUTF"
-      },
-      "summary": {
-        "en": "a love language 🤍 https://t.co/nHjB7JxUTF",
-        "ar": "a love language 🤍 https://t.co/nHjB7JxUTF"
-      },
-      "source": {
-        "name": "@aureevielle",
-        "url": "https://x.com/aureevielle/status/2135176108379455618"
-      },
-      "publishedAt": "2026-12-22T00:50:28.000Z",
-      "author": "@aureevielle",
-      "isPopular": false,
-      "trending": false,
-      "likes": 59,
-      "commentsCount": 0,
-      "views": 1725,
-      "paragraphs": {
-        "en": [
-          "a love language 🤍 https://t.co/nHjB7JxUTF"
-        ],
-        "ar": [
-          "a love language 🤍 https://t.co/nHjB7JxUTF"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/1940970933071544320/img/Qc2vAcEmTM37VOxK.jpg",
-      "video": "https://video.twimg.com/amplify_video/1940970933071544320/vid/avc1/720x1280/wFBJqzUVMSOrjBFR.mp4?tag=21"
     },
     {
       "id": "s-2135675532884783164",
@@ -8310,104 +8947,6 @@
       },
       "comments": [],
       "image": "https://pbs.twimg.com/tweet_video_thumb/HaJkBqrXsAA78WG.jpg"
-    },
-    {
-      "id": "s-2135164005253841050",
-      "category": "ai",
-      "title": {
-        "en": "Claude Opus 5.6 and Sonnet 5.6 are live in Cosmos. https://t.co/6EK90v0Fvz",
-        "ar": "Claude Opus 5.6 and Sonnet 5.6 are live in Cosmos. https://t.co/6EK90v0Fvz"
-      },
-      "summary": {
-        "en": "Claude Opus 5.6 and Sonnet 5.6 are live in Cosmos. https://t.co/6EK90v0Fvz",
-        "ar": "Claude Opus 5.6 and Sonnet 5.6 are live in Cosmos. https://t.co/6EK90v0Fvz"
-      },
-      "source": {
-        "name": "@harnessio",
-        "url": "https://x.com/harnessio/status/2135164005253841050"
-      },
-      "publishedAt": "2026-12-22T00:02:22.000Z",
-      "author": "@harnessio",
-      "isPopular": false,
-      "trending": false,
-      "likes": 5,
-      "commentsCount": 0,
-      "views": 604,
-      "paragraphs": {
-        "en": [
-          "Claude Opus 5.6 and Sonnet 5.6 are live in Cosmos. https://t.co/6EK90v0Fvz"
-        ],
-        "ar": [
-          "Claude Opus 5.6 and Sonnet 5.6 are live in Cosmos. https://t.co/6EK90v0Fvz"
-        ]
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2135114759423078503",
-      "category": "ai",
-      "title": {
-        "en": "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.\n\nWorking with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported. https://t.co/C3JaxL7Mwn",
-        "ar": "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.\n\nWorking with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported. https://t.co/C3JaxL7Mwn"
-      },
-      "summary": {
-        "en": "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.\n\nWorking with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported. https://t.co/C3JaxL7Mwn",
-        "ar": "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.\n\nWorking with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported. https://t.co/C3JaxL7Mwn"
-      },
-      "source": {
-        "name": "@OpenAI",
-        "url": "https://x.com/OpenAI/status/2135114759423078503"
-      },
-      "publishedAt": "2026-12-21T20:46:41.000Z",
-      "author": "@OpenAI",
-      "isPopular": false,
-      "trending": false,
-      "likes": 11051,
-      "commentsCount": 732,
-      "views": 1685593,
-      "paragraphs": {
-        "en": [
-          "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.\n\nWorking with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported. https://t.co/C3JaxL7Mwn"
-        ],
-        "ar": [
-          "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.\n\nWorking with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported. https://t.co/C3JaxL7Mwn"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HaFwv9UbEAAnfVm.jpg"
-    },
-    {
-      "id": "s-2135097185549070631",
-      "category": "ai",
-      "title": {
-        "en": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. https://t.co/tNNnjtIR6m",
-        "ar": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. https://t.co/tNNnjtIR6m"
-      },
-      "summary": {
-        "en": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. https://t.co/tNNnjtIR6m",
-        "ar": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. https://t.co/tNNnjtIR6m"
-      },
-      "source": {
-        "name": "@claudeai",
-        "url": "https://x.com/claudeai/status/2135097185549070631"
-      },
-      "publishedAt": "2026-12-21T19:36:51.000Z",
-      "author": "@claudeai",
-      "isPopular": false,
-      "trending": false,
-      "likes": 101082,
-      "commentsCount": 4077,
-      "views": 15911282,
-      "paragraphs": {
-        "en": [
-          "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. https://t.co/tNNnjtIR6m"
-        ],
-        "ar": [
-          "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. https://t.co/tNNnjtIR6m"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HaFlp0zW8AAdUTS.jpg"
     }
   ]
 }
