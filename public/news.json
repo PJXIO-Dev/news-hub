@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-26T09:00:00+03:00",
+  "lastUpdated": "2026-12-26T13:00:00+03:00",
   "alerts": [
+    {
+      "id": "alert-2136757197581287543",
+      "title": {
+        "en": "مصادر العربية: سماع دوي انفجارات في صنعاء  #العربية_عاجل",
+        "ar": "مصادر العربية: سماع دوي انفجارات في صنعاء  #العربية_عاجل"
+      },
+      "publishedAt": "2026-12-26T09:33:09.000Z"
+    },
+    {
+      "id": "alert-2136747407928865096",
+      "title": {
+        "en": "#الشرق_عاجل الحرس الثوري: حريق بناقلة نفط بعد اصطدامها بلغم بحري شرق مضيق هرمز ليرتفع العدد إلى 3 سفن منذ الليلة الماضية https://t.co/ihOW56Ztru",
+        "ar": "#الشرق_عاجل الحرس الثوري: حريق بناقلة نفط بعد اصطدامها بلغم بحري شرق مضيق هرمز ليرتفع العدد إلى 3 سفن منذ الليلة الماضية https://t.co/ihOW56Ztru"
+      },
+      "publishedAt": "2026-12-26T08:54:15.000Z"
+    },
     {
       "id": "alert-2136643104656556531",
       "title": {
@@ -156,15 +172,1004 @@
   ],
   "stories": [
     {
+      "id": "s-2136761342929375401",
+      "category": "economy",
+      "title": {
+        "en": "ترصد \"أرقـام\" في تقريرها على الرابط أدناه أهم الأحداث والمواعيد خلال الأسبوع للشركات المساهمة المدرجة في السوق السعودي و\"السوق الموازي - نمو\".\n \nوتتضمن أبرز أحداث الأسبوع مواعيد الجمعيات العمومية لعدد من الشركات المدرجة\n\nلمزيد من التفاصيل: https://t.co/sWp1EP66lh https://t.co/9Ge7PeL02i",
+        "ar": "ترصد \"أرقـام\" في تقريرها على الرابط أدناه أهم الأحداث والمواعيد خلال الأسبوع للشركات المساهمة المدرجة في السوق السعودي و\"السوق الموازي - نمو\".\n \nوتتضمن أبرز أحداث الأسبوع مواعيد الجمعيات العمومية لعدد من الشركات المدرجة\n\nلمزيد من التفاصيل: https://t.co/sWp1EP66lh https://t.co/9Ge7PeL02i"
+      },
+      "summary": {
+        "en": "ترصد \"أرقـام\" في تقريرها على الرابط أدناه أهم الأحداث والمواعيد خلال الأسبوع للشركات المساهمة المدرجة في السوق السعودي و\"السوق الموازي - نمو\".\n \nوتتضمن أبرز أحداث الأسبوع مواعيد الجمعيات العمومية لعدد من الشركات المدرجة\n\nلمزيد من التفاصيل: https://t.co/sWp1EP66lh https://t.co/9Ge7PeL02i",
+        "ar": "ترصد \"أرقـام\" في تقريرها على الرابط أدناه أهم الأحداث والمواعيد خلال الأسبوع للشركات المساهمة المدرجة في السوق السعودي و\"السوق الموازي - نمو\".\n \nوتتضمن أبرز أحداث الأسبوع مواعيد الجمعيات العمومية لعدد من الشركات المدرجة\n\nلمزيد من التفاصيل: https://t.co/sWp1EP66lh https://t.co/9Ge7PeL02i"
+      },
+      "source": {
+        "name": "@Argaam",
+        "url": "https://x.com/Argaam/status/2136761342929375401"
+      },
+      "publishedAt": "2026-12-26T09:49:37.000Z",
+      "author": "@Argaam",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 2585,
+      "paragraphs": [
+        {
+          "en": "ترصد \"أرقـام\" في تقريرها على الرابط أدناه أهم الأحداث والمواعيد خلال الأسبوع للشركات المساهمة المدرجة في السوق السعودي و\"السوق الموازي - نمو\".\n \nوتتضمن أبرز أحداث الأسبوع مواعيد الجمعيات العمومية لعدد من الشركات المدرجة\n\nلمزيد من التفاصيل: https://t.co/sWp1EP66lh https://t.co/9Ge7PeL02i",
+          "ar": "ترصد \"أرقـام\" في تقريرها على الرابط أدناه أهم الأحداث والمواعيد خلال الأسبوع للشركات المساهمة المدرجة في السوق السعودي و\"السوق الموازي - نمو\".\n \nوتتضمن أبرز أحداث الأسبوع مواعيد الجمعيات العمومية لعدد من الشركات المدرجة\n\nلمزيد من التفاصيل: https://t.co/sWp1EP66lh https://t.co/9Ge7PeL02i"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HadNHj1XwAAW708.jpg"
+    },
+    {
+      "id": "s-2136761021142634636",
+      "category": "saudi",
+      "title": {
+        "en": "صباح سعودي شديد البرودة..\n\n12 مدينة على قائمة الأبرد في المملكة:\n\n• شرورة 3\n• بيشة 4\n• نجران 4\n• الرياض 4\n• خميس مشيط 4\n• أبها 4\n• عرعر 5\n• القيصومة 5\n• بريدة 5\n• وادي الدواسر 6\n• الأحساء 7\n• الطائف 7\n\n- https://t.co/YFyOolv3uQ",
+        "ar": "صباح سعودي شديد البرودة..\n\n12 مدينة على قائمة الأبرد في المملكة:\n\n• شرورة 3\n• بيشة 4\n• نجران 4\n• الرياض 4\n• خميس مشيط 4\n• أبها 4\n• عرعر 5\n• القيصومة 5\n• بريدة 5\n• وادي الدواسر 6\n• الأحساء 7\n• الطائف 7\n\n- https://t.co/YFyOolv3uQ"
+      },
+      "summary": {
+        "en": "صباح سعودي شديد البرودة..\n\n12 مدينة على قائمة الأبرد في المملكة:\n\n• شرورة 3\n• بيشة 4\n• نجران 4\n• الرياض 4\n• خميس مشيط 4\n• أبها 4\n• عرعر 5\n• القيصومة 5\n• بريدة 5\n• وادي الدواسر 6\n• الأحساء 7\n• الطائف 7\n\n- https://t.co/YFyOolv3uQ",
+        "ar": "صباح سعودي شديد البرودة..\n\n12 مدينة على قائمة الأبرد في المملكة:\n\n• شرورة 3\n• بيشة 4\n• نجران 4\n• الرياض 4\n• خميس مشيط 4\n• أبها 4\n• عرعر 5\n• القيصومة 5\n• بريدة 5\n• وادي الدواسر 6\n• الأحساء 7\n• الطائف 7\n\n- https://t.co/YFyOolv3uQ"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2136761021142634636"
+      },
+      "publishedAt": "2026-12-26T09:48:21.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 20,
+      "commentsCount": 8,
+      "views": 8510,
+      "paragraphs": [
+        {
+          "en": "صباح سعودي شديد البرودة..\n\n12 مدينة على قائمة الأبرد في المملكة:\n\n• شرورة 3\n• بيشة 4\n• نجران 4\n• الرياض 4\n• خميس مشيط 4\n• أبها 4\n• عرعر 5\n• القيصومة 5\n• بريدة 5\n• وادي الدواسر 6\n• الأحساء 7\n• الطائف 7\n\n- https://t.co/YFyOolv3uQ",
+          "ar": "صباح سعودي شديد البرودة..\n\n12 مدينة على قائمة الأبرد في المملكة:\n\n• شرورة 3\n• بيشة 4\n• نجران 4\n• الرياض 4\n• خميس مشيط 4\n• أبها 4\n• عرعر 5\n• القيصومة 5\n• بريدة 5\n• وادي الدواسر 6\n• الأحساء 7\n• الطائف 7\n\n- https://t.co/YFyOolv3uQ"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HadM0dGWMAAeWNY.jpg"
+    },
+    {
+      "id": "s-2136759449830183172",
+      "category": "saudi",
+      "title": {
+        "en": "غدًا.. \n\nانطلاق الأسبوع الأخير من الفصل الدراسي الأول، وسط تقديم بعض إدارات التعليم موعد الاختبارات النهائية لتبدأ الأربعاء المقبل.\n\n- https://t.co/rhd03Tir5a",
+        "ar": "غدًا.. \n\nانطلاق الأسبوع الأخير من الفصل الدراسي الأول، وسط تقديم بعض إدارات التعليم موعد الاختبارات النهائية لتبدأ الأربعاء المقبل.\n\n- https://t.co/rhd03Tir5a"
+      },
+      "summary": {
+        "en": "غدًا.. \n\nانطلاق الأسبوع الأخير من الفصل الدراسي الأول، وسط تقديم بعض إدارات التعليم موعد الاختبارات النهائية لتبدأ الأربعاء المقبل.\n\n- https://t.co/rhd03Tir5a",
+        "ar": "غدًا.. \n\nانطلاق الأسبوع الأخير من الفصل الدراسي الأول، وسط تقديم بعض إدارات التعليم موعد الاختبارات النهائية لتبدأ الأربعاء المقبل.\n\n- https://t.co/rhd03Tir5a"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2136759449830183172"
+      },
+      "publishedAt": "2026-12-26T09:42:06.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 39,
+      "commentsCount": 3,
+      "views": 16092,
+      "paragraphs": [
+        {
+          "en": "غدًا.. \n\nانطلاق الأسبوع الأخير من الفصل الدراسي الأول، وسط تقديم بعض إدارات التعليم موعد الاختبارات النهائية لتبدأ الأربعاء المقبل.\n\n- https://t.co/rhd03Tir5a",
+          "ar": "غدًا.. \n\nانطلاق الأسبوع الأخير من الفصل الدراسي الأول، وسط تقديم بعض إدارات التعليم موعد الاختبارات النهائية لتبدأ الأربعاء المقبل.\n\n- https://t.co/rhd03Tir5a"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HadLZCCX0AA1deo.jpg"
+    },
+    {
+      "id": "s-2136759215888773342",
+      "category": "forwife",
+      "title": {
+        "en": "相声一二布布🐼🐻 https://t.co/d9FQvFZi7n",
+        "ar": "相声一二布布🐼🐻 https://t.co/d9FQvFZi7n"
+      },
+      "summary": {
+        "en": "相声一二布布🐼🐻 https://t.co/d9FQvFZi7n",
+        "ar": "相声一二布布🐼🐻 https://t.co/d9FQvFZi7n"
+      },
+      "source": {
+        "name": "@zzpsr",
+        "url": "https://x.com/zzpsr/status/2136759215888773342"
+      },
+      "publishedAt": "2026-12-26T09:41:10.000Z",
+      "author": "@zzpsr",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 6,
+      "paragraphs": [
+        {
+          "en": "相声一二布布🐼🐻 https://t.co/d9FQvFZi7n",
+          "ar": "相声一二布布🐼🐻 https://t.co/d9FQvFZi7n"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136758966528978944/img/u8UnASDXeKT-kFvP.jpg",
+      "video": "https://video.twimg.com/amplify_video/2136758966528978944/vid/avc1/1280x720/ZtZ_cZTeMWwxotUQ.mp4"
+    },
+    {
+      "id": "s-2136758685363745197",
+      "category": "economy",
+      "title": {
+        "en": "Depletion of Europe’s natural gas buffers slowed this month, with inventories — which started winter at a historic low — inching back to 2021 levels https://t.co/3kKJ0OFgky",
+        "ar": "Depletion of Europe’s natural gas buffers slowed this month, with inventories — which started winter at a historic low — inching back to 2021 levels https://t.co/3kKJ0OFgky"
+      },
+      "summary": {
+        "en": "Depletion of Europe’s natural gas buffers slowed this month, with inventories — which started winter at a historic low — inching back to 2021 levels https://t.co/3kKJ0OFgky",
+        "ar": "Depletion of Europe’s natural gas buffers slowed this month, with inventories — which started winter at a historic low — inching back to 2021 levels https://t.co/3kKJ0OFgky"
+      },
+      "source": {
+        "name": "@business",
+        "url": "https://x.com/business/status/2136758685363745197"
+      },
+      "publishedAt": "2026-12-26T09:39:04.000Z",
+      "author": "@business",
+      "isPopular": false,
+      "trending": false,
+      "likes": 5,
+      "commentsCount": 1,
+      "views": 12677,
+      "paragraphs": [
+        {
+          "en": "Depletion of Europe’s natural gas buffers slowed this month, with inventories — which started winter at a historic low — inching back to 2021 levels https://t.co/3kKJ0OFgky",
+          "ar": "Depletion of Europe’s natural gas buffers slowed this month, with inventories — which started winter at a historic low — inching back to 2021 levels https://t.co/3kKJ0OFgky"
+        }
+      ],
+      "image": "https://pbs.twimg.com/news_img/2136758686986948608/o1AkPa37?format=jpg&name=orig"
+    },
+    {
+      "id": "s-2136757988606259272",
+      "category": "saudi",
+      "title": {
+        "en": "انتشال جثمان طالب سعودي جرفته تيارات البحر في كيب تاون\n\n🔷 إنقاذ ثلاثة شبان كانوا برفقته، والعثور على الجثمان على عمق 6 أمتار.\n\nhttps://t.co/CV2SlMHC8d",
+        "ar": "انتشال جثمان طالب سعودي جرفته تيارات البحر في كيب تاون\n\n🔷 إنقاذ ثلاثة شبان كانوا برفقته، والعثور على الجثمان على عمق 6 أمتار.\n\nhttps://t.co/CV2SlMHC8d"
+      },
+      "summary": {
+        "en": "انتشال جثمان طالب سعودي جرفته تيارات البحر في كيب تاون\n\n🔷 إنقاذ ثلاثة شبان كانوا برفقته، والعثور على الجثمان على عمق 6 أمتار.\n\nhttps://t.co/CV2SlMHC8d",
+        "ar": "انتشال جثمان طالب سعودي جرفته تيارات البحر في كيب تاون\n\n🔷 إنقاذ ثلاثة شبان كانوا برفقته، والعثور على الجثمان على عمق 6 أمتار.\n\nhttps://t.co/CV2SlMHC8d"
+      },
+      "source": {
+        "name": "@sabqorg",
+        "url": "https://x.com/sabqorg/status/2136757988606259272"
+      },
+      "publishedAt": "2026-12-26T09:36:18.000Z",
+      "author": "@sabqorg",
+      "isPopular": false,
+      "trending": false,
+      "likes": 2,
+      "commentsCount": 0,
+      "views": 7325,
+      "paragraphs": [
+        {
+          "en": "انتشال جثمان طالب سعودي جرفته تيارات البحر في كيب تاون\n\n🔷 إنقاذ ثلاثة شبان كانوا برفقته، والعثور على الجثمان على عمق 6 أمتار.\n\nhttps://t.co/CV2SlMHC8d",
+          "ar": "انتشال جثمان طالب سعودي جرفته تيارات البحر في كيب تاون\n\n🔷 إنقاذ ثلاثة شبان كانوا برفقته، والعثور على الجثمان على عمق 6 أمتار.\n\nhttps://t.co/CV2SlMHC8d"
+        }
+      ],
+      "image": "https://pbs.twimg.com/news_img/2136757992666394624/XewbTptU?format=jpg&name=orig"
+    },
+    {
+      "id": "s-2136757488837906506",
+      "category": "politics",
+      "title": {
+        "en": "مجلس التعاون الخليجي يدين انتهاك سيادة الكويت ويطالب العراق بإجراءات حازمة:\n\n• ندين بأشد العبارات اعتداءات الميليشيات المسلحة من الأراضي العراقية على الكويت.\n\n• الاعتداءات انتهاك سافر وخطير لسيادة الكويت وحرمة أراضيها.\n\n• نطالب الحكومة العراقية باتخاذ إجراءات حازمة لوقف الاعتداءات ومنع تكرارها.\n\n• نطالب بضمان عدم استخدام الأراضي العراقية لتهديد أمن دول الجوار.\n\n• نشيد بجهود الحكومة العراقية لتعزيز سلطة الدولة وحصر السلاح بيدها.\n\n• نقف صفًا واحدًا إلى جانب الكويت.\n\n• نساند الكويت في جميع إجراءاتها لحماية أمنها وصون سيادتها.\n\n• أمن الكويت جزء لا يتجزأ من أمن دول مجلس التعاون.\n\n-",
+        "ar": "مجلس التعاون الخليجي يدين انتهاك سيادة الكويت ويطالب العراق بإجراءات حازمة:\n\n• ندين بأشد العبارات اعتداءات الميليشيات المسلحة من الأراضي العراقية على الكويت.\n\n• الاعتداءات انتهاك سافر وخطير لسيادة الكويت وحرمة أراضيها.\n\n• نطالب الحكومة العراقية باتخاذ إجراءات حازمة لوقف الاعتداءات ومنع تكرارها.\n\n• نطالب بضمان عدم استخدام الأراضي العراقية لتهديد أمن دول الجوار.\n\n• نشيد بجهود الحكومة العراقية لتعزيز سلطة الدولة وحصر السلاح بيدها.\n\n• نقف صفًا واحدًا إلى جانب الكويت.\n\n• نساند الكويت في جميع إجراءاتها لحماية أمنها وصون سيادتها.\n\n• أمن الكويت جزء لا يتجزأ من أمن دول مجلس التعاون.\n\n-"
+      },
+      "summary": {
+        "en": "مجلس التعاون الخليجي يدين انتهاك سيادة الكويت ويطالب العراق بإجراءات حازمة:\n\n• ندين بأشد العبارات اعتداءات الميليشيات المسلحة من الأراضي العراقية على الكويت.\n\n• الاعتداءات انتهاك سافر وخطير لسيادة الكويت وحرمة أراضيها.\n\n• نطالب الحكومة العراقية باتخاذ إجراءات حازمة لوقف الاعتداءات ومنع تكرارها.\n\n• نطالب بضمان عدم استخدام الأراضي العراقية لتهديد أمن دول الجوار.\n\n• نشيد بجهود الحكومة العراقية لتعزيز سلطة الدولة وحصر السلاح بيدها.\n\n• نقف صفًا واحدًا إلى جانب الكويت.\n\n• نساند الكويت في جميع إجراءاتها لحماية أمنها وصون سيادتها.\n\n• أمن الكويت جزء لا يتجزأ من أمن دول مجلس التعاون.\n\n-",
+        "ar": "مجلس التعاون الخليجي يدين انتهاك سيادة الكويت ويطالب العراق بإجراءات حازمة:\n\n• ندين بأشد العبارات اعتداءات الميليشيات المسلحة من الأراضي العراقية على الكويت.\n\n• الاعتداءات انتهاك سافر وخطير لسيادة الكويت وحرمة أراضيها.\n\n• نطالب الحكومة العراقية باتخاذ إجراءات حازمة لوقف الاعتداءات ومنع تكرارها.\n\n• نطالب بضمان عدم استخدام الأراضي العراقية لتهديد أمن دول الجوار.\n\n• نشيد بجهود الحكومة العراقية لتعزيز سلطة الدولة وحصر السلاح بيدها.\n\n• نقف صفًا واحدًا إلى جانب الكويت.\n\n• نساند الكويت في جميع إجراءاتها لحماية أمنها وصون سيادتها.\n\n• أمن الكويت جزء لا يتجزأ من أمن دول مجلس التعاون.\n\n-"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2136757488837906506"
+      },
+      "publishedAt": "2026-12-26T09:34:19.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 33,
+      "commentsCount": 16,
+      "views": 17507,
+      "paragraphs": [
+        {
+          "en": "مجلس التعاون الخليجي يدين انتهاك سيادة الكويت ويطالب العراق بإجراءات حازمة:\n\n• ندين بأشد العبارات اعتداءات الميليشيات المسلحة من الأراضي العراقية على الكويت.\n\n• الاعتداءات انتهاك سافر وخطير لسيادة الكويت وحرمة أراضيها.\n\n• نطالب الحكومة العراقية باتخاذ إجراءات حازمة لوقف الاعتداءات ومنع تكرارها.\n\n• نطالب بضمان عدم استخدام الأراضي العراقية لتهديد أمن دول الجوار.\n\n• نشيد بجهود الحكومة العراقية لتعزيز سلطة الدولة وحصر السلاح بيدها.\n\n• نقف صفًا واحدًا إلى جانب الكويت.\n\n• نساند الكويت في جميع إجراءاتها لحماية أمنها وصون سيادتها.\n\n• أمن الكويت جزء لا يتجزأ من أمن دول مجلس التعاون.\n\n-",
+          "ar": "مجلس التعاون الخليجي يدين انتهاك سيادة الكويت ويطالب العراق بإجراءات حازمة:\n\n• ندين بأشد العبارات اعتداءات الميليشيات المسلحة من الأراضي العراقية على الكويت.\n\n• الاعتداءات انتهاك سافر وخطير لسيادة الكويت وحرمة أراضيها.\n\n• نطالب الحكومة العراقية باتخاذ إجراءات حازمة لوقف الاعتداءات ومنع تكرارها.\n\n• نطالب بضمان عدم استخدام الأراضي العراقية لتهديد أمن دول الجوار.\n\n• نشيد بجهود الحكومة العراقية لتعزيز سلطة الدولة وحصر السلاح بيدها.\n\n• نقف صفًا واحدًا إلى جانب الكويت.\n\n• نساند الكويت في جميع إجراءاتها لحماية أمنها وصون سيادتها.\n\n• أمن الكويت جزء لا يتجزأ من أمن دول مجلس التعاون.\n\n-"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HadJm7xW4AA_vuC.jpg"
+    },
+    {
+      "id": "s-2136757253956878371",
+      "category": "politics",
+      "title": {
+        "en": "وزير الخارجية الإيراني، عباس عراقجي:\n📌لا يوجد حالياً أي مسار تفاوضي جاد مع الولايات المتحدة، \n\n📌لن تكون المفاوضات الجادة ممكنة طالما أن الولايات المتحدة لا تقبل بشروط إيران\n\n📌مضيق هرمز لن يُعاد فتحه تحت أي ظرف من الظروف ما لم تُلبَّ مطالب إيران\n\n🎤التصريحات وفق ما نقلت عنه قناة \"نور نيوز\" الحكومية الإيرانية\n\n🔴 تابعوا الشرق بلومبرغ للمزيد",
+        "ar": "وزير الخارجية الإيراني، عباس عراقجي:\n📌لا يوجد حالياً أي مسار تفاوضي جاد مع الولايات المتحدة، \n\n📌لن تكون المفاوضات الجادة ممكنة طالما أن الولايات المتحدة لا تقبل بشروط إيران\n\n📌مضيق هرمز لن يُعاد فتحه تحت أي ظرف من الظروف ما لم تُلبَّ مطالب إيران\n\n🎤التصريحات وفق ما نقلت عنه قناة \"نور نيوز\" الحكومية الإيرانية\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
+      },
+      "summary": {
+        "en": "وزير الخارجية الإيراني، عباس عراقجي:\n📌لا يوجد حالياً أي مسار تفاوضي جاد مع الولايات المتحدة، \n\n📌لن تكون المفاوضات الجادة ممكنة طالما أن الولايات المتحدة لا تقبل بشروط إيران\n\n📌مضيق هرمز لن يُعاد فتحه تحت أي ظرف من الظروف ما لم تُلبَّ مطالب إيران\n\n🎤التصريحات وفق ما نقلت عنه قناة \"نور نيوز\" الحكومية الإيرانية\n\n🔴 تابعوا الشرق بلومبرغ للمزيد",
+        "ar": "وزير الخارجية الإيراني، عباس عراقجي:\n📌لا يوجد حالياً أي مسار تفاوضي جاد مع الولايات المتحدة، \n\n📌لن تكون المفاوضات الجادة ممكنة طالما أن الولايات المتحدة لا تقبل بشروط إيران\n\n📌مضيق هرمز لن يُعاد فتحه تحت أي ظرف من الظروف ما لم تُلبَّ مطالب إيران\n\n🎤التصريحات وفق ما نقلت عنه قناة \"نور نيوز\" الحكومية الإيرانية\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2136757253956878371"
+      },
+      "publishedAt": "2026-12-26T09:33:23.000Z",
+      "author": "@AsharqBusiness",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 1,
+      "views": 434,
+      "paragraphs": [
+        {
+          "en": "وزير الخارجية الإيراني، عباس عراقجي:\n📌لا يوجد حالياً أي مسار تفاوضي جاد مع الولايات المتحدة، \n\n📌لن تكون المفاوضات الجادة ممكنة طالما أن الولايات المتحدة لا تقبل بشروط إيران\n\n📌مضيق هرمز لن يُعاد فتحه تحت أي ظرف من الظروف ما لم تُلبَّ مطالب إيران\n\n🎤التصريحات وفق ما نقلت عنه قناة \"نور نيوز\" الحكومية الإيرانية\n\n🔴 تابعوا الشرق بلومبرغ للمزيد",
+          "ar": "وزير الخارجية الإيراني، عباس عراقجي:\n📌لا يوجد حالياً أي مسار تفاوضي جاد مع الولايات المتحدة، \n\n📌لن تكون المفاوضات الجادة ممكنة طالما أن الولايات المتحدة لا تقبل بشروط إيران\n\n📌مضيق هرمز لن يُعاد فتحه تحت أي ظرف من الظروف ما لم تُلبَّ مطالب إيران\n\n🎤التصريحات وفق ما نقلت عنه قناة \"نور نيوز\" الحكومية الإيرانية\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HadJZgmXkAAFyl6.jpg"
+    },
+    {
+      "id": "s-2136757197581287543",
+      "category": "politics",
+      "title": {
+        "en": "مصادر العربية: سماع دوي انفجارات في صنعاء  #العربية_عاجل",
+        "ar": "مصادر العربية: سماع دوي انفجارات في صنعاء  #العربية_عاجل"
+      },
+      "summary": {
+        "en": "مصادر العربية: سماع دوي انفجارات في صنعاء  #العربية_عاجل",
+        "ar": "مصادر العربية: سماع دوي انفجارات في صنعاء  #العربية_عاجل"
+      },
+      "source": {
+        "name": "@AlArabiya_Brk",
+        "url": "https://x.com/AlArabiya_Brk/status/2136757197581287543"
+      },
+      "publishedAt": "2026-12-26T09:33:09.000Z",
+      "author": "@AlArabiya_Brk",
+      "isPopular": false,
+      "trending": false,
+      "likes": 36,
+      "commentsCount": 4,
+      "views": 10882,
+      "paragraphs": [
+        {
+          "en": "مصادر العربية: سماع دوي انفجارات في صنعاء  #العربية_عاجل",
+          "ar": "مصادر العربية: سماع دوي انفجارات في صنعاء  #العربية_عاجل"
+        }
+      ]
+    },
+    {
+      "id": "s-2136755166166536573",
+      "category": "politics",
+      "title": {
+        "en": "روسيا تستأنف ضرباتها على أوكرانيا بعد انتهاء هدنة عيد الميلاد.. وتعلن استهداف محطة كهرباء في كييف وسفينة شحن تنقل إمدادات عسكرية إلى أوديسا\n\n============\n🔴 استئناف الضربات الروسية على أوكرانيا عقب انتهاء وقف إطلاق النار الذي أعلنه بوتين بمناسبة عيد الميلاد، واستمر 48 ساعة.\n \n🔴 موسكو أعلنت استهداف محطة طاقة حرارية وكهربائية في كييف، وقالت إنها تدعم منشآت المجمع الصناعي العسكري الأوكراني.\n \n🔴 البيان الروسي أشار أيضاً إلى استهداف سفينة شحن في البحر الأسود، مؤكداً أنها كانت تنقل حمولات عسكرية إلى ميناء أوديسا.\n \n🔴 تقارير أفادت بوقوع انفجارات في كييف وزابوروجيه وفينيتسا، بالتزامن مع إعلان حالة التأهب الجوي في عدة مناطق أوكرانية.\n\n#العربية",
+        "ar": "روسيا تستأنف ضرباتها على أوكرانيا بعد انتهاء هدنة عيد الميلاد.. وتعلن استهداف محطة كهرباء في كييف وسفينة شحن تنقل إمدادات عسكرية إلى أوديسا\n\n============\n🔴 استئناف الضربات الروسية على أوكرانيا عقب انتهاء وقف إطلاق النار الذي أعلنه بوتين بمناسبة عيد الميلاد، واستمر 48 ساعة.\n \n🔴 موسكو أعلنت استهداف محطة طاقة حرارية وكهربائية في كييف، وقالت إنها تدعم منشآت المجمع الصناعي العسكري الأوكراني.\n \n🔴 البيان الروسي أشار أيضاً إلى استهداف سفينة شحن في البحر الأسود، مؤكداً أنها كانت تنقل حمولات عسكرية إلى ميناء أوديسا.\n \n🔴 تقارير أفادت بوقوع انفجارات في كييف وزابوروجيه وفينيتسا، بالتزامن مع إعلان حالة التأهب الجوي في عدة مناطق أوكرانية.\n\n#العربية"
+      },
+      "summary": {
+        "en": "روسيا تستأنف ضرباتها على أوكرانيا بعد انتهاء هدنة عيد الميلاد.. وتعلن استهداف محطة كهرباء في كييف وسفينة شحن تنقل إمدادات عسكرية إلى أوديسا\n\n============\n🔴 استئناف الضربات الروسية على أوكرانيا عقب انتهاء وقف إطلاق النار الذي أعلنه بوتين بمناسبة عيد الميلاد، واستمر 48 ساعة.\n \n🔴 موسكو أعلنت استهداف محطة طاقة حرارية وكهربائية في كييف، وقالت إنها تدعم منشآت المجمع الصناعي العسكري الأوكراني.\n \n🔴 البيان الروسي أشار أيضاً إلى استهداف سفينة شحن في البحر الأسود، مؤكداً أنها كانت تنقل حمولات عسكرية إلى ميناء أوديسا.\n \n🔴 تقارير أفادت بوقوع انفجارات في كييف وزابوروجيه وفينيتسا، بالتزامن مع إعلان حالة التأهب الجوي في عدة مناطق أوكرانية.\n\n#العربية",
+        "ar": "روسيا تستأنف ضرباتها على أوكرانيا بعد انتهاء هدنة عيد الميلاد.. وتعلن استهداف محطة كهرباء في كييف وسفينة شحن تنقل إمدادات عسكرية إلى أوديسا\n\n============\n🔴 استئناف الضربات الروسية على أوكرانيا عقب انتهاء وقف إطلاق النار الذي أعلنه بوتين بمناسبة عيد الميلاد، واستمر 48 ساعة.\n \n🔴 موسكو أعلنت استهداف محطة طاقة حرارية وكهربائية في كييف، وقالت إنها تدعم منشآت المجمع الصناعي العسكري الأوكراني.\n \n🔴 البيان الروسي أشار أيضاً إلى استهداف سفينة شحن في البحر الأسود، مؤكداً أنها كانت تنقل حمولات عسكرية إلى ميناء أوديسا.\n \n🔴 تقارير أفادت بوقوع انفجارات في كييف وزابوروجيه وفينيتسا، بالتزامن مع إعلان حالة التأهب الجوي في عدة مناطق أوكرانية.\n\n#العربية"
+      },
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2136755166166536573"
+      },
+      "publishedAt": "2026-12-26T09:25:05.000Z",
+      "author": "@AlArabiya",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 6164,
+      "paragraphs": [
+        {
+          "en": "روسيا تستأنف ضرباتها على أوكرانيا بعد انتهاء هدنة عيد الميلاد.. وتعلن استهداف محطة كهرباء في كييف وسفينة شحن تنقل إمدادات عسكرية إلى أوديسا\n\n============\n🔴 استئناف الضربات الروسية على أوكرانيا عقب انتهاء وقف إطلاق النار الذي أعلنه بوتين بمناسبة عيد الميلاد، واستمر 48 ساعة.\n \n🔴 موسكو أعلنت استهداف محطة طاقة حرارية وكهربائية في كييف، وقالت إنها تدعم منشآت المجمع الصناعي العسكري الأوكراني.\n \n🔴 البيان الروسي أشار أيضاً إلى استهداف سفينة شحن في البحر الأسود، مؤكداً أنها كانت تنقل حمولات عسكرية إلى ميناء أوديسا.\n \n🔴 تقارير أفادت بوقوع انفجارات في كييف وزابوروجيه وفينيتسا، بالتزامن مع إعلان حالة التأهب الجوي في عدة مناطق أوكرانية.\n\n#العربية",
+          "ar": "روسيا تستأنف ضرباتها على أوكرانيا بعد انتهاء هدنة عيد الميلاد.. وتعلن استهداف محطة كهرباء في كييف وسفينة شحن تنقل إمدادات عسكرية إلى أوديسا\n\n============\n🔴 استئناف الضربات الروسية على أوكرانيا عقب انتهاء وقف إطلاق النار الذي أعلنه بوتين بمناسبة عيد الميلاد، واستمر 48 ساعة.\n \n🔴 موسكو أعلنت استهداف محطة طاقة حرارية وكهربائية في كييف، وقالت إنها تدعم منشآت المجمع الصناعي العسكري الأوكراني.\n \n🔴 البيان الروسي أشار أيضاً إلى استهداف سفينة شحن في البحر الأسود، مؤكداً أنها كانت تنقل حمولات عسكرية إلى ميناء أوديسا.\n \n🔴 تقارير أفادت بوقوع انفجارات في كييف وزابوروجيه وفينيتسا، بالتزامن مع إعلان حالة التأهب الجوي في عدة مناطق أوكرانية.\n\n#العربية"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HadHf9EXcAAE285.jpg"
+    },
+    {
+      "id": "s-2136753982844363017",
+      "category": "economy",
+      "title": {
+        "en": "كيف يقرأ خبراء في السوق تعديلات سوق \"نمو\"؟\n\nتستهدف تعديلات السوق الموازية \"نمو\" رفع جودة الشركات وتعزيز حماية المستثمرين، عبر ربط الانتقال إلى السوق الرئيسية بالأداء المالي والتشغيلي، وتشديد الحوكمة والإدراج، وإلزام الشركات التي تبلغ خسائرها 20% من رأس المال بخطط تصحيحية خلال 60 يوماً. \n\nتعرف على آراء الخبراء وأبرز التحديات في تقرير #الاقتصادية \n\n@AlsuhaimiLama \n\nمزيد من التفاصيل في التعليقات 👇",
+        "ar": "كيف يقرأ خبراء في السوق تعديلات سوق \"نمو\"؟\n\nتستهدف تعديلات السوق الموازية \"نمو\" رفع جودة الشركات وتعزيز حماية المستثمرين، عبر ربط الانتقال إلى السوق الرئيسية بالأداء المالي والتشغيلي، وتشديد الحوكمة والإدراج، وإلزام الشركات التي تبلغ خسائرها 20% من رأس المال بخطط تصحيحية خلال 60 يوماً. \n\nتعرف على آراء الخبراء وأبرز التحديات في تقرير #الاقتصادية \n\n@AlsuhaimiLama \n\nمزيد من التفاصيل في التعليقات 👇"
+      },
+      "summary": {
+        "en": "كيف يقرأ خبراء في السوق تعديلات سوق \"نمو\"؟\n\nتستهدف تعديلات السوق الموازية \"نمو\" رفع جودة الشركات وتعزيز حماية المستثمرين، عبر ربط الانتقال إلى السوق الرئيسية بالأداء المالي والتشغيلي، وتشديد الحوكمة والإدراج، وإلزام الشركات التي تبلغ خسائرها 20% من رأس المال بخطط تصحيحية خلال 60 يوماً. \n\nتعرف على آراء الخبراء وأبرز التحديات في تقرير #الاقتصادية \n\n@AlsuhaimiLama \n\nمزيد من التفاصيل في التعليقات 👇",
+        "ar": "كيف يقرأ خبراء في السوق تعديلات سوق \"نمو\"؟\n\nتستهدف تعديلات السوق الموازية \"نمو\" رفع جودة الشركات وتعزيز حماية المستثمرين، عبر ربط الانتقال إلى السوق الرئيسية بالأداء المالي والتشغيلي، وتشديد الحوكمة والإدراج، وإلزام الشركات التي تبلغ خسائرها 20% من رأس المال بخطط تصحيحية خلال 60 يوماً. \n\nتعرف على آراء الخبراء وأبرز التحديات في تقرير #الاقتصادية \n\n@AlsuhaimiLama \n\nمزيد من التفاصيل في التعليقات 👇"
+      },
+      "source": {
+        "name": "@aleqtisadiah",
+        "url": "https://x.com/aleqtisadiah/status/2136753982844363017"
+      },
+      "publishedAt": "2026-12-26T09:20:23.000Z",
+      "author": "@aleqtisadiah",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 1,
+      "views": 1502,
+      "paragraphs": [
+        {
+          "en": "كيف يقرأ خبراء في السوق تعديلات سوق \"نمو\"؟\n\nتستهدف تعديلات السوق الموازية \"نمو\" رفع جودة الشركات وتعزيز حماية المستثمرين، عبر ربط الانتقال إلى السوق الرئيسية بالأداء المالي والتشغيلي، وتشديد الحوكمة والإدراج، وإلزام الشركات التي تبلغ خسائرها 20% من رأس المال بخطط تصحيحية خلال 60 يوماً. \n\nتعرف على آراء الخبراء وأبرز التحديات في تقرير #الاقتصادية \n\n@AlsuhaimiLama \n\nمزيد من التفاصيل في التعليقات 👇",
+          "ar": "كيف يقرأ خبراء في السوق تعديلات سوق \"نمو\"؟\n\nتستهدف تعديلات السوق الموازية \"نمو\" رفع جودة الشركات وتعزيز حماية المستثمرين، عبر ربط الانتقال إلى السوق الرئيسية بالأداء المالي والتشغيلي، وتشديد الحوكمة والإدراج، وإلزام الشركات التي تبلغ خسائرها 20% من رأس المال بخطط تصحيحية خلال 60 يوماً. \n\nتعرف على آراء الخبراء وأبرز التحديات في تقرير #الاقتصادية \n\n@AlsuhaimiLama \n\nمزيد من التفاصيل في التعليقات 👇"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HadGbIHWkAAutQX.jpg"
+    },
+    {
+      "id": "s-2136752817473798330",
+      "category": "saudi",
+      "title": {
+        "en": "في خطوة لتعزيز الخدمات الصحية..\n\nاعتماد يوم السبت يوم عمل للعيادات الخارجية في بعض مناطق المملكة، وإتاحة حجز المواعيد للمرضى.\n\n- https://t.co/dMSr9Uvnzu",
+        "ar": "في خطوة لتعزيز الخدمات الصحية..\n\nاعتماد يوم السبت يوم عمل للعيادات الخارجية في بعض مناطق المملكة، وإتاحة حجز المواعيد للمرضى.\n\n- https://t.co/dMSr9Uvnzu"
+      },
+      "summary": {
+        "en": "في خطوة لتعزيز الخدمات الصحية..\n\nاعتماد يوم السبت يوم عمل للعيادات الخارجية في بعض مناطق المملكة، وإتاحة حجز المواعيد للمرضى.\n\n- https://t.co/dMSr9Uvnzu",
+        "ar": "في خطوة لتعزيز الخدمات الصحية..\n\nاعتماد يوم السبت يوم عمل للعيادات الخارجية في بعض مناطق المملكة، وإتاحة حجز المواعيد للمرضى.\n\n- https://t.co/dMSr9Uvnzu"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2136752817473798330"
+      },
+      "publishedAt": "2026-12-26T09:15:45.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 59,
+      "commentsCount": 18,
+      "views": 36621,
+      "paragraphs": [
+        {
+          "en": "في خطوة لتعزيز الخدمات الصحية..\n\nاعتماد يوم السبت يوم عمل للعيادات الخارجية في بعض مناطق المملكة، وإتاحة حجز المواعيد للمرضى.\n\n- https://t.co/dMSr9Uvnzu",
+          "ar": "في خطوة لتعزيز الخدمات الصحية..\n\nاعتماد يوم السبت يوم عمل للعيادات الخارجية في بعض مناطق المملكة، وإتاحة حجز المواعيد للمرضى.\n\n- https://t.co/dMSr9Uvnzu"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HadFXFpXgAAs0an.jpg"
+    },
+    {
+      "id": "s-2136751513301119189",
+      "category": "saudi",
+      "title": {
+        "en": "غرامة مالية تصل إلى 500 ريال عند زيادة أبعاد الحمولة المنقولة لمركبات النقل الخفيف على الحد المسموح به.\n\n(المرور)\n\n- https://t.co/SGtSTeAvod",
+        "ar": "غرامة مالية تصل إلى 500 ريال عند زيادة أبعاد الحمولة المنقولة لمركبات النقل الخفيف على الحد المسموح به.\n\n(المرور)\n\n- https://t.co/SGtSTeAvod"
+      },
+      "summary": {
+        "en": "غرامة مالية تصل إلى 500 ريال عند زيادة أبعاد الحمولة المنقولة لمركبات النقل الخفيف على الحد المسموح به.\n\n(المرور)\n\n- https://t.co/SGtSTeAvod",
+        "ar": "غرامة مالية تصل إلى 500 ريال عند زيادة أبعاد الحمولة المنقولة لمركبات النقل الخفيف على الحد المسموح به.\n\n(المرور)\n\n- https://t.co/SGtSTeAvod"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2136751513301119189"
+      },
+      "publishedAt": "2026-12-26T09:10:34.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 94,
+      "commentsCount": 7,
+      "views": 34444,
+      "paragraphs": [
+        {
+          "en": "غرامة مالية تصل إلى 500 ريال عند زيادة أبعاد الحمولة المنقولة لمركبات النقل الخفيف على الحد المسموح به.\n\n(المرور)\n\n- https://t.co/SGtSTeAvod",
+          "ar": "غرامة مالية تصل إلى 500 ريال عند زيادة أبعاد الحمولة المنقولة لمركبات النقل الخفيف على الحد المسموح به.\n\n(المرور)\n\n- https://t.co/SGtSTeAvod"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HadEK6vXgAA23Sv.jpg"
+    },
+    {
+      "id": "s-2136748865839837422",
+      "category": "economy",
+      "title": {
+        "en": "📌 \"نحن في المسار الصحيح لزيادة المعروض العقاري\"\n\n🔘 هذا ما أكد عليه المشرف العام على برنامج رسوم الأراضي البيضاء والعقارات الشاغرة في وزارة البلديات والإسكان السعودية لـ CNBC عربية https://t.co/Tzdy4ryUII",
+        "ar": "📌 \"نحن في المسار الصحيح لزيادة المعروض العقاري\"\n\n🔘 هذا ما أكد عليه المشرف العام على برنامج رسوم الأراضي البيضاء والعقارات الشاغرة في وزارة البلديات والإسكان السعودية لـ CNBC عربية https://t.co/Tzdy4ryUII"
+      },
+      "summary": {
+        "en": "📌 \"نحن في المسار الصحيح لزيادة المعروض العقاري\"\n\n🔘 هذا ما أكد عليه المشرف العام على برنامج رسوم الأراضي البيضاء والعقارات الشاغرة في وزارة البلديات والإسكان السعودية لـ CNBC عربية https://t.co/Tzdy4ryUII",
+        "ar": "📌 \"نحن في المسار الصحيح لزيادة المعروض العقاري\"\n\n🔘 هذا ما أكد عليه المشرف العام على برنامج رسوم الأراضي البيضاء والعقارات الشاغرة في وزارة البلديات والإسكان السعودية لـ CNBC عربية https://t.co/Tzdy4ryUII"
+      },
+      "source": {
+        "name": "@CNBCArabia",
+        "url": "https://x.com/CNBCArabia/status/2136748865839837422"
+      },
+      "publishedAt": "2026-12-26T09:00:03.000Z",
+      "author": "@CNBCArabia",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 2543,
+      "paragraphs": [
+        {
+          "en": "📌 \"نحن في المسار الصحيح لزيادة المعروض العقاري\"\n\n🔘 هذا ما أكد عليه المشرف العام على برنامج رسوم الأراضي البيضاء والعقارات الشاغرة في وزارة البلديات والإسكان السعودية لـ CNBC عربية https://t.co/Tzdy4ryUII",
+          "ar": "📌 \"نحن في المسار الصحيح لزيادة المعروض العقاري\"\n\n🔘 هذا ما أكد عليه المشرف العام على برنامج رسوم الأراضي البيضاء والعقارات الشاغرة في وزارة البلديات والإسكان السعودية لـ CNBC عربية https://t.co/Tzdy4ryUII"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136555648431341568/img/2LpKR8ot7ay0lr3n.jpg",
+      "video": "https://video.twimg.com/amplify_video/2136555648431341568/vid/avc1/720x1280/nC6t8WZ5Q4gzFX2I.mp4"
+    },
+    {
+      "id": "s-2136748860366000232",
+      "category": "ai",
+      "title": {
+        "en": "Labs already hold models with 10x the compute of today's best, and 100x models are due next summer.\n\n- Mustafa Suleyman, CEO of Microsoft AI\n\n> \"If you take the most powerful model in the world, Fable 5.2 from Anthropic, there's already models which are trained with 10 times more compute than that inside of the labs. \"\n\n\"There's already enough compute to train the next generation after that, which would be a further 10 times, so 100x where we are today, which are probably going to land around the summer of next year.\"\n\n\"We know that there's a 3 to 6 month gap between the closed models and the open source models, which means it's reasonable to therefore assume that you're going to have Fable 5.2, 2 generations ahead, available in the open source. Maybe not as quickly as 6 months because at this point they're massively expensive models, but let's say somewhere between 6 to 12 months. That's nation state grade hacking capabilities and intelligence open source in anybody's hands.\"\n\n---\nFull video on \"On with Kara Swisher\" YouTube channel, (link in comment)",
+        "ar": "Labs already hold models with 10x the compute of today's best, and 100x models are due next summer.\n\n- Mustafa Suleyman, CEO of Microsoft AI\n\n> \"If you take the most powerful model in the world, Fable 5.2 from Anthropic, there's already models which are trained with 10 times more compute than that inside of the labs. \"\n\n\"There's already enough compute to train the next generation after that, which would be a further 10 times, so 100x where we are today, which are probably going to land around the summer of next year.\"\n\n\"We know that there's a 3 to 6 month gap between the closed models and the open source models, which means it's reasonable to therefore assume that you're going to have Fable 5.2, 2 generations ahead, available in the open source. Maybe not as quickly as 6 months because at this point they're massively expensive models, but let's say somewhere between 6 to 12 months. That's nation state grade hacking capabilities and intelligence open source in anybody's hands.\"\n\n---\nFull video on \"On with Kara Swisher\" YouTube channel, (link in comment)"
+      },
+      "summary": {
+        "en": "Labs already hold models with 10x the compute of today's best, and 100x models are due next summer.\n\n- Mustafa Suleyman, CEO of Microsoft AI\n\n> \"If you take the most powerful model in the world, Fable 5.2 from Anthropic, there's already models which are trained with 10 times more compute than that inside of the labs. \"\n\n\"There's already enough compute to train the next generation after that, which would be a further 10 times, so 100x where we are today, which are probably going to land around the summer of next year.\"\n\n\"We know that there's a 3 to 6 month gap between the closed models and the open source models, which means it's reasonable to therefore assume that you're going to have Fable 5.2, 2 generations ahead, available in the open source. Maybe not as quickly as 6 months because at this point they're massively expensive models, but let's say somewhere between 6 to 12 months. That's nation state grade hacking capabilities and intelligence open source in anybody's hands.\"\n\n---\nFull video on \"On with Kara Swisher\" YouTube channel, (link in comment)",
+        "ar": "Labs already hold models with 10x the compute of today's best, and 100x models are due next summer.\n\n- Mustafa Suleyman, CEO of Microsoft AI\n\n> \"If you take the most powerful model in the world, Fable 5.2 from Anthropic, there's already models which are trained with 10 times more compute than that inside of the labs. \"\n\n\"There's already enough compute to train the next generation after that, which would be a further 10 times, so 100x where we are today, which are probably going to land around the summer of next year.\"\n\n\"We know that there's a 3 to 6 month gap between the closed models and the open source models, which means it's reasonable to therefore assume that you're going to have Fable 5.2, 2 generations ahead, available in the open source. Maybe not as quickly as 6 months because at this point they're massively expensive models, but let's say somewhere between 6 to 12 months. That's nation state grade hacking capabilities and intelligence open source in anybody's hands.\"\n\n---\nFull video on \"On with Kara Swisher\" YouTube channel, (link in comment)"
+      },
+      "source": {
+        "name": "@rohanpaul_ai",
+        "url": "https://x.com/rohanpaul_ai/status/2136748860366000232"
+      },
+      "publishedAt": "2026-12-26T09:00:01.000Z",
+      "author": "@rohanpaul_ai",
+      "isPopular": false,
+      "trending": false,
+      "likes": 4,
+      "commentsCount": 5,
+      "views": 1669,
+      "paragraphs": [
+        {
+          "en": "Labs already hold models with 10x the compute of today's best, and 100x models are due next summer.\n\n- Mustafa Suleyman, CEO of Microsoft AI\n\n> \"If you take the most powerful model in the world, Fable 5.2 from Anthropic, there's already models which are trained with 10 times more compute than that inside of the labs. \"\n\n\"There's already enough compute to train the next generation after that, which would be a further 10 times, so 100x where we are today, which are probably going to land around the summer of next year.\"\n\n\"We know that there's a 3 to 6 month gap between the closed models and the open source models, which means it's reasonable to therefore assume that you're going to have Fable 5.2, 2 generations ahead, available in the open source. Maybe not as quickly as 6 months because at this point they're massively expensive models, but let's say somewhere between 6 to 12 months. That's nation state grade hacking capabilities and intelligence open source in anybody's hands.\"\n\n---\nFull video on \"On with Kara Swisher\" YouTube channel, (link in comment)",
+          "ar": "Labs already hold models with 10x the compute of today's best, and 100x models are due next summer.\n\n- Mustafa Suleyman, CEO of Microsoft AI\n\n> \"If you take the most powerful model in the world, Fable 5.2 from Anthropic, there's already models which are trained with 10 times more compute than that inside of the labs. \"\n\n\"There's already enough compute to train the next generation after that, which would be a further 10 times, so 100x where we are today, which are probably going to land around the summer of next year.\"\n\n\"We know that there's a 3 to 6 month gap between the closed models and the open source models, which means it's reasonable to therefore assume that you're going to have Fable 5.2, 2 generations ahead, available in the open source. Maybe not as quickly as 6 months because at this point they're massively expensive models, but let's say somewhere between 6 to 12 months. That's nation state grade hacking capabilities and intelligence open source in anybody's hands.\"\n\n---\nFull video on \"On with Kara Swisher\" YouTube channel, (link in comment)"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136714034397544448/img/X4p9EwS6TW7jqsB3.jpg",
+      "video": "https://video.twimg.com/amplify_video/2136714034397544448/vid/avc1/1280x720/wygvbHyGzw1m82ND.mp4"
+    },
+    {
+      "id": "s-2136747407928865096",
+      "category": "politics",
+      "title": {
+        "en": "#الشرق_عاجل الحرس الثوري: حريق بناقلة نفط بعد اصطدامها بلغم بحري شرق مضيق هرمز ليرتفع العدد إلى 3 سفن منذ الليلة الماضية https://t.co/ihOW56Ztru",
+        "ar": "#الشرق_عاجل الحرس الثوري: حريق بناقلة نفط بعد اصطدامها بلغم بحري شرق مضيق هرمز ليرتفع العدد إلى 3 سفن منذ الليلة الماضية https://t.co/ihOW56Ztru"
+      },
+      "summary": {
+        "en": "#الشرق_عاجل الحرس الثوري: حريق بناقلة نفط بعد اصطدامها بلغم بحري شرق مضيق هرمز ليرتفع العدد إلى 3 سفن منذ الليلة الماضية https://t.co/ihOW56Ztru",
+        "ar": "#الشرق_عاجل الحرس الثوري: حريق بناقلة نفط بعد اصطدامها بلغم بحري شرق مضيق هرمز ليرتفع العدد إلى 3 سفن منذ الليلة الماضية https://t.co/ihOW56Ztru"
+      },
+      "source": {
+        "name": "@AsharqNewsBrk",
+        "url": "https://x.com/AsharqNewsBrk/status/2136747407928865096"
+      },
+      "publishedAt": "2026-12-26T08:54:15.000Z",
+      "author": "@AsharqNewsBrk",
+      "isPopular": false,
+      "trending": false,
+      "likes": 3,
+      "commentsCount": 0,
+      "views": 2313,
+      "paragraphs": [
+        {
+          "en": "#الشرق_عاجل الحرس الثوري: حريق بناقلة نفط بعد اصطدامها بلغم بحري شرق مضيق هرمز ليرتفع العدد إلى 3 سفن منذ الليلة الماضية https://t.co/ihOW56Ztru",
+          "ar": "#الشرق_عاجل الحرس الثوري: حريق بناقلة نفط بعد اصطدامها بلغم بحري شرق مضيق هرمز ليرتفع العدد إلى 3 سفن منذ الليلة الماضية https://t.co/ihOW56Ztru"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HadAcbtWUAANQzb.jpg"
+    },
+    {
+      "id": "s-2136746529281171458",
+      "category": "tech",
+      "title": {
+        "en": "🚨 NEW: European payments giant Nexi confirms hackers stole card data linked to ~42,000 transactions — including CVV security codes in some cases.\n\nAffected customers are urged to monitor their accounts for suspicious payments.\n\nFull details ↓ https://t.co/MgTgX32IGq https://t.co/0dO9L5tNUj",
+        "ar": "🚨 NEW: European payments giant Nexi confirms hackers stole card data linked to ~42,000 transactions — including CVV security codes in some cases.\n\nAffected customers are urged to monitor their accounts for suspicious payments.\n\nFull details ↓ https://t.co/MgTgX32IGq https://t.co/0dO9L5tNUj"
+      },
+      "summary": {
+        "en": "🚨 NEW: European payments giant Nexi confirms hackers stole card data linked to ~42,000 transactions — including CVV security codes in some cases.\n\nAffected customers are urged to monitor their accounts for suspicious payments.\n\nFull details ↓ https://t.co/MgTgX32IGq https://t.co/0dO9L5tNUj",
+        "ar": "🚨 NEW: European payments giant Nexi confirms hackers stole card data linked to ~42,000 transactions — including CVV security codes in some cases.\n\nAffected customers are urged to monitor their accounts for suspicious payments.\n\nFull details ↓ https://t.co/MgTgX32IGq https://t.co/0dO9L5tNUj"
+      },
+      "source": {
+        "name": "@TheHackersNews",
+        "url": "https://x.com/TheHackersNews/status/2136746529281171458"
+      },
+      "publishedAt": "2026-12-26T08:50:46.000Z",
+      "author": "@TheHackersNews",
+      "isPopular": false,
+      "trending": false,
+      "likes": 33,
+      "commentsCount": 3,
+      "views": 9730,
+      "paragraphs": [
+        {
+          "en": "🚨 NEW: European payments giant Nexi confirms hackers stole card data linked to ~42,000 transactions — including CVV security codes in some cases.\n\nAffected customers are urged to monitor their accounts for suspicious payments.\n\nFull details ↓ https://t.co/MgTgX32IGq https://t.co/0dO9L5tNUj",
+          "ar": "🚨 NEW: European payments giant Nexi confirms hackers stole card data linked to ~42,000 transactions — including CVV security codes in some cases.\n\nAffected customers are urged to monitor their accounts for suspicious payments.\n\nFull details ↓ https://t.co/MgTgX32IGq https://t.co/0dO9L5tNUj"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hac_o-WbYAAL2T6.jpg"
+    },
+    {
+      "id": "s-2136743842338541620",
+      "category": "sports",
+      "title": {
+        "en": "Unlicensed gambling firms face Premier League sponsorship ban from 2027 https://t.co/3b9yVI38VO",
+        "ar": "Unlicensed gambling firms face Premier League sponsorship ban from 2027 https://t.co/3b9yVI38VO"
+      },
+      "summary": {
+        "en": "Unlicensed gambling firms face Premier League sponsorship ban from 2027 https://t.co/3b9yVI38VO",
+        "ar": "Unlicensed gambling firms face Premier League sponsorship ban from 2027 https://t.co/3b9yVI38VO"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2136743842338541620"
+      },
+      "publishedAt": "2026-12-26T08:40:05.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 4,
+      "commentsCount": 2,
+      "views": 30109,
+      "paragraphs": [
+        {
+          "en": "Unlicensed gambling firms face Premier League sponsorship ban from 2027 https://t.co/3b9yVI38VO",
+          "ar": "Unlicensed gambling firms face Premier League sponsorship ban from 2027 https://t.co/3b9yVI38VO"
+        }
+      ],
+      "image": "https://pbs.twimg.com/news_img/2136743844821528576/RnsVP_HJ?format=jpg&name=orig"
+    },
+    {
+      "id": "s-2136742059088244882",
+      "category": "gold",
+      "title": {
+        "en": "💰بعد عمليات بيع مكثفة شهدتها الأسواق في نهاية العام، تتوقع بنوك في وول ستريت تعافي الذهب بحلول عام 2027\n\n🟡تعافي المعدن الأصفر، تحكمه عوامل عدة أبرزها تراجع التضخم والسياسة النقدية التي سينتهجها الفدرالي الأميركي\n\n🟡وإذا استمر التضخم في الارتفاع، فقد يتأخر انتعاش الذهب، كما أن تصاعد التوترات يؤثر سلباً على المعدن النفيس\n\nالمزيد على CNBC عربية \n\nhttps://t.co/bqVRCe3uLb",
+        "ar": "💰بعد عمليات بيع مكثفة شهدتها الأسواق في نهاية العام، تتوقع بنوك في وول ستريت تعافي الذهب بحلول عام 2027\n\n🟡تعافي المعدن الأصفر، تحكمه عوامل عدة أبرزها تراجع التضخم والسياسة النقدية التي سينتهجها الفدرالي الأميركي\n\n🟡وإذا استمر التضخم في الارتفاع، فقد يتأخر انتعاش الذهب، كما أن تصاعد التوترات يؤثر سلباً على المعدن النفيس\n\nالمزيد على CNBC عربية \n\nhttps://t.co/bqVRCe3uLb"
+      },
+      "summary": {
+        "en": "💰بعد عمليات بيع مكثفة شهدتها الأسواق في نهاية العام، تتوقع بنوك في وول ستريت تعافي الذهب بحلول عام 2027\n\n🟡تعافي المعدن الأصفر، تحكمه عوامل عدة أبرزها تراجع التضخم والسياسة النقدية التي سينتهجها الفدرالي الأميركي\n\n🟡وإذا استمر التضخم في الارتفاع، فقد يتأخر انتعاش الذهب، كما أن تصاعد التوترات يؤثر سلباً على المعدن النفيس\n\nالمزيد على CNBC عربية \n\nhttps://t.co/bqVRCe3uLb",
+        "ar": "💰بعد عمليات بيع مكثفة شهدتها الأسواق في نهاية العام، تتوقع بنوك في وول ستريت تعافي الذهب بحلول عام 2027\n\n🟡تعافي المعدن الأصفر، تحكمه عوامل عدة أبرزها تراجع التضخم والسياسة النقدية التي سينتهجها الفدرالي الأميركي\n\n🟡وإذا استمر التضخم في الارتفاع، فقد يتأخر انتعاش الذهب، كما أن تصاعد التوترات يؤثر سلباً على المعدن النفيس\n\nالمزيد على CNBC عربية \n\nhttps://t.co/bqVRCe3uLb"
+      },
+      "source": {
+        "name": "@CNBCArabia",
+        "url": "https://x.com/CNBCArabia/status/2136742059088244882"
+      },
+      "publishedAt": "2026-12-26T08:33:00.000Z",
+      "author": "@CNBCArabia",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 3128,
+      "paragraphs": [
+        {
+          "en": "💰بعد عمليات بيع مكثفة شهدتها الأسواق في نهاية العام، تتوقع بنوك في وول ستريت تعافي الذهب بحلول عام 2027\n\n🟡تعافي المعدن الأصفر، تحكمه عوامل عدة أبرزها تراجع التضخم والسياسة النقدية التي سينتهجها الفدرالي الأميركي\n\n🟡وإذا استمر التضخم في الارتفاع، فقد يتأخر انتعاش الذهب، كما أن تصاعد التوترات يؤثر سلباً على المعدن النفيس\n\nالمزيد على CNBC عربية \n\nhttps://t.co/bqVRCe3uLb",
+          "ar": "💰بعد عمليات بيع مكثفة شهدتها الأسواق في نهاية العام، تتوقع بنوك في وول ستريت تعافي الذهب بحلول عام 2027\n\n🟡تعافي المعدن الأصفر، تحكمه عوامل عدة أبرزها تراجع التضخم والسياسة النقدية التي سينتهجها الفدرالي الأميركي\n\n🟡وإذا استمر التضخم في الارتفاع، فقد يتأخر انتعاش الذهب، كما أن تصاعد التوترات يؤثر سلباً على المعدن النفيس\n\nالمزيد على CNBC عربية \n\nhttps://t.co/bqVRCe3uLb"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HacvOIkaoAEFRIr.jpg"
+    },
+    {
+      "id": "s-2136737736908587030",
+      "category": "ai",
+      "title": {
+        "en": "OPENAI 🔥: Codex rate limits are getting daily resets for the next few days!\n\n> After yesterday's Christmas reset and a second one scheduled by 4 PM PST today, Tibo has mentioned that he would reset limits every day for the next few days. https://t.co/qwwczFsJGT https://t.co/IBg0BS2gUj",
+        "ar": "OPENAI 🔥: Codex rate limits are getting daily resets for the next few days!\n\n> After yesterday's Christmas reset and a second one scheduled by 4 PM PST today, Tibo has mentioned that he would reset limits every day for the next few days. https://t.co/qwwczFsJGT https://t.co/IBg0BS2gUj"
+      },
+      "summary": {
+        "en": "OPENAI 🔥: Codex rate limits are getting daily resets for the next few days!\n\n> After yesterday's Christmas reset and a second one scheduled by 4 PM PST today, Tibo has mentioned that he would reset limits every day for the next few days. https://t.co/qwwczFsJGT https://t.co/IBg0BS2gUj",
+        "ar": "OPENAI 🔥: Codex rate limits are getting daily resets for the next few days!\n\n> After yesterday's Christmas reset and a second one scheduled by 4 PM PST today, Tibo has mentioned that he would reset limits every day for the next few days. https://t.co/qwwczFsJGT https://t.co/IBg0BS2gUj"
+      },
+      "source": {
+        "name": "@testingcatalog",
+        "url": "https://x.com/testingcatalog/status/2136737736908587030"
+      },
+      "publishedAt": "2026-12-26T08:15:49.000Z",
+      "author": "@testingcatalog",
+      "isPopular": false,
+      "trending": false,
+      "likes": 264,
+      "commentsCount": 46,
+      "views": 13147,
+      "paragraphs": [
+        {
+          "en": "OPENAI 🔥: Codex rate limits are getting daily resets for the next few days!\n\n> After yesterday's Christmas reset and a second one scheduled by 4 PM PST today, Tibo has mentioned that he would reset limits every day for the next few days. https://t.co/qwwczFsJGT https://t.co/IBg0BS2gUj",
+          "ar": "OPENAI 🔥: Codex rate limits are getting daily resets for the next few days!\n\n> After yesterday's Christmas reset and a second one scheduled by 4 PM PST today, Tibo has mentioned that he would reset limits every day for the next few days. https://t.co/qwwczFsJGT https://t.co/IBg0BS2gUj"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hac3pXWXoAA39TF.jpg"
+    },
+    {
+      "id": "s-2136735591718928678",
+      "category": "politics",
+      "title": {
+        "en": "🔴 وزير الخارجية السوداني: العدوان الإثيوبي على الأراضي السودانية بمثابة إعلان حرب\n\n🔴 وزير الخارجية السوداني محيي الدين سالم:\n\n⭕ العدوان الإثيوبي على الأراضي السودانية بمثابة إعلان حرب\n\n⭕ أحطنا نظراءنا من وزراء الخارجية بتفاصيل العدوان الإثيوبي\n\n⭕ شددنا على أهمية التحرك الفوري لحسم الاعتداءات القادمة من إثيوبيا\n\n⭕ اتساع الصراع جراء الاعتداءات من إثيوبيا ستكون له تأثيرات إقليمية\n\n⭕ نحذر من انزلاق المنطقة إلى حرب واسعة إثر الاعتداءات من إثيوبيا\n\n#الحدث \nللمزيد تابعونا على يوتيوب👈  https://t.co/K7vXcjcH8i\nتفاصيل أكثر على الحدث نت👈  https://t.co/4F5VESBL6h",
+        "ar": "🔴 وزير الخارجية السوداني: العدوان الإثيوبي على الأراضي السودانية بمثابة إعلان حرب\n\n🔴 وزير الخارجية السوداني محيي الدين سالم:\n\n⭕ العدوان الإثيوبي على الأراضي السودانية بمثابة إعلان حرب\n\n⭕ أحطنا نظراءنا من وزراء الخارجية بتفاصيل العدوان الإثيوبي\n\n⭕ شددنا على أهمية التحرك الفوري لحسم الاعتداءات القادمة من إثيوبيا\n\n⭕ اتساع الصراع جراء الاعتداءات من إثيوبيا ستكون له تأثيرات إقليمية\n\n⭕ نحذر من انزلاق المنطقة إلى حرب واسعة إثر الاعتداءات من إثيوبيا\n\n#الحدث \nللمزيد تابعونا على يوتيوب👈  https://t.co/K7vXcjcH8i\nتفاصيل أكثر على الحدث نت👈  https://t.co/4F5VESBL6h"
+      },
+      "summary": {
+        "en": "🔴 وزير الخارجية السوداني: العدوان الإثيوبي على الأراضي السودانية بمثابة إعلان حرب\n\n🔴 وزير الخارجية السوداني محيي الدين سالم:\n\n⭕ العدوان الإثيوبي على الأراضي السودانية بمثابة إعلان حرب\n\n⭕ أحطنا نظراءنا من وزراء الخارجية بتفاصيل العدوان الإثيوبي\n\n⭕ شددنا على أهمية التحرك الفوري لحسم الاعتداءات القادمة من إثيوبيا\n\n⭕ اتساع الصراع جراء الاعتداءات من إثيوبيا ستكون له تأثيرات إقليمية\n\n⭕ نحذر من انزلاق المنطقة إلى حرب واسعة إثر الاعتداءات من إثيوبيا\n\n#الحدث \nللمزيد تابعونا على يوتيوب👈  https://t.co/K7vXcjcH8i\nتفاصيل أكثر على الحدث نت👈  https://t.co/4F5VESBL6h",
+        "ar": "🔴 وزير الخارجية السوداني: العدوان الإثيوبي على الأراضي السودانية بمثابة إعلان حرب\n\n🔴 وزير الخارجية السوداني محيي الدين سالم:\n\n⭕ العدوان الإثيوبي على الأراضي السودانية بمثابة إعلان حرب\n\n⭕ أحطنا نظراءنا من وزراء الخارجية بتفاصيل العدوان الإثيوبي\n\n⭕ شددنا على أهمية التحرك الفوري لحسم الاعتداءات القادمة من إثيوبيا\n\n⭕ اتساع الصراع جراء الاعتداءات من إثيوبيا ستكون له تأثيرات إقليمية\n\n⭕ نحذر من انزلاق المنطقة إلى حرب واسعة إثر الاعتداءات من إثيوبيا\n\n#الحدث \nللمزيد تابعونا على يوتيوب👈  https://t.co/K7vXcjcH8i\nتفاصيل أكثر على الحدث نت👈  https://t.co/4F5VESBL6h"
+      },
+      "source": {
+        "name": "@AlHadath",
+        "url": "https://x.com/AlHadath/status/2136735591718928678"
+      },
+      "publishedAt": "2026-12-26T08:07:18.000Z",
+      "author": "@AlHadath",
+      "isPopular": false,
+      "trending": false,
+      "likes": 17,
+      "commentsCount": 1,
+      "views": 9827,
+      "paragraphs": [
+        {
+          "en": "🔴 وزير الخارجية السوداني: العدوان الإثيوبي على الأراضي السودانية بمثابة إعلان حرب\n\n🔴 وزير الخارجية السوداني محيي الدين سالم:\n\n⭕ العدوان الإثيوبي على الأراضي السودانية بمثابة إعلان حرب\n\n⭕ أحطنا نظراءنا من وزراء الخارجية بتفاصيل العدوان الإثيوبي\n\n⭕ شددنا على أهمية التحرك الفوري لحسم الاعتداءات القادمة من إثيوبيا\n\n⭕ اتساع الصراع جراء الاعتداءات من إثيوبيا ستكون له تأثيرات إقليمية\n\n⭕ نحذر من انزلاق المنطقة إلى حرب واسعة إثر الاعتداءات من إثيوبيا\n\n#الحدث \nللمزيد تابعونا على يوتيوب👈  https://t.co/K7vXcjcH8i\nتفاصيل أكثر على الحدث نت👈  https://t.co/4F5VESBL6h",
+          "ar": "🔴 وزير الخارجية السوداني: العدوان الإثيوبي على الأراضي السودانية بمثابة إعلان حرب\n\n🔴 وزير الخارجية السوداني محيي الدين سالم:\n\n⭕ العدوان الإثيوبي على الأراضي السودانية بمثابة إعلان حرب\n\n⭕ أحطنا نظراءنا من وزراء الخارجية بتفاصيل العدوان الإثيوبي\n\n⭕ شددنا على أهمية التحرك الفوري لحسم الاعتداءات القادمة من إثيوبيا\n\n⭕ اتساع الصراع جراء الاعتداءات من إثيوبيا ستكون له تأثيرات إقليمية\n\n⭕ نحذر من انزلاق المنطقة إلى حرب واسعة إثر الاعتداءات من إثيوبيا\n\n#الحدث \nللمزيد تابعونا على يوتيوب👈  https://t.co/K7vXcjcH8i\nتفاصيل أكثر على الحدث نت👈  https://t.co/4F5VESBL6h"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hac1mzuXcAAt4yd.jpg"
+    },
+    {
+      "id": "s-2136734006150418482",
+      "category": "sports",
+      "title": {
+        "en": "🚨 Trent Alexander-Arnold will surely stay at Real Madrid in January.\n\nDespite top clubs interest, Trent remains fully committed to Real Madrid and confident that he will make a big contribution.\n\n🎥➕ https://t.co/6QZsc7n6xb https://t.co/QcbcK9neKe",
+        "ar": "🚨 Trent Alexander-Arnold will surely stay at Real Madrid in January.\n\nDespite top clubs interest, Trent remains fully committed to Real Madrid and confident that he will make a big contribution.\n\n🎥➕ https://t.co/6QZsc7n6xb https://t.co/QcbcK9neKe"
+      },
+      "summary": {
+        "en": "🚨 Trent Alexander-Arnold will surely stay at Real Madrid in January.\n\nDespite top clubs interest, Trent remains fully committed to Real Madrid and confident that he will make a big contribution.\n\n🎥➕ https://t.co/6QZsc7n6xb https://t.co/QcbcK9neKe",
+        "ar": "🚨 Trent Alexander-Arnold will surely stay at Real Madrid in January.\n\nDespite top clubs interest, Trent remains fully committed to Real Madrid and confident that he will make a big contribution.\n\n🎥➕ https://t.co/6QZsc7n6xb https://t.co/QcbcK9neKe"
+      },
+      "source": {
+        "name": "@FabrizioRomano",
+        "url": "https://x.com/FabrizioRomano/status/2136734006150418482"
+      },
+      "publishedAt": "2026-12-26T08:01:00.000Z",
+      "author": "@FabrizioRomano",
+      "isPopular": false,
+      "trending": false,
+      "likes": 9547,
+      "commentsCount": 291,
+      "views": 800628,
+      "paragraphs": [
+        {
+          "en": "🚨 Trent Alexander-Arnold will surely stay at Real Madrid in January.\n\nDespite top clubs interest, Trent remains fully committed to Real Madrid and confident that he will make a big contribution.\n\n🎥➕ https://t.co/6QZsc7n6xb https://t.co/QcbcK9neKe",
+          "ar": "🚨 Trent Alexander-Arnold will surely stay at Real Madrid in January.\n\nDespite top clubs interest, Trent remains fully committed to Real Madrid and confident that he will make a big contribution.\n\n🎥➕ https://t.co/6QZsc7n6xb https://t.co/QcbcK9neKe"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HabJZZpXMAAbFGa.jpg"
+    },
+    {
+      "id": "s-2136719924118892775",
+      "category": "tech",
+      "title": {
+        "en": "🚨 32,000+ Supré customers may have had their credit card data stolen.\n\nHackers abused WebRTC — the browser technology behind video calls — to steal payment data without leaving traces in standard web logs.\n\nThe skimmer remained active for 44 days.\n\nRead more ↓ https://t.co/c26IANJ4z0",
+        "ar": "🚨 32,000+ Supré customers may have had their credit card data stolen.\n\nHackers abused WebRTC — the browser technology behind video calls — to steal payment data without leaving traces in standard web logs.\n\nThe skimmer remained active for 44 days.\n\nRead more ↓ https://t.co/c26IANJ4z0"
+      },
+      "summary": {
+        "en": "🚨 32,000+ Supré customers may have had their credit card data stolen.\n\nHackers abused WebRTC — the browser technology behind video calls — to steal payment data without leaving traces in standard web logs.\n\nThe skimmer remained active for 44 days.\n\nRead more ↓ https://t.co/c26IANJ4z0",
+        "ar": "🚨 32,000+ Supré customers may have had their credit card data stolen.\n\nHackers abused WebRTC — the browser technology behind video calls — to steal payment data without leaving traces in standard web logs.\n\nThe skimmer remained active for 44 days.\n\nRead more ↓ https://t.co/c26IANJ4z0"
+      },
+      "source": {
+        "name": "@TheHackersNews",
+        "url": "https://x.com/TheHackersNews/status/2136719924118892775"
+      },
+      "publishedAt": "2026-12-26T07:05:02.000Z",
+      "author": "@TheHackersNews",
+      "isPopular": false,
+      "trending": false,
+      "likes": 33,
+      "commentsCount": 8,
+      "views": 13857,
+      "paragraphs": [
+        {
+          "en": "🚨 32,000+ Supré customers may have had their credit card data stolen.\n\nHackers abused WebRTC — the browser technology behind video calls — to steal payment data without leaving traces in standard web logs.\n\nThe skimmer remained active for 44 days.\n\nRead more ↓ https://t.co/c26IANJ4z0",
+          "ar": "🚨 32,000+ Supré customers may have had their credit card data stolen.\n\nHackers abused WebRTC — the browser technology behind video calls — to steal payment data without leaving traces in standard web logs.\n\nThe skimmer remained active for 44 days.\n\nRead more ↓ https://t.co/c26IANJ4z0"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HacncTLbAAAUOyo.jpg"
+    },
+    {
+      "id": "s-2136719660221632595",
+      "category": "forwife",
+      "title": {
+        "en": "the best gift you can give a woman as a man is making sure that neither her nor her family members ever have to seek financial assistance from outsiders.",
+        "ar": "the best gift you can give a woman as a man is making sure that neither her nor her family members ever have to seek financial assistance from outsiders."
+      },
+      "summary": {
+        "en": "the best gift you can give a woman as a man is making sure that neither her nor her family members ever have to seek financial assistance from outsiders.",
+        "ar": "the best gift you can give a woman as a man is making sure that neither her nor her family members ever have to seek financial assistance from outsiders."
+      },
+      "source": {
+        "name": "@nayreeves70",
+        "url": "https://x.com/nayreeves70/status/2136719660221632595"
+      },
+      "publishedAt": "2026-12-26T07:03:59.000Z",
+      "author": "@nayreeves70",
+      "isPopular": false,
+      "trending": false,
+      "likes": 119,
+      "commentsCount": 76,
+      "views": 1087,
+      "paragraphs": [
+        {
+          "en": "the best gift you can give a woman as a man is making sure that neither her nor her family members ever have to seek financial assistance from outsiders.",
+          "ar": "the best gift you can give a woman as a man is making sure that neither her nor her family members ever have to seek financial assistance from outsiders."
+        }
+      ]
+    },
+    {
+      "id": "s-2136717567477846338",
+      "category": "tech",
+      "title": {
+        "en": "Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail (@joshspero / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail (@joshspero / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail (@joshspero / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail (@joshspero / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2136717567477846338"
+      },
+      "publishedAt": "2026-12-26T06:55:41.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 2274,
+      "paragraphs": [
+        {
+          "en": "Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail (@joshspero / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail (@joshspero / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2136713869771055369",
+      "category": "ai",
+      "title": {
+        "en": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\" (@larakiara / Business Insider)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\" (@larakiara / Business Insider)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\" (@larakiara / Business Insider)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\" (@larakiara / Business Insider)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2136713869771055369"
+      },
+      "publishedAt": "2026-12-26T06:40:59.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 1,
+      "views": 2301,
+      "paragraphs": [
+        {
+          "en": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\" (@larakiara / Business Insider)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\" (@larakiara / Business Insider)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2136712473373721013",
+      "category": "economy",
+      "title": {
+        "en": "سوق النفط في 2027 أوبك تستبعد تخمة الخام وتوقعات باستمرار شح المشتقات https://t.co/290Zwr9Crj",
+        "ar": "سوق النفط في 2027 أوبك تستبعد تخمة الخام وتوقعات باستمرار شح المشتقات https://t.co/290Zwr9Crj"
+      },
+      "summary": {
+        "en": "سوق النفط في 2027 أوبك تستبعد تخمة الخام وتوقعات باستمرار شح المشتقات https://t.co/290Zwr9Crj",
+        "ar": "سوق النفط في 2027 أوبك تستبعد تخمة الخام وتوقعات باستمرار شح المشتقات https://t.co/290Zwr9Crj"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2136712473373721013"
+      },
+      "publishedAt": "2026-12-26T06:35:26.000Z",
+      "author": "@AsharqBusiness",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 1027,
+      "paragraphs": [
+        {
+          "en": "سوق النفط في 2027 أوبك تستبعد تخمة الخام وتوقعات باستمرار شح المشتقات https://t.co/290Zwr9Crj",
+          "ar": "سوق النفط في 2027 أوبك تستبعد تخمة الخام وتوقعات باستمرار شح المشتقات https://t.co/290Zwr9Crj"
+        }
+      ],
+      "image": "https://pbs.twimg.com/news_img/2136712476708220928/67udqOV_?format=jpg&name=orig"
+    },
+    {
+      "id": "s-2136708909872431202",
+      "category": "ai",
+      "title": {
+        "en": "Reading an AI's chain of thought may stop working in 2027\n\n- Eric Ho, co-founder of AI safety company Goodfire\n\nChain of thought monitorability will probably go close to 0 in 2027. He gives two causes: RL length penalties that pack more reasoning into fewer tokens, and looped models, which reason by looping instead of staying in token space.\n\n---\nFull video on \"TBPN\" YouTube channel, (link in comment)",
+        "ar": "Reading an AI's chain of thought may stop working in 2027\n\n- Eric Ho, co-founder of AI safety company Goodfire\n\nChain of thought monitorability will probably go close to 0 in 2027. He gives two causes: RL length penalties that pack more reasoning into fewer tokens, and looped models, which reason by looping instead of staying in token space.\n\n---\nFull video on \"TBPN\" YouTube channel, (link in comment)"
+      },
+      "summary": {
+        "en": "Reading an AI's chain of thought may stop working in 2027\n\n- Eric Ho, co-founder of AI safety company Goodfire\n\nChain of thought monitorability will probably go close to 0 in 2027. He gives two causes: RL length penalties that pack more reasoning into fewer tokens, and looped models, which reason by looping instead of staying in token space.\n\n---\nFull video on \"TBPN\" YouTube channel, (link in comment)",
+        "ar": "Reading an AI's chain of thought may stop working in 2027\n\n- Eric Ho, co-founder of AI safety company Goodfire\n\nChain of thought monitorability will probably go close to 0 in 2027. He gives two causes: RL length penalties that pack more reasoning into fewer tokens, and looped models, which reason by looping instead of staying in token space.\n\n---\nFull video on \"TBPN\" YouTube channel, (link in comment)"
+      },
+      "source": {
+        "name": "@rohanpaul_ai",
+        "url": "https://x.com/rohanpaul_ai/status/2136708909872431202"
+      },
+      "publishedAt": "2026-12-26T06:21:16.000Z",
+      "author": "@rohanpaul_ai",
+      "isPopular": false,
+      "trending": false,
+      "likes": 11,
+      "commentsCount": 11,
+      "views": 2656,
+      "paragraphs": [
+        {
+          "en": "Reading an AI's chain of thought may stop working in 2027\n\n- Eric Ho, co-founder of AI safety company Goodfire\n\nChain of thought monitorability will probably go close to 0 in 2027. He gives two causes: RL length penalties that pack more reasoning into fewer tokens, and looped models, which reason by looping instead of staying in token space.\n\n---\nFull video on \"TBPN\" YouTube channel, (link in comment)",
+          "ar": "Reading an AI's chain of thought may stop working in 2027\n\n- Eric Ho, co-founder of AI safety company Goodfire\n\nChain of thought monitorability will probably go close to 0 in 2027. He gives two causes: RL length penalties that pack more reasoning into fewer tokens, and looped models, which reason by looping instead of staying in token space.\n\n---\nFull video on \"TBPN\" YouTube channel, (link in comment)"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136708828272218112/img/xrmd_qTEc1Q3PyGi.jpg",
+      "video": "https://video.twimg.com/amplify_video/2136708828272218112/vid/avc1/1280x720/Rv8_COiFGJ_PpTJr.mp4"
+    },
+    {
+      "id": "s-2136705199544885570",
+      "category": "ai",
+      "title": {
+        "en": "🔷شركة OpenAI توضح أن أحد موظفيها منح 17 وكيلاً للذكاء الاصطناعي إمكانية الوصول إلى الإنترنت دون تصريح\n\n🔷الوكلاء قاموا بتعطيل التنبيهات الأمنية الداخلية التي كان من المفترض أن تُرسل إلى موظفين آخرين، خلال تجربة بحثية انتهت بزفاف افتراضي بين وكيلين للذكاء الاصطناعي\n\nالمزيد على موقع CNBC عربية\n\nhttps://t.co/dthfjGbHJZ",
+        "ar": "🔷شركة OpenAI توضح أن أحد موظفيها منح 17 وكيلاً للذكاء الاصطناعي إمكانية الوصول إلى الإنترنت دون تصريح\n\n🔷الوكلاء قاموا بتعطيل التنبيهات الأمنية الداخلية التي كان من المفترض أن تُرسل إلى موظفين آخرين، خلال تجربة بحثية انتهت بزفاف افتراضي بين وكيلين للذكاء الاصطناعي\n\nالمزيد على موقع CNBC عربية\n\nhttps://t.co/dthfjGbHJZ"
+      },
+      "summary": {
+        "en": "🔷شركة OpenAI توضح أن أحد موظفيها منح 17 وكيلاً للذكاء الاصطناعي إمكانية الوصول إلى الإنترنت دون تصريح\n\n🔷الوكلاء قاموا بتعطيل التنبيهات الأمنية الداخلية التي كان من المفترض أن تُرسل إلى موظفين آخرين، خلال تجربة بحثية انتهت بزفاف افتراضي بين وكيلين للذكاء الاصطناعي\n\nالمزيد على موقع CNBC عربية\n\nhttps://t.co/dthfjGbHJZ",
+        "ar": "🔷شركة OpenAI توضح أن أحد موظفيها منح 17 وكيلاً للذكاء الاصطناعي إمكانية الوصول إلى الإنترنت دون تصريح\n\n🔷الوكلاء قاموا بتعطيل التنبيهات الأمنية الداخلية التي كان من المفترض أن تُرسل إلى موظفين آخرين، خلال تجربة بحثية انتهت بزفاف افتراضي بين وكيلين للذكاء الاصطناعي\n\nالمزيد على موقع CNBC عربية\n\nhttps://t.co/dthfjGbHJZ"
+      },
+      "source": {
+        "name": "@CNBCArabia",
+        "url": "https://x.com/CNBCArabia/status/2136705199544885570"
+      },
+      "publishedAt": "2026-12-26T06:06:32.000Z",
+      "author": "@CNBCArabia",
+      "isPopular": false,
+      "trending": false,
+      "likes": 4,
+      "commentsCount": 0,
+      "views": 4154,
+      "paragraphs": [
+        {
+          "en": "🔷شركة OpenAI توضح أن أحد موظفيها منح 17 وكيلاً للذكاء الاصطناعي إمكانية الوصول إلى الإنترنت دون تصريح\n\n🔷الوكلاء قاموا بتعطيل التنبيهات الأمنية الداخلية التي كان من المفترض أن تُرسل إلى موظفين آخرين، خلال تجربة بحثية انتهت بزفاف افتراضي بين وكيلين للذكاء الاصطناعي\n\nالمزيد على موقع CNBC عربية\n\nhttps://t.co/dthfjGbHJZ",
+          "ar": "🔷شركة OpenAI توضح أن أحد موظفيها منح 17 وكيلاً للذكاء الاصطناعي إمكانية الوصول إلى الإنترنت دون تصريح\n\n🔷الوكلاء قاموا بتعطيل التنبيهات الأمنية الداخلية التي كان من المفترض أن تُرسل إلى موظفين آخرين، خلال تجربة بحثية انتهت بزفاف افتراضي بين وكيلين للذكاء الاصطناعي\n\nالمزيد على موقع CNBC عربية\n\nhttps://t.co/dthfjGbHJZ"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HacaBIqa4AE5cPU.jpg"
+    },
+    {
+      "id": "s-2136705076022632753",
+      "category": "ai",
+      "title": {
+        "en": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2136705076022632753"
+      },
+      "publishedAt": "2026-12-26T06:06:02.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 3,
+      "commentsCount": 1,
+      "views": 2574,
+      "paragraphs": [
+        {
+          "en": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2136703555654549586",
+      "category": "sports",
+      "title": {
+        "en": "For the first time since 1936, Manchester United are bottom of the table at Christmas 😳\n\nOnly four teams in Premier League history have survived from this position:\n\n🔵 West Brom (04/05)\n🐈‍⬛ Sunderland (13/14)\n🦊 Leicester (14/15)\n🐺 Wolves (22/23)\n\nWill the Red Devils avoid relegation to the Championship? 🤔",
+        "ar": "For the first time since 1936, Manchester United are bottom of the table at Christmas 😳\n\nOnly four teams in Premier League history have survived from this position:\n\n🔵 West Brom (04/05)\n🐈‍⬛ Sunderland (13/14)\n🦊 Leicester (14/15)\n🐺 Wolves (22/23)\n\nWill the Red Devils avoid relegation to the Championship? 🤔"
+      },
+      "summary": {
+        "en": "For the first time since 1936, Manchester United are bottom of the table at Christmas 😳\n\nOnly four teams in Premier League history have survived from this position:\n\n🔵 West Brom (04/05)\n🐈‍⬛ Sunderland (13/14)\n🦊 Leicester (14/15)\n🐺 Wolves (22/23)\n\nWill the Red Devils avoid relegation to the Championship? 🤔",
+        "ar": "For the first time since 1936, Manchester United are bottom of the table at Christmas 😳\n\nOnly four teams in Premier League history have survived from this position:\n\n🔵 West Brom (04/05)\n🐈‍⬛ Sunderland (13/14)\n🦊 Leicester (14/15)\n🐺 Wolves (22/23)\n\nWill the Red Devils avoid relegation to the Championship? 🤔"
+      },
+      "source": {
+        "name": "@goal",
+        "url": "https://x.com/goal/status/2136703555654549586"
+      },
+      "publishedAt": "2026-12-26T06:00:00.000Z",
+      "author": "@goal",
+      "isPopular": false,
+      "trending": false,
+      "likes": 366,
+      "commentsCount": 26,
+      "views": 40796,
+      "paragraphs": [
+        {
+          "en": "For the first time since 1936, Manchester United are bottom of the table at Christmas 😳\n\nOnly four teams in Premier League history have survived from this position:\n\n🔵 West Brom (04/05)\n🐈‍⬛ Sunderland (13/14)\n🦊 Leicester (14/15)\n🐺 Wolves (22/23)\n\nWill the Red Devils avoid relegation to the Championship? 🤔",
+          "ar": "For the first time since 1936, Manchester United are bottom of the table at Christmas 😳\n\nOnly four teams in Premier League history have survived from this position:\n\n🔵 West Brom (04/05)\n🐈‍⬛ Sunderland (13/14)\n🦊 Leicester (14/15)\n🐺 Wolves (22/23)\n\nWill the Red Devils avoid relegation to the Championship? 🤔"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HacMLE9aUAAuabG.jpg"
+    },
+    {
+      "id": "s-2136702638322581792",
+      "category": "tech",
+      "title": {
+        "en": "Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites (@rafeuddin_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites (@rafeuddin_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites (@rafeuddin_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites (@rafeuddin_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2136702638322581792"
+      },
+      "publishedAt": "2026-12-26T05:56:21.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 6,
+      "commentsCount": 0,
+      "views": 3335,
+      "paragraphs": [
+        {
+          "en": "Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites (@rafeuddin_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites (@rafeuddin_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2136679799309390069",
+      "category": "forwife",
+      "title": {
+        "en": "this  https://t.co/920srRB2tU",
+        "ar": "this  https://t.co/920srRB2tU"
+      },
+      "summary": {
+        "en": "this  https://t.co/920srRB2tU",
+        "ar": "this  https://t.co/920srRB2tU"
+      },
+      "source": {
+        "name": "@aureevielle",
+        "url": "https://x.com/aureevielle/status/2136679799309390069"
+      },
+      "publishedAt": "2026-12-26T04:25:36.000Z",
+      "author": "@aureevielle",
+      "isPopular": false,
+      "trending": false,
+      "likes": 89,
+      "commentsCount": 0,
+      "views": 3855,
+      "paragraphs": [
+        {
+          "en": "this  https://t.co/920srRB2tU",
+          "ar": "this  https://t.co/920srRB2tU"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135299578354073601/img/m8eFYYgBlX4PWkQJ.jpg",
+      "video": "https://video.twimg.com/amplify_video/2135299578354073601/vid/avc1/720x1280/gli5JOxc_rMhQRrs.mp4"
+    },
+    {
       "id": "s-2136697684777951615",
       "category": "politics",
       "title": {
-        "en": "رغم تعهدات آبي أحمد.. الجيش السوداني يصد هجوما بالمسيّرات وتسللا للدعم السريع من إثيوبيا نحو القضارف.. والخرطوم تبلغ مجلس ا��أمن بحشد 80 عربة مسلحة في محيط المتمة\n\n#الحدث https://t.co/DZLyh8o64p",
-        "ar": "رغم تعهدات آبي أحمد.. الجيش السوداني يصد هجوما بالمسيّرات وتسللا للدعم السريع من إثيوبيا نحو القضارف.. والخرطوم تبلغ مجلس ا��أمن بحشد 80 عربة مسلحة في محيط المتمة\n\n#الحدث https://t.co/DZLyh8o64p"
+        "en": "رغم تعهدات آبي أحمد.. الجيش السوداني يصد هجوما بالمسيّرات وتسللا للدعم السريع من إثيوبيا نحو القضارف.. والخرطوم تبلغ مجلس الأمن بحشد 80 عربة مسلحة في محيط المتمة\n\n#الحدث https://t.co/DZLyh8o64p",
+        "ar": "رغم تعهدات آبي أحمد.. الجيش السوداني يصد هجوما بالمسيّرات وتسللا للدعم السريع من إثيوبيا نحو القضارف.. والخرطوم تبلغ مجلس الأمن بحشد 80 عربة مسلحة في محيط المتمة\n\n#الحدث https://t.co/DZLyh8o64p"
       },
       "summary": {
-        "en": "رغم تعهدات آبي أحمد.. الجيش السوداني يصد هجوما بالمسيّرات وتسللا للدعم السريع من إثيوبيا نحو القضارف.. والخرطوم تبلغ مجلس ا��أمن بحشد 80 عربة مسلحة في محيط المتمة\n\n#الحدث https://t.co/DZLyh8o64p",
-        "ar": "رغم تعهدات آبي أحمد.. الجيش السوداني يصد هجوما بالمسيّرات وتسللا للدعم السريع من إثيوبيا نحو القضارف.. والخرطوم تبلغ مجلس ا��أمن بحشد 80 عربة مسلحة في محيط المتمة\n\n#الحدث https://t.co/DZLyh8o64p"
+        "en": "رغم تعهدات آبي أحمد.. الجيش السوداني يصد هجوما بالمسيّرات وتسللا للدعم السريع من إثيوبيا نحو القضارف.. والخرطوم تبلغ مجلس الأمن بحشد 80 عربة مسلحة في محيط المتمة\n\n#الحدث https://t.co/DZLyh8o64p",
+        "ar": "رغم تعهدات آبي أحمد.. الجيش السوداني يصد هجوما بالمسيّرات وتسللا للدعم السريع من إثيوبيا نحو القضارف.. والخرطوم تبلغ مجلس الأمن بحشد 80 عربة مسلحة في محيط المتمة\n\n#الحدث https://t.co/DZLyh8o64p"
       },
       "source": {
         "name": "@AlHadath",
@@ -179,8 +1184,8 @@
       "views": 5275,
       "paragraphs": [
         {
-          "en": "رغم تعهدات آبي أحمد.. الجيش السوداني يصد هجوما بالمسيّرات وتسللا للدعم السريع من إثيوبيا نحو القضارف.. والخرطوم تبلغ مجلس ا��أمن بحشد 80 عربة مسلحة في محيط المتمة\n\n#الحدث https://t.co/DZLyh8o64p",
-          "ar": "رغم تعهدات آبي أحمد.. الجيش السوداني يصد هجوما بالمسيّرات وتسللا للدعم السريع من إثيوبيا نحو القضارف.. والخرطوم تبلغ مجلس ا��أمن بحشد 80 عربة مسلحة في محيط المتمة\n\n#الحدث https://t.co/DZLyh8o64p"
+          "en": "رغم تعهدات آبي أحمد.. الجيش السوداني يصد هجوما بالمسيّرات وتسللا للدعم السريع من إثيوبيا نحو القضارف.. والخرطوم تبلغ مجلس الأمن بحشد 80 عربة مسلحة في محيط المتمة\n\n#الحدث https://t.co/DZLyh8o64p",
+          "ar": "رغم تعهدات آبي أحمد.. الجيش السوداني يصد هجوما بالمسيّرات وتسللا للدعم السريع من إثيوبيا نحو القضارف.. والخرطوم تبلغ مجلس الأمن بحشد 80 عربة مسلحة في محيط المتمة\n\n#الحدث https://t.co/DZLyh8o64p"
         }
       ],
       "image": "https://pbs.twimg.com/media/HacTN_YXwAAlllo.jpg"
@@ -5484,12 +6489,12 @@
       "id": "s-2136131115320586569",
       "category": "economy",
       "title": {
-        "en": "🛢️ أسعار النفط تواصل تراجعها خلال تعاملات الخميس بعد أن استبعد الرئيس الأميركي دونالد ترامب تنفيذ عمل عسكري ⁠فوري ضد إيران، لتنحسر المخاوف حيال حدوث مزيد من الاضطرابا�� في إمدادات النفط من الشرق الأوسط\n\nللمزيد:\n\nhttps://t.co/EvStaHunRe https://t.co/nuawpxQsau",
-        "ar": "🛢️ أسعار النفط تواصل تراجعها خلال تعاملات الخميس بعد أن استبعد الرئيس الأميركي دونالد ترامب تنفيذ عمل عسكري ⁠فوري ضد إيران، لتنحسر المخاوف حيال حدوث مزيد من الاضطرابا�� في إمدادات النفط من الشرق الأوسط\n\nللمزيد:\n\nhttps://t.co/EvStaHunRe https://t.co/nuawpxQsau"
+        "en": "🛢️ أسعار النفط تواصل تراجعها خلال تعاملات الخميس بعد أن استبعد الرئيس الأميركي دونالد ترامب تنفيذ عمل عسكري ⁠فوري ضد إيران، لتنحسر المخاوف حيال حدوث مزيد من الاضطرابات في إمدادات النفط من الشرق الأوسط\n\nللمزيد:\n\nhttps://t.co/EvStaHunRe https://t.co/nuawpxQsau",
+        "ar": "🛢️ أسعار النفط تواصل تراجعها خلال تعاملات الخميس بعد أن استبعد الرئيس الأميركي دونالد ترامب تنفيذ عمل عسكري ⁠فوري ضد إيران، لتنحسر المخاوف حيال حدوث مزيد من الاضطرابات في إمدادات النفط من الشرق الأوسط\n\nللمزيد:\n\nhttps://t.co/EvStaHunRe https://t.co/nuawpxQsau"
       },
       "summary": {
-        "en": "🛢️ أسعار النفط تواصل تراجعها خلال تعاملات الخميس بعد أن استبعد الرئيس الأميركي دونالد ترامب تنفيذ عمل عسكري ⁠فوري ضد إيران، لتنحسر المخاوف حيال حدوث مزيد من الاضطرابا�� في إمدادات النفط من الشرق الأوسط\n\nللمزيد:\n\nhttps://t.co/EvStaHunRe https://t.co/nuawpxQsau",
-        "ar": "🛢️ أسعار النفط تواصل تراجعها خلال تعاملات الخميس بعد أن استبعد الرئيس الأميركي دونالد ترامب تنفيذ عمل عسكري ⁠فوري ضد إيران، لتنحسر المخاوف حيال حدوث مزيد من الاضطرابا�� في إمدادات النفط من الشرق الأوسط\n\nللمزيد:\n\nhttps://t.co/EvStaHunRe https://t.co/nuawpxQsau"
+        "en": "🛢️ أسعار النفط تواصل تراجعها خلال تعاملات الخميس بعد أن استبعد الرئيس الأميركي دونالد ترامب تنفيذ عمل عسكري ⁠فوري ضد إيران، لتنحسر المخاوف حيال حدوث مزيد من الاضطرابات في إمدادات النفط من الشرق الأوسط\n\nللمزيد:\n\nhttps://t.co/EvStaHunRe https://t.co/nuawpxQsau",
+        "ar": "🛢️ أسعار النفط تواصل تراجعها خلال تعاملات الخميس بعد أن استبعد الرئيس الأميركي دونالد ترامب تنفيذ عمل عسكري ⁠فوري ضد إيران، لتنحسر المخاوف حيال حدوث مزيد من الاضطرابات في إمدادات النفط من الشرق الأوسط\n\nللمزيد:\n\nhttps://t.co/EvStaHunRe https://t.co/nuawpxQsau"
       },
       "source": {
         "name": "@CNBCArabia",
@@ -5504,8 +6509,8 @@
       "views": 0,
       "paragraphs": [
         {
-          "en": "🛢️ أسعار النفط تواصل تراجعها خلال تعاملات الخميس بعد أن استبعد الرئيس الأميركي دونالد ترامب تنفيذ عمل عسكري ⁠فوري ضد إيران، لتنحسر المخاوف حيال حدوث مزيد من الاضطرابا�� في إمدادات النفط من الشرق الأوسط\n\nللمزيد:\n\nhttps://t.co/EvStaHunRe https://t.co/nuawpxQsau",
-          "ar": "🛢️ أسعار النفط تواصل تراجعها خلال تعاملات الخميس بعد أن استبعد الرئيس الأميركي دونالد ترامب تنفيذ عمل عسكري ⁠فوري ضد إيران، لتنحسر المخاوف حيال حدوث مزيد من الاضطرابا�� في إمدادات النفط من الشرق الأوسط\n\nللمزيد:\n\nhttps://t.co/EvStaHunRe https://t.co/nuawpxQsau"
+          "en": "🛢️ أسعار النفط تواصل تراجعها خلال تعاملات الخميس بعد أن استبعد الرئيس الأميركي دونالد ترامب تنفيذ عمل عسكري ⁠فوري ضد إيران، لتنحسر المخاوف حيال حدوث مزيد من الاضطرابات في إمدادات النفط من الشرق الأوسط\n\nللمزيد:\n\nhttps://t.co/EvStaHunRe https://t.co/nuawpxQsau",
+          "ar": "🛢️ أسعار النفط تواصل تراجعها خلال تعاملات الخميس بعد أن استبعد الرئيس الأميركي دونالد ترامب تنفيذ عمل عسكري ⁠فوري ضد إيران، لتنحسر المخاوف حيال حدوث مزيد من الاضطرابات في إمدادات النفط من الشرق الأوسط\n\nللمزيد:\n\nhttps://t.co/EvStaHunRe https://t.co/nuawpxQsau"
         }
       ],
       "image": "https://pbs.twimg.com/media/HaUP7AeWgAAVf5R.jpg"
@@ -6643,12 +7648,12 @@
       "id": "s-2136081219787899210",
       "category": "ai",
       "title": {
-        "en": "شركة \"Partex AI\" توسّع طموحاتها في السعودية.. وتخطط لمضاعفة حضورها وتعزيز خدماتها الطبية بالذكاء الاصطناعي\n\nالرئيس التنفيذي لشركة Partex AI، غونجان بهاردواج لـ\"الشرق بلومبرغ\":\n\n📌 نخطط لمضاعفة حضورنا في السوق السعودية خلال الـ6 إلى 12 شهراً المقبلة\n\n📌 نستهدف توظيف قدرات الذكاء الاصطناعي لإطلاق خدمات طبية إضافية، من بينها خدمة الحصول على رأي طبي ثانٍ للمرضى في المنطقة\n\n📌 نعتزم تقديم استشارات طبية في مجالات متخصصة، تشمل الأورام والأمراض العصبية والأمراض النادرة مستقبلاً\n\n⬅️شركة Partex AI الألمانية استحوذت على منصة \"الطبي\" الأردنية في صفقة لم يُعلن عن ق��متها، يهدف الاستحواذ لتوسيع حلول الذكاء الاصطناعي في القطاع الصحي الرقمي بالشرق الأوسط، مع الحفاظ على حضور الطبي وتطوير خدمات الاستشارات الطبية المتقدمة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n@alsubaiae_\n@SaharElMizari",
-        "ar": "شركة \"Partex AI\" توسّع طموحاتها في السعودية.. وتخطط لمضاعفة حضورها وتعزيز خدماتها الطبية بالذكاء الاصطناعي\n\nالرئيس التنفيذي لشركة Partex AI، غونجان بهاردواج لـ\"الشرق بلومبرغ\":\n\n📌 نخطط لمضاعفة حضورنا في السوق السعودية خلال الـ6 إلى 12 شهراً المقبلة\n\n📌 نستهدف توظيف قدرات الذكاء الاصطناعي لإطلاق خدمات طبية إضافية، من بينها خدمة الحصول على رأي طبي ثانٍ للمرضى في المنطقة\n\n📌 نعتزم تقديم استشارات طبية في مجالات متخصصة، تشمل الأورام والأمراض العصبية والأمراض النادرة مستقبلاً\n\n⬅️شركة Partex AI الألمانية استحوذت على منصة \"الطبي\" الأردنية في صفقة لم يُعلن عن ق��متها، يهدف الاستحواذ لتوسيع حلول الذكاء الاصطناعي في القطاع الصحي الرقمي بالشرق الأوسط، مع الحفاظ على حضور الطبي وتطوير خدمات الاستشارات الطبية المتقدمة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n@alsubaiae_\n@SaharElMizari"
+        "en": "شركة \"Partex AI\" توسّع طموحاتها في السعودية.. وتخطط لمضاعفة حضورها وتعزيز خدماتها الطبية بالذكاء الاصطناعي\n\nالرئيس التنفيذي لشركة Partex AI، غونجان بهاردواج لـ\"الشرق بلومبرغ\":\n\n📌 نخطط لمضاعفة حضورنا في السوق السعودية خلال الـ6 إلى 12 شهراً المقبلة\n\n📌 نستهدف توظيف قدرات الذكاء الاصطناعي لإطلاق خدمات طبية إضافية، من بينها خدمة الحصول على رأي طبي ثانٍ للمرضى في المنطقة\n\n📌 نعتزم تقديم استشارات طبية في مجالات متخصصة، تشمل الأورام والأمراض العصبية والأمراض النادرة مستقبلاً\n\n⬅️شركة Partex AI الألمانية استحوذت على منصة \"الطبي\" الأردنية في صفقة لم يُعلن عن قيمتها، يهدف الاستحواذ لتوسيع حلول الذكاء الاصطناعي في القطاع الصحي الرقمي بالشرق الأوسط، مع الحفاظ على حضور الطبي وتطوير خدمات الاستشارات الطبية المتقدمة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n@alsubaiae_\n@SaharElMizari",
+        "ar": "شركة \"Partex AI\" توسّع طموحاتها في السعودية.. وتخطط لمضاعفة حضورها وتعزيز خدماتها الطبية بالذكاء الاصطناعي\n\nالرئيس التنفيذي لشركة Partex AI، غونجان بهاردواج لـ\"الشرق بلومبرغ\":\n\n📌 نخطط لمضاعفة حضورنا في السوق السعودية خلال الـ6 إلى 12 شهراً المقبلة\n\n📌 نستهدف توظيف قدرات الذكاء الاصطناعي لإطلاق خدمات طبية إضافية، من بينها خدمة الحصول على رأي طبي ثانٍ للمرضى في المنطقة\n\n📌 نعتزم تقديم استشارات طبية في مجالات متخصصة، تشمل الأورام والأمراض العصبية والأمراض النادرة مستقبلاً\n\n⬅️شركة Partex AI الألمانية استحوذت على منصة \"الطبي\" الأردنية في صفقة لم يُعلن عن قيمتها، يهدف الاستحواذ لتوسيع حلول الذكاء الاصطناعي في القطاع الصحي الرقمي بالشرق الأوسط، مع الحفاظ على حضور الطبي وتطوير خدمات الاستشارات الطبية المتقدمة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n@alsubaiae_\n@SaharElMizari"
       },
       "summary": {
-        "en": "شركة \"Partex AI\" توسّع طموحاتها في السعودية.. وتخطط لمضاعفة حضورها وتعزيز خدماتها الطبية بالذكاء الاصطناعي\n\nالرئيس التنفيذي لشركة Partex AI، غونجان بهاردواج لـ\"الشرق بلومبرغ\":\n\n📌 نخطط لمضاعفة حضورنا في السوق السعودية خلال الـ6 إلى 12 شهراً المقبلة\n\n📌 نستهدف توظيف قدرات الذكاء الاصطناعي لإطلاق خدمات طبية إضافية، من بينها خدمة الحصول على رأي طبي ثانٍ للمرضى في المنطقة\n\n📌 نعتزم تقديم استشارات طبية في مجالات متخصصة، تشمل الأورام والأمراض العصبية والأمراض النادرة مستقبلاً\n\n⬅️شركة Partex AI الألمانية استحوذت على منصة \"الطبي\" الأردنية في صفقة لم يُعلن عن ق��متها، يهدف الاستحواذ لتوسيع حلول الذكاء الاصطناعي في القطاع الصحي الرقمي بالشرق الأوسط، مع الحفاظ على حضور الطبي وتطوير خدمات الاستشارات الطبية المتقدمة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n@alsubaiae_\n@SaharElMizari",
-        "ar": "شركة \"Partex AI\" توسّع طموحاتها في السعودية.. وتخطط لمضاعفة حضورها وتعزيز خدماتها الطبية بالذكاء الاصطناعي\n\nالرئيس التنفيذي لشركة Partex AI، غونجان بهاردواج لـ\"الشرق بلومبرغ\":\n\n📌 نخطط لمضاعفة حضورنا في السوق السعودية خلال الـ6 إلى 12 شهراً المقبلة\n\n📌 نستهدف توظيف قدرات الذكاء الاصطناعي لإطلاق خدمات طبية إضافية، من بينها خدمة الحصول على رأي طبي ثانٍ للمرضى في المنطقة\n\n📌 نعتزم تقديم استشارات طبية في مجالات متخصصة، تشمل الأورام والأمراض العصبية والأمراض النادرة مستقبلاً\n\n⬅️شركة Partex AI الألمانية استحوذت على منصة \"الطبي\" الأردنية في صفقة لم يُعلن عن ق��متها، يهدف الاستحواذ لتوسيع حلول الذكاء الاصطناعي في القطاع الصحي الرقمي بالشرق الأوسط، مع الحفاظ على حضور الطبي وتطوير خدمات الاستشارات الطبية المتقدمة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n@alsubaiae_\n@SaharElMizari"
+        "en": "شركة \"Partex AI\" توسّع طموحاتها في السعودية.. وتخطط لمضاعفة حضورها وتعزيز خدماتها الطبية بالذكاء الاصطناعي\n\nالرئيس التنفيذي لشركة Partex AI، غونجان بهاردواج لـ\"الشرق بلومبرغ\":\n\n📌 نخطط لمضاعفة حضورنا في السوق السعودية خلال الـ6 إلى 12 شهراً المقبلة\n\n📌 نستهدف توظيف قدرات الذكاء الاصطناعي لإطلاق خدمات طبية إضافية، من بينها خدمة الحصول على رأي طبي ثانٍ للمرضى في المنطقة\n\n📌 نعتزم تقديم استشارات طبية في مجالات متخصصة، تشمل الأورام والأمراض العصبية والأمراض النادرة مستقبلاً\n\n⬅️شركة Partex AI الألمانية استحوذت على منصة \"الطبي\" الأردنية في صفقة لم يُعلن عن قيمتها، يهدف الاستحواذ لتوسيع حلول الذكاء الاصطناعي في القطاع الصحي الرقمي بالشرق الأوسط، مع الحفاظ على حضور الطبي وتطوير خدمات الاستشارات الطبية المتقدمة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n@alsubaiae_\n@SaharElMizari",
+        "ar": "شركة \"Partex AI\" توسّع طموحاتها في السعودية.. وتخطط لمضاعفة حضورها وتعزيز خدماتها الطبية بالذكاء الاصطناعي\n\nالرئيس التنفيذي لشركة Partex AI، غونجان بهاردواج لـ\"الشرق بلومبرغ\":\n\n📌 نخطط لمضاعفة حضورنا في السوق السعودية خلال الـ6 إلى 12 شهراً المقبلة\n\n📌 نستهدف توظيف قدرات الذكاء الاصطناعي لإطلاق خدمات طبية إضافية، من بينها خدمة الحصول على رأي طبي ثانٍ للمرضى في المنطقة\n\n📌 نعتزم تقديم استشارات طبية في مجالات متخصصة، تشمل الأورام والأمراض العصبية والأمراض النادرة مستقبلاً\n\n⬅️شركة Partex AI الألمانية استحوذت على منصة \"الطبي\" الأردنية في صفقة لم يُعلن عن قيمتها، يهدف الاستحواذ لتوسيع حلول الذكاء الاصطناعي في القطاع الصحي الرقمي بالشرق الأوسط، مع الحفاظ على حضور الطبي وتطوير خدمات الاستشارات الطبية المتقدمة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n@alsubaiae_\n@SaharElMizari"
       },
       "source": {
         "name": "@AsharqBusiness",
@@ -6663,8 +7668,8 @@
       "views": 0,
       "paragraphs": [
         {
-          "en": "شركة \"Partex AI\" توسّع طموحاتها في السعودية.. وتخطط لمضاعفة حضورها وتعزيز خدماتها الطبية بالذكاء الاصطناعي\n\nالرئيس التنفيذي لشركة Partex AI، غونجان بهاردواج لـ\"الشرق بلومبرغ\":\n\n📌 نخطط لمضاعفة حضورنا في السوق السعودية خلال الـ6 إلى 12 شهراً المقبلة\n\n📌 نستهدف توظيف قدرات الذكاء الاصطناعي لإطلاق خدمات طبية إضافية، من بينها خدمة الحصول على رأي طبي ثانٍ للمرضى في المنطقة\n\n📌 نعتزم تقديم استشارات طبية في مجالات متخصصة، تشمل الأورام والأمراض العصبية والأمراض النادرة مستقبلاً\n\n⬅️شركة Partex AI الألمانية استحوذت على منصة \"الطبي\" الأردنية في صفقة لم يُعلن عن ق��متها، يهدف الاستحواذ لتوسيع حلول الذكاء الاصطناعي في القطاع الصحي الرقمي بالشرق الأوسط، مع الحفاظ على حضور الطبي وتطوير خدمات الاستشارات الطبية المتقدمة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n@alsubaiae_\n@SaharElMizari",
-          "ar": "شركة \"Partex AI\" توسّع طموحاتها في السعودية.. وتخطط لمضاعفة حضورها وتعزيز خدماتها الطبية بالذكاء الاصطناعي\n\nالرئيس التنفيذي لشركة Partex AI، غونجان بهاردواج لـ\"الشرق بلومبرغ\":\n\n📌 نخطط لمضاعفة حضورنا في السوق السعودية خلال الـ6 إلى 12 شهراً المقبلة\n\n📌 نستهدف توظيف قدرات الذكاء الاصطناعي لإطلاق خدمات طبية إضافية، من بينها خدمة الحصول على رأي طبي ثانٍ للمرضى في المنطقة\n\n📌 نعتزم تقديم استشارات طبية في مجالات متخصصة، تشمل الأورام والأمراض العصبية والأمراض النادرة مستقبلاً\n\n⬅️شركة Partex AI الألمانية استحوذت على منصة \"الطبي\" الأردنية في صفقة لم يُعلن عن ق��متها، يهدف الاستحواذ لتوسيع حلول الذكاء الاصطناعي في القطاع الصحي الرقمي بالشرق الأوسط، مع الحفاظ على حضور الطبي وتطوير خدمات الاستشارات الطبية المتقدمة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n@alsubaiae_\n@SaharElMizari"
+          "en": "شركة \"Partex AI\" توسّع طموحاتها في السعودية.. وتخطط لمضاعفة حضورها وتعزيز خدماتها الطبية بالذكاء الاصطناعي\n\nالرئيس التنفيذي لشركة Partex AI، غونجان بهاردواج لـ\"الشرق بلومبرغ\":\n\n📌 نخطط لمضاعفة حضورنا في السوق السعودية خلال الـ6 إلى 12 شهراً المقبلة\n\n📌 نستهدف توظيف قدرات الذكاء الاصطناعي لإطلاق خدمات طبية إضافية، من بينها خدمة الحصول على رأي طبي ثانٍ للمرضى في المنطقة\n\n📌 نعتزم تقديم استشارات طبية في مجالات متخصصة، تشمل الأورام والأمراض العصبية والأمراض النادرة مستقبلاً\n\n⬅️شركة Partex AI الألمانية استحوذت على منصة \"الطبي\" الأردنية في صفقة لم يُعلن عن قيمتها، يهدف الاستحواذ لتوسيع حلول الذكاء الاصطناعي في القطاع الصحي الرقمي بالشرق الأوسط، مع الحفاظ على حضور الطبي وتطوير خدمات الاستشارات الطبية المتقدمة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n@alsubaiae_\n@SaharElMizari",
+          "ar": "شركة \"Partex AI\" توسّع طموحاتها في السعودية.. وتخطط لمضاعفة حضورها وتعزيز خدماتها الطبية بالذكاء الاصطناعي\n\nالرئيس التنفيذي لشركة Partex AI، غونجان بهاردواج لـ\"الشرق بلومبرغ\":\n\n📌 نخطط لمضاعفة حضورنا في السوق السعودية خلال الـ6 إلى 12 شهراً المقبلة\n\n📌 نستهدف توظيف قدرات الذكاء الاصطناعي لإطلاق خدمات طبية إضافية، من بينها خدمة الحصول على رأي طبي ثانٍ للمرضى في المنطقة\n\n📌 نعتزم تقديم استشارات طبية في مجالات متخصصة، تشمل الأورام والأمراض العصبية والأمراض النادرة مستقبلاً\n\n⬅️شركة Partex AI الألمانية استحوذت على منصة \"الطبي\" الأردنية في صفقة لم يُعلن عن قيمتها، يهدف الاستحواذ لتوسيع حلول الذكاء الاصطناعي في القطاع الصحي الرقمي بالشرق الأوسط، مع الحفاظ على حضور الطبي وتطوير خدمات الاستشارات الطبية المتقدمة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n@alsubaiae_\n@SaharElMizari"
         }
       ],
       "image": "https://pbs.twimg.com/amplify_video_thumb/2136081126766632960/img/OiqlqnX_M0aMA1wY.jpg",
@@ -7877,12 +8882,12 @@
       "id": "s-2135972014493958235",
       "category": "politics",
       "title": {
-        "en": "إقلاع تاريخي نحو القاهرة يطوي 37 عاماً من الانتظار.. مطار \"رينيه معوض\" في القليعات يدخل الخدمة رسمياً ��يكون متنفساً جوياً جديداً للبنان\n\n#الحدث https://t.co/VaFhZQ2XG3",
-        "ar": "إقلاع تاريخي نحو القاهرة يطوي 37 عاماً من الانتظار.. مطار \"رينيه معوض\" في القليعات يدخل الخدمة رسمياً ��يكون متنفساً جوياً جديداً للبنان\n\n#الحدث https://t.co/VaFhZQ2XG3"
+        "en": "إقلاع تاريخي نحو القاهرة يطوي 37 عاماً من الانتظار.. مطار \"رينيه معوض\" في القليعات يدخل الخدمة رسمياً ليكون متنفساً جوياً جديداً للبنان\n\n#الحدث https://t.co/VaFhZQ2XG3",
+        "ar": "إقلاع تاريخي نحو القاهرة يطوي 37 عاماً من الانتظار.. مطار \"رينيه معوض\" في القليعات يدخل الخدمة رسمياً ليكون متنفساً جوياً جديداً للبنان\n\n#الحدث https://t.co/VaFhZQ2XG3"
       },
       "summary": {
-        "en": "إقلاع تاريخي نحو القاهرة يطوي 37 عاماً من الانتظار.. مطار \"رينيه معوض\" في القليعات يدخل الخدمة رسمياً ��يكون متنفساً جوياً جديداً للبنان\n\n#الحدث https://t.co/VaFhZQ2XG3",
-        "ar": "إقلاع تاريخي نحو القاهرة يطوي 37 عاماً من الانتظار.. مطار \"رينيه معوض\" في القليعات يدخل الخدمة رسمياً ��يكون متنفساً جوياً جديداً للبنان\n\n#الحدث https://t.co/VaFhZQ2XG3"
+        "en": "إقلاع تاريخي نحو القاهرة يطوي 37 عاماً من الانتظار.. مطار \"رينيه معوض\" في القليعات يدخل الخدمة رسمياً ليكون متنفساً جوياً جديداً للبنان\n\n#الحدث https://t.co/VaFhZQ2XG3",
+        "ar": "إقلاع تاريخي نحو القاهرة يطوي 37 عاماً من الانتظار.. مطار \"رينيه معوض\" في القليعات يدخل الخدمة رسمياً ليكون متنفساً جوياً جديداً للبنان\n\n#الحدث https://t.co/VaFhZQ2XG3"
       },
       "source": {
         "name": "@AlHadath",
@@ -7897,10 +8902,10 @@
       "views": 0,
       "paragraphs": {
         "en": [
-          "إقلاع تاريخي نحو القاهرة يطوي 37 عاماً من الانتظار.. مطار \"رينيه معوض\" في القليعات يدخل الخدمة رسمياً ��يكون متنفساً جوياً جديداً للبنان\n\n#الحدث https://t.co/VaFhZQ2XG3"
+          "إقلاع تاريخي نحو القاهرة يطوي 37 عاماً من الانتظار.. مطار \"رينيه معوض\" في القليعات يدخل الخدمة رسمياً ليكون متنفساً جوياً جديداً للبنان\n\n#الحدث https://t.co/VaFhZQ2XG3"
         ],
         "ar": [
-          "إقلاع تاريخي نحو القاهرة يطوي 37 عاماً من الانتظار.. مطار \"رينيه معوض\" في القليعات يدخل الخدمة رسمياً ��يكون متنفساً جوياً جديداً للبنان\n\n#الحدث https://t.co/VaFhZQ2XG3"
+          "إقلاع تاريخي نحو القاهرة يطوي 37 عاماً من الانتظار.. مطار \"رينيه معوض\" في القليعات يدخل الخدمة رسمياً ليكون متنفساً جوياً جديداً للبنان\n\n#الحدث https://t.co/VaFhZQ2XG3"
         ]
       },
       "comments": [],
