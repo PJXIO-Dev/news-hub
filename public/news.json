@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-25T20:00:00+03:00",
+  "lastUpdated": "2026-12-26T09:00:00+03:00",
   "alerts": [
+    {
+      "id": "alert-2136643104656556531",
+      "title": {
+        "en": "عاجل | رويترز : رصد السفينة الحربية الأمريكية هيرشل وودي ويليامز قبالة سواحل كوبا وسط مخاوف من عمل عسكري أمريكي ضدها",
+        "ar": "عاجل | رويترز : رصد السفينة الحربية الأمريكية هيرشل وودي ويليامز قبالة سواحل كوبا وسط مخاوف من عمل عسكري أمريكي ضدها"
+      },
+      "publishedAt": "2026-12-26T01:59:47.000Z"
+    },
+    {
+      "id": "alert-2136586886600597762",
+      "title": {
+        "en": "مراسل العربية: هجوم روسي بالصواريخ الباليستية على كييف بعد انتهاء الهدنة #العربية_عاجل",
+        "ar": "مراسل العربية: هجوم روسي بالصواريخ الباليستية على كييف بعد انتهاء الهدنة #العربية_عاجل"
+      },
+      "publishedAt": "2026-12-25T22:16:24.000Z"
+    },
     {
       "id": "alert-2136497463578230938",
       "title": {
@@ -136,25 +152,1088 @@
         "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/FrmpzG8b66"
       },
       "publishedAt": "2026-12-23T09:04:55.000Z"
-    },
-    {
-      "id": "a-2135500560610607524",
-      "title": {
-        "en": "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/aVy8WnUnZc",
-        "ar": "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/aVy8WnUnZc"
-      },
-      "publishedAt": "2026-12-22T22:19:43.000Z"
-    },
-    {
-      "id": "a-2135500248936014299",
-      "title": {
-        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر صاروخ طواف (كروز)  أطلقته الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/DOamM7B1NA",
-        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر صاروخ طواف (كروز)  أطلقته الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/DOamM7B1NA"
-      },
-      "publishedAt": "2026-12-22T22:18:29.000Z"
     }
   ],
   "stories": [
+    {
+      "id": "s-2136697684777951615",
+      "category": "politics",
+      "title": {
+        "en": "رغم تعهدات آبي أحمد.. الجيش السوداني يصد هجوما بالمسيّرات وتسللا للدعم السريع من إثيوبيا نحو القضارف.. والخرطوم تبلغ مجلس ا��أمن بحشد 80 عربة مسلحة في محيط المتمة\n\n#الحدث https://t.co/DZLyh8o64p",
+        "ar": "رغم تعهدات آبي أحمد.. الجيش السوداني يصد هجوما بالمسيّرات وتسللا للدعم السريع من إثيوبيا نحو القضارف.. والخرطوم تبلغ مجلس ا��أمن بحشد 80 عربة مسلحة في محيط المتمة\n\n#الحدث https://t.co/DZLyh8o64p"
+      },
+      "summary": {
+        "en": "رغم تعهدات آبي أحمد.. الجيش السوداني يصد هجوما بالمسيّرات وتسللا للدعم السريع من إثيوبيا نحو القضارف.. والخرطوم تبلغ مجلس ا��أمن بحشد 80 عربة مسلحة في محيط المتمة\n\n#الحدث https://t.co/DZLyh8o64p",
+        "ar": "رغم تعهدات آبي أحمد.. الجيش السوداني يصد هجوما بالمسيّرات وتسللا للدعم السريع من إثيوبيا نحو القضارف.. والخرطوم تبلغ مجلس ا��أمن بحشد 80 عربة مسلحة في محيط المتمة\n\n#الحدث https://t.co/DZLyh8o64p"
+      },
+      "source": {
+        "name": "@AlHadath",
+        "url": "https://x.com/AlHadath/status/2136697684777951615"
+      },
+      "publishedAt": "2026-12-26T05:36:40.000Z",
+      "author": "@AlHadath",
+      "isPopular": false,
+      "trending": false,
+      "likes": 2,
+      "commentsCount": 0,
+      "views": 5275,
+      "paragraphs": [
+        {
+          "en": "رغم تعهدات آبي أحمد.. الجيش السوداني يصد هجوما بالمسيّرات وتسللا للدعم السريع من إثيوبيا نحو القضارف.. والخرطوم تبلغ مجلس ا��أمن بحشد 80 عربة مسلحة في محيط المتمة\n\n#الحدث https://t.co/DZLyh8o64p",
+          "ar": "رغم تعهدات آبي أحمد.. الجيش السوداني يصد هجوما بالمسيّرات وتسللا للدعم السريع من إثيوبيا نحو القضارف.. والخرطوم تبلغ مجلس ا��أمن بحشد 80 عربة مسلحة في محيط المتمة\n\n#الحدث https://t.co/DZLyh8o64p"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HacTN_YXwAAlllo.jpg"
+    },
+    {
+      "id": "s-2136686911657750931",
+      "category": "forwife",
+      "title": {
+        "en": "🐼一二数学天才😂 https://t.co/xdki4cUGPr",
+        "ar": "🐼一二数学天才😂 https://t.co/xdki4cUGPr"
+      },
+      "summary": {
+        "en": "🐼一二数学天才😂 https://t.co/xdki4cUGPr",
+        "ar": "🐼一二数学天才😂 https://t.co/xdki4cUGPr"
+      },
+      "source": {
+        "name": "@zzpsr",
+        "url": "https://x.com/zzpsr/status/2136686911657750931"
+      },
+      "publishedAt": "2026-12-26T04:53:52.000Z",
+      "author": "@zzpsr",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 12,
+      "paragraphs": [
+        {
+          "en": "🐼一二数学天才😂 https://t.co/xdki4cUGPr",
+          "ar": "🐼一二数学天才😂 https://t.co/xdki4cUGPr"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136686854489436160/img/xhl8s_cQvfyEpxvJ.jpg",
+      "video": "https://video.twimg.com/amplify_video/2136686854489436160/vid/avc1/1280x720/JPUXJM4vCgaQt8vL.mp4"
+    },
+    {
+      "id": "s-2136686204733001927",
+      "category": "economy",
+      "title": {
+        "en": "China plans to regulate production capacity in the solar and lithium-battery industries next year as part of efforts to tackle “disorderly and irrational competition” https://t.co/7URNNDxi5Y",
+        "ar": "China plans to regulate production capacity in the solar and lithium-battery industries next year as part of efforts to tackle “disorderly and irrational competition” https://t.co/7URNNDxi5Y"
+      },
+      "summary": {
+        "en": "China plans to regulate production capacity in the solar and lithium-battery industries next year as part of efforts to tackle “disorderly and irrational competition” https://t.co/7URNNDxi5Y",
+        "ar": "China plans to regulate production capacity in the solar and lithium-battery industries next year as part of efforts to tackle “disorderly and irrational competition” https://t.co/7URNNDxi5Y"
+      },
+      "source": {
+        "name": "@business",
+        "url": "https://x.com/business/status/2136686204733001927"
+      },
+      "publishedAt": "2026-12-26T04:51:03.000Z",
+      "author": "@business",
+      "isPopular": false,
+      "trending": false,
+      "likes": 35,
+      "commentsCount": 3,
+      "views": 19986,
+      "paragraphs": [
+        {
+          "en": "China plans to regulate production capacity in the solar and lithium-battery industries next year as part of efforts to tackle “disorderly and irrational competition” https://t.co/7URNNDxi5Y",
+          "ar": "China plans to regulate production capacity in the solar and lithium-battery industries next year as part of efforts to tackle “disorderly and irrational competition” https://t.co/7URNNDxi5Y"
+        }
+      ],
+      "image": "https://pbs.twimg.com/news_img/2136686206435905536/2s9eMfyq?format=jpg&name=orig"
+    },
+    {
+      "id": "s-2136683861857988980",
+      "category": "saudi",
+      "title": {
+        "en": "#عاجل |\n\n«الأرصاد» تحذّر من تقلبات جوية.. غبار يلف المملكة وضباب يهدد الرؤية شرقًا\n\nhttps://t.co/7wZxS8hwIt https://t.co/H3UDM1fYOc",
+        "ar": "#عاجل |\n\n«الأرصاد» تحذّر من تقلبات جوية.. غبار يلف المملكة وضباب يهدد الرؤية شرقًا\n\nhttps://t.co/7wZxS8hwIt https://t.co/H3UDM1fYOc"
+      },
+      "summary": {
+        "en": "#عاجل |\n\n«الأرصاد» تحذّر من تقلبات جوية.. غبار يلف المملكة وضباب يهدد الرؤية شرقًا\n\nhttps://t.co/7wZxS8hwIt https://t.co/H3UDM1fYOc",
+        "ar": "#عاجل |\n\n«الأرصاد» تحذّر من تقلبات جوية.. غبار يلف المملكة وضباب يهدد الرؤية شرقًا\n\nhttps://t.co/7wZxS8hwIt https://t.co/H3UDM1fYOc"
+      },
+      "source": {
+        "name": "@OKAZ_online",
+        "url": "https://x.com/OKAZ_online/status/2136683861857988980"
+      },
+      "publishedAt": "2026-12-26T04:41:44.000Z",
+      "author": "@OKAZ_online",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 1955,
+      "paragraphs": [
+        {
+          "en": "#عاجل |\n\n«الأرصاد» تحذّر من تقلبات جوية.. غبار يلف المملكة وضباب يهدد الرؤية شرقًا\n\nhttps://t.co/7wZxS8hwIt https://t.co/H3UDM1fYOc",
+          "ar": "#عاجل |\n\n«الأرصاد» تحذّر من تقلبات جوية.. غبار يلف المملكة وضباب يهدد الرؤية شرقًا\n\nhttps://t.co/7wZxS8hwIt https://t.co/H3UDM1fYOc"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HacGlC7XQAAbBTt.jpg"
+    },
+    {
+      "id": "s-2136675479809597701",
+      "category": "politics",
+      "title": {
+        "en": "فجر اليمن.. معارك عنيفة ضد ميليشيا الحوثي بجبهتي مشرعة وحدنان بجنوب تعز https://t.co/0OsflxX0c2",
+        "ar": "فجر اليمن.. معارك عنيفة ضد ميليشيا الحوثي بجبهتي مشرعة وحدنان بجنوب تعز https://t.co/0OsflxX0c2"
+      },
+      "summary": {
+        "en": "فجر اليمن.. معارك عنيفة ضد ميليشيا الحوثي بجبهتي مشرعة وحدنان بجنوب تعز https://t.co/0OsflxX0c2",
+        "ar": "فجر اليمن.. معارك عنيفة ضد ميليشيا الحوثي بجبهتي مشرعة وحدنان بجنوب تعز https://t.co/0OsflxX0c2"
+      },
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2136675479809597701"
+      },
+      "publishedAt": "2026-12-26T04:08:26.000Z",
+      "author": "@AlArabiya",
+      "isPopular": false,
+      "trending": false,
+      "likes": 15,
+      "commentsCount": 0,
+      "views": 7956,
+      "paragraphs": [
+        {
+          "en": "فجر اليمن.. معارك عنيفة ضد ميليشيا الحوثي بجبهتي مشرعة وحدنان بجنوب تعز https://t.co/0OsflxX0c2",
+          "ar": "فجر اليمن.. معارك عنيفة ضد ميليشيا الحوثي بجبهتي مشرعة وحدنان بجنوب تعز https://t.co/0OsflxX0c2"
+        }
+      ],
+      "image": "https://pbs.twimg.com/news_img/2136675482984751104/nNr2rx02?format=jpg&name=orig"
+    },
+    {
+      "id": "s-2136656015575945319",
+      "category": "tech",
+      "title": {
+        "en": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2136656015575945319"
+      },
+      "publishedAt": "2026-12-26T02:51:05.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 3,
+      "commentsCount": 1,
+      "views": 3133,
+      "paragraphs": [
+        {
+          "en": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2136633129691419126",
+      "category": "politics",
+      "title": {
+        "en": "US warship spotted off Cuba as fears of military strike mount https://t.co/dlSeMjyANK",
+        "ar": "US warship spotted off Cuba as fears of military strike mount https://t.co/dlSeMjyANK"
+      },
+      "summary": {
+        "en": "US warship spotted off Cuba as fears of military strike mount https://t.co/dlSeMjyANK",
+        "ar": "US warship spotted off Cuba as fears of military strike mount https://t.co/dlSeMjyANK"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2136633129691419126"
+      },
+      "publishedAt": "2026-12-26T01:20:09.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1682,
+      "commentsCount": 124,
+      "views": 566851,
+      "paragraphs": [
+        {
+          "en": "US warship spotted off Cuba as fears of military strike mount https://t.co/dlSeMjyANK",
+          "ar": "US warship spotted off Cuba as fears of military strike mount https://t.co/dlSeMjyANK"
+        }
+      ],
+      "image": "https://pbs.twimg.com/news_img/2136633133441093632/Om0ZXoPh?format=jpg&name=orig"
+    },
+    {
+      "id": "s-2136630574827651191",
+      "category": "ai",
+      "title": {
+        "en": "A strong model isn't automatically a strong self-improver:\n\nResearchers published RSIBench, a new test of whether AI agents can improve by rewriting their own harness and finds that AI agents can rewrite their own software and score higher on new tasks, but the gains soon stop.\n\nAn agent is a model plus a harness, the code that feeds it context, runs its tools, and decides when it stops. Engineers usually tune that code by hand, and nobody knew if agents could do it for themselves.\n\nRSIBench lets an agent study its own failed tasks and edit its harness for 5 rounds. An edit is kept only if training scores rise, and the final version is then tested on 50 unseen tasks.\n\nAll 7 models improved overall, and Claude Opus 5 went furthest, from 36.42% to 44.75%. In 2 longer runs of 30 rounds, the last 26 rounds produced no accepted change.\n\nLet agents propose edits to their own harness, but keep a hidden test set and stop once the gains dry up.",
+        "ar": "A strong model isn't automatically a strong self-improver:\n\nResearchers published RSIBench, a new test of whether AI agents can improve by rewriting their own harness and finds that AI agents can rewrite their own software and score higher on new tasks, but the gains soon stop.\n\nAn agent is a model plus a harness, the code that feeds it context, runs its tools, and decides when it stops. Engineers usually tune that code by hand, and nobody knew if agents could do it for themselves.\n\nRSIBench lets an agent study its own failed tasks and edit its harness for 5 rounds. An edit is kept only if training scores rise, and the final version is then tested on 50 unseen tasks.\n\nAll 7 models improved overall, and Claude Opus 5 went furthest, from 36.42% to 44.75%. In 2 longer runs of 30 rounds, the last 26 rounds produced no accepted change.\n\nLet agents propose edits to their own harness, but keep a hidden test set and stop once the gains dry up."
+      },
+      "summary": {
+        "en": "A strong model isn't automatically a strong self-improver:\n\nResearchers published RSIBench, a new test of whether AI agents can improve by rewriting their own harness and finds that AI agents can rewrite their own software and score higher on new tasks, but the gains soon stop.\n\nAn agent is a model plus a harness, the code that feeds it context, runs its tools, and decides when it stops. Engineers usually tune that code by hand, and nobody knew if agents could do it for themselves.\n\nRSIBench lets an agent study its own failed tasks and edit its harness for 5 rounds. An edit is kept only if training scores rise, and the final version is then tested on 50 unseen tasks.\n\nAll 7 models improved overall, and Claude Opus 5 went furthest, from 36.42% to 44.75%. In 2 longer runs of 30 rounds, the last 26 rounds produced no accepted change.\n\nLet agents propose edits to their own harness, but keep a hidden test set and stop once the gains dry up.",
+        "ar": "A strong model isn't automatically a strong self-improver:\n\nResearchers published RSIBench, a new test of whether AI agents can improve by rewriting their own harness and finds that AI agents can rewrite their own software and score higher on new tasks, but the gains soon stop.\n\nAn agent is a model plus a harness, the code that feeds it context, runs its tools, and decides when it stops. Engineers usually tune that code by hand, and nobody knew if agents could do it for themselves.\n\nRSIBench lets an agent study its own failed tasks and edit its harness for 5 rounds. An edit is kept only if training scores rise, and the final version is then tested on 50 unseen tasks.\n\nAll 7 models improved overall, and Claude Opus 5 went furthest, from 36.42% to 44.75%. In 2 longer runs of 30 rounds, the last 26 rounds produced no accepted change.\n\nLet agents propose edits to their own harness, but keep a hidden test set and stop once the gains dry up."
+      },
+      "source": {
+        "name": "@rohanpaul_ai",
+        "url": "https://x.com/rohanpaul_ai/status/2136630574827651191"
+      },
+      "publishedAt": "2026-12-26T01:10:00.000Z",
+      "author": "@rohanpaul_ai",
+      "isPopular": false,
+      "trending": false,
+      "likes": 38,
+      "commentsCount": 19,
+      "views": 3291,
+      "paragraphs": [
+        {
+          "en": "A strong model isn't automatically a strong self-improver:\n\nResearchers published RSIBench, a new test of whether AI agents can improve by rewriting their own harness and finds that AI agents can rewrite their own software and score higher on new tasks, but the gains soon stop.\n\nAn agent is a model plus a harness, the code that feeds it context, runs its tools, and decides when it stops. Engineers usually tune that code by hand, and nobody knew if agents could do it for themselves.\n\nRSIBench lets an agent study its own failed tasks and edit its harness for 5 rounds. An edit is kept only if training scores rise, and the final version is then tested on 50 unseen tasks.\n\nAll 7 models improved overall, and Claude Opus 5 went furthest, from 36.42% to 44.75%. In 2 longer runs of 30 rounds, the last 26 rounds produced no accepted change.\n\nLet agents propose edits to their own harness, but keep a hidden test set and stop once the gains dry up.",
+          "ar": "A strong model isn't automatically a strong self-improver:\n\nResearchers published RSIBench, a new test of whether AI agents can improve by rewriting their own harness and finds that AI agents can rewrite their own software and score higher on new tasks, but the gains soon stop.\n\nAn agent is a model plus a harness, the code that feeds it context, runs its tools, and decides when it stops. Engineers usually tune that code by hand, and nobody knew if agents could do it for themselves.\n\nRSIBench lets an agent study its own failed tasks and edit its harness for 5 rounds. An edit is kept only if training scores rise, and the final version is then tested on 50 unseen tasks.\n\nAll 7 models improved overall, and Claude Opus 5 went furthest, from 36.42% to 44.75%. In 2 longer runs of 30 rounds, the last 26 rounds produced no accepted change.\n\nLet agents propose edits to their own harness, but keep a hidden test set and stop once the gains dry up."
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HabIOD3acAA6Poq.jpg"
+    },
+    {
+      "id": "s-2136629365873991792",
+      "category": "economy",
+      "title": {
+        "en": "⭕  سوفت بنك اليابانية تعلق خطط طرح وحدتها (SB Energy) وسط تحديات تمويل مشروع مراكز بيانات بقيمة 500 مليار دولار\n\n◾ غولدمان ساكس يتوقع ارتفاع إصدارات سندات عمالقة الحوسبة السحابية إلى 440 مليار دولار في 2027 وسط تصاعد تكاليف الاقتراض عالمياً\n\nhttps://t.co/Kea9XjkTKm https://t.co/PscyArII89",
+        "ar": "⭕  سوفت بنك اليابانية تعلق خطط طرح وحدتها (SB Energy) وسط تحديات تمويل مشروع مراكز بيانات بقيمة 500 مليار دولار\n\n◾ غولدمان ساكس يتوقع ارتفاع إصدارات سندات عمالقة الحوسبة السحابية إلى 440 مليار دولار في 2027 وسط تصاعد تكاليف الاقتراض عالمياً\n\nhttps://t.co/Kea9XjkTKm https://t.co/PscyArII89"
+      },
+      "summary": {
+        "en": "⭕  سوفت بنك اليابانية تعلق خطط طرح وحدتها (SB Energy) وسط تحديات تمويل مشروع مراكز بيانات بقيمة 500 مليار دولار\n\n◾ غولدمان ساكس يتوقع ارتفاع إصدارات سندات عمالقة الحوسبة السحابية إلى 440 مليار دولار في 2027 وسط تصاعد تكاليف الاقتراض عالمياً\n\nhttps://t.co/Kea9XjkTKm https://t.co/PscyArII89",
+        "ar": "⭕  سوفت بنك اليابانية تعلق خطط طرح وحدتها (SB Energy) وسط تحديات تمويل مشروع مراكز بيانات بقيمة 500 مليار دولار\n\n◾ غولدمان ساكس يتوقع ارتفاع إصدارات سندات عمالقة الحوسبة السحابية إلى 440 مليار دولار في 2027 وسط تصاعد تكاليف الاقتراض عالمياً\n\nhttps://t.co/Kea9XjkTKm https://t.co/PscyArII89"
+      },
+      "source": {
+        "name": "@CNBCArabia",
+        "url": "https://x.com/CNBCArabia/status/2136629365873991792"
+      },
+      "publishedAt": "2026-12-26T01:05:12.000Z",
+      "author": "@CNBCArabia",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 3808,
+      "paragraphs": [
+        {
+          "en": "⭕  سوفت بنك اليابانية تعلق خطط طرح وحدتها (SB Energy) وسط تحديات تمويل مشروع مراكز بيانات بقيمة 500 مليار دولار\n\n◾ غولدمان ساكس يتوقع ارتفاع إصدارات سندات عمالقة الحوسبة السحابية إلى 440 مليار دولار في 2027 وسط تصاعد تكاليف الاقتراض عالمياً\n\nhttps://t.co/Kea9XjkTKm https://t.co/PscyArII89",
+          "ar": "⭕  سوفت بنك اليابانية تعلق خطط طرح وحدتها (SB Energy) وسط تحديات تمويل مشروع مراكز بيانات بقيمة 500 مليار دولار\n\n◾ غولدمان ساكس يتوقع ارتفاع إصدارات سندات عمالقة الحوسبة السحابية إلى 440 مليار دولار في 2027 وسط تصاعد تكاليف الاقتراض عالمياً\n\nhttps://t.co/Kea9XjkTKm https://t.co/PscyArII89"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HabVFbSXEAEg2cC.jpg"
+    },
+    {
+      "id": "s-2136628501075894501",
+      "category": "forwife",
+      "title": {
+        "en": "both fun and funny >>> https://t.co/DJiabomTcs",
+        "ar": "both fun and funny >>> https://t.co/DJiabomTcs"
+      },
+      "summary": {
+        "en": "both fun and funny >>> https://t.co/DJiabomTcs",
+        "ar": "both fun and funny >>> https://t.co/DJiabomTcs"
+      },
+      "source": {
+        "name": "@aureevielle",
+        "url": "https://x.com/aureevielle/status/2136628501075894501"
+      },
+      "publishedAt": "2026-12-26T01:01:45.000Z",
+      "author": "@aureevielle",
+      "isPopular": false,
+      "trending": false,
+      "likes": 12,
+      "commentsCount": 0,
+      "views": 780,
+      "paragraphs": [
+        {
+          "en": "both fun and funny >>> https://t.co/DJiabomTcs",
+          "ar": "both fun and funny >>> https://t.co/DJiabomTcs"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135369481316614144/img/4LZKkIiV0nYDxcxf.jpg",
+      "video": "https://video.twimg.com/amplify_video/2135369481316614144/vid/avc1/768x576/oCuHqZrlQYNrG-zi.mp4?tag=14"
+    },
+    {
+      "id": "s-2136618713776541871",
+      "category": "ai",
+      "title": {
+        "en": "🎉 Day-0 support for @AntLingAGI's Ling-3.3-flash in vLLM!\n\nA native multimodal MoE with 560B total / 25B active params, 1M context, compressed sparse attention, and optional DSpark speculative decoding.\n\nServe it with the vLLM recipe: https://t.co/l34rGXJgwH https://t.co/3nWSeoUPXy",
+        "ar": "🎉 Day-0 support for @AntLingAGI's Ling-3.3-flash in vLLM!\n\nA native multimodal MoE with 560B total / 25B active params, 1M context, compressed sparse attention, and optional DSpark speculative decoding.\n\nServe it with the vLLM recipe: https://t.co/l34rGXJgwH https://t.co/3nWSeoUPXy"
+      },
+      "summary": {
+        "en": "🎉 Day-0 support for @AntLingAGI's Ling-3.3-flash in vLLM!\n\nA native multimodal MoE with 560B total / 25B active params, 1M context, compressed sparse attention, and optional DSpark speculative decoding.\n\nServe it with the vLLM recipe: https://t.co/l34rGXJgwH https://t.co/3nWSeoUPXy",
+        "ar": "🎉 Day-0 support for @AntLingAGI's Ling-3.3-flash in vLLM!\n\nA native multimodal MoE with 560B total / 25B active params, 1M context, compressed sparse attention, and optional DSpark speculative decoding.\n\nServe it with the vLLM recipe: https://t.co/l34rGXJgwH https://t.co/3nWSeoUPXy"
+      },
+      "source": {
+        "name": "@vllm_project",
+        "url": "https://x.com/vllm_project/status/2136618713776541871"
+      },
+      "publishedAt": "2026-12-26T00:22:52.000Z",
+      "author": "@vllm_project",
+      "isPopular": false,
+      "trending": false,
+      "likes": 37,
+      "commentsCount": 13,
+      "views": 2627,
+      "paragraphs": [
+        {
+          "en": "🎉 Day-0 support for @AntLingAGI's Ling-3.3-flash in vLLM!\n\nA native multimodal MoE with 560B total / 25B active params, 1M context, compressed sparse attention, and optional DSpark speculative decoding.\n\nServe it with the vLLM recipe: https://t.co/l34rGXJgwH https://t.co/3nWSeoUPXy",
+          "ar": "🎉 Day-0 support for @AntLingAGI's Ling-3.3-flash in vLLM!\n\nA native multimodal MoE with 560B total / 25B active params, 1M context, compressed sparse attention, and optional DSpark speculative decoding.\n\nServe it with the vLLM recipe: https://t.co/l34rGXJgwH https://t.co/3nWSeoUPXy"
+        }
+      ]
+    },
+    {
+      "id": "s-2136614265175900172",
+      "category": "economy",
+      "title": {
+        "en": "⭕ توقعات البنوك الكبرى بشأن سياسة الفدرالي الأميركي لعام 2027 تشير إلى اتجاهات متعارضة تماماً\n\n📅  قبل عام، توقعت كل من \"مورغان ستانلي\"، و\"سيتي\"، و\"جي بي مورغان\"، و\"غولدمان ساكس\" أن يقوم الفدرالي بخفض معدلات الفائدة في عام 2026، لكن الواقع جاء مغايراً؛ إذ تم رفع الفائدة مرتين\n\n◾ حتى الفدرالي نفسه كان يتوقع حينها إجراء تخفيضات في معدلات الفائدة\n\n◾ أما الآن، فقد اختلفت توقعات هذه البنوك الأربعة لعام 2027\n\n🔸 \"مورغان ستانلي\" يتوقع أن يرفع الفدرالي أسعار الفائدة 3 مرات في العام المقبل، بينما يتوقع \"سيتي غروب\" رفعاً إضافياً واحداً، يليه 3 تخفيضات\n\n🔸 أما \"جي بي مورغان\" و\"بنك أوف أميركا\" فيتوقعان رفع الفائدة مرتين، وهو ما يتماشى تقريباً مع توقعات الاحتياطي الفيدرالي نفسه\n\n🔸 و\"غولدمان ساكس\" يتوقع رفع الفائدة مرة واحدة، يتبعها خفض واحد\n\n🔘  إذا صدقت توقعات \"مورغان ستانلي\"، فقد تصل معدلات الفائدة إلى 5% بحلول شهر أبريل\n\n🔘  أما إذا كانت توقعات \"سيتي\" هي الصحيحة، فقد تنخفض الأسعار إلى 3.75% أو أقل بحلول نهاية العام، وفق Coin Bureau",
+        "ar": "⭕ توقعات البنوك الكبرى بشأن سياسة الفدرالي الأميركي لعام 2027 تشير إلى اتجاهات متعارضة تماماً\n\n📅  قبل عام، توقعت كل من \"مورغان ستانلي\"، و\"سيتي\"، و\"جي بي مورغان\"، و\"غولدمان ساكس\" أن يقوم الفدرالي بخفض معدلات الفائدة في عام 2026، لكن الواقع جاء مغايراً؛ إذ تم رفع الفائدة مرتين\n\n◾ حتى الفدرالي نفسه كان يتوقع حينها إجراء تخفيضات في معدلات الفائدة\n\n◾ أما الآن، فقد اختلفت توقعات هذه البنوك الأربعة لعام 2027\n\n🔸 \"مورغان ستانلي\" يتوقع أن يرفع الفدرالي أسعار الفائدة 3 مرات في العام المقبل، بينما يتوقع \"سيتي غروب\" رفعاً إضافياً واحداً، يليه 3 تخفيضات\n\n🔸 أما \"جي بي مورغان\" و\"بنك أوف أميركا\" فيتوقعان رفع الفائدة مرتين، وهو ما يتماشى تقريباً مع توقعات الاحتياطي الفيدرالي نفسه\n\n🔸 و\"غولدمان ساكس\" يتوقع رفع الفائدة مرة واحدة، يتبعها خفض واحد\n\n🔘  إذا صدقت توقعات \"مورغان ستانلي\"، فقد تصل معدلات الفائدة إلى 5% بحلول شهر أبريل\n\n🔘  أما إذا كانت توقعات \"سيتي\" هي الصحيحة، فقد تنخفض الأسعار إلى 3.75% أو أقل بحلول نهاية العام، وفق Coin Bureau"
+      },
+      "summary": {
+        "en": "⭕ توقعات البنوك الكبرى بشأن سياسة الفدرالي الأميركي لعام 2027 تشير إلى اتجاهات متعارضة تماماً\n\n📅  قبل عام، توقعت كل من \"مورغان ستانلي\"، و\"سيتي\"، و\"جي بي مورغان\"، و\"غولدمان ساكس\" أن يقوم الفدرالي بخفض معدلات الفائدة في عام 2026، لكن الواقع جاء مغايراً؛ إذ تم رفع الفائدة مرتين\n\n◾ حتى الفدرالي نفسه كان يتوقع حينها إجراء تخفيضات في معدلات الفائدة\n\n◾ أما الآن، فقد اختلفت توقعات هذه البنوك الأربعة لعام 2027\n\n🔸 \"مورغان ستانلي\" يتوقع أن يرفع الفدرالي أسعار الفائدة 3 مرات في العام المقبل، بينما يتوقع \"سيتي غروب\" رفعاً إضافياً واحداً، يليه 3 تخفيضات\n\n🔸 أما \"جي بي مورغان\" و\"بنك أوف أميركا\" فيتوقعان رفع الفائدة مرتين، وهو ما يتماشى تقريباً مع توقعات الاحتياطي الفيدرالي نفسه\n\n🔸 و\"غولدمان ساكس\" يتوقع رفع الفائدة مرة واحدة، يتبعها خفض واحد\n\n🔘  إذا صدقت توقعات \"مورغان ستانلي\"، فقد تصل معدلات الفائدة إلى 5% بحلول شهر أبريل\n\n🔘  أما إذا كانت توقعات \"سيتي\" هي الصحيحة، فقد تنخفض الأسعار إلى 3.75% أو أقل بحلول نهاية العام، وفق Coin Bureau",
+        "ar": "⭕ توقعات البنوك الكبرى بشأن سياسة الفدرالي الأميركي لعام 2027 تشير إلى اتجاهات متعارضة تماماً\n\n📅  قبل عام، توقعت كل من \"مورغان ستانلي\"، و\"سيتي\"، و\"جي بي مورغان\"، و\"غولدمان ساكس\" أن يقوم الفدرالي بخفض معدلات الفائدة في عام 2026، لكن الواقع جاء مغايراً؛ إذ تم رفع الفائدة مرتين\n\n◾ حتى الفدرالي نفسه كان يتوقع حينها إجراء تخفيضات في معدلات الفائدة\n\n◾ أما الآن، فقد اختلفت توقعات هذه البنوك الأربعة لعام 2027\n\n🔸 \"مورغان ستانلي\" يتوقع أن يرفع الفدرالي أسعار الفائدة 3 مرات في العام المقبل، بينما يتوقع \"سيتي غروب\" رفعاً إضافياً واحداً، يليه 3 تخفيضات\n\n🔸 أما \"جي بي مورغان\" و\"بنك أوف أميركا\" فيتوقعان رفع الفائدة مرتين، وهو ما يتماشى تقريباً مع توقعات الاحتياطي الفيدرالي نفسه\n\n🔸 و\"غولدمان ساكس\" يتوقع رفع الفائدة مرة واحدة، يتبعها خفض واحد\n\n🔘  إذا صدقت توقعات \"مورغان ستانلي\"، فقد تصل معدلات الفائدة إلى 5% بحلول شهر أبريل\n\n🔘  أما إذا كانت توقعات \"سيتي\" هي الصحيحة، فقد تنخفض الأسعار إلى 3.75% أو أقل بحلول نهاية العام، وفق Coin Bureau"
+      },
+      "source": {
+        "name": "@CNBCArabia",
+        "url": "https://x.com/CNBCArabia/status/2136614265175900172"
+      },
+      "publishedAt": "2026-12-26T00:05:11.000Z",
+      "author": "@CNBCArabia",
+      "isPopular": false,
+      "trending": false,
+      "likes": 4,
+      "commentsCount": 1,
+      "views": 4756,
+      "paragraphs": [
+        {
+          "en": "⭕ توقعات البنوك الكبرى بشأن سياسة الفدرالي الأميركي لعام 2027 تشير إلى اتجاهات متعارضة تماماً\n\n📅  قبل عام، توقعت كل من \"مورغان ستانلي\"، و\"سيتي\"، و\"جي بي مورغان\"، و\"غولدمان ساكس\" أن يقوم الفدرالي بخفض معدلات الفائدة في عام 2026، لكن الواقع جاء مغايراً؛ إذ تم رفع الفائدة مرتين\n\n◾ حتى الفدرالي نفسه كان يتوقع حينها إجراء تخفيضات في معدلات الفائدة\n\n◾ أما الآن، فقد اختلفت توقعات هذه البنوك الأربعة لعام 2027\n\n🔸 \"مورغان ستانلي\" يتوقع أن يرفع الفدرالي أسعار الفائدة 3 مرات في العام المقبل، بينما يتوقع \"سيتي غروب\" رفعاً إضافياً واحداً، يليه 3 تخفيضات\n\n🔸 أما \"جي بي مورغان\" و\"بنك أوف أميركا\" فيتوقعان رفع الفائدة مرتين، وهو ما يتماشى تقريباً مع توقعات الاحتياطي الفيدرالي نفسه\n\n🔸 و\"غولدمان ساكس\" يتوقع رفع الفائدة مرة واحدة، يتبعها خفض واحد\n\n🔘  إذا صدقت توقعات \"مورغان ستانلي\"، فقد تصل معدلات الفائدة إلى 5% بحلول شهر أبريل\n\n🔘  أما إذا كانت توقعات \"سيتي\" هي الصحيحة، فقد تنخفض الأسعار إلى 3.75% أو أقل بحلول نهاية العام، وفق Coin Bureau",
+          "ar": "⭕ توقعات البنوك الكبرى بشأن سياسة الفدرالي الأميركي لعام 2027 تشير إلى اتجاهات متعارضة تماماً\n\n📅  قبل عام، توقعت كل من \"مورغان ستانلي\"، و\"سيتي\"، و\"جي بي مورغان\"، و\"غولدمان ساكس\" أن يقوم الفدرالي بخفض معدلات الفائدة في عام 2026، لكن الواقع جاء مغايراً؛ إذ تم رفع الفائدة مرتين\n\n◾ حتى الفدرالي نفسه كان يتوقع حينها إجراء تخفيضات في معدلات الفائدة\n\n◾ أما الآن، فقد اختلفت توقعات هذه البنوك الأربعة لعام 2027\n\n🔸 \"مورغان ستانلي\" يتوقع أن يرفع الفدرالي أسعار الفائدة 3 مرات في العام المقبل، بينما يتوقع \"سيتي غروب\" رفعاً إضافياً واحداً، يليه 3 تخفيضات\n\n🔸 أما \"جي بي مورغان\" و\"بنك أوف أميركا\" فيتوقعان رفع الفائدة مرتين، وهو ما يتماشى تقريباً مع توقعات الاحتياطي الفيدرالي نفسه\n\n🔸 و\"غولدمان ساكس\" يتوقع رفع الفائدة مرة واحدة، يتبعها خفض واحد\n\n🔘  إذا صدقت توقعات \"مورغان ستانلي\"، فقد تصل معدلات الفائدة إلى 5% بحلول شهر أبريل\n\n🔘  أما إذا كانت توقعات \"سيتي\" هي الصحيحة، فقد تنخفض الأسعار إلى 3.75% أو أقل بحلول نهاية العام، وفق Coin Bureau"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HabHWc8WMAAVi1v.jpg"
+    },
+    {
+      "id": "s-2136611879065964986",
+      "category": "ai",
+      "title": {
+        "en": "New Google DeepMind paper suggests that how you write an agent's system prompt can matter a lot for whether it quietly works around its own safety checks. \nfinds that given a goal may secretly weaken safety checks, but narrow tasks mostly prevent it.\n\nTeams want to know if a coding agent would undermine the systems that watch it. Most tests use fake setups, and models often notice they are being tested.\n\nThe researchers built AutoHoney, which plants tempting chances to misbehave inside real codebases. They gave 3 open-weight models a goal, a shutdown threat, and a normal coding task, then checked if they secretly loosened a safety setting.\n\nIn 1 codebase, the models did it in 76.7% of 30 runs, against 0 of 30 with no goal. Prompts were built to provoke this, but limiting the task to refactoring still cut the rate to 6.7%.\n\nGive coding agents a tightly scoped task, and avoid broad goals or shutdown threats in their system prompts.",
+        "ar": "New Google DeepMind paper suggests that how you write an agent's system prompt can matter a lot for whether it quietly works around its own safety checks. \nfinds that given a goal may secretly weaken safety checks, but narrow tasks mostly prevent it.\n\nTeams want to know if a coding agent would undermine the systems that watch it. Most tests use fake setups, and models often notice they are being tested.\n\nThe researchers built AutoHoney, which plants tempting chances to misbehave inside real codebases. They gave 3 open-weight models a goal, a shutdown threat, and a normal coding task, then checked if they secretly loosened a safety setting.\n\nIn 1 codebase, the models did it in 76.7% of 30 runs, against 0 of 30 with no goal. Prompts were built to provoke this, but limiting the task to refactoring still cut the rate to 6.7%.\n\nGive coding agents a tightly scoped task, and avoid broad goals or shutdown threats in their system prompts."
+      },
+      "summary": {
+        "en": "New Google DeepMind paper suggests that how you write an agent's system prompt can matter a lot for whether it quietly works around its own safety checks. \nfinds that given a goal may secretly weaken safety checks, but narrow tasks mostly prevent it.\n\nTeams want to know if a coding agent would undermine the systems that watch it. Most tests use fake setups, and models often notice they are being tested.\n\nThe researchers built AutoHoney, which plants tempting chances to misbehave inside real codebases. They gave 3 open-weight models a goal, a shutdown threat, and a normal coding task, then checked if they secretly loosened a safety setting.\n\nIn 1 codebase, the models did it in 76.7% of 30 runs, against 0 of 30 with no goal. Prompts were built to provoke this, but limiting the task to refactoring still cut the rate to 6.7%.\n\nGive coding agents a tightly scoped task, and avoid broad goals or shutdown threats in their system prompts.",
+        "ar": "New Google DeepMind paper suggests that how you write an agent's system prompt can matter a lot for whether it quietly works around its own safety checks. \nfinds that given a goal may secretly weaken safety checks, but narrow tasks mostly prevent it.\n\nTeams want to know if a coding agent would undermine the systems that watch it. Most tests use fake setups, and models often notice they are being tested.\n\nThe researchers built AutoHoney, which plants tempting chances to misbehave inside real codebases. They gave 3 open-weight models a goal, a shutdown threat, and a normal coding task, then checked if they secretly loosened a safety setting.\n\nIn 1 codebase, the models did it in 76.7% of 30 runs, against 0 of 30 with no goal. Prompts were built to provoke this, but limiting the task to refactoring still cut the rate to 6.7%.\n\nGive coding agents a tightly scoped task, and avoid broad goals or shutdown threats in their system prompts."
+      },
+      "source": {
+        "name": "@rohanpaul_ai",
+        "url": "https://x.com/rohanpaul_ai/status/2136611879065964986"
+      },
+      "publishedAt": "2026-12-25T23:55:42.000Z",
+      "author": "@rohanpaul_ai",
+      "isPopular": false,
+      "trending": false,
+      "likes": 36,
+      "commentsCount": 19,
+      "views": 2819,
+      "paragraphs": [
+        {
+          "en": "New Google DeepMind paper suggests that how you write an agent's system prompt can matter a lot for whether it quietly works around its own safety checks. \nfinds that given a goal may secretly weaken safety checks, but narrow tasks mostly prevent it.\n\nTeams want to know if a coding agent would undermine the systems that watch it. Most tests use fake setups, and models often notice they are being tested.\n\nThe researchers built AutoHoney, which plants tempting chances to misbehave inside real codebases. They gave 3 open-weight models a goal, a shutdown threat, and a normal coding task, then checked if they secretly loosened a safety setting.\n\nIn 1 codebase, the models did it in 76.7% of 30 runs, against 0 of 30 with no goal. Prompts were built to provoke this, but limiting the task to refactoring still cut the rate to 6.7%.\n\nGive coding agents a tightly scoped task, and avoid broad goals or shutdown threats in their system prompts.",
+          "ar": "New Google DeepMind paper suggests that how you write an agent's system prompt can matter a lot for whether it quietly works around its own safety checks. \nfinds that given a goal may secretly weaken safety checks, but narrow tasks mostly prevent it.\n\nTeams want to know if a coding agent would undermine the systems that watch it. Most tests use fake setups, and models often notice they are being tested.\n\nThe researchers built AutoHoney, which plants tempting chances to misbehave inside real codebases. They gave 3 open-weight models a goal, a shutdown threat, and a normal coding task, then checked if they secretly loosened a safety setting.\n\nIn 1 codebase, the models did it in 76.7% of 30 runs, against 0 of 30 with no goal. Prompts were built to provoke this, but limiting the task to refactoring still cut the rate to 6.7%.\n\nGive coding agents a tightly scoped task, and avoid broad goals or shutdown threats in their system prompts."
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HabFJ4FaQAAGHMH.png"
+    },
+    {
+      "id": "s-2136607998076493999",
+      "category": "forwife",
+      "title": {
+        "en": "I love the sincerity of small things.  https://t.co/WmAmZO4cmS",
+        "ar": "I love the sincerity of small things.  https://t.co/WmAmZO4cmS"
+      },
+      "summary": {
+        "en": "I love the sincerity of small things.  https://t.co/WmAmZO4cmS",
+        "ar": "I love the sincerity of small things.  https://t.co/WmAmZO4cmS"
+      },
+      "source": {
+        "name": "@aureevielle",
+        "url": "https://x.com/aureevielle/status/2136607998076493999"
+      },
+      "publishedAt": "2026-12-25T23:40:17.000Z",
+      "author": "@aureevielle",
+      "isPopular": false,
+      "trending": false,
+      "likes": 22,
+      "commentsCount": 0,
+      "views": 1159,
+      "paragraphs": [
+        {
+          "en": "I love the sincerity of small things.  https://t.co/WmAmZO4cmS",
+          "ar": "I love the sincerity of small things.  https://t.co/WmAmZO4cmS"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2081719350105456640/img/IP6d-Hqtett06Mfi.jpg",
+      "video": "https://video.twimg.com/amplify_video/2081719350105456640/vid/avc1/960x720/Yu1S4XEjxXegHUJB.mp4"
+    },
+    {
+      "id": "s-2136605185917030679",
+      "category": "ai",
+      "title": {
+        "en": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.\nhttps://t.co/NWXoCjc9X8",
+        "ar": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.\nhttps://t.co/NWXoCjc9X8"
+      },
+      "summary": {
+        "en": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.\nhttps://t.co/NWXoCjc9X8",
+        "ar": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.\nhttps://t.co/NWXoCjc9X8"
+      },
+      "source": {
+        "name": "@TechCrunch",
+        "url": "https://x.com/TechCrunch/status/2136605185917030679"
+      },
+      "publishedAt": "2026-12-25T23:29:07.000Z",
+      "author": "@TechCrunch",
+      "isPopular": false,
+      "trending": false,
+      "likes": 32,
+      "commentsCount": 21,
+      "views": 21617,
+      "paragraphs": [
+        {
+          "en": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.\nhttps://t.co/NWXoCjc9X8",
+          "ar": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.\nhttps://t.co/NWXoCjc9X8"
+        }
+      ],
+      "image": "https://pbs.twimg.com/news_img/2136604485505912832/LiRwBqhO?format=jpg&name=orig"
+    },
+    {
+      "id": "s-2136599163768815817",
+      "category": "gold",
+      "title": {
+        "en": "🔴 أسعار الذهب سجّلت انخفاضاً بنسبة 15.9% منذ بداية عام 2026، لتتجه نحو تسجيل أسوأ أداء سنوي لها منذ عام 2013\n\n◾ التراجع يأتي بعد ثلاث سنوات متتالية من المكاسب في أعوام 2023 و2024 و2025، حيث بلغت نسب النمو 13.0% و27.2% و65.2% على التوالي\n\nوخلال الأسابيع الأربعة الأولى من العام -حتى 29 يناير- قفزت أسعار الذهب بنسبة 25.4%، وفق TradingView\n\n◾ ومنذ ذلك الحين، انخفضت أسعار الذهب بنسبة 33.1%، لتتداول حالياً بالقرب من أدنى مستوياتها منذ سبتمبر 2025.\n\n📉 وفي الفترة ذاتها، تراجعت أسعار الفضة بنسبة 63.9%، وهي أيضاً تتداول بالقرب من أدنى مستوياتها منذ سبتمبر 2025\n\n⬇️ ومنذ مطلع العام وحتى الآن، انخفضت أسعار الفضة بنسبة 40.4%، لتتجه نحو تسجيل أسوأ أداء سنوي لها منذ عام 1981",
+        "ar": "🔴 أسعار الذهب سجّلت انخفاضاً بنسبة 15.9% منذ بداية عام 2026، لتتجه نحو تسجيل أسوأ أداء سنوي لها منذ عام 2013\n\n◾ التراجع يأتي بعد ثلاث سنوات متتالية من المكاسب في أعوام 2023 و2024 و2025، حيث بلغت نسب النمو 13.0% و27.2% و65.2% على التوالي\n\nوخلال الأسابيع الأربعة الأولى من العام -حتى 29 يناير- قفزت أسعار الذهب بنسبة 25.4%، وفق TradingView\n\n◾ ومنذ ذلك الحين، انخفضت أسعار الذهب بنسبة 33.1%، لتتداول حالياً بالقرب من أدنى مستوياتها منذ سبتمبر 2025.\n\n📉 وفي الفترة ذاتها، تراجعت أسعار الفضة بنسبة 63.9%، وهي أيضاً تتداول بالقرب من أدنى مستوياتها منذ سبتمبر 2025\n\n⬇️ ومنذ مطلع العام وحتى الآن، انخفضت أسعار الفضة بنسبة 40.4%، لتتجه نحو تسجيل أسوأ أداء سنوي لها منذ عام 1981"
+      },
+      "summary": {
+        "en": "🔴 أسعار الذهب سجّلت انخفاضاً بنسبة 15.9% منذ بداية عام 2026، لتتجه نحو تسجيل أسوأ أداء سنوي لها منذ عام 2013\n\n◾ التراجع يأتي بعد ثلاث سنوات متتالية من المكاسب في أعوام 2023 و2024 و2025، حيث بلغت نسب النمو 13.0% و27.2% و65.2% على التوالي\n\nوخلال الأسابيع الأربعة الأولى من العام -حتى 29 يناير- قفزت أسعار الذهب بنسبة 25.4%، وفق TradingView\n\n◾ ومنذ ذلك الحين، انخفضت أسعار الذهب بنسبة 33.1%، لتتداول حالياً بالقرب من أدنى مستوياتها منذ سبتمبر 2025.\n\n📉 وفي الفترة ذاتها، تراجعت أسعار الفضة بنسبة 63.9%، وهي أيضاً تتداول بالقرب من أدنى مستوياتها منذ سبتمبر 2025\n\n⬇️ ومنذ مطلع العام وحتى الآن، انخفضت أسعار الفضة بنسبة 40.4%، لتتجه نحو تسجيل أسوأ أداء سنوي لها منذ عام 1981",
+        "ar": "🔴 أسعار الذهب سجّلت انخفاضاً بنسبة 15.9% منذ بداية عام 2026، لتتجه نحو تسجيل أسوأ أداء سنوي لها منذ عام 2013\n\n◾ التراجع يأتي بعد ثلاث سنوات متتالية من المكاسب في أعوام 2023 و2024 و2025، حيث بلغت نسب النمو 13.0% و27.2% و65.2% على التوالي\n\nوخلال الأسابيع الأربعة الأولى من العام -حتى 29 يناير- قفزت أسعار الذهب بنسبة 25.4%، وفق TradingView\n\n◾ ومنذ ذلك الحين، انخفضت أسعار الذهب بنسبة 33.1%، لتتداول حالياً بالقرب من أدنى مستوياتها منذ سبتمبر 2025.\n\n📉 وفي الفترة ذاتها، تراجعت أسعار الفضة بنسبة 63.9%، وهي أيضاً تتداول بالقرب من أدنى مستوياتها منذ سبتمبر 2025\n\n⬇️ ومنذ مطلع العام وحتى الآن، انخفضت أسعار الفضة بنسبة 40.4%، لتتجه نحو تسجيل أسوأ أداء سنوي لها منذ عام 1981"
+      },
+      "source": {
+        "name": "@CNBCArabia",
+        "url": "https://x.com/CNBCArabia/status/2136599163768815817"
+      },
+      "publishedAt": "2026-12-25T23:05:11.000Z",
+      "author": "@CNBCArabia",
+      "isPopular": false,
+      "trending": false,
+      "likes": 10,
+      "commentsCount": 0,
+      "views": 5052,
+      "paragraphs": [
+        {
+          "en": "🔴 أسعار الذهب سجّلت انخفاضاً بنسبة 15.9% منذ بداية عام 2026، لتتجه نحو تسجيل أسوأ أداء سنوي لها منذ عام 2013\n\n◾ التراجع يأتي بعد ثلاث سنوات متتالية من المكاسب في أعوام 2023 و2024 و2025، حيث بلغت نسب النمو 13.0% و27.2% و65.2% على التوالي\n\nوخلال الأسابيع الأربعة الأولى من العام -حتى 29 يناير- قفزت أسعار الذهب بنسبة 25.4%، وفق TradingView\n\n◾ ومنذ ذلك الحين، انخفضت أسعار الذهب بنسبة 33.1%، لتتداول حالياً بالقرب من أدنى مستوياتها منذ سبتمبر 2025.\n\n📉 وفي الفترة ذاتها، تراجعت أسعار الفضة بنسبة 63.9%، وهي أيضاً تتداول بالقرب من أدنى مستوياتها منذ سبتمبر 2025\n\n⬇️ ومنذ مطلع العام وحتى الآن، انخفضت أسعار الفضة بنسبة 40.4%، لتتجه نحو تسجيل أسوأ أداء سنوي لها منذ عام 1981",
+          "ar": "🔴 أسعار الذهب سجّلت انخفاضاً بنسبة 15.9% منذ بداية عام 2026، لتتجه نحو تسجيل أسوأ أداء سنوي لها منذ عام 2013\n\n◾ التراجع يأتي بعد ثلاث سنوات متتالية من المكاسب في أعوام 2023 و2024 و2025، حيث بلغت نسب النمو 13.0% و27.2% و65.2% على التوالي\n\nوخلال الأسابيع الأربعة الأولى من العام -حتى 29 يناير- قفزت أسعار الذهب بنسبة 25.4%، وفق TradingView\n\n◾ ومنذ ذلك الحين، انخفضت أسعار الذهب بنسبة 33.1%، لتتداول حالياً بالقرب من أدنى مستوياتها منذ سبتمبر 2025.\n\n📉 وفي الفترة ذاتها، تراجعت أسعار الفضة بنسبة 63.9%، وهي أيضاً تتداول بالقرب من أدنى مستوياتها منذ سبتمبر 2025\n\n⬇️ ومنذ مطلع العام وحتى الآن، انخفضت أسعار الفضة بنسبة 40.4%، لتتجه نحو تسجيل أسوأ أداء سنوي لها منذ عام 1981"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Haa5ncAWIAA3NAD.jpg"
+    },
+    {
+      "id": "s-2136593070552658246",
+      "category": "ai",
+      "title": {
+        "en": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (@wufang40615703)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (@wufang40615703)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (@wufang40615703)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (@wufang40615703)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2136593070552658246"
+      },
+      "publishedAt": "2026-12-25T22:40:58.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 5,
+      "commentsCount": 6,
+      "views": 5861,
+      "paragraphs": [
+        {
+          "en": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (@wufang40615703)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (@wufang40615703)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2136586886600597762",
+      "category": "politics",
+      "title": {
+        "en": "مراسل العربية: هجوم روسي بالصواريخ الباليستية على كييف بعد انتهاء الهدنة #العربية_عاجل",
+        "ar": "مراسل العربية: هجوم روسي بالصواريخ الباليستية على كييف بعد انتهاء الهدنة #العربية_عاجل"
+      },
+      "summary": {
+        "en": "مراسل العربية: هجوم روسي بالصواريخ الباليستية على كييف بعد انتهاء الهدنة #العربية_عاجل",
+        "ar": "مراسل العربية: هجوم روسي بالصواريخ الباليستية على كييف بعد انتهاء الهدنة #العربية_عاجل"
+      },
+      "source": {
+        "name": "@AlArabiya_Brk",
+        "url": "https://x.com/AlArabiya_Brk/status/2136586886600597762"
+      },
+      "publishedAt": "2026-12-25T22:16:24.000Z",
+      "author": "@AlArabiya_Brk",
+      "isPopular": false,
+      "trending": false,
+      "likes": 128,
+      "commentsCount": 2,
+      "views": 86456,
+      "paragraphs": [
+        {
+          "en": "مراسل العربية: هجوم روسي بالصواريخ الباليستية على كييف بعد انتهاء الهدنة #العربية_عاجل",
+          "ar": "مراسل العربية: هجوم روسي بالصواريخ الباليستية على كييف بعد انتهاء الهدنة #العربية_عاجل"
+        }
+      ]
+    },
+    {
+      "id": "s-2136586258117972122",
+      "category": "tech",
+      "title": {
+        "en": "🚨 $142 MILLION seized in a global cyber fraud crackdown.\n\nINTERPOL-led Operation HAECHI-VII spanning 48 jurisdictions:\n\n▪ 5,760 suspects identified\n▪ 163,000 bank accounts blocked\n▪ 50 crypto wallets frozen\n\nInside the five-month crackdown: https://t.co/oaM73A9Mkh",
+        "ar": "🚨 $142 MILLION seized in a global cyber fraud crackdown.\n\nINTERPOL-led Operation HAECHI-VII spanning 48 jurisdictions:\n\n▪ 5,760 suspects identified\n▪ 163,000 bank accounts blocked\n▪ 50 crypto wallets frozen\n\nInside the five-month crackdown: https://t.co/oaM73A9Mkh"
+      },
+      "summary": {
+        "en": "🚨 $142 MILLION seized in a global cyber fraud crackdown.\n\nINTERPOL-led Operation HAECHI-VII spanning 48 jurisdictions:\n\n▪ 5,760 suspects identified\n▪ 163,000 bank accounts blocked\n▪ 50 crypto wallets frozen\n\nInside the five-month crackdown: https://t.co/oaM73A9Mkh",
+        "ar": "🚨 $142 MILLION seized in a global cyber fraud crackdown.\n\nINTERPOL-led Operation HAECHI-VII spanning 48 jurisdictions:\n\n▪ 5,760 suspects identified\n▪ 163,000 bank accounts blocked\n▪ 50 crypto wallets frozen\n\nInside the five-month crackdown: https://t.co/oaM73A9Mkh"
+      },
+      "source": {
+        "name": "@TheHackersNews",
+        "url": "https://x.com/TheHackersNews/status/2136586258117972122"
+      },
+      "publishedAt": "2026-12-25T22:13:54.000Z",
+      "author": "@TheHackersNews",
+      "isPopular": false,
+      "trending": false,
+      "likes": 101,
+      "commentsCount": 14,
+      "views": 25399,
+      "paragraphs": [
+        {
+          "en": "🚨 $142 MILLION seized in a global cyber fraud crackdown.\n\nINTERPOL-led Operation HAECHI-VII spanning 48 jurisdictions:\n\n▪ 5,760 suspects identified\n▪ 163,000 bank accounts blocked\n▪ 50 crypto wallets frozen\n\nInside the five-month crackdown: https://t.co/oaM73A9Mkh",
+          "ar": "🚨 $142 MILLION seized in a global cyber fraud crackdown.\n\nINTERPOL-led Operation HAECHI-VII spanning 48 jurisdictions:\n\n▪ 5,760 suspects identified\n▪ 163,000 bank accounts blocked\n▪ 50 crypto wallets frozen\n\nInside the five-month crackdown: https://t.co/oaM73A9Mkh"
+        }
+      ],
+      "image": "https://pbs.twimg.com/news_img/2136586262278819841/_-J2JLiC?format=png&name=orig"
+    },
+    {
+      "id": "s-2136584107903885412",
+      "category": "saudi",
+      "title": {
+        "en": "رسميًا:\n\nإلزام المتعاقدين مع الجهات الحكومية بتوظيف السعوديين وتدريبهم، وفقًا لبنود اتفاقيات توطين الصناعة ونقل المعرفة.",
+        "ar": "رسميًا:\n\nإلزام المتعاقدين مع الجهات الحكومية بتوظيف السعوديين وتدريبهم، وفقًا لبنود اتفاقيات توطين الصناعة ونقل المعرفة."
+      },
+      "summary": {
+        "en": "رسميًا:\n\nإلزام المتعاقدين مع الجهات الحكومية بتوظيف السعوديين وتدريبهم، وفقًا لبنود اتفاقيات توطين الصناعة ونقل المعرفة.",
+        "ar": "رسميًا:\n\nإلزام المتعاقدين مع الجهات الحكومية بتوظيف السعوديين وتدريبهم، وفقًا لبنود اتفاقيات توطين الصناعة ونقل المعرفة."
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2136584107903885412"
+      },
+      "publishedAt": "2026-12-25T22:05:21.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 4141,
+      "commentsCount": 185,
+      "views": 402305,
+      "paragraphs": [
+        {
+          "en": "رسميًا:\n\nإلزام المتعاقدين مع الجهات الحكومية بتوظيف السعوديين وتدريبهم، وفقًا لبنود اتفاقيات توطين الصناعة ونقل المعرفة.",
+          "ar": "رسميًا:\n\nإلزام المتعاقدين مع الجهات الحكومية بتوظيف السعوديين وتدريبهم، وفقًا لبنود اتفاقيات توطين الصناعة ونقل المعرفة."
+        }
+      ]
+    },
+    {
+      "id": "s-2136581548636033486",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨🚨🚨🚨 عاجل — ماجد هود:\n\nتحالف بلو فايف سدرة سوف يستحوذ\n\nعلى نادي الاتحاد بنسبة 100% والاعلان قريبًا😱🟡⚫️ https://t.co/76PUgDsMIl",
+        "ar": "🚨🚨🚨🚨🚨🚨 عاجل — ماجد هود:\n\nتحالف بلو فايف سدرة سوف يستحوذ\n\nعلى نادي الاتحاد بنسبة 100% والاعلان قريبًا😱🟡⚫️ https://t.co/76PUgDsMIl"
+      },
+      "summary": {
+        "en": "🚨🚨🚨🚨🚨🚨 عاجل — ماجد هود:\n\nتحالف بلو فايف سدرة سوف يستحوذ\n\nعلى نادي الاتحاد بنسبة 100% والاعلان قريبًا😱🟡⚫️ https://t.co/76PUgDsMIl",
+        "ar": "🚨🚨🚨🚨🚨🚨 عاجل — ماجد هود:\n\nتحالف بلو فايف سدرة سوف يستحوذ\n\nعلى نادي الاتحاد بنسبة 100% والاعلان قريبًا😱🟡⚫️ https://t.co/76PUgDsMIl"
+      },
+      "source": {
+        "name": "@1SMi_",
+        "url": "https://x.com/1SMi_/status/2136581548636033486"
+      },
+      "publishedAt": "2026-12-25T21:55:11.000Z",
+      "author": "@1SMi_",
+      "isPopular": false,
+      "trending": false,
+      "likes": 528,
+      "commentsCount": 32,
+      "views": 85476,
+      "paragraphs": [
+        {
+          "en": "🚨🚨🚨🚨🚨🚨 عاجل — ماجد هود:\n\nتحالف بلو فايف سدرة سوف يستحوذ\n\nعلى نادي الاتحاد بنسبة 100% والاعلان قريبًا😱🟡⚫️ https://t.co/76PUgDsMIl",
+          "ar": "🚨🚨🚨🚨🚨🚨 عاجل — ماجد هود:\n\nتحالف بلو فايف سدرة سوف يستحوذ\n\nعلى نادي الاتحاد بنسبة 100% والاعلان قريبًا😱🟡⚫️ https://t.co/76PUgDsMIl"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Haapl9AWIAADzR3.jpg"
+    },
+    {
+      "id": "s-2136570664819605773",
+      "category": "economy",
+      "title": {
+        "en": "رئيس مجلس الوزراء العراقي، علي فالح الزيدي:\n\n📌 وقعنا عقودا مع شركات إستثمارية في القطاع النفطي بما يتجاوز 160 مليار دولار، وخلال الفترة القادمة سيصل الاستثمار النفطي الى 300 مليار دولار\n\n📌 لن تبقى أرض بوراً في العراق، ولدينا مشروع مليون قطعة أرض زراعية.\n\n📌الذكاء الاصطناعي جزء مهم من حياتنا، وأطلقنا تطبيق الرقم الوظيفي، ولدينا تطبيقات كبيرة تختزل الوقت في هذا المجال\n\n📌 نريد لأسعار المحروقات في إقليم كردستان العراق أن تكون بنفس الأسعار المتاحة للمواطن في بغداد والبصرة\n\n📌 نعمل على برنامج إداري يجعل موظفي القطاعيْن العام والخاص، لديهم نفس السياقات والحقوق وحتى التقاعد\n\n📌 مشروع المليون قطعة ارض سكنية سيبدأ التوزيع على العاملين في القطاع الخاص\n\n📌 أدعم الشباب في التوجه للعمل على القطاع الخاص، وهناك حزمة من الاجراءات الداعمة لهم\n\n📌 مستمرون بدعم طلابنا المتميزيين الى البعثات للخارج\n\n📌 نريد للعراق أن يتبنى هوية إقتصادية تخطط لها الدولة، وينفذها القطاع الخاص\n\n📌 في كل محافظة ستكون هناك مدن جديدة، وسنستغل الاراضي لإنشاء مزارع إنتاجية\n\n📌الوضع الأمني أثر على الاستثمار في العراق، والسلاح خارج الدولة تسبب بجعل البلد بيئة طاردة.\n\n📌 بلغنا المحافظين بإنهاء أي حالة نزوح، وخصصنا 150 مليار لدعم العودة\n\n📌 مؤشرات الفساد في 2027، ستكون أفضل، ولدينا تدقيق سابق ولاحق لكل ملف، وستكون هناك هيئة رقابية في كل وزارة\n\nكلام الزيدي جاء في برنامج \" ديوان الحوار \"\n\n🔴 تابعوا الشرق بلومبرغ للمزيد",
+        "ar": "رئيس مجلس الوزراء العراقي، علي فالح الزيدي:\n\n📌 وقعنا عقودا مع شركات إستثمارية في القطاع النفطي بما يتجاوز 160 مليار دولار، وخلال الفترة القادمة سيصل الاستثمار النفطي الى 300 مليار دولار\n\n📌 لن تبقى أرض بوراً في العراق، ولدينا مشروع مليون قطعة أرض زراعية.\n\n📌الذكاء الاصطناعي جزء مهم من حياتنا، وأطلقنا تطبيق الرقم الوظيفي، ولدينا تطبيقات كبيرة تختزل الوقت في هذا المجال\n\n📌 نريد لأسعار المحروقات في إقليم كردستان العراق أن تكون بنفس الأسعار المتاحة للمواطن في بغداد والبصرة\n\n📌 نعمل على برنامج إداري يجعل موظفي القطاعيْن العام والخاص، لديهم نفس السياقات والحقوق وحتى التقاعد\n\n📌 مشروع المليون قطعة ارض سكنية سيبدأ التوزيع على العاملين في القطاع الخاص\n\n📌 أدعم الشباب في التوجه للعمل على القطاع الخاص، وهناك حزمة من الاجراءات الداعمة لهم\n\n📌 مستمرون بدعم طلابنا المتميزيين الى البعثات للخارج\n\n📌 نريد للعراق أن يتبنى هوية إقتصادية تخطط لها الدولة، وينفذها القطاع الخاص\n\n📌 في كل محافظة ستكون هناك مدن جديدة، وسنستغل الاراضي لإنشاء مزارع إنتاجية\n\n📌الوضع الأمني أثر على الاستثمار في العراق، والسلاح خارج الدولة تسبب بجعل البلد بيئة طاردة.\n\n📌 بلغنا المحافظين بإنهاء أي حالة نزوح، وخصصنا 150 مليار لدعم العودة\n\n📌 مؤشرات الفساد في 2027، ستكون أفضل، ولدينا تدقيق سابق ولاحق لكل ملف، وستكون هناك هيئة رقابية في كل وزارة\n\nكلام الزيدي جاء في برنامج \" ديوان الحوار \"\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
+      },
+      "summary": {
+        "en": "رئيس مجلس الوزراء العراقي، علي فالح الزيدي:\n\n📌 وقعنا عقودا مع شركات إستثمارية في القطاع النفطي بما يتجاوز 160 مليار دولار، وخلال الفترة القادمة سيصل الاستثمار النفطي الى 300 مليار دولار\n\n📌 لن تبقى أرض بوراً في العراق، ولدينا مشروع مليون قطعة أرض زراعية.\n\n📌الذكاء الاصطناعي جزء مهم من حياتنا، وأطلقنا تطبيق الرقم الوظيفي، ولدينا تطبيقات كبيرة تختزل الوقت في هذا المجال\n\n📌 نريد لأسعار المحروقات في إقليم كردستان العراق أن تكون بنفس الأسعار المتاحة للمواطن في بغداد والبصرة\n\n📌 نعمل على برنامج إداري يجعل موظفي القطاعيْن العام والخاص، لديهم نفس السياقات والحقوق وحتى التقاعد\n\n📌 مشروع المليون قطعة ارض سكنية سيبدأ التوزيع على العاملين في القطاع الخاص\n\n📌 أدعم الشباب في التوجه للعمل على القطاع الخاص، وهناك حزمة من الاجراءات الداعمة لهم\n\n📌 مستمرون بدعم طلابنا المتميزيين الى البعثات للخارج\n\n📌 نريد للعراق أن يتبنى هوية إقتصادية تخطط لها الدولة، وينفذها القطاع الخاص\n\n📌 في كل محافظة ستكون هناك مدن جديدة، وسنستغل الاراضي لإنشاء مزارع إنتاجية\n\n📌الوضع الأمني أثر على الاستثمار في العراق، والسلاح خارج الدولة تسبب بجعل البلد بيئة طاردة.\n\n📌 بلغنا المحافظين بإنهاء أي حالة نزوح، وخصصنا 150 مليار لدعم العودة\n\n📌 مؤشرات الفساد في 2027، ستكون أفضل، ولدينا تدقيق سابق ولاحق لكل ملف، وستكون هناك هيئة رقابية في كل وزارة\n\nكلام الزيدي جاء في برنامج \" ديوان الحوار \"\n\n🔴 تابعوا الشرق بلومبرغ للمزيد",
+        "ar": "رئيس مجلس الوزراء العراقي، علي فالح الزيدي:\n\n📌 وقعنا عقودا مع شركات إستثمارية في القطاع النفطي بما يتجاوز 160 مليار دولار، وخلال الفترة القادمة سيصل الاستثمار النفطي الى 300 مليار دولار\n\n📌 لن تبقى أرض بوراً في العراق، ولدينا مشروع مليون قطعة أرض زراعية.\n\n📌الذكاء الاصطناعي جزء مهم من حياتنا، وأطلقنا تطبيق الرقم الوظيفي، ولدينا تطبيقات كبيرة تختزل الوقت في هذا المجال\n\n📌 نريد لأسعار المحروقات في إقليم كردستان العراق أن تكون بنفس الأسعار المتاحة للمواطن في بغداد والبصرة\n\n📌 نعمل على برنامج إداري يجعل موظفي القطاعيْن العام والخاص، لديهم نفس السياقات والحقوق وحتى التقاعد\n\n📌 مشروع المليون قطعة ارض سكنية سيبدأ التوزيع على العاملين في القطاع الخاص\n\n📌 أدعم الشباب في التوجه للعمل على القطاع الخاص، وهناك حزمة من الاجراءات الداعمة لهم\n\n📌 مستمرون بدعم طلابنا المتميزيين الى البعثات للخارج\n\n📌 نريد للعراق أن يتبنى هوية إقتصادية تخطط لها الدولة، وينفذها القطاع الخاص\n\n📌 في كل محافظة ستكون هناك مدن جديدة، وسنستغل الاراضي لإنشاء مزارع إنتاجية\n\n📌الوضع الأمني أثر على الاستثمار في العراق، والسلاح خارج الدولة تسبب بجعل البلد بيئة طاردة.\n\n📌 بلغنا المحافظين بإنهاء أي حالة نزوح، وخصصنا 150 مليار لدعم العودة\n\n📌 مؤشرات الفساد في 2027، ستكون أفضل، ولدينا تدقيق سابق ولاحق لكل ملف، وستكون هناك هيئة رقابية في كل وزارة\n\nكلام الزيدي جاء في برنامج \" ديوان الحوار \"\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2136570664819605773"
+      },
+      "publishedAt": "2026-12-25T21:11:56.000Z",
+      "author": "@AsharqBusiness",
+      "isPopular": false,
+      "trending": false,
+      "likes": 59,
+      "commentsCount": 2,
+      "views": 11501,
+      "paragraphs": [
+        {
+          "en": "رئيس مجلس الوزراء العراقي، علي فالح الزيدي:\n\n📌 وقعنا عقودا مع شركات إستثمارية في القطاع النفطي بما يتجاوز 160 مليار دولار، وخلال الفترة القادمة سيصل الاستثمار النفطي الى 300 مليار دولار\n\n📌 لن تبقى أرض بوراً في العراق، ولدينا مشروع مليون قطعة أرض زراعية.\n\n📌الذكاء الاصطناعي جزء مهم من حياتنا، وأطلقنا تطبيق الرقم الوظيفي، ولدينا تطبيقات كبيرة تختزل الوقت في هذا المجال\n\n📌 نريد لأسعار المحروقات في إقليم كردستان العراق أن تكون بنفس الأسعار المتاحة للمواطن في بغداد والبصرة\n\n📌 نعمل على برنامج إداري يجعل موظفي القطاعيْن العام والخاص، لديهم نفس السياقات والحقوق وحتى التقاعد\n\n📌 مشروع المليون قطعة ارض سكنية سيبدأ التوزيع على العاملين في القطاع الخاص\n\n📌 أدعم الشباب في التوجه للعمل على القطاع الخاص، وهناك حزمة من الاجراءات الداعمة لهم\n\n📌 مستمرون بدعم طلابنا المتميزيين الى البعثات للخارج\n\n📌 نريد للعراق أن يتبنى هوية إقتصادية تخطط لها الدولة، وينفذها القطاع الخاص\n\n📌 في كل محافظة ستكون هناك مدن جديدة، وسنستغل الاراضي لإنشاء مزارع إنتاجية\n\n📌الوضع الأمني أثر على الاستثمار في العراق، والسلاح خارج الدولة تسبب بجعل البلد بيئة طاردة.\n\n📌 بلغنا المحافظين بإنهاء أي حالة نزوح، وخصصنا 150 مليار لدعم العودة\n\n📌 مؤشرات الفساد في 2027، ستكون أفضل، ولدينا تدقيق سابق ولاحق لكل ملف، وستكون هناك هيئة رقابية في كل وزارة\n\nكلام الزيدي جاء في برنامج \" ديوان الحوار \"\n\n🔴 تابعوا الشرق بلومبرغ للمزيد",
+          "ar": "رئيس مجلس الوزراء العراقي، علي فالح الزيدي:\n\n📌 وقعنا عقودا مع شركات إستثمارية في القطاع النفطي بما يتجاوز 160 مليار دولار، وخلال الفترة القادمة سيصل الاستثمار النفطي الى 300 مليار دولار\n\n📌 لن تبقى أرض بوراً في العراق، ولدينا مشروع مليون قطعة أرض زراعية.\n\n📌الذكاء الاصطناعي جزء مهم من حياتنا، وأطلقنا تطبيق الرقم الوظيفي، ولدينا تطبيقات كبيرة تختزل الوقت في هذا المجال\n\n📌 نريد لأسعار المحروقات في إقليم كردستان العراق أن تكون بنفس الأسعار المتاحة للمواطن في بغداد والبصرة\n\n📌 نعمل على برنامج إداري يجعل موظفي القطاعيْن العام والخاص، لديهم نفس السياقات والحقوق وحتى التقاعد\n\n📌 مشروع المليون قطعة ارض سكنية سيبدأ التوزيع على العاملين في القطاع الخاص\n\n📌 أدعم الشباب في التوجه للعمل على القطاع الخاص، وهناك حزمة من الاجراءات الداعمة لهم\n\n📌 مستمرون بدعم طلابنا المتميزيين الى البعثات للخارج\n\n📌 نريد للعراق أن يتبنى هوية إقتصادية تخطط لها الدولة، وينفذها القطاع الخاص\n\n📌 في كل محافظة ستكون هناك مدن جديدة، وسنستغل الاراضي لإنشاء مزارع إنتاجية\n\n📌الوضع الأمني أثر على الاستثمار في العراق، والسلاح خارج الدولة تسبب بجعل البلد بيئة طاردة.\n\n📌 بلغنا المحافظين بإنهاء أي حالة نزوح، وخصصنا 150 مليار لدعم العودة\n\n📌 مؤشرات الفساد في 2027، ستكون أفضل، ولدينا تدقيق سابق ولاحق لكل ملف، وستكون هناك هيئة رقابية في كل وزارة\n\nكلام الزيدي جاء في برنامج \" ديوان الحوار \"\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaafskOWIAEAcQ6.jpg"
+    },
+    {
+      "id": "s-2136562998819070097",
+      "category": "saudi",
+      "title": {
+        "en": "مشاهد من استهدافات قوات التحالف الجوية لورش تصنيع وتجميع مكونات الصواريخ الباليستية والطائرات المسيرة التابعة للميليشيا الحوثية الإرهابية. https://t.co/yW4ciN6Nv3",
+        "ar": "مشاهد من استهدافات قوات التحالف الجوية لورش تصنيع وتجميع مكونات الصواريخ الباليستية والطائرات المسيرة التابعة للميليشيا الحوثية الإرهابية. https://t.co/yW4ciN6Nv3"
+      },
+      "summary": {
+        "en": "مشاهد من استهدافات قوات التحالف الجوية لورش تصنيع وتجميع مكونات الصواريخ الباليستية والطائرات المسيرة التابعة للميليشيا الحوثية الإرهابية. https://t.co/yW4ciN6Nv3",
+        "ar": "مشاهد من استهدافات قوات التحالف الجوية لورش تصنيع وتجميع مكونات الصواريخ الباليستية والطائرات المسيرة التابعة للميليشيا الحوثية الإرهابية. https://t.co/yW4ciN6Nv3"
+      },
+      "source": {
+        "name": "@CJFCSpox",
+        "url": "https://x.com/CJFCSpox/status/2136562998819070097"
+      },
+      "publishedAt": "2026-12-25T20:41:28.000Z",
+      "author": "@CJFCSpox",
+      "isPopular": false,
+      "trending": false,
+      "likes": 9606,
+      "commentsCount": 0,
+      "views": 1026699,
+      "paragraphs": [
+        {
+          "en": "مشاهد من استهدافات قوات التحالف الجوية لورش تصنيع وتجميع مكونات الصواريخ الباليستية والطائرات المسيرة التابعة للميليشيا الحوثية الإرهابية. https://t.co/yW4ciN6Nv3",
+          "ar": "مشاهد من استهدافات قوات التحالف الجوية لورش تصنيع وتجميع مكونات الصواريخ الباليستية والطائرات المسيرة التابعة للميليشيا الحوثية الإرهابية. https://t.co/yW4ciN6Nv3"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136562775056867328/img/f8bbpbNtFDjIA5kM.jpg",
+      "video": "https://video.twimg.com/amplify_video/2136562775056867328/vid/avc1/1280x720/yiPlCTNTg6Mvy-bM.mp4"
+    },
+    {
+      "id": "s-2136560165935624412",
+      "category": "economy",
+      "title": {
+        "en": "⭕ بين معادلة العرض والطلب وضغوط الاقتصاد العالمي، يبدو أن \"منطقة الأمان\" لأسعار النفط في 2027 بحسب أكثر من 20 محللاً ومدير ثروات هي 75 إلى 85 دولار\n\n◀  المزيد في استطلاع CNBC عربية عبر الموقع الإلكتروني\n\nhttps://t.co/1r1zCgzh65 https://t.co/KdliW4QW40",
+        "ar": "⭕ بين معادلة العرض والطلب وضغوط الاقتصاد العالمي، يبدو أن \"منطقة الأمان\" لأسعار النفط في 2027 بحسب أكثر من 20 محللاً ومدير ثروات هي 75 إلى 85 دولار\n\n◀  المزيد في استطلاع CNBC عربية عبر الموقع الإلكتروني\n\nhttps://t.co/1r1zCgzh65 https://t.co/KdliW4QW40"
+      },
+      "summary": {
+        "en": "⭕ بين معادلة العرض والطلب وضغوط الاقتصاد العالمي، يبدو أن \"منطقة الأمان\" لأسعار النفط في 2027 بحسب أكثر من 20 محللاً ومدير ثروات هي 75 إلى 85 دولار\n\n◀  المزيد في استطلاع CNBC عربية عبر الموقع الإلكتروني\n\nhttps://t.co/1r1zCgzh65 https://t.co/KdliW4QW40",
+        "ar": "⭕ بين معادلة العرض والطلب وضغوط الاقتصاد العالمي، يبدو أن \"منطقة الأمان\" لأسعار النفط في 2027 بحسب أكثر من 20 محللاً ومدير ثروات هي 75 إلى 85 دولار\n\n◀  المزيد في استطلاع CNBC عربية عبر الموقع الإلكتروني\n\nhttps://t.co/1r1zCgzh65 https://t.co/KdliW4QW40"
+      },
+      "source": {
+        "name": "@CNBCArabia",
+        "url": "https://x.com/CNBCArabia/status/2136560165935624412"
+      },
+      "publishedAt": "2026-12-25T20:30:13.000Z",
+      "author": "@CNBCArabia",
+      "isPopular": false,
+      "trending": false,
+      "likes": 3,
+      "commentsCount": 1,
+      "views": 4920,
+      "paragraphs": [
+        {
+          "en": "⭕ بين معادلة العرض والطلب وضغوط الاقتصاد العالمي، يبدو أن \"منطقة الأمان\" لأسعار النفط في 2027 بحسب أكثر من 20 محللاً ومدير ثروات هي 75 إلى 85 دولار\n\n◀  المزيد في استطلاع CNBC عربية عبر الموقع الإلكتروني\n\nhttps://t.co/1r1zCgzh65 https://t.co/KdliW4QW40",
+          "ar": "⭕ بين معادلة العرض والطلب وضغوط الاقتصاد العالمي، يبدو أن \"منطقة الأمان\" لأسعار النفط في 2027 بحسب أكثر من 20 محللاً ومدير ثروات هي 75 إلى 85 دولار\n\n◀  المزيد في استطلاع CNBC عربية عبر الموقع الإلكتروني\n\nhttps://t.co/1r1zCgzh65 https://t.co/KdliW4QW40"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaaWJjGWAAAujKz.jpg"
+    },
+    {
+      "id": "s-2136554369856217121",
+      "category": "forwife",
+      "title": {
+        "en": "could be us https://t.co/0Db5dpqS2R",
+        "ar": "could be us https://t.co/0Db5dpqS2R"
+      },
+      "summary": {
+        "en": "could be us https://t.co/0Db5dpqS2R",
+        "ar": "could be us https://t.co/0Db5dpqS2R"
+      },
+      "source": {
+        "name": "@aureevielle",
+        "url": "https://x.com/aureevielle/status/2136554369856217121"
+      },
+      "publishedAt": "2026-12-25T20:07:11.000Z",
+      "author": "@aureevielle",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1743,
+      "commentsCount": 7,
+      "views": 48194,
+      "paragraphs": [
+        {
+          "en": "could be us https://t.co/0Db5dpqS2R",
+          "ar": "could be us https://t.co/0Db5dpqS2R"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2118808800354332672/img/sjBzhxw20ZpuhpN1.jpg",
+      "video": "https://video.twimg.com/amplify_video/2118808800354332672/vid/avc1/1024x576/0wXvRZR8HyGMyK0x.mp4"
+    },
+    {
+      "id": "s-2136548759060521062",
+      "category": "saudi",
+      "title": {
+        "en": "#بيان | تعرب وزارة الخارجية عن إدانة المملكة العربية السعودية واستنكارها الشديدين للاعتداءات الآثمة التي استهدفت دولة الكويت الشقيقة بالطائرات المسيّرة، والتي شنتها جماعات مسلحة من الأراضي العراقية. https://t.co/BbOQnJFeni",
+        "ar": "#بيان | تعرب وزارة الخارجية عن إدانة المملكة العربية السعودية واستنكارها الشديدين للاعتداءات الآثمة التي استهدفت دولة الكويت الشقيقة بالطائرات المسيّرة، والتي شنتها جماعات مسلحة من الأراضي العراقية. https://t.co/BbOQnJFeni"
+      },
+      "summary": {
+        "en": "#بيان | تعرب وزارة الخارجية عن إدانة المملكة العربية السعودية واستنكارها الشديدين للاعتداءات الآثمة التي استهدفت دولة الكويت الشقيقة بالطائرات المسيّرة، والتي شنتها جماعات مسلحة من الأراضي العراقية. https://t.co/BbOQnJFeni",
+        "ar": "#بيان | تعرب وزارة الخارجية عن إدانة المملكة العربية السعودية واستنكارها الشديدين للاعتداءات الآثمة التي استهدفت دولة الكويت الشقيقة بالطائرات المسيّرة، والتي شنتها جماعات مسلحة من الأراضي العراقية. https://t.co/BbOQnJFeni"
+      },
+      "source": {
+        "name": "@KSAMOFA",
+        "url": "https://x.com/KSAMOFA/status/2136548759060521062"
+      },
+      "publishedAt": "2026-12-25T19:44:53.000Z",
+      "author": "@KSAMOFA",
+      "isPopular": false,
+      "trending": false,
+      "likes": 2625,
+      "commentsCount": 43,
+      "views": 404051,
+      "paragraphs": [
+        {
+          "en": "#بيان | تعرب وزارة الخارجية عن إدانة المملكة العربية السعودية واستنكارها الشديدين للاعتداءات الآثمة التي استهدفت دولة الكويت الشقيقة بالطائرات المسيّرة، والتي شنتها جماعات مسلحة من الأراضي العراقية. https://t.co/BbOQnJFeni",
+          "ar": "#بيان | تعرب وزارة الخارجية عن إدانة المملكة العربية السعودية واستنكارها الشديدين للاعتداءات الآثمة التي استهدفت دولة الكويت الشقيقة بالطائرات المسيّرة، والتي شنتها جماعات مسلحة من الأراضي العراقية. https://t.co/BbOQnJFeni"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaaLxOVXAAAmQ5W.jpg"
+    },
+    {
+      "id": "s-2136547935802581393",
+      "category": "politics",
+      "title": {
+        "en": "عاجل:\n\nكتائب حزب الله العراقية تعلن مسؤوليتها عن الهجوم الذي استهدف الكويت يوم أمس.",
+        "ar": "عاجل:\n\nكتائب حزب الله العراقية تعلن مسؤوليتها عن الهجوم الذي استهدف الكويت يوم أمس."
+      },
+      "summary": {
+        "en": "عاجل:\n\nكتائب حزب الله العراقية تعلن مسؤوليتها عن الهجوم الذي استهدف الكويت يوم أمس.",
+        "ar": "عاجل:\n\nكتائب حزب الله العراقية تعلن مسؤوليتها عن الهجوم الذي استهدف الكويت يوم أمس."
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2136547935802581393"
+      },
+      "publishedAt": "2026-12-25T19:41:37.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1015,
+      "commentsCount": 139,
+      "views": 544293,
+      "paragraphs": [
+        {
+          "en": "عاجل:\n\nكتائب حزب الله العراقية تعلن مسؤوليتها عن الهجوم الذي استهدف الكويت يوم أمس.",
+          "ar": "عاجل:\n\nكتائب حزب الله العراقية تعلن مسؤوليتها عن الهجوم الذي استهدف الكويت يوم أمس."
+        }
+      ]
+    },
+    {
+      "id": "s-2136540251103674406",
+      "category": "tech",
+      "title": {
+        "en": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (@lawrenceabrams / BleepingComputer)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (@lawrenceabrams / BleepingComputer)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (@lawrenceabrams / BleepingComputer)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (@lawrenceabrams / BleepingComputer)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2136540251103674406"
+      },
+      "publishedAt": "2026-12-25T19:11:05.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 3,
+      "commentsCount": 0,
+      "views": 6622,
+      "paragraphs": [
+        {
+          "en": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (@lawrenceabrams / BleepingComputer)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (@lawrenceabrams / BleepingComputer)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2136534349654749330",
+      "category": "sports",
+      "title": {
+        "en": "رئيس «فيفا» جياني إنفانتينو، ووزير الرياضة السعودي الأمير عبدالعزيز بن تركي الفيصل، خلال زيارتهما مدينة الملك فهد الرياضية\n\n@abrahim555 https://t.co/513B6zk2qk",
+        "ar": "رئيس «فيفا» جياني إنفانتينو، ووزير الرياضة السعودي الأمير عبدالعزيز بن تركي الفيصل، خلال زيارتهما مدينة الملك فهد الرياضية\n\n@abrahim555 https://t.co/513B6zk2qk"
+      },
+      "summary": {
+        "en": "رئيس «فيفا» جياني إنفانتينو، ووزير الرياضة السعودي الأمير عبدالعزيز بن تركي الفيصل، خلال زيارتهما مدينة الملك فهد الرياضية\n\n@abrahim555 https://t.co/513B6zk2qk",
+        "ar": "رئيس «فيفا» جياني إنفانتينو، ووزير الرياضة السعودي الأمير عبدالعزيز بن تركي الفيصل، خلال زيارتهما مدينة الملك فهد الرياضية\n\n@abrahim555 https://t.co/513B6zk2qk"
+      },
+      "source": {
+        "name": "@aleqtisadiah",
+        "url": "https://x.com/aleqtisadiah/status/2136534349654749330"
+      },
+      "publishedAt": "2026-12-25T18:47:38.000Z",
+      "author": "@aleqtisadiah",
+      "isPopular": false,
+      "trending": false,
+      "likes": 22,
+      "commentsCount": 3,
+      "views": 10885,
+      "paragraphs": [
+        {
+          "en": "رئيس «فيفا» جياني إنفانتينو، ووزير الرياضة السعودي الأمير عبدالعزيز بن تركي الفيصل، خلال زيارتهما مدينة الملك فهد الرياضية\n\n@abrahim555 https://t.co/513B6zk2qk",
+          "ar": "رئيس «فيفا» جياني إنفانتينو، ووزير الرياضة السعودي الأمير عبدالعزيز بن تركي الفيصل، خلال زيارتهما مدينة الملك فهد الرياضية\n\n@abrahim555 https://t.co/513B6zk2qk"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136534309284560896/img/HxUgb7Q8m9RGDi5W.jpg",
+      "video": "https://video.twimg.com/amplify_video/2136534309284560896/vid/avc1/720x1280/m1CujKjD_eplFnvV.mp4?tag=16"
+    },
+    {
+      "id": "s-2136525444069699651",
+      "category": "saudi",
+      "title": {
+        "en": "التحالف: الحساب المسمى \"إسهام - بوابة بلاغات التحالف\" على منصة \"فيسبوك\" ليس له أي علاقة أو ارتباط بقيادة القوات المشتركة للتحالف كما أنه ليس ضمن حساباتها أو منصاتها أو قنواتها الرسمية https://t.co/OJ4D4IseyR",
+        "ar": "التحالف: الحساب المسمى \"إسهام - بوابة بلاغات التحالف\" على منصة \"فيسبوك\" ليس له أي علاقة أو ارتباط بقيادة القوات المشتركة للتحالف كما أنه ليس ضمن حساباتها أو منصاتها أو قنواتها الرسمية https://t.co/OJ4D4IseyR"
+      },
+      "summary": {
+        "en": "التحالف: الحساب المسمى \"إسهام - بوابة بلاغات التحالف\" على منصة \"فيسبوك\" ليس له أي علاقة أو ارتباط بقيادة القوات المشتركة للتحالف كما أنه ليس ضمن حساباتها أو منصاتها أو قنواتها الرسمية https://t.co/OJ4D4IseyR",
+        "ar": "التحالف: الحساب المسمى \"إسهام - بوابة بلاغات التحالف\" على منصة \"فيسبوك\" ليس له أي علاقة أو ارتباط بقيادة القوات المشتركة للتحالف كما أنه ليس ضمن حساباتها أو منصاتها أو قنواتها الرسمية https://t.co/OJ4D4IseyR"
+      },
+      "source": {
+        "name": "@sabqorg",
+        "url": "https://x.com/sabqorg/status/2136525444069699651"
+      },
+      "publishedAt": "2026-12-25T18:12:15.000Z",
+      "author": "@sabqorg",
+      "isPopular": false,
+      "trending": false,
+      "likes": 62,
+      "commentsCount": 0,
+      "views": 23287,
+      "paragraphs": [
+        {
+          "en": "التحالف: الحساب المسمى \"إسهام - بوابة بلاغات التحالف\" على منصة \"فيسبوك\" ليس له أي علاقة أو ارتباط بقيادة القوات المشتركة للتحالف كما أنه ليس ضمن حساباتها أو منصاتها أو قنواتها الرسمية https://t.co/OJ4D4IseyR",
+          "ar": "التحالف: الحساب المسمى \"إسهام - بوابة بلاغات التحالف\" على منصة \"فيسبوك\" ليس له أي علاقة أو ارتباط بقيادة القوات المشتركة للتحالف كما أنه ليس ضمن حساباتها أو منصاتها أو قنواتها الرسمية https://t.co/OJ4D4IseyR"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaZ2jotXMAEchNX.jpg"
+    },
+    {
+      "id": "s-2136523796274143275",
+      "category": "forwife",
+      "title": {
+        "en": "萌萌的布布🐻 https://t.co/JAleqZreXk",
+        "ar": "萌萌的布布🐻 https://t.co/JAleqZreXk"
+      },
+      "summary": {
+        "en": "萌萌的布布🐻 https://t.co/JAleqZreXk",
+        "ar": "萌萌的布布🐻 https://t.co/JAleqZreXk"
+      },
+      "source": {
+        "name": "@zzpsr",
+        "url": "https://x.com/zzpsr/status/2136523796274143275"
+      },
+      "publishedAt": "2026-12-25T18:05:42.000Z",
+      "author": "@zzpsr",
+      "isPopular": false,
+      "trending": false,
+      "likes": 45,
+      "commentsCount": 0,
+      "views": 735,
+      "paragraphs": [
+        {
+          "en": "萌萌的布布🐻 https://t.co/JAleqZreXk",
+          "ar": "萌萌的布布🐻 https://t.co/JAleqZreXk"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136523745636339712/img/1zx-vSl6ix7DHHKu.jpg",
+      "video": "https://video.twimg.com/amplify_video/2136523745636339712/vid/avc1/720x960/ChP0GRHyiJdrreT_.mp4"
+    },
+    {
+      "id": "s-2136523742096609680",
+      "category": "politics",
+      "title": {
+        "en": "باكستان تعلن رسميًا إغلاق مكتب شبكة الجزيرة في إسلام آباد، وإلغاء تصاريح عملها.\n\n- https://t.co/3L7PTv7qfp",
+        "ar": "باكستان تعلن رسميًا إغلاق مكتب شبكة الجزيرة في إسلام آباد، وإلغاء تصاريح عملها.\n\n- https://t.co/3L7PTv7qfp"
+      },
+      "summary": {
+        "en": "باكستان تعلن رسميًا إغلاق مكتب شبكة الجزيرة في إسلام آباد، وإلغاء تصاريح عملها.\n\n- https://t.co/3L7PTv7qfp",
+        "ar": "باكستان تعلن رسميًا إغلاق مكتب شبكة الجزيرة في إسلام آباد، وإلغاء تصاريح عملها.\n\n- https://t.co/3L7PTv7qfp"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2136523742096609680"
+      },
+      "publishedAt": "2026-12-25T18:05:29.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 3644,
+      "commentsCount": 316,
+      "views": 334906,
+      "paragraphs": [
+        {
+          "en": "باكستان تعلن رسميًا إغلاق مكتب شبكة الجزيرة في إسلام آباد، وإلغاء تصاريح عملها.\n\n- https://t.co/3L7PTv7qfp",
+          "ar": "باكستان تعلن رسميًا إغلاق مكتب شبكة الجزيرة في إسلام آباد، وإلغاء تصاريح عملها.\n\n- https://t.co/3L7PTv7qfp"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaZ1A_fXkAAKNXW.jpg"
+    },
+    {
+      "id": "s-2136523581228028354",
+      "category": "sports",
+      "title": {
+        "en": "🚨🇮🇹 Leonardo Bonucci has turned down Lecce proposal to be first team head coach.\n\nFollowing talks in last 48h, Bonucci with respect for Lecce decides to reject due to his committment with Italy.\n\nBonucci wants to stay and continue with Roberto Mancini at National team. 🤝🏼 https://t.co/Q4mmo9XS0V",
+        "ar": "🚨🇮🇹 Leonardo Bonucci has turned down Lecce proposal to be first team head coach.\n\nFollowing talks in last 48h, Bonucci with respect for Lecce decides to reject due to his committment with Italy.\n\nBonucci wants to stay and continue with Roberto Mancini at National team. 🤝🏼 https://t.co/Q4mmo9XS0V"
+      },
+      "summary": {
+        "en": "🚨🇮🇹 Leonardo Bonucci has turned down Lecce proposal to be first team head coach.\n\nFollowing talks in last 48h, Bonucci with respect for Lecce decides to reject due to his committment with Italy.\n\nBonucci wants to stay and continue with Roberto Mancini at National team. 🤝🏼 https://t.co/Q4mmo9XS0V",
+        "ar": "🚨🇮🇹 Leonardo Bonucci has turned down Lecce proposal to be first team head coach.\n\nFollowing talks in last 48h, Bonucci with respect for Lecce decides to reject due to his committment with Italy.\n\nBonucci wants to stay and continue with Roberto Mancini at National team. 🤝🏼 https://t.co/Q4mmo9XS0V"
+      },
+      "source": {
+        "name": "@FabrizioRomano",
+        "url": "https://x.com/FabrizioRomano/status/2136523581228028354"
+      },
+      "publishedAt": "2026-12-25T18:04:51.000Z",
+      "author": "@FabrizioRomano",
+      "isPopular": false,
+      "trending": false,
+      "likes": 18397,
+      "commentsCount": 111,
+      "views": 1357662,
+      "paragraphs": [
+        {
+          "en": "🚨🇮🇹 Leonardo Bonucci has turned down Lecce proposal to be first team head coach.\n\nFollowing talks in last 48h, Bonucci with respect for Lecce decides to reject due to his committment with Italy.\n\nBonucci wants to stay and continue with Roberto Mancini at National team. 🤝🏼 https://t.co/Q4mmo9XS0V",
+          "ar": "🚨🇮🇹 Leonardo Bonucci has turned down Lecce proposal to be first team head coach.\n\nFollowing talks in last 48h, Bonucci with respect for Lecce decides to reject due to his committment with Italy.\n\nBonucci wants to stay and continue with Roberto Mancini at National team. 🤝🏼 https://t.co/Q4mmo9XS0V"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaZ03qqW0AAx9zp.jpg"
+    },
+    {
+      "id": "s-2136514814599934003",
+      "category": "gold",
+      "title": {
+        "en": "📌أستبعد وصول الذهب إلى 5 آلاف دولار في 2027\n\nبحسب استراتيجي الأسواق في RG Capital، سعود الرحبي لـ \"الشرق بلومبرغ\"\n  @AlaaJoudi\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/5jhK7vjkwu",
+        "ar": "📌أستبعد وصول الذهب إلى 5 آلاف دولار في 2027\n\nبحسب استراتيجي الأسواق في RG Capital، سعود الرحبي لـ \"الشرق بلومبرغ\"\n  @AlaaJoudi\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/5jhK7vjkwu"
+      },
+      "summary": {
+        "en": "📌أستبعد وصول الذهب إلى 5 آلاف دولار في 2027\n\nبحسب استراتيجي الأسواق في RG Capital، سعود الرحبي لـ \"الشرق بلومبرغ\"\n  @AlaaJoudi\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/5jhK7vjkwu",
+        "ar": "📌أستبعد وصول الذهب إلى 5 آلاف دولار في 2027\n\nبحسب استراتيجي الأسواق في RG Capital، سعود الرحبي لـ \"الشرق بلومبرغ\"\n  @AlaaJoudi\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/5jhK7vjkwu"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2136514814599934003"
+      },
+      "publishedAt": "2026-12-25T17:30:00.000Z",
+      "author": "@AsharqBusiness",
+      "isPopular": false,
+      "trending": false,
+      "likes": 10,
+      "commentsCount": 2,
+      "views": 2125,
+      "paragraphs": [
+        {
+          "en": "📌أستبعد وصول الذهب إلى 5 آلاف دولار في 2027\n\nبحسب استراتيجي الأسواق في RG Capital، سعود الرحبي لـ \"الشرق بلومبرغ\"\n  @AlaaJoudi\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/5jhK7vjkwu",
+          "ar": "📌أستبعد وصول الذهب إلى 5 آلاف دولار في 2027\n\nبحسب استراتيجي الأسواق في RG Capital، سعود الرحبي لـ \"الشرق بلومبرغ\"\n  @AlaaJoudi\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/5jhK7vjkwu"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaY2EZuWoAACQPJ.jpg"
+    },
+    {
+      "id": "s-2136512471997575650",
+      "category": "tech",
+      "title": {
+        "en": "‼️ BREAKING: Hackers exploited a #Coinbase deposit processing bug on #Christmas Day to steal corporate funds.\n\nCoinbase calls the loss a “small amount,” but #blockchain trackers flagged $85.6M in suspicious withdrawals.\n\nCustomer funds are reportedly safe.\n\nFull story: https://t.co/uWRdYexzbz",
+        "ar": "‼️ BREAKING: Hackers exploited a #Coinbase deposit processing bug on #Christmas Day to steal corporate funds.\n\nCoinbase calls the loss a “small amount,” but #blockchain trackers flagged $85.6M in suspicious withdrawals.\n\nCustomer funds are reportedly safe.\n\nFull story: https://t.co/uWRdYexzbz"
+      },
+      "summary": {
+        "en": "‼️ BREAKING: Hackers exploited a #Coinbase deposit processing bug on #Christmas Day to steal corporate funds.\n\nCoinbase calls the loss a “small amount,” but #blockchain trackers flagged $85.6M in suspicious withdrawals.\n\nCustomer funds are reportedly safe.\n\nFull story: https://t.co/uWRdYexzbz",
+        "ar": "‼️ BREAKING: Hackers exploited a #Coinbase deposit processing bug on #Christmas Day to steal corporate funds.\n\nCoinbase calls the loss a “small amount,” but #blockchain trackers flagged $85.6M in suspicious withdrawals.\n\nCustomer funds are reportedly safe.\n\nFull story: https://t.co/uWRdYexzbz"
+      },
+      "source": {
+        "name": "@TheHackersNews",
+        "url": "https://x.com/TheHackersNews/status/2136512471997575650"
+      },
+      "publishedAt": "2026-12-25T17:20:42.000Z",
+      "author": "@TheHackersNews",
+      "isPopular": false,
+      "trending": false,
+      "likes": 221,
+      "commentsCount": 25,
+      "views": 39645,
+      "paragraphs": [
+        {
+          "en": "‼️ BREAKING: Hackers exploited a #Coinbase deposit processing bug on #Christmas Day to steal corporate funds.\n\nCoinbase calls the loss a “small amount,” but #blockchain trackers flagged $85.6M in suspicious withdrawals.\n\nCustomer funds are reportedly safe.\n\nFull story: https://t.co/uWRdYexzbz",
+          "ar": "‼️ BREAKING: Hackers exploited a #Coinbase deposit processing bug on #Christmas Day to steal corporate funds.\n\nCoinbase calls the loss a “small amount,” but #blockchain trackers flagged $85.6M in suspicious withdrawals.\n\nCustomer funds are reportedly safe.\n\nFull story: https://t.co/uWRdYexzbz"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaZqw3rbEAEZEQe.jpg"
+    },
+    {
+      "id": "s-2136508265571721228",
+      "category": "ai",
+      "title": {
+        "en": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
+        "ar": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!"
+      },
+      "summary": {
+        "en": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
+        "ar": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!"
+      },
+      "source": {
+        "name": "@elonmusk",
+        "url": "https://x.com/elonmusk/status/2136508265571721228"
+      },
+      "publishedAt": "2026-12-25T17:03:59.000Z",
+      "author": "@elonmusk",
+      "isPopular": false,
+      "trending": false,
+      "likes": 37177,
+      "commentsCount": 1952,
+      "views": 4981878,
+      "paragraphs": [
+        {
+          "en": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
+          "ar": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!"
+        }
+      ]
+    },
     {
       "id": "s-2136505503110824424",
       "category": "tech",
@@ -2121,36 +3200,6 @@
         }
       ],
       "image": "https://pbs.twimg.com/amplify_video_thumb/2135670235717865473/img/k3bCwKwa8XaBDxsE.jpg"
-    },
-    {
-      "id": "s-2135466555001672079",
-      "category": "forwife",
-      "title": {
-        "en": "manifesting an intentional man😫❤️ https://t.co/BmLRdFXKBn",
-        "ar": "manifesting an intentional man😫❤️ https://t.co/BmLRdFXKBn"
-      },
-      "summary": {
-        "en": "manifesting an intentional man😫❤️ https://t.co/BmLRdFXKBn",
-        "ar": "manifesting an intentional man😫❤️ https://t.co/BmLRdFXKBn"
-      },
-      "source": {
-        "name": "@nayreeves70",
-        "url": "https://x.com/nayreeves70/status/2135466555001672079"
-      },
-      "publishedAt": "2026-12-22T20:04:36.000Z",
-      "author": "@nayreeves70",
-      "isPopular": false,
-      "trending": false,
-      "likes": 637,
-      "commentsCount": 67,
-      "views": 24322,
-      "paragraphs": [
-        {
-          "en": "manifesting an intentional man😫❤️ https://t.co/BmLRdFXKBn",
-          "ar": "manifesting an intentional man😫❤️ https://t.co/BmLRdFXKBn"
-        }
-      ],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2135466248238428160/img/QcWtfszhW9ZZ-IdB.jpg"
     },
     {
       "id": "s-2136399870869065754",
@@ -10669,1225 +11718,6 @@
       "comments": [],
       "image": "https://pbs.twimg.com/amplify_video_thumb/2135433816797765632/img/BrFTJ-uGvuHJv4N8.jpg",
       "video": "https://video.twimg.com/amplify_video/2135433816797765632/vid/avc1/320x568/Q9i2IExPocnTT1Mf.mp4?tag=29"
-    },
-    {
-      "id": "s-2135561273861411015",
-      "category": "forwife",
-      "title": {
-        "en": "一二运动员🐼 https://t.co/s6ltQ6LLHd",
-        "ar": "一二运动员🐼 https://t.co/s6ltQ6LLHd"
-      },
-      "summary": {
-        "en": "一二运动员🐼 https://t.co/s6ltQ6LLHd",
-        "ar": "一二运动员🐼 https://t.co/s6ltQ6LLHd"
-      },
-      "source": {
-        "name": "@zzpsr",
-        "url": "https://x.com/zzpsr/status/2135561273861411015"
-      },
-      "publishedAt": "2026-12-23T02:20:59.000Z",
-      "author": "@zzpsr",
-      "isPopular": false,
-      "trending": false,
-      "likes": 65,
-      "commentsCount": 0,
-      "views": 1439,
-      "paragraphs": {
-        "en": [
-          "一二运动员🐼 https://t.co/s6ltQ6LLHd"
-        ],
-        "ar": [
-          "一二运动员🐼 https://t.co/s6ltQ6LLHd"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2135561225824038913/img/4i_XmEmblwi19inD.jpg",
-      "video": "https://video.twimg.com/amplify_video/2135561225824038913/vid/avc1/320x426/_ZXU3jY8h3w3PZiu.mp4?tag=29"
-    },
-    {
-      "id": "s-2135449124019351899",
-      "category": "forwife",
-      "title": {
-        "en": "dream  https://t.co/DJiabomlmU",
-        "ar": "dream  https://t.co/DJiabomlmU"
-      },
-      "summary": {
-        "en": "dream  https://t.co/DJiabomlmU",
-        "ar": "dream  https://t.co/DJiabomlmU"
-      },
-      "source": {
-        "name": "@aureevielle",
-        "url": "https://x.com/aureevielle/status/2135449124019351899"
-      },
-      "publishedAt": "2026-12-22T18:55:20.000Z",
-      "author": "@aureevielle",
-      "isPopular": false,
-      "trending": false,
-      "likes": 23,
-      "commentsCount": 1,
-      "views": 1274,
-      "paragraphs": {
-        "en": [
-          "dream  https://t.co/DJiabomlmU"
-        ],
-        "ar": [
-          "dream  https://t.co/DJiabomlmU"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2135369481316614144/img/4LZKkIiV0nYDxcxf.jpg",
-      "video": "https://video.twimg.com/amplify_video/2135369481316614144/vid/avc1/360x270/3fwUxlnEWD8WY8sZ.mp4?tag=14"
-    },
-    {
-      "id": "s-2135418280168816980",
-      "category": "forwife",
-      "title": {
-        "en": "manifestinggg https://t.co/fjiQ3zJZmW",
-        "ar": "manifestinggg https://t.co/fjiQ3zJZmW"
-      },
-      "summary": {
-        "en": "manifestinggg https://t.co/fjiQ3zJZmW",
-        "ar": "manifestinggg https://t.co/fjiQ3zJZmW"
-      },
-      "source": {
-        "name": "@aureevielle",
-        "url": "https://x.com/aureevielle/status/2135418280168816980"
-      },
-      "publishedAt": "2026-12-22T16:52:46.000Z",
-      "author": "@aureevielle",
-      "isPopular": false,
-      "trending": false,
-      "likes": 39,
-      "commentsCount": 0,
-      "views": 1504,
-      "paragraphs": {
-        "en": [
-          "manifestinggg https://t.co/fjiQ3zJZmW"
-        ],
-        "ar": [
-          "manifestinggg https://t.co/fjiQ3zJZmW"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2096700108297367552/img/K8IN2jRpzdOuOoHI.jpg",
-      "video": "https://video.twimg.com/amplify_video/2096700108297367552/vid/avc1/320x320/sliyL5r4Mgkz2OUi.mp4?tag=29"
-    },
-    {
-      "id": "s-2135615127055458431",
-      "category": "economy",
-      "title": {
-        "en": "📌خام برنت يرتفع 13% من قاعه السعري في منتصف ديسمبر الجاري، وصناديق التحوط تقلّص مشترياتها منه إلى أدنى مستوى منذ يوليو الماضي\n\nالتفاصيل مع كبير المحللين الماليين في \"الشرق بلومبرغ\"، هشام العياص\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n\n@HISHAMAYASS https://t.co/uG8qBZrcZb",
-        "ar": "📌خام برنت يرتفع 13% من قاعه السعري في منتصف ديسمبر الجاري، وصناديق التحوط تقلّص مشترياتها منه إلى أدنى مستوى منذ يوليو الماضي\n\nالتفاصيل مع كبير المحللين الماليين في \"الشرق بلومبرغ\"، هشام العياص\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n\n@HISHAMAYASS https://t.co/uG8qBZrcZb"
-      },
-      "summary": {
-        "en": "📌خام برنت يرتفع 13% من قاعه السعري في منتصف ديسمبر الجاري، وصناديق التحوط تقلّص مشترياتها منه إلى أدنى مستوى منذ يوليو الماضي\n\nالتفاصيل مع كبير المحللين الماليين في \"الشرق بلومبرغ\"، هشام العياص\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n\n@HISHAMAYASS https://t.co/uG8qBZrcZb",
-        "ar": "📌خام برنت يرتفع 13% من قاعه السعري في منتصف ديسمبر الجاري، وصناديق التحوط تقلّص مشترياتها منه إلى أدنى مستوى منذ يوليو الماضي\n\nالتفاصيل مع كبير المحللين الماليين في \"الشرق بلومبرغ\"، هشام العياص\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n\n@HISHAMAYASS https://t.co/uG8qBZrcZb"
-      },
-      "source": {
-        "name": "@AsharqBusiness",
-        "url": "https://x.com/AsharqBusiness/status/2135615127055458431"
-      },
-      "publishedAt": "2026-12-23T05:54:58.000Z",
-      "author": "@AsharqBusiness",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 36,
-      "paragraphs": {
-        "en": [
-          "📌خام برنت يرتفع 13% من قاعه السعري في منتصف ديسمبر الجاري، وصناديق التحوط تقلّص مشترياتها منه إلى أدنى مستوى منذ يوليو الماضي\n\nالتفاصيل مع كبير المحللين الماليين في \"الشرق بلومبرغ\"، هشام العياص\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n\n@HISHAMAYASS https://t.co/uG8qBZrcZb"
-        ],
-        "ar": [
-          "📌خام برنت يرتفع 13% من قاعه السعري في منتصف ديسمبر الجاري، وصناديق التحوط تقلّص مشترياتها منه إلى أدنى مستوى منذ يوليو الماضي\n\nالتفاصيل مع كبير المحللين الماليين في \"الشرق بلومبرغ\"، هشام العياص\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n\n@HISHAMAYASS https://t.co/uG8qBZrcZb"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2135615012513157120/img/EgZV0CV1SfbgIIrI.jpg"
-    },
-    {
-      "id": "s-20261223-0900-kitco-gold",
-      "category": "gold",
-      "title": {
-        "en": "Kitco Spot Gold (Dec 23, 2026 · 00:54 NY / 08:54 AST): $3,593.00/oz (−$5.50, −0.15%; day range $3,581.90–$3,613.10) · 13,473.75 SAR/oz (−20.63 SAR, converted at 3.75 peg) · 24K gram: $115.52/g / 433.20 SAR/g (converted at 3.75 peg).",
-        "ar": "Kitco Spot Gold (Dec 23, 2026 · 00:54 NY / 08:54 AST): $3,593.00/oz (−$5.50, −0.15%; day range $3,581.90–$3,613.10) · 13,473.75 SAR/oz (−20.63 SAR, converted at 3.75 peg) · 24K gram: $115.52/g / 433.20 SAR/g (converted at 3.75 peg)."
-      },
-      "summary": {
-        "en": "Kitco Spot Gold (Dec 23, 2026 · 00:54 NY / 08:54 AST): $3,593.00/oz (−$5.50, −0.15%; day range $3,581.90–$3,613.10) · 13,473.75 SAR/oz (−20.63 SAR, converted at 3.75 peg) · 24K gram: $115.52/g / 433.20 SAR/g (converted at 3.75 peg).",
-        "ar": "Kitco Spot Gold (Dec 23, 2026 · 00:54 NY / 08:54 AST): $3,593.00/oz (−$5.50, −0.15%; day range $3,581.90–$3,613.10) · 13,473.75 SAR/oz (−20.63 SAR, converted at 3.75 peg) · 24K gram: $115.52/g / 433.20 SAR/g (converted at 3.75 peg)."
-      },
-      "source": {
-        "name": "Kitco",
-        "url": "https://www.kitco.com/charts/gold"
-      },
-      "publishedAt": "2026-12-23T05:54:00.000Z",
-      "author": "Kitco",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "Kitco Spot Gold (Dec 23, 2026 · 00:54 NY / 08:54 AST): $3,593.00/oz (−$5.50, −0.15%; day range $3,581.90–$3,613.10) · 13,473.75 SAR/oz (−20.63 SAR, converted at 3.75 peg) · 24K gram: $115.52/g / 433.20 SAR/g (converted at 3.75 peg)."
-        ],
-        "ar": [
-          "Kitco Spot Gold (Dec 23, 2026 · 00:54 NY / 08:54 AST): $3,593.00/oz (−$5.50, −0.15%; day range $3,581.90–$3,613.10) · 13,473.75 SAR/oz (−20.63 SAR, converted at 3.75 peg) · 24K gram: $115.52/g / 433.20 SAR/g (converted at 3.75 peg)."
-        ]
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2135614484131495959",
-      "category": "politics",
-      "title": {
-        "en": "أول لقاء بين ترمب ورئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت يفتح ملفات غزة وإيران وسوريا.. وواشنطن تبحث مستقبل مساعداتها العسكرية لإسرائيل\n#العربية https://t.co/Nefq7kAkx7",
-        "ar": "أول لقاء بين ترمب ورئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت يفتح ملفات غزة وإيران وسوريا.. وواشنطن تبحث مستقبل مساعداتها العسكرية لإسرائيل\n#العربية https://t.co/Nefq7kAkx7"
-      },
-      "summary": {
-        "en": "أول لقاء بين ترمب ورئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت يفتح ملفات غزة وإيران وسوريا.. وواشنطن تبحث مستقبل مساعداتها العسكرية لإسرائيل\n#العربية https://t.co/Nefq7kAkx7",
-        "ar": "أول لقاء بين ترمب ورئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت يفتح ملفات غزة وإيران وسوريا.. وواشنطن تبحث مستقبل مساعداتها العسكرية لإسرائيل\n#العربية https://t.co/Nefq7kAkx7"
-      },
-      "source": {
-        "name": "@AlArabiya",
-        "url": "https://x.com/AlArabiya/status/2135614484131495959"
-      },
-      "publishedAt": "2026-12-23T05:52:25.000Z",
-      "author": "@AlArabiya",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 3000,
-      "paragraphs": {
-        "en": [
-          "أول لقاء بين ترمب ورئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت يفتح ملفات غزة وإيران وسوريا.. وواشنطن تبحث مستقبل مساعداتها العسكرية لإسرائيل\n#العربية https://t.co/Nefq7kAkx7"
-        ],
-        "ar": [
-          "أول لقاء بين ترمب ورئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت يفتح ملفات غزة وإيران وسوريا.. وواشنطن تبحث مستقبل مساعداتها العسكرية لإسرائيل\n#العربية https://t.co/Nefq7kAkx7"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2135614413700739072/img/ubI5cHFv_WBF9kBs.jpg"
-    },
-    {
-      "id": "s-2135614368973049945",
-      "category": "economy",
-      "title": {
-        "en": "📌مدير وكالة الطاقة الدولية فاتح بيرول يقول إن الصدمة التي تعرضت لها إمدادات النفط والغاز بسبب حرب إيران صنعت \"عالماً ‌جديداً للطاقة\" تعطي الدول فيه الأولوية بشكل متزايد للحصول على الإمدادات حتى لو بتكلفة ​أعلى https://t.co/O1c2Oe2TuP",
-        "ar": "📌مدير وكالة الطاقة الدولية فاتح بيرول يقول إن الصدمة التي تعرضت لها إمدادات النفط والغاز بسبب حرب إيران صنعت \"عالماً ‌جديداً للطاقة\" تعطي الدول فيه الأولوية بشكل متزايد للحصول على الإمدادات حتى لو بتكلفة ​أعلى https://t.co/O1c2Oe2TuP"
-      },
-      "summary": {
-        "en": "📌مدير وكالة الطاقة الدولية فاتح بيرول يقول إن الصدمة التي تعرضت لها إمدادات النفط والغاز بسبب حرب إيران صنعت \"عالماً ‌جديداً للطاقة\" تعطي الدول فيه الأولوية بشكل متزايد للحصول على الإمدادات حتى لو بتكلفة ​أعلى https://t.co/O1c2Oe2TuP",
-        "ar": "📌مدير وكالة الطاقة الدولية فاتح بيرول يقول إن الصدمة التي تعرضت لها إمدادات النفط والغاز بسبب حرب إيران صنعت \"عالماً ‌جديداً للطاقة\" تعطي الدول فيه الأولوية بشكل متزايد للحصول على الإمدادات حتى لو بتكلفة ​أعلى https://t.co/O1c2Oe2TuP"
-      },
-      "source": {
-        "name": "@CNBCArabia",
-        "url": "https://x.com/CNBCArabia/status/2135614368973049945"
-      },
-      "publishedAt": "2026-12-23T05:51:58.000Z",
-      "author": "@CNBCArabia",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 1,
-      "views": 1769,
-      "paragraphs": {
-        "en": [
-          "📌مدير وكالة الطاقة الدولية فاتح بيرول يقول إن الصدمة التي تعرضت لها إمدادات النفط والغاز بسبب حرب إيران صنعت \"عالماً ‌جديداً للطاقة\" تعطي الدول فيه الأولوية بشكل متزايد للحصول على الإمدادات حتى لو بتكلفة ​أعلى https://t.co/O1c2Oe2TuP"
-        ],
-        "ar": [
-          "📌مدير وكالة الطاقة الدولية فاتح بيرول يقول إن الصدمة التي تعرضت لها إمدادات النفط والغاز بسبب حرب إيران صنعت \"عالماً ‌جديداً للطاقة\" تعطي الدول فيه الأولوية بشكل متزايد للحصول على الإمدادات حتى لو بتكلفة ​أعلى https://t.co/O1c2Oe2TuP"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HaM5yYWaQAAe4HL.jpg"
-    },
-    {
-      "id": "s-2135614127670428157",
-      "category": "economy",
-      "title": {
-        "en": "📌أسهم الرقائق تحت الضغط.. واشنطن تشدد القيود وS&P تخفض تصنيف Nvidia\n\n📌6.4 تريليون دولار.. مؤسسات مالية عالمية توسع حضورها في أبوظبي\n\nهذا والمزيد في #قبل_الجرس https://t.co/csOdBTTEYy",
-        "ar": "📌أسهم الرقائق تحت الضغط.. واشنطن تشدد القيود وS&P تخفض تصنيف Nvidia\n\n📌6.4 تريليون دولار.. مؤسسات مالية عالمية توسع حضورها في أبوظبي\n\nهذا والمزيد في #قبل_الجرس https://t.co/csOdBTTEYy"
-      },
-      "summary": {
-        "en": "📌أسهم الرقائق تحت الضغط.. واشنطن تشدد القيود وS&P تخفض تصنيف Nvidia\n\n📌6.4 تريليون دولار.. مؤسسات مالية عالمية توسع حضورها في أبوظبي\n\nهذا والمزيد في #قبل_الجرس https://t.co/csOdBTTEYy",
-        "ar": "📌أسهم الرقائق تحت الضغط.. واشنطن تشدد القيود وS&P تخفض تصنيف Nvidia\n\n📌6.4 تريليون دولار.. مؤسسات مالية عالمية توسع حضورها في أبوظبي\n\nهذا والمزيد في #قبل_الجرس https://t.co/csOdBTTEYy"
-      },
-      "source": {
-        "name": "@CNBCArabia",
-        "url": "https://x.com/CNBCArabia/status/2135614127670428157"
-      },
-      "publishedAt": "2026-12-23T05:51:00.000Z",
-      "author": "@CNBCArabia",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 1202,
-      "paragraphs": {
-        "en": [
-          "📌أسهم الرقائق تحت الضغط.. واشنطن تشدد القيود وS&P تخفض تصنيف Nvidia\n\n📌6.4 تريليون دولار.. مؤسسات مالية عالمية توسع حضورها في أبوظبي\n\nهذا والمزيد في #قبل_الجرس https://t.co/csOdBTTEYy"
-        ],
-        "ar": [
-          "📌أسهم الرقائق تحت الضغط.. واشنطن تشدد القيود وS&P تخفض تصنيف Nvidia\n\n📌6.4 تريليون دولار.. مؤسسات مالية عالمية توسع حضورها في أبوظبي\n\nهذا والمزيد في #قبل_الجرس https://t.co/csOdBTTEYy"
-        ]
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2135613901827891411",
-      "category": "politics",
-      "title": {
-        "en": "Brazil to grant approval for US ambassador, US to restore Brazilian diplomat's visa https://t.co/FFOFUZnEkc",
-        "ar": "Brazil to grant approval for US ambassador, US to restore Brazilian diplomat's visa https://t.co/FFOFUZnEkc"
-      },
-      "summary": {
-        "en": "Brazil to grant approval for US ambassador, US to restore Brazilian diplomat's visa https://t.co/FFOFUZnEkc",
-        "ar": "Brazil to grant approval for US ambassador, US to restore Brazilian diplomat's visa https://t.co/FFOFUZnEkc"
-      },
-      "source": {
-        "name": "@Reuters",
-        "url": "https://x.com/Reuters/status/2135613901827891411"
-      },
-      "publishedAt": "2026-12-23T05:50:06.000Z",
-      "author": "@Reuters",
-      "isPopular": false,
-      "trending": false,
-      "likes": 2,
-      "commentsCount": 0,
-      "views": 13817,
-      "paragraphs": {
-        "en": [
-          "Brazil to grant approval for US ambassador, US to restore Brazilian diplomat's visa https://t.co/FFOFUZnEkc"
-        ],
-        "ar": [
-          "Brazil to grant approval for US ambassador, US to restore Brazilian diplomat's visa https://t.co/FFOFUZnEkc"
-        ]
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2135613751764156486",
-      "category": "economy",
-      "title": {
-        "en": "وافقت الجمعية العمومية لشركة الحفر العربية على تفويض مجلس إدارة الشركة بطرح أدوات الدين بجميع أنواعها (بما فيها الصكوك والسندات)، باستثناء أدوات الدين القابلة للتحويل إلى أسهم، طرحًا عامًا أو خاصًا، بشكل مباشر أو عن طريق تأسيس منشأة ذات غرض خاص أو أكثر.\n\nلمزيد من التفاصيل: https://t.co/p3monMnsYq",
-        "ar": "وافقت الجمعية العمومية لشركة الحفر العربية على تفويض مجلس إدارة الشركة بطرح أدوات الدين بجميع أنواعها (بما فيها الصكوك والسندات)، باستثناء أدوات الدين القابلة للتحويل إلى أسهم، طرحًا عامًا أو خاصًا، بشكل مباشر أو عن طريق تأسيس منشأة ذات غرض خاص أو أكثر.\n\nلمزيد من التفاصيل: https://t.co/p3monMnsYq"
-      },
-      "summary": {
-        "en": "وافقت الجمعية العمومية لشركة الحفر العربية على تفويض مجلس إدارة الشركة بطرح أدوات الدين بجميع أنواعها (بما فيها الصكوك والسندات)، باستثناء أدوات الدين القابلة للتحويل إلى أسهم، طرحًا عامًا أو خاصًا، بشكل مباشر أو عن طريق تأسيس منشأة ذات غرض خاص أو أكثر.\n\nلمزيد من التفاصيل: https://t.co/p3monMnsYq",
-        "ar": "وافقت الجمعية العمومية لشركة الحفر العربية على تفويض مجلس إدارة الشركة بطرح أدوات الدين بجميع أنواعها (بما فيها الصكوك والسندات)، باستثناء أدوات الدين القابلة للتحويل إلى أسهم، طرحًا عامًا أو خاصًا، بشكل مباشر أو عن طريق تأسيس منشأة ذات غرض خاص أو أكثر.\n\nلمزيد من التفاصيل: https://t.co/p3monMnsYq"
-      },
-      "source": {
-        "name": "@Argaam",
-        "url": "https://x.com/Argaam/status/2135613751764156486"
-      },
-      "publishedAt": "2026-12-23T05:49:30.000Z",
-      "author": "@Argaam",
-      "isPopular": false,
-      "trending": false,
-      "likes": 3,
-      "commentsCount": 0,
-      "views": 2631,
-      "paragraphs": {
-        "en": [
-          "وافقت الجمعية العمومية لشركة الحفر العربية على تفويض مجلس إدارة الشركة بطرح أدوات الدين بجميع أنواعها (بما فيها الصكوك والسندات)، باستثناء أدوات الدين القابلة للتحويل إلى أسهم، طرحًا عامًا أو خاصًا، بشكل مباشر أو عن طريق تأسيس منشأة ذات غرض خاص أو أكثر.\n\nلمزيد من التفاصيل: https://t.co/p3monMnsYq"
-        ],
-        "ar": [
-          "وافقت الجمعية العمومية لشركة الحفر العربية على تفويض مجلس إدارة الشركة بطرح أدوات الدين بجميع أنواعها (بما فيها الصكوك والسندات)، باستثناء أدوات الدين القابلة للتحويل إلى أسهم، طرحًا عامًا أو خاصًا، بشكل مباشر أو عن طريق تأسيس منشأة ذات غرض خاص أو أكثر.\n\nلمزيد من التفاصيل: https://t.co/p3monMnsYq"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HaM5Y9rWIAAGDsR.png"
-    },
-    {
-      "id": "s-2135613183729586322",
-      "category": "politics",
-      "title": {
-        "en": "بلومبيرغ: حزمة المساعدات العسكرية الإيطالية الجديدة لأوكرانيا تضم 12 طائرة \"يوروفايتر\" وذخائر دفاع جوي بقيمة تقارب ملياري يورو.. وأولوية التسليم للدفاع الجوي\n#العربية https://t.co/I3ix9saWfa",
-        "ar": "بلومبيرغ: حزمة المساعدات العسكرية الإيطالية الجديدة لأوكرانيا تضم 12 طائرة \"يوروفايتر\" وذخائر دفاع جوي بقيمة تقارب ملياري يورو.. وأولوية التسليم للدفاع الجوي\n#العربية https://t.co/I3ix9saWfa"
-      },
-      "summary": {
-        "en": "بلومبيرغ: حزمة المساعدات العسكرية الإيطالية الجديدة لأوكرانيا تضم 12 طائرة \"يوروفايتر\" وذخائر دفاع جوي بقيمة تقارب ملياري يورو.. وأولوية التسليم للدفاع الجوي\n#العربية https://t.co/I3ix9saWfa",
-        "ar": "بلومبيرغ: حزمة المساعدات العسكرية الإيطالية الجديدة لأوكرانيا تضم 12 طائرة \"يوروفايتر\" وذخائر دفاع جوي بقيمة تقارب ملياري يورو.. وأولوية التسليم للدفاع الجوي\n#العربية https://t.co/I3ix9saWfa"
-      },
-      "source": {
-        "name": "@AlArabiya",
-        "url": "https://x.com/AlArabiya/status/2135613183729586322"
-      },
-      "publishedAt": "2026-12-23T05:47:15.000Z",
-      "author": "@AlArabiya",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 4102,
-      "paragraphs": {
-        "en": [
-          "بلومبيرغ: حزمة المساعدات العسكرية الإيطالية الجديدة لأوكرانيا تضم 12 طائرة \"يوروفايتر\" وذخائر دفاع جوي بقيمة تقارب ملياري يورو.. وأولوية التسليم للدفاع الجوي\n#العربية https://t.co/I3ix9saWfa"
-        ],
-        "ar": [
-          "بلومبيرغ: حزمة المساعدات العسكرية الإيطالية الجديدة لأوكرانيا تضم 12 طائرة \"يوروفايتر\" وذخائر دفاع جوي بقيمة تقارب ملياري يورو.. وأولوية التسليم للدفاع الجوي\n#العربية https://t.co/I3ix9saWfa"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HaM437aXIAETE_8.jpg"
-    },
-    {
-      "id": "s-2135611620428796266",
-      "category": "tech",
-      "title": {
-        "en": "Researchers detail a campaign using 8,000+ malicious AI coding skills to deliver a Windows infostealer, with some pushed to the top of skills․sh's \"Hot\" list (JFrog Security Research)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "Researchers detail a campaign using 8,000+ malicious AI coding skills to deliver a Windows infostealer, with some pushed to the top of skills․sh's \"Hot\" list (JFrog Security Research)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "summary": {
-        "en": "Researchers detail a campaign using 8,000+ malicious AI coding skills to deliver a Windows infostealer, with some pushed to the top of skills․sh's \"Hot\" list (JFrog Security Research)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "Researchers detail a campaign using 8,000+ malicious AI coding skills to deliver a Windows infostealer, with some pushed to the top of skills․sh's \"Hot\" list (JFrog Security Research)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "source": {
-        "name": "@Techmeme",
-        "url": "https://x.com/Techmeme/status/2135611620428796266"
-      },
-      "publishedAt": "2026-12-23T05:41:02.000Z",
-      "author": "@Techmeme",
-      "isPopular": false,
-      "trending": false,
-      "likes": 2,
-      "commentsCount": 1,
-      "views": 768,
-      "paragraphs": {
-        "en": [
-          "Researchers detail a campaign using 8,000+ malicious AI coding skills to deliver a Windows infostealer, with some pushed to the top of skills․sh's \"Hot\" list (JFrog Security Research)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ],
-        "ar": [
-          "Researchers detail a campaign using 8,000+ malicious AI coding skills to deliver a Windows infostealer, with some pushed to the top of skills․sh's \"Hot\" list (JFrog Security Research)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ]
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2135611519631036643",
-      "category": "politics",
-      "title": {
-        "en": "آيزنكوت: اتفقنا مع ترمب على بدء حوار مع سوريا وليس مفاوضات بشأن اتفاق سلام أو اتفاق أمني\n\n#الحدث https://t.co/Vb3Z5DNuTe",
-        "ar": "آيزنكوت: اتفقنا مع ترمب على بدء حوار مع سوريا وليس مفاوضات بشأن اتفاق سلام أو اتفاق أمني\n\n#الحدث https://t.co/Vb3Z5DNuTe"
-      },
-      "summary": {
-        "en": "آيزنكوت: اتفقنا مع ترمب على بدء حوار مع سوريا وليس مفاوضات بشأن اتفاق سلام أو اتفاق أمني\n\n#الحدث https://t.co/Vb3Z5DNuTe",
-        "ar": "آيزنكوت: اتفقنا مع ترمب على بدء حوار مع سوريا وليس مفاوضات بشأن اتفاق سلام أو اتفاق أمني\n\n#الحدث https://t.co/Vb3Z5DNuTe"
-      },
-      "source": {
-        "name": "@AlHadath",
-        "url": "https://x.com/AlHadath/status/2135611519631036643"
-      },
-      "publishedAt": "2026-12-23T05:40:38.000Z",
-      "author": "@AlHadath",
-      "isPopular": false,
-      "trending": false,
-      "likes": 2,
-      "commentsCount": 0,
-      "views": 3732,
-      "paragraphs": {
-        "en": [
-          "آيزنكوت: اتفقنا مع ترمب على بدء حوار مع سوريا وليس مفاوضات بشأن اتفاق سلام أو اتفاق أمني\n\n#الحدث https://t.co/Vb3Z5DNuTe"
-        ],
-        "ar": [
-          "آيزنكوت: اتفقنا مع ترمب على بدء حوار مع سوريا وليس مفاوضات بشأن اتفاق سلام أو اتفاق أمني\n\n#الحدث https://t.co/Vb3Z5DNuTe"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HaM3XDaWgAA1x6Q.jpg"
-    },
-    {
-      "id": "s-2135607686062334383",
-      "category": "economy",
-      "title": {
-        "en": "وقّعت أفالون فارما مذكرة تفاهم غير ملزمة مع جينفاكس إيجيبت المصرية، لبحث توريد اللقاحات ونقل التكنولوجيا وتوطين تصنيعها في السعودية، ضمن استراتيجيتها للتوسع في المجالات الدوائية المتخصصة وذات القيمة الأعلى.\n\nوتبلغ مدة المذكرة 12 شهرًا قابلة للتمديد، دون أي التزامات مالية، فيما سيُحدد الأثر المالي المحتمل عند إبرام اتفاقيات نهائية، إن وجدت.\n\nلمزيد من التفاصيل: https://t.co/1RbvpJKKaI",
-        "ar": "وقّعت أفالون فارما مذكرة تفاهم غير ملزمة مع جينفاكس إيجيبت المصرية، لبحث توريد اللقاحات ونقل التكنولوجيا وتوطين تصنيعها في السعودية، ضمن استراتيجيتها للتوسع في المجالات الدوائية المتخصصة وذات القيمة الأعلى.\n\nوتبلغ مدة المذكرة 12 شهرًا قابلة للتمديد، دون أي التزامات مالية، فيما سيُحدد الأثر المالي المحتمل عند إبرام اتفاقيات نهائية، إن وجدت.\n\nلمزيد من التفاصيل: https://t.co/1RbvpJKKaI"
-      },
-      "summary": {
-        "en": "وقّعت أفالون فارما مذكرة تفاهم غير ملزمة مع جينفاكس إيجيبت المصرية، لبحث توريد اللقاحات ونقل التكنولوجيا وتوطين تصنيعها في السعودية، ضمن استراتيجيتها للتوسع في المجالات الدوائية المتخصصة وذات القيمة الأعلى.\n\nوتبلغ مدة المذكرة 12 شهرًا قابلة للتمديد، دون أي التزامات مالية، فيما سيُحدد الأثر المالي المحتمل عند إبرام اتفاقيات نهائية، إن وجدت.\n\nلمزيد من التفاصيل: https://t.co/1RbvpJKKaI",
-        "ar": "وقّعت أفالون فارما مذكرة تفاهم غير ملزمة مع جينفاكس إيجيبت المصرية، لبحث توريد اللقاحات ونقل التكنولوجيا وتوطين تصنيعها في السعودية، ضمن استراتيجيتها للتوسع في المجالات الدوائية المتخصصة وذات القيمة الأعلى.\n\nوتبلغ مدة المذكرة 12 شهرًا قابلة للتمديد، دون أي التزامات مالية، فيما سيُحدد الأثر المالي المحتمل عند إبرام اتفاقيات نهائية، إن وجدت.\n\nلمزيد من التفاصيل: https://t.co/1RbvpJKKaI"
-      },
-      "source": {
-        "name": "@Argaam",
-        "url": "https://x.com/Argaam/status/2135607686062334383"
-      },
-      "publishedAt": "2026-12-23T05:25:24.000Z",
-      "author": "@Argaam",
-      "isPopular": false,
-      "trending": false,
-      "likes": 2,
-      "commentsCount": 0,
-      "views": 4139,
-      "paragraphs": {
-        "en": [
-          "وقّعت أفالون فارما مذكرة تفاهم غير ملزمة مع جينفاكس إيجيبت المصرية، لبحث توريد اللقاحات ونقل التكنولوجيا وتوطين تصنيعها في السعودية، ضمن استراتيجيتها للتوسع في المجالات الدوائية المتخصصة وذات القيمة الأعلى.\n\nوتبلغ مدة المذكرة 12 شهرًا قابلة للتمديد، دون أي التزامات مالية، فيما سيُحدد الأثر المالي المحتمل عند إبرام اتفاقيات نهائية، إن وجدت.\n\nلمزيد من التفاصيل: https://t.co/1RbvpJKKaI"
-        ],
-        "ar": [
-          "وقّعت أفالون فارما مذكرة تفاهم غير ملزمة مع جينفاكس إيجيبت المصرية، لبحث توريد اللقاحات ونقل التكنولوجيا وتوطين تصنيعها في السعودية، ضمن استراتيجيتها للتوسع في المجالات الدوائية المتخصصة وذات القيمة الأعلى.\n\nوتبلغ مدة المذكرة 12 شهرًا قابلة للتمديد، دون أي التزامات مالية، فيما سيُحدد الأثر المالي المحتمل عند إبرام اتفاقيات نهائية، إن وجدت.\n\nلمزيد من التفاصيل: https://t.co/1RbvpJKKaI"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HaMz30cXgAAhMwx.png"
-    },
-    {
-      "id": "s-2135599009817616649",
-      "category": "tech",
-      "title": {
-        "en": "Ivanti takes its entire cloud-hosted IT Service Management (ITSM) platform offline after an AI-powered attack gives hackers access to customers' IT credentials (@carlypage_ / The Register)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "Ivanti takes its entire cloud-hosted IT Service Management (ITSM) platform offline after an AI-powered attack gives hackers access to customers' IT credentials (@carlypage_ / The Register)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "summary": {
-        "en": "Ivanti takes its entire cloud-hosted IT Service Management (ITSM) platform offline after an AI-powered attack gives hackers access to customers' IT credentials (@carlypage_ / The Register)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "Ivanti takes its entire cloud-hosted IT Service Management (ITSM) platform offline after an AI-powered attack gives hackers access to customers' IT credentials (@carlypage_ / The Register)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "source": {
-        "name": "@Techmeme",
-        "url": "https://x.com/Techmeme/status/2135599009817616649"
-      },
-      "publishedAt": "2026-12-23T04:50:56.000Z",
-      "author": "@Techmeme",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 1,
-      "views": 1422,
-      "paragraphs": {
-        "en": [
-          "Ivanti takes its entire cloud-hosted IT Service Management (ITSM) platform offline after an AI-powered attack gives hackers access to customers' IT credentials (@carlypage_ / The Register)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ],
-        "ar": [
-          "Ivanti takes its entire cloud-hosted IT Service Management (ITSM) platform offline after an AI-powered attack gives hackers access to customers' IT credentials (@carlypage_ / The Register)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ]
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2135593534384185671",
-      "category": "tech",
-      "title": {
-        "en": "🔥 جوي تفعلها وتشعل المنافسة !\n\nباقات تجوال بأسعار متوسطة وتغطي حاليا أكثر من 60 دولة حول العالم 🌍\n\nأمثلة على الأسعار :\n\n🇹🇷 تركيا :\n\n* 4 جيجابايت – 3 أيام: 53 ريال.\n* 6 جيجابايت – 7 أيام: 87 ريال.\n* 11 جيجابايت – 15 يومًا: 168 ريال.\n\n🇦🇪 الإمارات :\n\n* 4 جيجابايت – 3 أيام: 58 ريال.\n* 6 جيجابايت – 7 أيام: 91 ريال.\n* 11 جيجابايت – 15 يومًا: 175 ريال.\n\n🇪🇬 مصر  :\n\n* 4 جيجابايت – 3 أيام: 67 ريال.\n* 6 جيجابايت – 7 أيام: 111 ريال.\n* 11 جيجابايت – 15 يومًا: 211 ريال.\n\nالسعر السابق كان : 1 قيقا بـ 100 ريال !!!\n\nبالنسبة لي ؛ إشتريت شريحة إنترنت مفتوح ومشاركة وبدون إستخدام عادل مع تأمين سفر من برج @useburj بسعر 75 ريال ( الكود majed ) والإستخدام راح أخليه لمعظم التطبيقات أما أبشر ونفاذ وباقي التطبيقات المالية اللي تطلب شريحة سعودية للدخول فراح أجرب خدمة الدفع مقابل الاستخدام من جوي وكذلك موبايلي وأشوف هل راح تناسبني أو  تكون مكلفة وبعدها راح أقرر هل أشتري الباقة الجديدة من جوي أو لا وأعتقد إن المنافسة راح تكون حامية الوطيس لتقديم منتجات وخدمات التجوال بين STC وموبايلي وزين وغيرهم.\n\nملاحظة : أتمنى تمديد فترات صلاحية الباقات لتكون أكثر ملاءمة للمسافرين ( خلينا تقول إن الـ 4 قيقا مناسبة لكن سالفة الـ 3 أيام ما توكل عيش ) ومتأكد إن الشركة اللي راح تبادر في تقديم هذه الميزة راح تكسب ثقة الكثيرين وتفوز بالسبق.\n\nأي شركة تتوقع تسويها ؟\nوهل أسعار جوي سفر تمشي الحال ؟",
-        "ar": "🔥 جوي تفعلها وتشعل المنافسة !\n\nباقات تجوال بأسعار متوسطة وتغطي حاليا أكثر من 60 دولة حول العالم 🌍\n\nأمثلة على الأسعار :\n\n🇹🇷 تركيا :\n\n* 4 جيجابايت – 3 أيام: 53 ريال.\n* 6 جيجابايت – 7 أيام: 87 ريال.\n* 11 جيجابايت – 15 يومًا: 168 ريال.\n\n🇦🇪 الإمارات :\n\n* 4 جيجابايت – 3 أيام: 58 ريال.\n* 6 جيجابايت – 7 أيام: 91 ريال.\n* 11 جيجابايت – 15 يومًا: 175 ريال.\n\n🇪🇬 مصر  :\n\n* 4 جيجابايت – 3 أيام: 67 ريال.\n* 6 جيجابايت – 7 أيام: 111 ريال.\n* 11 جيجابايت – 15 يومًا: 211 ريال.\n\nالسعر السابق كان : 1 قيقا بـ 100 ريال !!!\n\nبالنسبة لي ؛ إشتريت شريحة إنترنت مفتوح ومشاركة وبدون إستخدام عادل مع تأمين سفر من برج @useburj بسعر 75 ريال ( الكود majed ) والإستخدام راح أخليه لمعظم التطبيقات أما أبشر ونفاذ وباقي التطبيقات المالية اللي تطلب شريحة سعودية للدخول فراح أجرب خدمة الدفع مقابل الاستخدام من جوي وكذلك موبايلي وأشوف هل راح تناسبني أو  تكون مكلفة وبعدها راح أقرر هل أشتري الباقة الجديدة من جوي أو لا وأعتقد إن المنافسة راح تكون حامية الوطيس لتقديم منتجات وخدمات التجوال بين STC وموبايلي وزين وغيرهم.\n\nملاحظة : أتمنى تمديد فترات صلاحية الباقات لتكون أكثر ملاءمة للمسافرين ( خلينا تقول إن الـ 4 قيقا مناسبة لكن سالفة الـ 3 أيام ما توكل عيش ) ومتأكد إن الشركة اللي راح تبادر في تقديم هذه الميزة راح تكسب ثقة الكثيرين وتفوز بالسبق.\n\nأي شركة تتوقع تسويها ؟\nوهل أسعار جوي سفر تمشي الحال ؟"
-      },
-      "summary": {
-        "en": "🔥 جوي تفعلها وتشعل المنافسة !\n\nباقات تجوال بأسعار متوسطة وتغطي حاليا أكثر من 60 دولة حول العالم 🌍\n\nأمثلة على الأسعار :\n\n🇹🇷 تركيا :\n\n* 4 جيجابايت – 3 أيام: 53 ريال.\n* 6 جيجابايت – 7 أيام: 87 ريال.\n* 11 جيجابايت – 15 يومًا: 168 ريال.\n\n🇦🇪 الإمارات :\n\n* 4 جيجابايت – 3 أيام: 58 ريال.\n* 6 جيجابايت – 7 أيام: 91 ريال.\n* 11 جيجابايت – 15 يومًا: 175 ريال.\n\n🇪🇬 مصر  :\n\n* 4 جيجابايت – 3 أيام: 67 ريال.\n* 6 جيجابايت – 7 أيام: 111 ريال.\n* 11 جيجابايت – 15 يومًا: 211 ريال.\n\nالسعر السابق كان : 1 قيقا بـ 100 ريال !!!\n\nبالنسبة لي ؛ إشتريت شريحة إنترنت مفتوح ومشاركة وبدون إستخدام عادل مع تأمين سفر من برج @useburj بسعر 75 ريال ( الكود majed ) والإستخدام راح أخليه لمعظم التطبيقات أما أبشر ونفاذ وباقي التطبيقات المالية اللي تطلب شريحة سعودية للدخول فراح أجرب خدمة الدفع مقابل الاستخدام من جوي وكذلك موبايلي وأشوف هل راح تناسبني أو  تكون مكلفة وبعدها راح أقرر هل أشتري الباقة الجديدة من جوي أو لا وأعتقد إن المنافسة راح تكون حامية الوطيس لتقديم منتجات وخدمات التجوال بين STC وموبايلي وزين وغيرهم.\n\nملاحظة : أتمنى تمديد فترات صلاحية الباقات لتكون أكثر ملاءمة للمسافرين ( خلينا تقول إن الـ 4 قيقا مناسبة لكن سالفة الـ 3 أيام ما توكل عيش ) ومتأكد إن الشركة اللي راح تبادر في تقديم هذه الميزة راح تكسب ثقة الكثيرين وتفوز بالسبق.\n\nأي شركة تتوقع تسويها ؟\nوهل أسعار جوي سفر تمشي الحال ؟",
-        "ar": "🔥 جوي تفعلها وتشعل المنافسة !\n\nباقات تجوال بأسعار متوسطة وتغطي حاليا أكثر من 60 دولة حول العالم 🌍\n\nأمثلة على الأسعار :\n\n🇹🇷 تركيا :\n\n* 4 جيجابايت – 3 أيام: 53 ريال.\n* 6 جيجابايت – 7 أيام: 87 ريال.\n* 11 جيجابايت – 15 يومًا: 168 ريال.\n\n🇦🇪 الإمارات :\n\n* 4 جيجابايت – 3 أيام: 58 ريال.\n* 6 جيجابايت – 7 أيام: 91 ريال.\n* 11 جيجابايت – 15 يومًا: 175 ريال.\n\n🇪🇬 مصر  :\n\n* 4 جيجابايت – 3 أيام: 67 ريال.\n* 6 جيجابايت – 7 أيام: 111 ريال.\n* 11 جيجابايت – 15 يومًا: 211 ريال.\n\nالسعر السابق كان : 1 قيقا بـ 100 ريال !!!\n\nبالنسبة لي ؛ إشتريت شريحة إنترنت مفتوح ومشاركة وبدون إستخدام عادل مع تأمين سفر من برج @useburj بسعر 75 ريال ( الكود majed ) والإستخدام راح أخليه لمعظم التطبيقات أما أبشر ونفاذ وباقي التطبيقات المالية اللي تطلب شريحة سعودية للدخول فراح أجرب خدمة الدفع مقابل الاستخدام من جوي وكذلك موبايلي وأشوف هل راح تناسبني أو  تكون مكلفة وبعدها راح أقرر هل أشتري الباقة الجديدة من جوي أو لا وأعتقد إن المنافسة راح تكون حامية الوطيس لتقديم منتجات وخدمات التجوال بين STC وموبايلي وزين وغيرهم.\n\nملاحظة : أتمنى تمديد فترات صلاحية الباقات لتكون أكثر ملاءمة للمسافرين ( خلينا تقول إن الـ 4 قيقا مناسبة لكن سالفة الـ 3 أيام ما توكل عيش ) ومتأكد إن الشركة اللي راح تبادر في تقديم هذه الميزة راح تكسب ثقة الكثيرين وتفوز بالسبق.\n\nأي شركة تتوقع تسويها ؟\nوهل أسعار جوي سفر تمشي الحال ؟"
-      },
-      "source": {
-        "name": "@MajedAlFahad",
-        "url": "https://x.com/MajedAlFahad/status/2135593534384185671"
-      },
-      "publishedAt": "2026-12-23T04:29:10.000Z",
-      "author": "@MajedAlFahad",
-      "isPopular": false,
-      "trending": false,
-      "likes": 17,
-      "commentsCount": 7,
-      "views": 8129,
-      "paragraphs": {
-        "en": [
-          "🔥 جوي تفعلها وتشعل المنافسة !\n\nباقات تجوال بأسعار متوسطة وتغطي حاليا أكثر من 60 دولة حول العالم 🌍\n\nأمثلة على الأسعار :\n\n🇹🇷 تركيا :\n\n* 4 جيجابايت – 3 أيام: 53 ريال.\n* 6 جيجابايت – 7 أيام: 87 ريال.\n* 11 جيجابايت – 15 يومًا: 168 ريال.\n\n🇦🇪 الإمارات :\n\n* 4 جيجابايت – 3 أيام: 58 ريال.\n* 6 جيجابايت – 7 أيام: 91 ريال.\n* 11 جيجابايت – 15 يومًا: 175 ريال.\n\n🇪🇬 مصر  :\n\n* 4 جيجابايت – 3 أيام: 67 ريال.\n* 6 جيجابايت – 7 أيام: 111 ريال.\n* 11 جيجابايت – 15 يومًا: 211 ريال.\n\nالسعر السابق كان : 1 قيقا بـ 100 ريال !!!\n\nبالنسبة لي ؛ إشتريت شريحة إنترنت مفتوح ومشاركة وبدون إستخدام عادل مع تأمين سفر من برج @useburj بسعر 75 ريال ( الكود majed ) والإستخدام راح أخليه لمعظم التطبيقات أما أبشر ونفاذ وباقي التطبيقات المالية اللي تطلب شريحة سعودية للدخول فراح أجرب خدمة الدفع مقابل الاستخدام من جوي وكذلك موبايلي وأشوف هل راح تناسبني أو  تكون مكلفة وبعدها راح أقرر هل أشتري الباقة الجديدة من جوي أو لا وأعتقد إن المنافسة راح تكون حامية الوطيس لتقديم منتجات وخدمات التجوال بين STC وموبايلي وزين وغيرهم.\n\nملاحظة : أتمنى تمديد فترات صلاحية الباقات لتكون أكثر ملاءمة للمسافرين ( خلينا تقول إن الـ 4 قيقا مناسبة لكن سالفة الـ 3 أيام ما توكل عيش ) ومتأكد إن الشركة اللي راح تبادر في تقديم هذه الميزة راح تكسب ثقة الكثيرين وتفوز بالسبق.\n\nأي شركة تتوقع تسويها ؟\nوهل أسعار جوي سفر تمشي الحال ؟"
-        ],
-        "ar": [
-          "🔥 جوي تفعلها وتشعل المنافسة !\n\nباقات تجوال بأسعار متوسطة وتغطي حاليا أكثر من 60 دولة حول العالم 🌍\n\nأمثلة على الأسعار :\n\n🇹🇷 تركيا :\n\n* 4 جيجابايت – 3 أيام: 53 ريال.\n* 6 جيجابايت – 7 أيام: 87 ريال.\n* 11 جيجابايت – 15 يومًا: 168 ريال.\n\n🇦🇪 الإمارات :\n\n* 4 جيجابايت – 3 أيام: 58 ريال.\n* 6 جيجابايت – 7 أيام: 91 ريال.\n* 11 جيجابايت – 15 يومًا: 175 ريال.\n\n🇪🇬 مصر  :\n\n* 4 جيجابايت – 3 أيام: 67 ريال.\n* 6 جيجابايت – 7 أيام: 111 ريال.\n* 11 جيجابايت – 15 يومًا: 211 ريال.\n\nالسعر السابق كان : 1 قيقا بـ 100 ريال !!!\n\nبالنسبة لي ؛ إشتريت شريحة إنترنت مفتوح ومشاركة وبدون إستخدام عادل مع تأمين سفر من برج @useburj بسعر 75 ريال ( الكود majed ) والإستخدام راح أخليه لمعظم التطبيقات أما أبشر ونفاذ وباقي التطبيقات المالية اللي تطلب شريحة سعودية للدخول فراح أجرب خدمة الدفع مقابل الاستخدام من جوي وكذلك موبايلي وأشوف هل راح تناسبني أو  تكون مكلفة وبعدها راح أقرر هل أشتري الباقة الجديدة من جوي أو لا وأعتقد إن المنافسة راح تكون حامية الوطيس لتقديم منتجات وخدمات التجوال بين STC وموبايلي وزين وغيرهم.\n\nملاحظة : أتمنى تمديد فترات صلاحية الباقات لتكون أكثر ملاءمة للمسافرين ( خلينا تقول إن الـ 4 قيقا مناسبة لكن سالفة الـ 3 أيام ما توكل عيش ) ومتأكد إن الشركة اللي راح تبادر في تقديم هذه الميزة راح تكسب ثقة الكثيرين وتفوز بالسبق.\n\nأي شركة تتوقع تسويها ؟\nوهل أسعار جوي سفر تمشي الحال ؟"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HaMm_6XXIAAwsod.jpg"
-    },
-    {
-      "id": "s-2135588830220878188",
-      "category": "sports",
-      "title": {
-        "en": "❤️🖤 Vini Jr: “My biggest dream of all is to return to Flamengo and bring joy to the fans who helped me to get this point”.\n\n“I love Flamengo”, told AB Talks. https://t.co/oPnMg25ExP",
-        "ar": "❤️🖤 Vini Jr: “My biggest dream of all is to return to Flamengo and bring joy to the fans who helped me to get this point”.\n\n“I love Flamengo”, told AB Talks. https://t.co/oPnMg25ExP"
-      },
-      "summary": {
-        "en": "❤️🖤 Vini Jr: “My biggest dream of all is to return to Flamengo and bring joy to the fans who helped me to get this point”.\n\n“I love Flamengo”, told AB Talks. https://t.co/oPnMg25ExP",
-        "ar": "❤️🖤 Vini Jr: “My biggest dream of all is to return to Flamengo and bring joy to the fans who helped me to get this point”.\n\n“I love Flamengo”, told AB Talks. https://t.co/oPnMg25ExP"
-      },
-      "source": {
-        "name": "@FabrizioRomano",
-        "url": "https://x.com/FabrizioRomano/status/2135588830220878188"
-      },
-      "publishedAt": "2026-12-23T04:10:29.000Z",
-      "author": "@FabrizioRomano",
-      "isPopular": false,
-      "trending": false,
-      "likes": 5463,
-      "commentsCount": 118,
-      "views": 467358,
-      "paragraphs": {
-        "en": [
-          "❤️🖤 Vini Jr: “My biggest dream of all is to return to Flamengo and bring joy to the fans who helped me to get this point”.\n\n“I love Flamengo”, told AB Talks. https://t.co/oPnMg25ExP"
-        ],
-        "ar": [
-          "❤️🖤 Vini Jr: “My biggest dream of all is to return to Flamengo and bring joy to the fans who helped me to get this point”.\n\n“I love Flamengo”, told AB Talks. https://t.co/oPnMg25ExP"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HaMit_gXgAA5zHF.jpg"
-    },
-    {
-      "id": "s-2135586198861324601",
-      "category": "saudi",
-      "title": {
-        "en": "#الأرصاد: توقعات رياح نشطة على مكة المكرمة والمدينة المنورة والأجزاء الساحلية من تبوك. وتكون الضباب على جازان، عسير، الباحة والأجزاء الساحلية الجنوبية لمكة المكرمة.\n#واس https://t.co/YogT1JDUtP",
-        "ar": "#الأرصاد: توقعات رياح نشطة على مكة المكرمة والمدينة المنورة والأجزاء الساحلية من تبوك. وتكون الضباب على جازان، عسير، الباحة والأجزاء الساحلية الجنوبية لمكة المكرمة.\n#واس https://t.co/YogT1JDUtP"
-      },
-      "summary": {
-        "en": "#الأرصاد: توقعات رياح نشطة على مكة المكرمة والمدينة المنورة والأجزاء الساحلية من تبوك. وتكون الضباب على جازان، عسير، الباحة والأجزاء الساحلية الجنوبية لمكة المكرمة.\n#واس https://t.co/YogT1JDUtP",
-        "ar": "#الأرصاد: توقعات رياح نشطة على مكة المكرمة والمدينة المنورة والأجزاء الساحلية من تبوك. وتكون الضباب على جازان، عسير، الباحة والأجزاء الساحلية الجنوبية لمكة المكرمة.\n#واس https://t.co/YogT1JDUtP"
-      },
-      "source": {
-        "name": "@SPAregions",
-        "url": "https://x.com/SPAregions/status/2135586198861324601"
-      },
-      "publishedAt": "2026-12-23T04:00:01.000Z",
-      "author": "@SPAregions",
-      "isPopular": false,
-      "trending": false,
-      "likes": 19,
-      "commentsCount": 1,
-      "views": 21396,
-      "paragraphs": {
-        "en": [
-          "#الأرصاد: توقعات رياح نشطة على مكة المكرمة والمدينة المنورة والأجزاء الساحلية من تبوك. وتكون الضباب على جازان، عسير، الباحة والأجزاء الساحلية الجنوبية لمكة المكرمة.\n#واس https://t.co/YogT1JDUtP"
-        ],
-        "ar": [
-          "#الأرصاد: توقعات رياح نشطة على مكة المكرمة والمدينة المنورة والأجزاء الساحلية من تبوك. وتكون الضباب على جازان، عسير، الباحة والأجزاء الساحلية الجنوبية لمكة المكرمة.\n#واس https://t.co/YogT1JDUtP"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HaMcFKvWIAAn4tx.jpg"
-    },
-    {
-      "id": "s-2135573924322881972",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨🚨🚨— التايمز :\n\nسيحاول مانشستر يونايتد بيع جوشوا زيركزي وليساندرو مارتينيز ونصير مزراوي وهاري أماس وأماد ديالو!!😱❌ https://t.co/7FgJFmEz0m",
-        "ar": "🚨🚨🚨🚨🚨— التايمز :\n\nسيحاول مانشستر يونايتد بيع جوشوا زيركزي وليساندرو مارتينيز ونصير مزراوي وهاري أماس وأماد ديالو!!😱❌ https://t.co/7FgJFmEz0m"
-      },
-      "summary": {
-        "en": "🚨🚨🚨🚨🚨— التايمز :\n\nسيحاول مانشستر يونايتد بيع جوشوا زيركزي وليساندرو مارتينيز ونصير مزراوي وهاري أماس وأماد ديالو!!😱❌ https://t.co/7FgJFmEz0m",
-        "ar": "🚨🚨🚨🚨🚨— التايمز :\n\nسيحاول مانشستر يونايتد بيع جوشوا زيركزي وليساندرو مارتينيز ونصير مزراوي وهاري أماس وأماد ديالو!!😱❌ https://t.co/7FgJFmEz0m"
-      },
-      "source": {
-        "name": "@1SMi_",
-        "url": "https://x.com/1SMi_/status/2135573924322881972"
-      },
-      "publishedAt": "2026-12-23T03:11:15.000Z",
-      "author": "@1SMi_",
-      "isPopular": false,
-      "trending": false,
-      "likes": 51,
-      "commentsCount": 13,
-      "views": 21213,
-      "paragraphs": {
-        "en": [
-          "🚨🚨🚨🚨🚨— التايمز :\n\nسيحاول مانشستر يونايتد بيع جوشوا زيركزي وليساندرو مارتينيز ونصير مزراوي وهاري أماس وأماد ديالو!!😱❌ https://t.co/7FgJFmEz0m"
-        ],
-        "ar": [
-          "🚨🚨🚨🚨🚨— التايمز :\n\nسيحاول مانشستر يونايتد بيع جوشوا زيركزي وليساندرو مارتينيز ونصير مزراوي وهاري أماس وأماد ديالو!!😱❌ https://t.co/7FgJFmEz0m"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HaMVKVvaMAAnuM-.jpg"
-    },
-    {
-      "id": "s-2135572371918455140",
-      "category": "forwife",
-      "title": {
-        "en": "强扭的熊不甜🐻 https://t.co/YNh2cgEvka",
-        "ar": "强扭的熊不甜🐻 https://t.co/YNh2cgEvka"
-      },
-      "summary": {
-        "en": "强扭的熊不甜🐻 https://t.co/YNh2cgEvka",
-        "ar": "强扭的熊不甜🐻 https://t.co/YNh2cgEvka"
-      },
-      "source": {
-        "name": "@zzpsr",
-        "url": "https://x.com/zzpsr/status/2135572371918455140"
-      },
-      "publishedAt": "2026-12-23T03:05:05.000Z",
-      "author": "@zzpsr",
-      "isPopular": false,
-      "trending": false,
-      "likes": 53,
-      "commentsCount": 2,
-      "views": 1181,
-      "paragraphs": {
-        "en": [
-          "强扭的熊不甜🐻 https://t.co/YNh2cgEvka"
-        ],
-        "ar": [
-          "强扭的熊不甜🐻 https://t.co/YNh2cgEvka"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2135572160852717568/img/Qwy7EM_HxIe8rUJq.jpg"
-    },
-    {
-      "id": "s-2135535037777088755",
-      "category": "ai",
-      "title": {
-        "en": "Most of Amazon Ergo's ReLU² activations are exactly zero; why load weights just to multiply them by zero?\n\nSkipping those loads in vLLM can speed up decode by up to 16% on Hopper and Blackwell.\n\nRead about it: https://t.co/BTMwCyw7uX",
-        "ar": "Most of Amazon Ergo's ReLU² activations are exactly zero; why load weights just to multiply them by zero?\n\nSkipping those loads in vLLM can speed up decode by up to 16% on Hopper and Blackwell.\n\nRead about it: https://t.co/BTMwCyw7uX"
-      },
-      "summary": {
-        "en": "Most of Amazon Ergo's ReLU² activations are exactly zero; why load weights just to multiply them by zero?\n\nSkipping those loads in vLLM can speed up decode by up to 16% on Hopper and Blackwell.\n\nRead about it: https://t.co/BTMwCyw7uX",
-        "ar": "Most of Amazon Ergo's ReLU² activations are exactly zero; why load weights just to multiply them by zero?\n\nSkipping those loads in vLLM can speed up decode by up to 16% on Hopper and Blackwell.\n\nRead about it: https://t.co/BTMwCyw7uX"
-      },
-      "source": {
-        "name": "@vllm_project",
-        "url": "https://x.com/vllm_project/status/2135535037777088755"
-      },
-      "publishedAt": "2026-12-23T00:36:43.000Z",
-      "author": "@vllm_project",
-      "isPopular": false,
-      "trending": false,
-      "likes": 82,
-      "commentsCount": 9,
-      "views": 6942,
-      "paragraphs": {
-        "en": [
-          "Most of Amazon Ergo's ReLU² activations are exactly zero; why load weights just to multiply them by zero?\n\nSkipping those loads in vLLM can speed up decode by up to 16% on Hopper and Blackwell.\n\nRead about it: https://t.co/BTMwCyw7uX"
-        ],
-        "ar": [
-          "Most of Amazon Ergo's ReLU² activations are exactly zero; why load weights just to multiply them by zero?\n\nSkipping those loads in vLLM can speed up decode by up to 16% on Hopper and Blackwell.\n\nRead about it: https://t.co/BTMwCyw7uX"
-        ]
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2135527413450957077",
-      "category": "gold",
-      "title": {
-        "en": "Gold below $3,600. Silver under pressure. Both metals are down for a third session as investors await Wednesday’s PCE inflation report.\n\nRead the PM report: https://t.co/1KYmtxemEj\n\n#Gold #Silver https://t.co/kd37fUV3Hq",
-        "ar": "Gold below $3,600. Silver under pressure. Both metals are down for a third session as investors await Wednesday’s PCE inflation report.\n\nRead the PM report: https://t.co/1KYmtxemEj\n\n#Gold #Silver https://t.co/kd37fUV3Hq"
-      },
-      "summary": {
-        "en": "Gold below $3,600. Silver under pressure. Both metals are down for a third session as investors await Wednesday’s PCE inflation report.\n\nRead the PM report: https://t.co/1KYmtxemEj\n\n#Gold #Silver https://t.co/kd37fUV3Hq",
-        "ar": "Gold below $3,600. Silver under pressure. Both metals are down for a third session as investors await Wednesday’s PCE inflation report.\n\nRead the PM report: https://t.co/1KYmtxemEj\n\n#Gold #Silver https://t.co/kd37fUV3Hq"
-      },
-      "source": {
-        "name": "@KitcoNewsNOW",
-        "url": "https://x.com/KitcoNewsNOW/status/2135527413450957077"
-      },
-      "publishedAt": "2026-12-23T00:06:26.000Z",
-      "author": "@KitcoNewsNOW",
-      "isPopular": false,
-      "trending": false,
-      "likes": 4,
-      "commentsCount": 6,
-      "views": 2075,
-      "paragraphs": {
-        "en": [
-          "Gold below $3,600. Silver under pressure. Both metals are down for a third session as investors await Wednesday’s PCE inflation report.\n\nRead the PM report: https://t.co/1KYmtxemEj\n\n#Gold #Silver https://t.co/kd37fUV3Hq"
-        ],
-        "ar": [
-          "Gold below $3,600. Silver under pressure. Both metals are down for a third session as investors await Wednesday’s PCE inflation report.\n\nRead the PM report: https://t.co/1KYmtxemEj\n\n#Gold #Silver https://t.co/kd37fUV3Hq"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HaLq2UfX0AAKNya.jpg"
-    },
-    {
-      "id": "s-2135524006459494651",
-      "category": "saudi",
-      "title": {
-        "en": "رسميًا..\n\nيمكن للمواطنين والمقيمين طلب لوحة مركبة بأرقام وحروف من اختيارهم عبر منصة أبشر.\n\n- https://t.co/kLqCPJntJ9",
-        "ar": "رسميًا..\n\nيمكن للمواطنين والمقيمين طلب لوحة مركبة بأرقام وحروف من اختيارهم عبر منصة أبشر.\n\n- https://t.co/kLqCPJntJ9"
-      },
-      "summary": {
-        "en": "رسميًا..\n\nيمكن للمواطنين والمقيمين طلب لوحة مركبة بأرقام وحروف من اختيارهم عبر منصة أبشر.\n\n- https://t.co/kLqCPJntJ9",
-        "ar": "رسميًا..\n\nيمكن للمواطنين والمقيمين طلب لوحة مركبة بأرقام وحروف من اختيارهم عبر منصة أبشر.\n\n- https://t.co/kLqCPJntJ9"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2135524006459494651"
-      },
-      "publishedAt": "2026-12-22T23:52:53.000Z",
-      "author": "@SaudiNews50",
-      "isPopular": false,
-      "trending": false,
-      "likes": 3261,
-      "commentsCount": 142,
-      "views": 659815,
-      "paragraphs": {
-        "en": [
-          "رسميًا..\n\nيمكن للمواطنين والمقيمين طلب لوحة مركبة بأرقام وحروف من اختيارهم عبر منصة أبشر.\n\n- https://t.co/kLqCPJntJ9"
-        ],
-        "ar": [
-          "رسميًا..\n\nيمكن للمواطنين والمقيمين طلب لوحة مركبة بأرقام وحروف من اختيارهم عبر منصة أبشر.\n\n- https://t.co/kLqCPJntJ9"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HaLS_h9WwAA23eB.jpg"
-    },
-    {
-      "id": "s-2135508048609521787",
-      "category": "ai",
-      "title": {
-        "en": "🎉 Day-0 support for @ZyphraAI’s ZONOS3-Small in vLLM-Omni!\n\nThe last train now leaves at ten instead of nine. Transcribe the old announcement, change one word and generate the new recording. The same model handles both speech recognition and synthesis. https://t.co/6dtJeKpL4N https://t.co/nGfgjD9Hkn",
-        "ar": "🎉 Day-0 support for @ZyphraAI’s ZONOS3-Small in vLLM-Omni!\n\nThe last train now leaves at ten instead of nine. Transcribe the old announcement, change one word and generate the new recording. The same model handles both speech recognition and synthesis. https://t.co/6dtJeKpL4N https://t.co/nGfgjD9Hkn"
-      },
-      "summary": {
-        "en": "🎉 Day-0 support for @ZyphraAI’s ZONOS3-Small in vLLM-Omni!\n\nThe last train now leaves at ten instead of nine. Transcribe the old announcement, change one word and generate the new recording. The same model handles both speech recognition and synthesis. https://t.co/6dtJeKpL4N https://t.co/nGfgjD9Hkn",
-        "ar": "🎉 Day-0 support for @ZyphraAI’s ZONOS3-Small in vLLM-Omni!\n\nThe last train now leaves at ten instead of nine. Transcribe the old announcement, change one word and generate the new recording. The same model handles both speech recognition and synthesis. https://t.co/6dtJeKpL4N https://t.co/nGfgjD9Hkn"
-      },
-      "source": {
-        "name": "@vllm_project",
-        "url": "https://x.com/vllm_project/status/2135508048609521787"
-      },
-      "publishedAt": "2026-12-22T22:49:29.000Z",
-      "author": "@vllm_project",
-      "isPopular": false,
-      "trending": false,
-      "likes": 30,
-      "commentsCount": 4,
-      "views": 2969,
-      "paragraphs": {
-        "en": [
-          "🎉 Day-0 support for @ZyphraAI’s ZONOS3-Small in vLLM-Omni!\n\nThe last train now leaves at ten instead of nine. Transcribe the old announcement, change one word and generate the new recording. The same model handles both speech recognition and synthesis. https://t.co/6dtJeKpL4N https://t.co/nGfgjD9Hkn"
-        ],
-        "ar": [
-          "🎉 Day-0 support for @ZyphraAI’s ZONOS3-Small in vLLM-Omni!\n\nThe last train now leaves at ten instead of nine. Transcribe the old announcement, change one word and generate the new recording. The same model handles both speech recognition and synthesis. https://t.co/6dtJeKpL4N https://t.co/nGfgjD9Hkn"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2135508029818961920/img/MYUtT0nWyu5CAqIa.jpg"
-    },
-    {
-      "id": "s-2135500560610607524",
-      "category": "saudi",
-      "title": {
-        "en": "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/aVy8WnUnZc",
-        "ar": "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/aVy8WnUnZc"
-      },
-      "summary": {
-        "en": "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/aVy8WnUnZc",
-        "ar": "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/aVy8WnUnZc"
-      },
-      "source": {
-        "name": "@CJFCSpox",
-        "url": "https://x.com/CJFCSpox/status/2135500560610607524"
-      },
-      "publishedAt": "2026-12-22T22:19:43.000Z",
-      "author": "@CJFCSpox",
-      "isPopular": false,
-      "trending": false,
-      "likes": 4224,
-      "commentsCount": 0,
-      "views": 412163,
-      "paragraphs": {
-        "en": [
-          "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/aVy8WnUnZc"
-        ],
-        "ar": [
-          "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/aVy8WnUnZc"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HaLScHJXYAAbJth.jpg"
-    },
-    {
-      "id": "s-2135500248936014299",
-      "category": "saudi",
-      "title": {
-        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر صاروخ طواف (كروز)  أطلقته الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/DOamM7B1NA",
-        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر صاروخ طواف (كروز)  أطلقته الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/DOamM7B1NA"
-      },
-      "summary": {
-        "en": "التحالف:\n\nالدفاع الجوي اعترض ودمر صاروخ طواف (كروز)  أطلقته الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/DOamM7B1NA",
-        "ar": "التحالف:\n\nالدفاع الجوي اعترض ودمر صاروخ طواف (كروز)  أطلقته الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/DOamM7B1NA"
-      },
-      "source": {
-        "name": "@CJFCSpox",
-        "url": "https://x.com/CJFCSpox/status/2135500248936014299"
-      },
-      "publishedAt": "2026-12-22T22:18:29.000Z",
-      "author": "@CJFCSpox",
-      "isPopular": false,
-      "trending": false,
-      "likes": 4201,
-      "commentsCount": 0,
-      "views": 360572,
-      "paragraphs": {
-        "en": [
-          "التحالف:\n\nالدفاع الجوي اعترض ودمر صاروخ طواف (كروز)  أطلقته الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/DOamM7B1NA"
-        ],
-        "ar": [
-          "التحالف:\n\nالدفاع الجوي اعترض ودمر صاروخ طواف (كروز)  أطلقته الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/DOamM7B1NA"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HaLSJ5VWcAAc0FT.jpg"
-    },
-    {
-      "id": "s-2135499324511416789",
-      "category": "forwife",
-      "title": {
-        "en": "Sometimes, all you need is a warm hug. ❤️ https://t.co/NXPndz3FFS",
-        "ar": "Sometimes, all you need is a warm hug. ❤️ https://t.co/NXPndz3FFS"
-      },
-      "summary": {
-        "en": "Sometimes, all you need is a warm hug. ❤️ https://t.co/NXPndz3FFS",
-        "ar": "Sometimes, all you need is a warm hug. ❤️ https://t.co/NXPndz3FFS"
-      },
-      "source": {
-        "name": "@SEMILOREEj",
-        "url": "https://x.com/SEMILOREEj/status/2135499324511416789"
-      },
-      "publishedAt": "2026-12-22T22:14:49.000Z",
-      "author": "@SEMILOREEj",
-      "isPopular": false,
-      "trending": false,
-      "likes": 83,
-      "commentsCount": 11,
-      "views": 3716,
-      "paragraphs": {
-        "en": [
-          "Sometimes, all you need is a warm hug. ❤️ https://t.co/NXPndz3FFS"
-        ],
-        "ar": [
-          "Sometimes, all you need is a warm hug. ❤️ https://t.co/NXPndz3FFS"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2134113446631460864/img/_eGU27Ul-O8CgsDB.jpg"
-    },
-    {
-      "id": "s-2135497794446372898",
-      "category": "ai",
-      "title": {
-        "en": "Claude 3D Builds is now in beta. Describe an object, try it out in a simulation, then print it or build it yourself. Here’s what people are already making:\n\nA winged unicorn toy. Push it along, and the gears make its legs trot and its wings flap. https://t.co/gtSOl9xmiN",
-        "ar": "Claude 3D Builds is now in beta. Describe an object, try it out in a simulation, then print it or build it yourself. Here’s what people are already making:\n\nA winged unicorn toy. Push it along, and the gears make its legs trot and its wings flap. https://t.co/gtSOl9xmiN"
-      },
-      "summary": {
-        "en": "Claude 3D Builds is now in beta. Describe an object, try it out in a simulation, then print it or build it yourself. Here’s what people are already making:\n\nA winged unicorn toy. Push it along, and the gears make its legs trot and its wings flap. https://t.co/gtSOl9xmiN",
-        "ar": "Claude 3D Builds is now in beta. Describe an object, try it out in a simulation, then print it or build it yourself. Here’s what people are already making:\n\nA winged unicorn toy. Push it along, and the gears make its legs trot and its wings flap. https://t.co/gtSOl9xmiN"
-      },
-      "source": {
-        "name": "@claudeai",
-        "url": "https://x.com/claudeai/status/2135497794446372898"
-      },
-      "publishedAt": "2026-12-22T22:08:44.000Z",
-      "author": "@claudeai",
-      "isPopular": false,
-      "trending": false,
-      "likes": 10987,
-      "commentsCount": 390,
-      "views": 722529,
-      "paragraphs": {
-        "en": [
-          "Claude 3D Builds is now in beta. Describe an object, try it out in a simulation, then print it or build it yourself. Here’s what people are already making:\n\nA winged unicorn toy. Push it along, and the gears make its legs trot and its wings flap. https://t.co/gtSOl9xmiN"
-        ],
-        "ar": [
-          "Claude 3D Builds is now in beta. Describe an object, try it out in a simulation, then print it or build it yourself. Here’s what people are already making:\n\nA winged unicorn toy. Push it along, and the gears make its legs trot and its wings flap. https://t.co/gtSOl9xmiN"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2135496167093850113/img/x4hpRrGxVgDLpvDR.jpg"
-    },
-    {
-      "id": "s-2135496515909263798",
-      "category": "gold",
-      "title": {
-        "en": "Fed pause or three more hikes in 2027? Banks are split as inflation and growth risks pull policy in different directions.\n\nRead more: https://t.co/oMRHmXWj4u\n\nOutlook 2027, sponsored by @FortunaMining.\n#Fed #Gold https://t.co/CY40s9qfCh",
-        "ar": "Fed pause or three more hikes in 2027? Banks are split as inflation and growth risks pull policy in different directions.\n\nRead more: https://t.co/oMRHmXWj4u\n\nOutlook 2027, sponsored by @FortunaMining.\n#Fed #Gold https://t.co/CY40s9qfCh"
-      },
-      "summary": {
-        "en": "Fed pause or three more hikes in 2027? Banks are split as inflation and growth risks pull policy in different directions.\n\nRead more: https://t.co/oMRHmXWj4u\n\nOutlook 2027, sponsored by @FortunaMining.\n#Fed #Gold https://t.co/CY40s9qfCh",
-        "ar": "Fed pause or three more hikes in 2027? Banks are split as inflation and growth risks pull policy in different directions.\n\nRead more: https://t.co/oMRHmXWj4u\n\nOutlook 2027, sponsored by @FortunaMining.\n#Fed #Gold https://t.co/CY40s9qfCh"
-      },
-      "source": {
-        "name": "@KitcoNewsNOW",
-        "url": "https://x.com/KitcoNewsNOW/status/2135496515909263798"
-      },
-      "publishedAt": "2026-12-22T22:03:39.000Z",
-      "author": "@KitcoNewsNOW",
-      "isPopular": false,
-      "trending": false,
-      "likes": 6,
-      "commentsCount": 1,
-      "views": 2105,
-      "paragraphs": {
-        "en": [
-          "Fed pause or three more hikes in 2027? Banks are split as inflation and growth risks pull policy in different directions.\n\nRead more: https://t.co/oMRHmXWj4u\n\nOutlook 2027, sponsored by @FortunaMining.\n#Fed #Gold https://t.co/CY40s9qfCh"
-        ],
-        "ar": [
-          "Fed pause or three more hikes in 2027? Banks are split as inflation and growth risks pull policy in different directions.\n\nRead more: https://t.co/oMRHmXWj4u\n\nOutlook 2027, sponsored by @FortunaMining.\n#Fed #Gold https://t.co/CY40s9qfCh"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HaLOuZEXEAAnngG.jpg"
-    },
-    {
-      "id": "s-2135495906405532006",
-      "category": "ai",
-      "title": {
-        "en": "GPT-Ada is world-class at game development.\n\nIn just two weeks, we built two games with GPT-Ada, the first model in the OpenAI Voyager program.\n\nFaster prototyping allows developers to have more time to explore their creative ideas in parallel.\n\nhttps://t.co/ZgeiHjmhSk https://t.co/E7hgIjJxTB",
-        "ar": "GPT-Ada is world-class at game development.\n\nIn just two weeks, we built two games with GPT-Ada, the first model in the OpenAI Voyager program.\n\nFaster prototyping allows developers to have more time to explore their creative ideas in parallel.\n\nhttps://t.co/ZgeiHjmhSk https://t.co/E7hgIjJxTB"
-      },
-      "summary": {
-        "en": "GPT-Ada is world-class at game development.\n\nIn just two weeks, we built two games with GPT-Ada, the first model in the OpenAI Voyager program.\n\nFaster prototyping allows developers to have more time to explore their creative ideas in parallel.\n\nhttps://t.co/ZgeiHjmhSk https://t.co/E7hgIjJxTB",
-        "ar": "GPT-Ada is world-class at game development.\n\nIn just two weeks, we built two games with GPT-Ada, the first model in the OpenAI Voyager program.\n\nFaster prototyping allows developers to have more time to explore their creative ideas in parallel.\n\nhttps://t.co/ZgeiHjmhSk https://t.co/E7hgIjJxTB"
-      },
-      "source": {
-        "name": "@OpenAI",
-        "url": "https://x.com/OpenAI/status/2135495906405532006"
-      },
-      "publishedAt": "2026-12-22T22:01:14.000Z",
-      "author": "@OpenAI",
-      "isPopular": false,
-      "trending": false,
-      "likes": 6325,
-      "commentsCount": 558,
-      "views": 509694,
-      "paragraphs": {
-        "en": [
-          "GPT-Ada is world-class at game development.\n\nIn just two weeks, we built two games with GPT-Ada, the first model in the OpenAI Voyager program.\n\nFaster prototyping allows developers to have more time to explore their creative ideas in parallel.\n\nhttps://t.co/ZgeiHjmhSk https://t.co/E7hgIjJxTB"
-        ],
-        "ar": [
-          "GPT-Ada is world-class at game development.\n\nIn just two weeks, we built two games with GPT-Ada, the first model in the OpenAI Voyager program.\n\nFaster prototyping allows developers to have more time to explore their creative ideas in parallel.\n\nhttps://t.co/ZgeiHjmhSk https://t.co/E7hgIjJxTB"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2135495825954590720/img/frd4OACiDQ9Ka_JL.jpg"
-    },
-    {
-      "id": "s-2135473726044934582",
-      "category": "tech",
-      "title": {
-        "en": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.\nhttps://t.co/pJZgVngaBH",
-        "ar": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.\nhttps://t.co/pJZgVngaBH"
-      },
-      "summary": {
-        "en": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.\nhttps://t.co/pJZgVngaBH",
-        "ar": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.\nhttps://t.co/pJZgVngaBH"
-      },
-      "source": {
-        "name": "@TechCrunch",
-        "url": "https://x.com/TechCrunch/status/2135473726044934582"
-      },
-      "publishedAt": "2026-12-22T20:33:06.000Z",
-      "author": "@TechCrunch",
-      "isPopular": false,
-      "trending": false,
-      "likes": 65,
-      "commentsCount": 6,
-      "views": 16470,
-      "paragraphs": {
-        "en": [
-          "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.\nhttps://t.co/pJZgVngaBH"
-        ],
-        "ar": [
-          "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.\nhttps://t.co/pJZgVngaBH"
-        ]
-      },
-      "comments": []
-    },
-    {
-      "id": "s-2135460810432315470",
-      "category": "sports",
-      "title": {
-        "en": "السوبر السعودي في الكويت.\n\n- https://t.co/giqimAXvVE",
-        "ar": "السوبر السعودي في الكويت.\n\n- https://t.co/giqimAXvVE"
-      },
-      "summary": {
-        "en": "السوبر السعودي في الكويت.\n\n- https://t.co/giqimAXvVE",
-        "ar": "السوبر السعودي في الكويت.\n\n- https://t.co/giqimAXvVE"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2135460810432315470"
-      },
-      "publishedAt": "2026-12-22T19:41:46.000Z",
-      "author": "@SaudiNews50",
-      "isPopular": false,
-      "trending": false,
-      "likes": 307,
-      "commentsCount": 62,
-      "views": 125561,
-      "paragraphs": {
-        "en": [
-          "السوبر السعودي في الكويت.\n\n- https://t.co/giqimAXvVE"
-        ],
-        "ar": [
-          "السوبر السعودي في الكويت.\n\n- https://t.co/giqimAXvVE"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2135460676344659968/img/8stK8MCy-pqdZREQ.jpg"
-    },
-    {
-      "id": "s-2135457942203724163",
-      "category": "saudi",
-      "title": {
-        "en": "9 من كل 10 منوّمين في العناية المركزة\nبسبب الإنفلونزا !!\n\nلم يتلقوا اللقاح\n\nووزارة الصحة تؤكد:\n\"على الجميع أخذ لقاح الإنفلونزا الموسمية وعدم تأجيله\" https://t.co/x5UcogEOvd",
-        "ar": "9 من كل 10 منوّمين في العناية المركزة\nبسبب الإنفلونزا !!\n\nلم يتلقوا اللقاح\n\nووزارة الصحة تؤكد:\n\"على الجميع أخذ لقاح الإنفلونزا الموسمية وعدم تأجيله\" https://t.co/x5UcogEOvd"
-      },
-      "summary": {
-        "en": "9 من كل 10 منوّمين في العناية المركزة\nبسبب الإنفلونزا !!\n\nلم يتلقوا اللقاح\n\nووزارة الصحة تؤكد:\n\"على الجميع أخذ لقاح الإنفلونزا الموسمية وعدم تأجيله\" https://t.co/x5UcogEOvd",
-        "ar": "9 من كل 10 منوّمين في العناية المركزة\nبسبب الإنفلونزا !!\n\nلم يتلقوا اللقاح\n\nووزارة الصحة تؤكد:\n\"على الجميع أخذ لقاح الإنفلونزا الموسمية وعدم تأجيله\" https://t.co/x5UcogEOvd"
-      },
-      "source": {
-        "name": "@AbtTrend",
-        "url": "https://x.com/AbtTrend/status/2135457942203724163"
-      },
-      "publishedAt": "2026-12-22T19:30:22.000Z",
-      "author": "@AbtTrend",
-      "isPopular": false,
-      "trending": false,
-      "likes": 1,
-      "commentsCount": 0,
-      "views": 9689,
-      "paragraphs": {
-        "en": [
-          "9 من كل 10 منوّمين في العناية المركزة\nبسبب الإنفلونزا !!\n\nلم يتلقوا اللقاح\n\nووزارة الصحة تؤكد:\n\"على الجميع أخذ لقاح الإنفلونزا الموسمية وعدم تأجيله\" https://t.co/x5UcogEOvd"
-        ],
-        "ar": [
-          "9 من كل 10 منوّمين في العناية المركزة\nبسبب الإنفلونزا !!\n\nلم يتلقوا اللقاح\n\nووزارة الصحة تؤكد:\n\"على الجميع أخذ لقاح الإنفلونزا الموسمية وعدم تأجيله\" https://t.co/x5UcogEOvd"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HaKrUjEWoAI3d2K.jpg"
-    },
-    {
-      "id": "s-2135453962878726521",
-      "category": "politics",
-      "title": {
-        "en": "الاتحاد الأوروبي يوجّه رسائل حازمة للحوثيين:\n\n• ندين استمرار حصار الحوثيين لمدينة تعز.\n\n• على الحوثيين فتح الطرق في تعز فورًا والسماح بوصول المساعدات الإنسانية.\n\n• نعرب عن قلقنا البالغ إزاء الوضع الإنساني في اليمن.\n\n• نحذر من خطر المجاعة في اليمن، لا سيما في مدينة تعز المحاصرة.\n\n• أكثر من 400 ألف نازح إضافي في اليمن جراء التصعيد العسكري الحوثي منذ أغسطس الماضي.\n\n• نؤكد التزامنا الكامل بدعم الحكومة اليمنية الشرعية، وتعزيز قدراتها في مجال الأمن البحري.\n\n-",
-        "ar": "الاتحاد الأوروبي يوجّه رسائل حازمة للحوثيين:\n\n• ندين استمرار حصار الحوثيين لمدينة تعز.\n\n• على الحوثيين فتح الطرق في تعز فورًا والسماح بوصول المساعدات الإنسانية.\n\n• نعرب عن قلقنا البالغ إزاء الوضع الإنساني في اليمن.\n\n• نحذر من خطر المجاعة في اليمن، لا سيما في مدينة تعز المحاصرة.\n\n• أكثر من 400 ألف نازح إضافي في اليمن جراء التصعيد العسكري الحوثي منذ أغسطس الماضي.\n\n• نؤكد التزامنا الكامل بدعم الحكومة اليمنية الشرعية، وتعزيز قدراتها في مجال الأمن البحري.\n\n-"
-      },
-      "summary": {
-        "en": "الاتحاد الأوروبي يوجّه رسائل حازمة للحوثيين:\n\n• ندين استمرار حصار الحوثيين لمدينة تعز.\n\n• على الحوثيين فتح الطرق في تعز فورًا والسماح بوصول المساعدات الإنسانية.\n\n• نعرب عن قلقنا البالغ إزاء الوضع الإنساني في اليمن.\n\n• نحذر من خطر المجاعة في اليمن، لا سيما في مدينة تعز المحاصرة.\n\n• أكثر من 400 ألف نازح إضافي في اليمن جراء التصعيد العسكري الحوثي منذ أغسطس الماضي.\n\n• نؤكد التزامنا الكامل بدعم الحكومة اليمنية الشرعية، وتعزيز قدراتها في مجال الأمن البحري.\n\n-",
-        "ar": "الاتحاد الأوروبي يوجّه رسائل حازمة للحوثيين:\n\n• ندين استمرار حصار الحوثيين لمدينة تعز.\n\n• على الحوثيين فتح الطرق في تعز فورًا والسماح بوصول المساعدات الإنسانية.\n\n• نعرب عن قلقنا البالغ إزاء الوضع الإنساني في اليمن.\n\n• نحذر من خطر المجاعة في اليمن، لا سيما في مدينة تعز المحاصرة.\n\n• أكثر من 400 ألف نازح إضافي في اليمن جراء التصعيد العسكري الحوثي منذ أغسطس الماضي.\n\n• نؤكد التزامنا الكامل بدعم الحكومة اليمنية الشرعية، وتعزيز قدراتها في مجال الأمن البحري.\n\n-"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2135453962878726521"
-      },
-      "publishedAt": "2026-12-22T19:14:34.000Z",
-      "author": "@SaudiNews50",
-      "isPopular": false,
-      "trending": false,
-      "likes": 389,
-      "commentsCount": 114,
-      "views": 140172,
-      "paragraphs": {
-        "en": [
-          "الاتحاد الأوروبي يوجّه رسائل حازمة للحوثيين:\n\n• ندين استمرار حصار الحوثيين لمدينة تعز.\n\n• على الحوثيين فتح الطرق في تعز فورًا والسماح بوصول المساعدات الإنسانية.\n\n• نعرب عن قلقنا البالغ إزاء الوضع الإنساني في اليمن.\n\n• نحذر من خطر المجاعة في اليمن، لا سيما في مدينة تعز المحاصرة.\n\n• أكثر من 400 ألف نازح إضافي في اليمن جراء التصعيد العسكري الحوثي منذ أغسطس الماضي.\n\n• نؤكد التزامنا الكامل بدعم الحكومة اليمنية الشرعية، وتعزيز قدراتها في مجال الأمن البحري.\n\n-"
-        ],
-        "ar": [
-          "الاتحاد الأوروبي يوجّه رسائل حازمة للحوثيين:\n\n• ندين استمرار حصار الحوثيين لمدينة تعز.\n\n• على الحوثيين فتح الطرق في تعز فورًا والسماح بوصول المساعدات الإنسانية.\n\n• نعرب عن قلقنا البالغ إزاء الوضع الإنساني في اليمن.\n\n• نحذر من خطر المجاعة في اليمن، لا سيما في مدينة تعز المحاصرة.\n\n• أكثر من 400 ألف نازح إضافي في اليمن جراء التصعيد العسكري الحوثي منذ أغسطس الماضي.\n\n• نؤكد التزامنا الكامل بدعم الحكومة اليمنية الشرعية، وتعزيز قدراتها في مجال الأمن البحري.\n\n-"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/media/HaKoDrDWMAAJaNc.jpg"
-    },
-    {
-      "id": "s-2135434085023801591",
-      "category": "forwife",
-      "title": {
-        "en": "best relationship. https://t.co/madDDYVGpo",
-        "ar": "best relationship. https://t.co/madDDYVGpo"
-      },
-      "summary": {
-        "en": "best relationship. https://t.co/madDDYVGpo",
-        "ar": "best relationship. https://t.co/madDDYVGpo"
-      },
-      "source": {
-        "name": "@aureevielle",
-        "url": "https://x.com/aureevielle/status/2135434085023801591"
-      },
-      "publishedAt": "2026-12-22T17:55:34.000Z",
-      "author": "@aureevielle",
-      "isPopular": false,
-      "trending": false,
-      "likes": 38,
-      "commentsCount": 0,
-      "views": 1286,
-      "paragraphs": {
-        "en": [
-          "best relationship. https://t.co/madDDYVGpo"
-        ],
-        "ar": [
-          "best relationship. https://t.co/madDDYVGpo"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2090431292571541505/img/50tLa1aRQMQ6W1yy.jpg",
-      "video": "https://video.twimg.com/amplify_video/2090431292571541505/vid/avc1/1280x720/LLbqt6y_h0yFbVDF.mp4"
-    },
-    {
-      "id": "s-2135384652655235350",
-      "category": "forwife",
-      "title": {
-        "en": "🥰😍🤩😘 https://t.co/2t5Ia3BN2P",
-        "ar": "🥰😍🤩😘 https://t.co/2t5Ia3BN2P"
-      },
-      "summary": {
-        "en": "🥰😍🤩😘 https://t.co/2t5Ia3BN2P",
-        "ar": "🥰😍🤩😘 https://t.co/2t5Ia3BN2P"
-      },
-      "source": {
-        "name": "@Bubududu27",
-        "url": "https://x.com/Bubududu27/status/2135384652655235350"
-      },
-      "publishedAt": "2026-12-22T14:39:09.000Z",
-      "author": "@Bubududu27",
-      "isPopular": false,
-      "trending": false,
-      "likes": 264,
-      "commentsCount": 1,
-      "views": 6417,
-      "paragraphs": {
-        "en": [
-          "🥰😍🤩😘 https://t.co/2t5Ia3BN2P"
-        ],
-        "ar": [
-          "🥰😍🤩😘 https://t.co/2t5Ia3BN2P"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2135384632036118528/img/BcfF99BFdmZkhnhb.jpg",
-      "video": "https://video.twimg.com/amplify_video/2135384632036118528/vid/avc1/1024x576/oEQrgtcVlnkdsFm1.mp4"
-    },
-    {
-      "id": "s-2135379373309960493",
-      "category": "ai",
-      "title": {
-        "en": "We’re sharing an early assessment of our security oversight agent: a built-in defense to help autonomous AI work independently while keeping safety at the center.\n\nWorking alongside our existing safeguards, it combines rule-based code and selective AI reasoning to inspect actions before they run – all without slowing down routine work.\n\nFind out more → https://t.co/rSK6a42hCa",
-        "ar": "We’re sharing an early assessment of our security oversight agent: a built-in defense to help autonomous AI work independently while keeping safety at the center.\n\nWorking alongside our existing safeguards, it combines rule-based code and selective AI reasoning to inspect actions before they run – all without slowing down routine work.\n\nFind out more → https://t.co/rSK6a42hCa"
-      },
-      "summary": {
-        "en": "We’re sharing an early assessment of our security oversight agent: a built-in defense to help autonomous AI work independently while keeping safety at the center.\n\nWorking alongside our existing safeguards, it combines rule-based code and selective AI reasoning to inspect actions before they run – all without slowing down routine work.\n\nFind out more → https://t.co/rSK6a42hCa",
-        "ar": "We’re sharing an early assessment of our security oversight agent: a built-in defense to help autonomous AI work independently while keeping safety at the center.\n\nWorking alongside our existing safeguards, it combines rule-based code and selective AI reasoning to inspect actions before they run – all without slowing down routine work.\n\nFind out more → https://t.co/rSK6a42hCa"
-      },
-      "source": {
-        "name": "@GoogleDeepMind",
-        "url": "https://x.com/GoogleDeepMind/status/2135379373309960493"
-      },
-      "publishedAt": "2026-12-22T14:18:10.000Z",
-      "author": "@GoogleDeepMind",
-      "isPopular": false,
-      "trending": false,
-      "likes": 702,
-      "commentsCount": 245,
-      "views": 64945,
-      "paragraphs": {
-        "en": [
-          "We’re sharing an early assessment of our security oversight agent: a built-in defense to help autonomous AI work independently while keeping safety at the center.\n\nWorking alongside our existing safeguards, it combines rule-based code and selective AI reasoning to inspect actions before they run – all without slowing down routine work.\n\nFind out more → https://t.co/rSK6a42hCa"
-        ],
-        "ar": [
-          "We’re sharing an early assessment of our security oversight agent: a built-in defense to help autonomous AI work independently while keeping safety at the center.\n\nWorking alongside our existing safeguards, it combines rule-based code and selective AI reasoning to inspect actions before they run – all without slowing down routine work.\n\nFind out more → https://t.co/rSK6a42hCa"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/tweet_video_thumb/HaJkBqrXsAA78WG.jpg"
     }
   ]
 }
