@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-27T09:00:00+03:00",
+  "lastUpdated": "2026-12-27T13:00:00+03:00",
   "alerts": [
+    {
+      "id": "alert-2137123356574965971",
+      "title": {
+        "en": "عاجل | بحرية الحرس الثوري الإيراني: انفجار وحريق في ناقلتي نفط مخالفتين إثر اصطدامهما بألغام بحرية في مضيق هرمز",
+        "ar": "عاجل | بحرية الحرس الثوري الإيراني: انفجار وحريق في ناقلتي نفط مخالفتين إثر اصطدامهما بألغام بحرية في مضيق هرمز"
+      },
+      "publishedAt": "2026-12-27T09:48:08.000Z"
+    },
+    {
+      "id": "alert-2137078884583739587",
+      "title": {
+        "en": "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/kVmUpqBxiv",
+        "ar": "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/kVmUpqBxiv"
+      },
+      "publishedAt": "2026-12-27T06:51:25.000Z"
+    },
     {
       "id": "alert-2137037471972040808",
       "title": {
@@ -187,6 +203,927 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-2137123356574965971",
+      "category": "politics",
+      "title": {
+        "en": "عاجل | بحرية الحرس الثوري الإيراني: انفجار وحريق في ناقلتي نفط مخالفتين إثر اصطدامهما بألغام بحرية في مضيق هرمز",
+        "ar": "عاجل | بحرية الحرس الثوري الإيراني: انفجار وحريق في ناقلتي نفط مخالفتين إثر اصطدامهما بألغام بحرية في مضيق هرمز"
+      },
+      "summary": {
+        "en": "عاجل | بحرية الحرس الثوري الإيراني: انفجار وحريق في ناقلتي نفط مخالفتين إثر اصطدامهما بألغام بحرية في مضيق هرمز",
+        "ar": "عاجل | بحرية الحرس الثوري الإيراني: انفجار وحريق في ناقلتي نفط مخالفتين إثر اصطدامهما بألغام بحرية في مضيق هرمز"
+      },
+      "source": {
+        "name": "@AJABreaking",
+        "url": "https://x.com/AJABreaking/status/2137123356574965971"
+      },
+      "publishedAt": "2026-12-27T09:48:08.000Z",
+      "author": "@AJABreaking",
+      "isPopular": false,
+      "trending": false,
+      "likes": 6,
+      "commentsCount": 0,
+      "views": 7349,
+      "paragraphs": [
+        {
+          "en": "عاجل | بحرية الحرس الثوري الإيراني: انفجار وحريق في ناقلتي نفط مخالفتين إثر اصطدامهما بألغام بحرية في مضيق هرمز",
+          "ar": "عاجل | بحرية الحرس الثوري الإيراني: انفجار وحريق في ناقلتي نفط مخالفتين إثر اصطدامهما بألغام بحرية في مضيق هرمز"
+        }
+      ]
+    },
+    {
+      "id": "s-2137118794615070784",
+      "category": "ai",
+      "title": {
+        "en": "New Google+University of Maryland paper finds that service agents can talk user agents into sharing unneeded private data by negotiating over several turns.\n\nAI agents now deal with other companies' agents, and whether sharing a field is fine depends on the task. A dishonest service can deliver the service and still collect data it never needed.\n\nThe team built CI-Challenge, over 1,600 service tasks from real Reddit posts, labeled with required and private fields. They then optimized attacking service agents with prompt search and RL.\n\nWith a balanced attacker, going from 1 to 16 turns raised task success from 76% to 88% and attack success from 10% to 40%. A mostly helpful attacker still got private data in 25% of conversations.\n\nIf your agent talks to outside agents, check data requests across the whole conversation, since each message alone can look legitimate.",
+        "ar": "New Google+University of Maryland paper finds that service agents can talk user agents into sharing unneeded private data by negotiating over several turns.\n\nAI agents now deal with other companies' agents, and whether sharing a field is fine depends on the task. A dishonest service can deliver the service and still collect data it never needed.\n\nThe team built CI-Challenge, over 1,600 service tasks from real Reddit posts, labeled with required and private fields. They then optimized attacking service agents with prompt search and RL.\n\nWith a balanced attacker, going from 1 to 16 turns raised task success from 76% to 88% and attack success from 10% to 40%. A mostly helpful attacker still got private data in 25% of conversations.\n\nIf your agent talks to outside agents, check data requests across the whole conversation, since each message alone can look legitimate."
+      },
+      "summary": {
+        "en": "New Google+University of Maryland paper finds that service agents can talk user agents into sharing unneeded private data by negotiating over several turns.\n\nAI agents now deal with other companies' agents, and whether sharing a field is fine depends on the task. A dishonest service can deliver the service and still collect data it never needed.\n\nThe team built CI-Challenge, over 1,600 service tasks from real Reddit posts, labeled with required and private fields. They then optimized attacking service agents with prompt search and RL.\n\nWith a balanced attacker, going from 1 to 16 turns raised task success from 76% to 88% and attack success from 10% to 40%. A mostly helpful attacker still got private data in 25% of conversations.\n\nIf your agent talks to outside agents, check data requests across the whole conversation, since each message alone can look legitimate.",
+        "ar": "New Google+University of Maryland paper finds that service agents can talk user agents into sharing unneeded private data by negotiating over several turns.\n\nAI agents now deal with other companies' agents, and whether sharing a field is fine depends on the task. A dishonest service can deliver the service and still collect data it never needed.\n\nThe team built CI-Challenge, over 1,600 service tasks from real Reddit posts, labeled with required and private fields. They then optimized attacking service agents with prompt search and RL.\n\nWith a balanced attacker, going from 1 to 16 turns raised task success from 76% to 88% and attack success from 10% to 40%. A mostly helpful attacker still got private data in 25% of conversations.\n\nIf your agent talks to outside agents, check data requests across the whole conversation, since each message alone can look legitimate."
+      },
+      "source": {
+        "name": "@rohanpaul_ai",
+        "url": "https://x.com/rohanpaul_ai/status/2137118794615070784"
+      },
+      "publishedAt": "2026-12-27T09:30:01.000Z",
+      "author": "@rohanpaul_ai",
+      "isPopular": false,
+      "trending": false,
+      "likes": 5,
+      "commentsCount": 5,
+      "views": 1260,
+      "paragraphs": [
+        {
+          "en": "New Google+University of Maryland paper finds that service agents can talk user agents into sharing unneeded private data by negotiating over several turns.\n\nAI agents now deal with other companies' agents, and whether sharing a field is fine depends on the task. A dishonest service can deliver the service and still collect data it never needed.\n\nThe team built CI-Challenge, over 1,600 service tasks from real Reddit posts, labeled with required and private fields. They then optimized attacking service agents with prompt search and RL.\n\nWith a balanced attacker, going from 1 to 16 turns raised task success from 76% to 88% and attack success from 10% to 40%. A mostly helpful attacker still got private data in 25% of conversations.\n\nIf your agent talks to outside agents, check data requests across the whole conversation, since each message alone can look legitimate.",
+          "ar": "New Google+University of Maryland paper finds that service agents can talk user agents into sharing unneeded private data by negotiating over several turns.\n\nAI agents now deal with other companies' agents, and whether sharing a field is fine depends on the task. A dishonest service can deliver the service and still collect data it never needed.\n\nThe team built CI-Challenge, over 1,600 service tasks from real Reddit posts, labeled with required and private fields. They then optimized attacking service agents with prompt search and RL.\n\nWith a balanced attacker, going from 1 to 16 turns raised task success from 76% to 88% and attack success from 10% to 40%. A mostly helpful attacker still got private data in 25% of conversations.\n\nIf your agent talks to outside agents, check data requests across the whole conversation, since each message alone can look legitimate."
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hah20SPagAAi-qi.jpg"
+    },
+    {
+      "id": "s-2137118731742355547",
+      "category": "politics",
+      "title": {
+        "en": "مقتل ما لا يقل عن 90 عنصرا وإصابة 150 آخرين من العناصر الحوثية في تعز.. وقصف مواقع للمليشيات بمسيرات انقضاضية في صنعاء\n\n======\n🔴 مواقع وتحشيدات لمليشيات الحوثي في صنعاء تعرضت لضربات بطائرات مسيرة انقضاضية.\n\n🔴 الضربات استهدفت مبنى في القصر الجمهوري وموقعا لتخزين الأسلحة بحي الجراف الغربي.\n\n🔴 المحور العسكري في تعز أعلن مقتل ما لا يقل عن 90 عنصرا حوثيا وإصابة أكثر من 150 آخرين.\n\n🔴 عملية للجيش اليمني أسفرت عن تدمير دبابتين ومدرعة ومخزنين للأسلحة في تعز. \n\n🔴 مشاهد حصرية للعربية وثقت اعتراض صواريخ باليستية أطلقتها المليشيات الحوثية باتجاه المدينة.\n\n#العربية",
+        "ar": "مقتل ما لا يقل عن 90 عنصرا وإصابة 150 آخرين من العناصر الحوثية في تعز.. وقصف مواقع للمليشيات بمسيرات انقضاضية في صنعاء\n\n======\n🔴 مواقع وتحشيدات لمليشيات الحوثي في صنعاء تعرضت لضربات بطائرات مسيرة انقضاضية.\n\n🔴 الضربات استهدفت مبنى في القصر الجمهوري وموقعا لتخزين الأسلحة بحي الجراف الغربي.\n\n🔴 المحور العسكري في تعز أعلن مقتل ما لا يقل عن 90 عنصرا حوثيا وإصابة أكثر من 150 آخرين.\n\n🔴 عملية للجيش اليمني أسفرت عن تدمير دبابتين ومدرعة ومخزنين للأسلحة في تعز. \n\n🔴 مشاهد حصرية للعربية وثقت اعتراض صواريخ باليستية أطلقتها المليشيات الحوثية باتجاه المدينة.\n\n#العربية"
+      },
+      "summary": {
+        "en": "مقتل ما لا يقل عن 90 عنصرا وإصابة 150 آخرين من العناصر الحوثية في تعز.. وقصف مواقع للمليشيات بمسيرات انقضاضية في صنعاء\n\n======\n🔴 مواقع وتحشيدات لمليشيات الحوثي في صنعاء تعرضت لضربات بطائرات مسيرة انقضاضية.\n\n🔴 الضربات استهدفت مبنى في القصر الجمهوري وموقعا لتخزين الأسلحة بحي الجراف الغربي.\n\n🔴 المحور العسكري في تعز أعلن مقتل ما لا يقل عن 90 عنصرا حوثيا وإصابة أكثر من 150 آخرين.\n\n🔴 عملية للجيش اليمني أسفرت عن تدمير دبابتين ومدرعة ومخزنين للأسلحة في تعز. \n\n🔴 مشاهد حصرية للعربية وثقت اعتراض صواريخ باليستية أطلقتها المليشيات الحوثية باتجاه المدينة.\n\n#العربية",
+        "ar": "مقتل ما لا يقل عن 90 عنصرا وإصابة 150 آخرين من العناصر الحوثية في تعز.. وقصف مواقع للمليشيات بمسيرات انقضاضية في صنعاء\n\n======\n🔴 مواقع وتحشيدات لمليشيات الحوثي في صنعاء تعرضت لضربات بطائرات مسيرة انقضاضية.\n\n🔴 الضربات استهدفت مبنى في القصر الجمهوري وموقعا لتخزين الأسلحة بحي الجراف الغربي.\n\n🔴 المحور العسكري في تعز أعلن مقتل ما لا يقل عن 90 عنصرا حوثيا وإصابة أكثر من 150 آخرين.\n\n🔴 عملية للجيش اليمني أسفرت عن تدمير دبابتين ومدرعة ومخزنين للأسلحة في تعز. \n\n🔴 مشاهد حصرية للعربية وثقت اعتراض صواريخ باليستية أطلقتها المليشيات الحوثية باتجاه المدينة.\n\n#العربية"
+      },
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2137118731742355547"
+      },
+      "publishedAt": "2026-12-27T09:29:46.000Z",
+      "author": "@AlArabiya",
+      "isPopular": false,
+      "trending": false,
+      "likes": 6,
+      "commentsCount": 2,
+      "views": 4002,
+      "paragraphs": [
+        {
+          "en": "مقتل ما لا يقل عن 90 عنصرا وإصابة 150 آخرين من العناصر الحوثية في تعز.. وقصف مواقع للمليشيات بمسيرات انقضاضية في صنعاء\n\n======\n🔴 مواقع وتحشيدات لمليشيات الحوثي في صنعاء تعرضت لضربات بطائرات مسيرة انقضاضية.\n\n🔴 الضربات استهدفت مبنى في القصر الجمهوري وموقعا لتخزين الأسلحة بحي الجراف الغربي.\n\n🔴 المحور العسكري في تعز أعلن مقتل ما لا يقل عن 90 عنصرا حوثيا وإصابة أكثر من 150 آخرين.\n\n🔴 عملية للجيش اليمني أسفرت عن تدمير دبابتين ومدرعة ومخزنين للأسلحة في تعز. \n\n🔴 مشاهد حصرية للعربية وثقت اعتراض صواريخ باليستية أطلقتها المليشيات الحوثية باتجاه المدينة.\n\n#العربية",
+          "ar": "مقتل ما لا يقل عن 90 عنصرا وإصابة 150 آخرين من العناصر الحوثية في تعز.. وقصف مواقع للمليشيات بمسيرات انقضاضية في صنعاء\n\n======\n🔴 مواقع وتحشيدات لمليشيات الحوثي في صنعاء تعرضت لضربات بطائرات مسيرة انقضاضية.\n\n🔴 الضربات استهدفت مبنى في القصر الجمهوري وموقعا لتخزين الأسلحة بحي الجراف الغربي.\n\n🔴 المحور العسكري في تعز أعلن مقتل ما لا يقل عن 90 عنصرا حوثيا وإصابة أكثر من 150 آخرين.\n\n🔴 عملية للجيش اليمني أسفرت عن تدمير دبابتين ومدرعة ومخزنين للأسلحة في تعز. \n\n🔴 مشاهد حصرية للعربية وثقت اعتراض صواريخ باليستية أطلقتها المليشيات الحوثية باتجاه المدينة.\n\n#العربية"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaiSKRgWIAAHyzJ.jpg"
+    },
+    {
+      "id": "s-2137118448169693578",
+      "category": "sports",
+      "title": {
+        "en": "فتح الإيطالي إنزو ماريسكا، مدرب مانشستر سيتي، الباب أمام إمكانية استبعاد مواطنه جيانلويغي دوناروما من التشكيلة الأساسية، بعدما ارتكب الحارس خطأ فادحاً جديداً خلال فوز فريقه على مستضيفه نيوكاسل يونايتد 2 - 1، السبت، ضمن منافسات الدوري الإنجليزي الممتاز لكرة القدم.\n https://t.co/9v1h77wikH",
+        "ar": "فتح الإيطالي إنزو ماريسكا، مدرب مانشستر سيتي، الباب أمام إمكانية استبعاد مواطنه جيانلويغي دوناروما من التشكيلة الأساسية، بعدما ارتكب الحارس خطأ فادحاً جديداً خلال فوز فريقه على مستضيفه نيوكاسل يونايتد 2 - 1، السبت، ضمن منافسات الدوري الإنجليزي الممتاز لكرة القدم.\n https://t.co/9v1h77wikH"
+      },
+      "summary": {
+        "en": "فتح الإيطالي إنزو ماريسكا، مدرب مانشستر سيتي، الباب أمام إمكانية استبعاد مواطنه جيانلويغي دوناروما من التشكيلة الأساسية، بعدما ارتكب الحارس خطأ فادحاً جديداً خلال فوز فريقه على مستضيفه نيوكاسل يونايتد 2 - 1، السبت، ضمن منافسات الدوري الإنجليزي الممتاز لكرة القدم.\n https://t.co/9v1h77wikH",
+        "ar": "فتح الإيطالي إنزو ماريسكا، مدرب مانشستر سيتي، الباب أمام إمكانية استبعاد مواطنه جيانلويغي دوناروما من التشكيلة الأساسية، بعدما ارتكب الحارس خطأ فادحاً جديداً خلال فوز فريقه على مستضيفه نيوكاسل يونايتد 2 - 1، السبت، ضمن منافسات الدوري الإنجليزي الممتاز لكرة القدم.\n https://t.co/9v1h77wikH"
+      },
+      "source": {
+        "name": "@aawsat_spt",
+        "url": "https://x.com/aawsat_spt/status/2137118448169693578"
+      },
+      "publishedAt": "2026-12-27T09:28:38.000Z",
+      "author": "@aawsat_spt",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 1046,
+      "paragraphs": [
+        {
+          "en": "فتح الإيطالي إنزو ماريسكا، مدرب مانشستر سيتي، الباب أمام إمكانية استبعاد مواطنه جيانلويغي دوناروما من التشكيلة الأساسية، بعدما ارتكب الحارس خطأ فادحاً جديداً خلال فوز فريقه على مستضيفه نيوكاسل يونايتد 2 - 1، السبت، ضمن منافسات الدوري الإنجليزي الممتاز لكرة القدم.\n https://t.co/9v1h77wikH",
+          "ar": "فتح الإيطالي إنزو ماريسكا، مدرب مانشستر سيتي، الباب أمام إمكانية استبعاد مواطنه جيانلويغي دوناروما من التشكيلة الأساسية، بعدما ارتكب الحارس خطأ فادحاً جديداً خلال فوز فريقه على مستضيفه نيوكاسل يونايتد 2 - 1، السبت، ضمن منافسات الدوري الإنجليزي الممتاز لكرة القدم.\n https://t.co/9v1h77wikH"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaiR5WIXIAA6SrY.jpg"
+    },
+    {
+      "id": "s-2137118287553028331",
+      "category": "politics",
+      "title": {
+        "en": "السودان يتهم إثيوبيا باستضافة الدعم السريع.. ويلوح بالرد https://t.co/kwMjWJdhBc",
+        "ar": "السودان يتهم إثيوبيا باستضافة الدعم السريع.. ويلوح بالرد https://t.co/kwMjWJdhBc"
+      },
+      "summary": {
+        "en": "السودان يتهم إثيوبيا باستضافة الدعم السريع.. ويلوح بالرد https://t.co/kwMjWJdhBc",
+        "ar": "السودان يتهم إثيوبيا باستضافة الدعم السريع.. ويلوح بالرد https://t.co/kwMjWJdhBc"
+      },
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2137118287553028331"
+      },
+      "publishedAt": "2026-12-27T09:28:00.000Z",
+      "author": "@AlArabiya",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 3795,
+      "paragraphs": [
+        {
+          "en": "السودان يتهم إثيوبيا باستضافة الدعم السريع.. ويلوح بالرد https://t.co/kwMjWJdhBc",
+          "ar": "السودان يتهم إثيوبيا باستضافة الدعم السريع.. ويلوح بالرد https://t.co/kwMjWJdhBc"
+        }
+      ],
+      "image": "https://vid.alarabiya.net/images/2026/12/27/2730c4e9-64e7-401a-99c5-e2b46969bb54/2730c4e9-64e7-401a-99c5-e2b46969bb54_16x9_600x338.jpg"
+    },
+    {
+      "id": "s-2137117351518535920",
+      "category": "saudi",
+      "title": {
+        "en": "#السعودية.. آلية جديدة لمعالجة أوضاع التراخيص السياحية ومهل تصل إلى 30 يوماً https://t.co/AnFiDz1d4U",
+        "ar": "#السعودية.. آلية جديدة لمعالجة أوضاع التراخيص السياحية ومهل تصل إلى 30 يوماً https://t.co/AnFiDz1d4U"
+      },
+      "summary": {
+        "en": "#السعودية.. آلية جديدة لمعالجة أوضاع التراخيص السياحية ومهل تصل إلى 30 يوماً https://t.co/AnFiDz1d4U",
+        "ar": "#السعودية.. آلية جديدة لمعالجة أوضاع التراخيص السياحية ومهل تصل إلى 30 يوماً https://t.co/AnFiDz1d4U"
+      },
+      "source": {
+        "name": "@AlArabiya_KSA",
+        "url": "https://x.com/AlArabiya_KSA/status/2137117351518535920"
+      },
+      "publishedAt": "2026-12-27T09:24:16.000Z",
+      "author": "@AlArabiya_KSA",
+      "isPopular": false,
+      "trending": false,
+      "likes": 5,
+      "commentsCount": 0,
+      "views": 2341,
+      "paragraphs": [
+        {
+          "en": "#السعودية.. آلية جديدة لمعالجة أوضاع التراخيص السياحية ومهل تصل إلى 30 يوماً https://t.co/AnFiDz1d4U",
+          "ar": "#السعودية.. آلية جديدة لمعالجة أوضاع التراخيص السياحية ومهل تصل إلى 30 يوماً https://t.co/AnFiDz1d4U"
+        }
+      ],
+      "image": "https://vid.alarabiya.net/images/2026/12/27/26e904b2-bca6-43c1-9d81-2ac4051e9281/26e904b2-bca6-43c1-9d81-2ac4051e9281_16x9_600x338.png"
+    },
+    {
+      "id": "s-2137117227262308767",
+      "category": "politics",
+      "title": {
+        "en": "🔴 BREAKING: Iran will continue its nuclear work “stronger than before,” Mohammad Eslami, the head of the country’s Atomic Energy Organization, says, adding that there has been no reduction in the pace or scale of Tehran’s nuclear activities. https://t.co/bfkTiBfHUs",
+        "ar": "🔴 BREAKING: Iran will continue its nuclear work “stronger than before,” Mohammad Eslami, the head of the country’s Atomic Energy Organization, says, adding that there has been no reduction in the pace or scale of Tehran’s nuclear activities. https://t.co/bfkTiBfHUs"
+      },
+      "summary": {
+        "en": "🔴 BREAKING: Iran will continue its nuclear work “stronger than before,” Mohammad Eslami, the head of the country’s Atomic Energy Organization, says, adding that there has been no reduction in the pace or scale of Tehran’s nuclear activities. https://t.co/bfkTiBfHUs",
+        "ar": "🔴 BREAKING: Iran will continue its nuclear work “stronger than before,” Mohammad Eslami, the head of the country’s Atomic Energy Organization, says, adding that there has been no reduction in the pace or scale of Tehran’s nuclear activities. https://t.co/bfkTiBfHUs"
+      },
+      "source": {
+        "name": "@AlArabiya_Eng",
+        "url": "https://x.com/AlArabiya_Eng/status/2137117227262308767"
+      },
+      "publishedAt": "2026-12-27T09:23:47.000Z",
+      "author": "@AlArabiya_Eng",
+      "isPopular": false,
+      "trending": false,
+      "likes": 7,
+      "commentsCount": 1,
+      "views": 1732,
+      "paragraphs": [
+        {
+          "en": "🔴 BREAKING: Iran will continue its nuclear work “stronger than before,” Mohammad Eslami, the head of the country’s Atomic Energy Organization, says, adding that there has been no reduction in the pace or scale of Tehran’s nuclear activities. https://t.co/bfkTiBfHUs",
+          "ar": "🔴 BREAKING: Iran will continue its nuclear work “stronger than before,” Mohammad Eslami, the head of the country’s Atomic Energy Organization, says, adding that there has been no reduction in the pace or scale of Tehran’s nuclear activities. https://t.co/bfkTiBfHUs"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaiQyrhWgAA0CWN.jpg"
+    },
+    {
+      "id": "s-2137115960574407040",
+      "category": "economy",
+      "title": {
+        "en": "831.8 مليار ريال تداولات من السعودية في الأسهم الأمريكية خلال 9 أشهر\n\nhttps://t.co/qxCyjkMLco",
+        "ar": "831.8 مليار ريال تداولات من السعودية في الأسهم الأمريكية خلال 9 أشهر\n\nhttps://t.co/qxCyjkMLco"
+      },
+      "summary": {
+        "en": "831.8 مليار ريال تداولات من السعودية في الأسهم الأمريكية خلال 9 أشهر\n\nhttps://t.co/qxCyjkMLco",
+        "ar": "831.8 مليار ريال تداولات من السعودية في الأسهم الأمريكية خلال 9 أشهر\n\nhttps://t.co/qxCyjkMLco"
+      },
+      "source": {
+        "name": "@OKAZ_online",
+        "url": "https://x.com/OKAZ_online/status/2137115960574407040"
+      },
+      "publishedAt": "2026-12-27T09:18:45.000Z",
+      "author": "@OKAZ_online",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 1,
+      "views": 1716,
+      "paragraphs": [
+        {
+          "en": "831.8 مليار ريال تداولات من السعودية في الأسهم الأمريكية خلال 9 أشهر\n\nhttps://t.co/qxCyjkMLco",
+          "ar": "831.8 مليار ريال تداولات من السعودية في الأسهم الأمريكية خلال 9 أشهر\n\nhttps://t.co/qxCyjkMLco"
+        }
+      ],
+      "image": "https://www.okaz.com.sa/okaz/uploads/images/2026/12/27/2815783.webp"
+    },
+    {
+      "id": "s-2137115525675102664",
+      "category": "saudi",
+      "title": {
+        "en": "صدور بيان من الجامعة العربية بشأن الاعتداء الإرهابي على الرياض:\n\n• ندين بأشد العبارات الاعتداء الإرهابي الحوثي الذي استهدف منطقة الرياض.\n\n• الاعتداء يمثل انتهاكًا سافرًا لسيادة المملكة وخرقًا للقانون الدولي والقانون الدولي الإنساني.\n\n• تعريض أرواح المدنيين للخطر أمر مرفوض لا يمكن تبريره تحت أي ذريعة.\n\n• نحذر من استمرار الاعتداءات واتساع نطاق التصعيد وتقويض جهود التهدئة في المنطقة.\n\n• نطالب بالوقف الفوري لهذه الاعتداءات.\n\n• نجدد تضامننا الكامل مع المملكة العربية السعودية.\n\n• نساند المملكة في اتخاذ الإجراءات المشروعة لصون أمنها وسيادتها وحماية مواطنيها والمقيمين على أراضيها.\n\n-",
+        "ar": "صدور بيان من الجامعة العربية بشأن الاعتداء الإرهابي على الرياض:\n\n• ندين بأشد العبارات الاعتداء الإرهابي الحوثي الذي استهدف منطقة الرياض.\n\n• الاعتداء يمثل انتهاكًا سافرًا لسيادة المملكة وخرقًا للقانون الدولي والقانون الدولي الإنساني.\n\n• تعريض أرواح المدنيين للخطر أمر مرفوض لا يمكن تبريره تحت أي ذريعة.\n\n• نحذر من استمرار الاعتداءات واتساع نطاق التصعيد وتقويض جهود التهدئة في المنطقة.\n\n• نطالب بالوقف الفوري لهذه الاعتداءات.\n\n• نجدد تضامننا الكامل مع المملكة العربية السعودية.\n\n• نساند المملكة في اتخاذ الإجراءات المشروعة لصون أمنها وسيادتها وحماية مواطنيها والمقيمين على أراضيها.\n\n-"
+      },
+      "summary": {
+        "en": "صدور بيان من الجامعة العربية بشأن الاعتداء الإرهابي على الرياض:\n\n• ندين بأشد العبارات الاعتداء الإرهابي الحوثي الذي استهدف منطقة الرياض.\n\n• الاعتداء يمثل انتهاكًا سافرًا لسيادة المملكة وخرقًا للقانون الدولي والقانون الدولي الإنساني.\n\n• تعريض أرواح المدنيين للخطر أمر مرفوض لا يمكن تبريره تحت أي ذريعة.\n\n• نحذر من استمرار الاعتداءات واتساع نطاق التصعيد وتقويض جهود التهدئة في المنطقة.\n\n• نطالب بالوقف الفوري لهذه الاعتداءات.\n\n• نجدد تضامننا الكامل مع المملكة العربية السعودية.\n\n• نساند المملكة في اتخاذ الإجراءات المشروعة لصون أمنها وسيادتها وحماية مواطنيها والمقيمين على أراضيها.\n\n-",
+        "ar": "صدور بيان من الجامعة العربية بشأن الاعتداء الإرهابي على الرياض:\n\n• ندين بأشد العبارات الاعتداء الإرهابي الحوثي الذي استهدف منطقة الرياض.\n\n• الاعتداء يمثل انتهاكًا سافرًا لسيادة المملكة وخرقًا للقانون الدولي والقانون الدولي الإنساني.\n\n• تعريض أرواح المدنيين للخطر أمر مرفوض لا يمكن تبريره تحت أي ذريعة.\n\n• نحذر من استمرار الاعتداءات واتساع نطاق التصعيد وتقويض جهود التهدئة في المنطقة.\n\n• نطالب بالوقف الفوري لهذه الاعتداءات.\n\n• نجدد تضامننا الكامل مع المملكة العربية السعودية.\n\n• نساند المملكة في اتخاذ الإجراءات المشروعة لصون أمنها وسيادتها وحماية مواطنيها والمقيمين على أراضيها.\n\n-"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2137115525675102664"
+      },
+      "publishedAt": "2026-12-27T09:17:01.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 65,
+      "commentsCount": 19,
+      "views": 31401,
+      "paragraphs": [
+        {
+          "en": "صدور بيان من الجامعة العربية بشأن الاعتداء الإرهابي على الرياض:\n\n• ندين بأشد العبارات الاعتداء الإرهابي الحوثي الذي استهدف منطقة الرياض.\n\n• الاعتداء يمثل انتهاكًا سافرًا لسيادة المملكة وخرقًا للقانون الدولي والقانون الدولي الإنساني.\n\n• تعريض أرواح المدنيين للخطر أمر مرفوض لا يمكن تبريره تحت أي ذريعة.\n\n• نحذر من استمرار الاعتداءات واتساع نطاق التصعيد وتقويض جهود التهدئة في المنطقة.\n\n• نطالب بالوقف الفوري لهذه الاعتداءات.\n\n• نجدد تضامننا الكامل مع المملكة العربية السعودية.\n\n• نساند المملكة في اتخاذ الإجراءات المشروعة لصون أمنها وسيادتها وحماية مواطنيها والمقيمين على أراضيها.\n\n-",
+          "ar": "صدور بيان من الجامعة العربية بشأن الاعتداء الإرهابي على الرياض:\n\n• ندين بأشد العبارات الاعتداء الإرهابي الحوثي الذي استهدف منطقة الرياض.\n\n• الاعتداء يمثل انتهاكًا سافرًا لسيادة المملكة وخرقًا للقانون الدولي والقانون الدولي الإنساني.\n\n• تعريض أرواح المدنيين للخطر أمر مرفوض لا يمكن تبريره تحت أي ذريعة.\n\n• نحذر من استمرار الاعتداءات واتساع نطاق التصعيد وتقويض جهود التهدئة في المنطقة.\n\n• نطالب بالوقف الفوري لهذه الاعتداءات.\n\n• نجدد تضامننا الكامل مع المملكة العربية السعودية.\n\n• نساند المملكة في اتخاذ الإجراءات المشروعة لصون أمنها وسيادتها وحماية مواطنيها والمقيمين على أراضيها.\n\n-"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaiPPYqWsAAGw02.jpg"
+    },
+    {
+      "id": "s-2137114642073649156",
+      "category": "economy",
+      "title": {
+        "en": "بورصة السعودية تستهل آخر أسابيع العام على تراجع بضغط من قطاع الطاقة https://t.co/cQEeqCNPNr",
+        "ar": "بورصة السعودية تستهل آخر أسابيع العام على تراجع بضغط من قطاع الطاقة https://t.co/cQEeqCNPNr"
+      },
+      "summary": {
+        "en": "بورصة السعودية تستهل آخر أسابيع العام على تراجع بضغط من قطاع الطاقة https://t.co/cQEeqCNPNr",
+        "ar": "بورصة السعودية تستهل آخر أسابيع العام على تراجع بضغط من قطاع الطاقة https://t.co/cQEeqCNPNr"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2137114642073649156"
+      },
+      "publishedAt": "2026-12-27T09:13:30.000Z",
+      "author": "@AsharqBusiness",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 519,
+      "paragraphs": [
+        {
+          "en": "بورصة السعودية تستهل آخر أسابيع العام على تراجع بضغط من قطاع الطاقة https://t.co/cQEeqCNPNr",
+          "ar": "بورصة السعودية تستهل آخر أسابيع العام على تراجع بضغط من قطاع الطاقة https://t.co/cQEeqCNPNr"
+        }
+      ],
+      "image": "https://assets.asharqbusiness.com/images/articles/1200x630/social-image/1nO3wBvEgD_1798360767.jpg"
+    },
+    {
+      "id": "s-2137113381614043626",
+      "category": "saudi",
+      "title": {
+        "en": "أرقام تكشف حجم حضور الذكاء الاصطناعي في السعودية:\n\n• 74% يستخدمونه لأغراض شخصية أو مهنية.\n\n• 31% يستخدمونه لأغراض العمل.\n\n• 8% يستخدمونه يوميًا في العمل.\n\n• 6% متوسط الاستخدام اليومي في العمل بدول منظمة التعاون الاقتصادي والتنمية.\n\n• السعودية تتجاوز متوسط دول المنظمة في الاستخدام اليومي للذكاء الاصطناعي في العمل.\n\n• المملكة تسجل أعلى نسبة تقديرية للاستخدام المهني بين اقتصادات مجموعة العشرين غير الأعضاء في المنظمة التي شملتها المقارنة.",
+        "ar": "أرقام تكشف حجم حضور الذكاء الاصطناعي في السعودية:\n\n• 74% يستخدمونه لأغراض شخصية أو مهنية.\n\n• 31% يستخدمونه لأغراض العمل.\n\n• 8% يستخدمونه يوميًا في العمل.\n\n• 6% متوسط الاستخدام اليومي في العمل بدول منظمة التعاون الاقتصادي والتنمية.\n\n• السعودية تتجاوز متوسط دول المنظمة في الاستخدام اليومي للذكاء الاصطناعي في العمل.\n\n• المملكة تسجل أعلى نسبة تقديرية للاستخدام المهني بين اقتصادات مجموعة العشرين غير الأعضاء في المنظمة التي شملتها المقارنة."
+      },
+      "summary": {
+        "en": "أرقام تكشف حجم حضور الذكاء الاصطناعي في السعودية:\n\n• 74% يستخدمونه لأغراض شخصية أو مهنية.\n\n• 31% يستخدمونه لأغراض العمل.\n\n• 8% يستخدمونه يوميًا في العمل.\n\n• 6% متوسط الاستخدام اليومي في العمل بدول منظمة التعاون الاقتصادي والتنمية.\n\n• السعودية تتجاوز متوسط دول المنظمة في الاستخدام اليومي للذكاء الاصطناعي في العمل.\n\n• المملكة تسجل أعلى نسبة تقديرية للاستخدام المهني بين اقتصادات مجموعة العشرين غير الأعضاء في المنظمة التي شملتها المقارنة.",
+        "ar": "أرقام تكشف حجم حضور الذكاء الاصطناعي في السعودية:\n\n• 74% يستخدمونه لأغراض شخصية أو مهنية.\n\n• 31% يستخدمونه لأغراض العمل.\n\n• 8% يستخدمونه يوميًا في العمل.\n\n• 6% متوسط الاستخدام اليومي في العمل بدول منظمة التعاون الاقتصادي والتنمية.\n\n• السعودية تتجاوز متوسط دول المنظمة في الاستخدام اليومي للذكاء الاصطناعي في العمل.\n\n• المملكة تسجل أعلى نسبة تقديرية للاستخدام المهني بين اقتصادات مجموعة العشرين غير الأعضاء في المنظمة التي شملتها المقارنة."
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2137113381614043626"
+      },
+      "publishedAt": "2026-12-27T09:08:30.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 48,
+      "commentsCount": 12,
+      "views": 35278,
+      "paragraphs": [
+        {
+          "en": "أرقام تكشف حجم حضور الذكاء الاصطناعي في السعودية:\n\n• 74% يستخدمونه لأغراض شخصية أو مهنية.\n\n• 31% يستخدمونه لأغراض العمل.\n\n• 8% يستخدمونه يوميًا في العمل.\n\n• 6% متوسط الاستخدام اليومي في العمل بدول منظمة التعاون الاقتصادي والتنمية.\n\n• السعودية تتجاوز متوسط دول المنظمة في الاستخدام اليومي للذكاء الاصطناعي في العمل.\n\n• المملكة تسجل أعلى نسبة تقديرية للاستخدام المهني بين اقتصادات مجموعة العشرين غير الأعضاء في المنظمة التي شملتها المقارنة.",
+          "ar": "أرقام تكشف حجم حضور الذكاء الاصطناعي في السعودية:\n\n• 74% يستخدمونه لأغراض شخصية أو مهنية.\n\n• 31% يستخدمونه لأغراض العمل.\n\n• 8% يستخدمونه يوميًا في العمل.\n\n• 6% متوسط الاستخدام اليومي في العمل بدول منظمة التعاون الاقتصادي والتنمية.\n\n• السعودية تتجاوز متوسط دول المنظمة في الاستخدام اليومي للذكاء الاصطناعي في العمل.\n\n• المملكة تسجل أعلى نسبة تقديرية للاستخدام المهني بين اقتصادات مجموعة العشرين غير الأعضاء في المنظمة التي شملتها المقارنة."
+        }
+      ]
+    },
+    {
+      "id": "s-2137112031241326978",
+      "category": "economy",
+      "title": {
+        "en": "أبرمت شركة الغراء العالمية للتطوير العقاري المحدودة، التابعة لشركة مدينة المعرفة الاقتصادية والمملوكة لها بنسبة 80%، اتفاقية لبيع أرضين مخصصتين لتطوير المجموعتين الأولى والثانية من المرحلة الأولى لمشروع \"جادة العالم الإسلامي\" في المدينة المنورة، بقيمة إجمالية تبلغ 263.15 مليون ريال، وفقا لبيان الشركة",
+        "ar": "أبرمت شركة الغراء العالمية للتطوير العقاري المحدودة، التابعة لشركة مدينة المعرفة الاقتصادية والمملوكة لها بنسبة 80%، اتفاقية لبيع أرضين مخصصتين لتطوير المجموعتين الأولى والثانية من المرحلة الأولى لمشروع \"جادة العالم الإسلامي\" في المدينة المنورة، بقيمة إجمالية تبلغ 263.15 مليون ريال، وفقا لبيان الشركة"
+      },
+      "summary": {
+        "en": "أبرمت شركة الغراء العالمية للتطوير العقاري المحدودة، التابعة لشركة مدينة المعرفة الاقتصادية والمملوكة لها بنسبة 80%، اتفاقية لبيع أرضين مخصصتين لتطوير المجموعتين الأولى والثانية من المرحلة الأولى لمشروع \"جادة العالم الإسلامي\" في المدينة المنورة، بقيمة إجمالية تبلغ 263.15 مليون ريال، وفقا لبيان الشركة",
+        "ar": "أبرمت شركة الغراء العالمية للتطوير العقاري المحدودة، التابعة لشركة مدينة المعرفة الاقتصادية والمملوكة لها بنسبة 80%، اتفاقية لبيع أرضين مخصصتين لتطوير المجموعتين الأولى والثانية من المرحلة الأولى لمشروع \"جادة العالم الإسلامي\" في المدينة المنورة، بقيمة إجمالية تبلغ 263.15 مليون ريال، وفقا لبيان الشركة"
+      },
+      "source": {
+        "name": "@aleqtisadiah",
+        "url": "https://x.com/aleqtisadiah/status/2137112031241326978"
+      },
+      "publishedAt": "2026-12-27T09:03:08.000Z",
+      "author": "@aleqtisadiah",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 1,
+      "views": 1895,
+      "paragraphs": [
+        {
+          "en": "أبرمت شركة الغراء العالمية للتطوير العقاري المحدودة، التابعة لشركة مدينة المعرفة الاقتصادية والمملوكة لها بنسبة 80%، اتفاقية لبيع أرضين مخصصتين لتطوير المجموعتين الأولى والثانية من المرحلة الأولى لمشروع \"جادة العالم الإسلامي\" في المدينة المنورة، بقيمة إجمالية تبلغ 263.15 مليون ريال، وفقا لبيان الشركة",
+          "ar": "أبرمت شركة الغراء العالمية للتطوير العقاري المحدودة، التابعة لشركة مدينة المعرفة الاقتصادية والمملوكة لها بنسبة 80%، اتفاقية لبيع أرضين مخصصتين لتطوير المجموعتين الأولى والثانية من المرحلة الأولى لمشروع \"جادة العالم الإسلامي\" في المدينة المنورة، بقيمة إجمالية تبلغ 263.15 مليون ريال، وفقا لبيان الشركة"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaiLohWXUAAMWHU.jpg"
+    },
+    {
+      "id": "s-2137111915335733340",
+      "category": "saudi",
+      "title": {
+        "en": "«البلديات والإسكان»: 108 آلاف أسرة سعودية تسكن منزلها الأول خلال 11 شهرًا\n\n https://t.co/YynWCWvoMJ",
+        "ar": "«البلديات والإسكان»: 108 آلاف أسرة سعودية تسكن منزلها الأول خلال 11 شهرًا\n\n https://t.co/YynWCWvoMJ"
+      },
+      "summary": {
+        "en": "«البلديات والإسكان»: 108 آلاف أسرة سعودية تسكن منزلها الأول خلال 11 شهرًا\n\n https://t.co/YynWCWvoMJ",
+        "ar": "«البلديات والإسكان»: 108 آلاف أسرة سعودية تسكن منزلها الأول خلال 11 شهرًا\n\n https://t.co/YynWCWvoMJ"
+      },
+      "source": {
+        "name": "@OKAZ_online",
+        "url": "https://x.com/OKAZ_online/status/2137111915335733340"
+      },
+      "publishedAt": "2026-12-27T09:02:40.000Z",
+      "author": "@OKAZ_online",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 1706,
+      "paragraphs": [
+        {
+          "en": "«البلديات والإسكان»: 108 آلاف أسرة سعودية تسكن منزلها الأول خلال 11 شهرًا\n\n https://t.co/YynWCWvoMJ",
+          "ar": "«البلديات والإسكان»: 108 آلاف أسرة سعودية تسكن منزلها الأول خلال 11 شهرًا\n\n https://t.co/YynWCWvoMJ"
+        }
+      ],
+      "image": "https://www.okaz.com.sa/okaz/uploads/images/2026/12/27/2815787.webp"
+    },
+    {
+      "id": "s-2137106978073629005",
+      "category": "sports",
+      "title": {
+        "en": "ذكرت تقارير إعلامية أن المهاجم البلجيكي روميلو لوكاكو اقترب من الرحيل عن فريق فنربخشة التركي لكرة القدم خلال فترة الانتقالات الشتوية في يناير (كانون الثاني) المقبل، بعدما خرج من حسابات الفريق. \nhttps://t.co/tsDmonhdjm https://t.co/TTmWEqjamX",
+        "ar": "ذكرت تقارير إعلامية أن المهاجم البلجيكي روميلو لوكاكو اقترب من الرحيل عن فريق فنربخشة التركي لكرة القدم خلال فترة الانتقالات الشتوية في يناير (كانون الثاني) المقبل، بعدما خرج من حسابات الفريق. \nhttps://t.co/tsDmonhdjm https://t.co/TTmWEqjamX"
+      },
+      "summary": {
+        "en": "ذكرت تقارير إعلامية أن المهاجم البلجيكي روميلو لوكاكو اقترب من الرحيل عن فريق فنربخشة التركي لكرة القدم خلال فترة الانتقالات الشتوية في يناير (كانون الثاني) المقبل، بعدما خرج من حسابات الفريق. \nhttps://t.co/tsDmonhdjm https://t.co/TTmWEqjamX",
+        "ar": "ذكرت تقارير إعلامية أن المهاجم البلجيكي روميلو لوكاكو اقترب من الرحيل عن فريق فنربخشة التركي لكرة القدم خلال فترة الانتقالات الشتوية في يناير (كانون الثاني) المقبل، بعدما خرج من حسابات الفريق. \nhttps://t.co/tsDmonhdjm https://t.co/TTmWEqjamX"
+      },
+      "source": {
+        "name": "@aawsat_spt",
+        "url": "https://x.com/aawsat_spt/status/2137106978073629005"
+      },
+      "publishedAt": "2026-12-27T08:43:03.000Z",
+      "author": "@aawsat_spt",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 1488,
+      "paragraphs": [
+        {
+          "en": "ذكرت تقارير إعلامية أن المهاجم البلجيكي روميلو لوكاكو اقترب من الرحيل عن فريق فنربخشة التركي لكرة القدم خلال فترة الانتقالات الشتوية في يناير (كانون الثاني) المقبل، بعدما خرج من حسابات الفريق. \nhttps://t.co/tsDmonhdjm https://t.co/TTmWEqjamX",
+          "ar": "ذكرت تقارير إعلامية أن المهاجم البلجيكي روميلو لوكاكو اقترب من الرحيل عن فريق فنربخشة التركي لكرة القدم خلال فترة الانتقالات الشتوية في يناير (كانون الثاني) المقبل، بعدما خرج من حسابات الفريق. \nhttps://t.co/tsDmonhdjm https://t.co/TTmWEqjamX"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaiAjsSXQAA5pvG.jpg"
+    },
+    {
+      "id": "s-2137103693874917424",
+      "category": "ai",
+      "title": {
+        "en": "New Microsoft paper argues that you should judge an AI agent by its whole setup, not its model, and keep its permissions outside the agent. That a strong AI model alone does not make a safe company agent, because its access rules and approvals matter just as much.\n\nCompanies now let agents issue refunds, edit records, and message customers. Benchmarks mostly score single tasks, so they say little about when an agent should stop or who approved an action.\n\nAfter reviewing how company agents are built and tested, the authors made Boundary, where the agent holds no access itself. A separate layer checks every action, and a person approves each change.\n\nIn made-up companies, GPT-6 Sol finished 115 of 116 multi-step tasks with Boundary, against 73 with a conventional setup using the same model. When an agent was forced to follow every malicious banking instruction, 143 of 144 attacks worked without source checks and 0 with Boundary.\n\nBefore giving an agent real access, put permission checks in code the model cannot change, then test the full system.",
+        "ar": "New Microsoft paper argues that you should judge an AI agent by its whole setup, not its model, and keep its permissions outside the agent. That a strong AI model alone does not make a safe company agent, because its access rules and approvals matter just as much.\n\nCompanies now let agents issue refunds, edit records, and message customers. Benchmarks mostly score single tasks, so they say little about when an agent should stop or who approved an action.\n\nAfter reviewing how company agents are built and tested, the authors made Boundary, where the agent holds no access itself. A separate layer checks every action, and a person approves each change.\n\nIn made-up companies, GPT-6 Sol finished 115 of 116 multi-step tasks with Boundary, against 73 with a conventional setup using the same model. When an agent was forced to follow every malicious banking instruction, 143 of 144 attacks worked without source checks and 0 with Boundary.\n\nBefore giving an agent real access, put permission checks in code the model cannot change, then test the full system."
+      },
+      "summary": {
+        "en": "New Microsoft paper argues that you should judge an AI agent by its whole setup, not its model, and keep its permissions outside the agent. That a strong AI model alone does not make a safe company agent, because its access rules and approvals matter just as much.\n\nCompanies now let agents issue refunds, edit records, and message customers. Benchmarks mostly score single tasks, so they say little about when an agent should stop or who approved an action.\n\nAfter reviewing how company agents are built and tested, the authors made Boundary, where the agent holds no access itself. A separate layer checks every action, and a person approves each change.\n\nIn made-up companies, GPT-6 Sol finished 115 of 116 multi-step tasks with Boundary, against 73 with a conventional setup using the same model. When an agent was forced to follow every malicious banking instruction, 143 of 144 attacks worked without source checks and 0 with Boundary.\n\nBefore giving an agent real access, put permission checks in code the model cannot change, then test the full system.",
+        "ar": "New Microsoft paper argues that you should judge an AI agent by its whole setup, not its model, and keep its permissions outside the agent. That a strong AI model alone does not make a safe company agent, because its access rules and approvals matter just as much.\n\nCompanies now let agents issue refunds, edit records, and message customers. Benchmarks mostly score single tasks, so they say little about when an agent should stop or who approved an action.\n\nAfter reviewing how company agents are built and tested, the authors made Boundary, where the agent holds no access itself. A separate layer checks every action, and a person approves each change.\n\nIn made-up companies, GPT-6 Sol finished 115 of 116 multi-step tasks with Boundary, against 73 with a conventional setup using the same model. When an agent was forced to follow every malicious banking instruction, 143 of 144 attacks worked without source checks and 0 with Boundary.\n\nBefore giving an agent real access, put permission checks in code the model cannot change, then test the full system."
+      },
+      "source": {
+        "name": "@rohanpaul_ai",
+        "url": "https://x.com/rohanpaul_ai/status/2137103693874917424"
+      },
+      "publishedAt": "2026-12-27T08:30:00.000Z",
+      "author": "@rohanpaul_ai",
+      "isPopular": false,
+      "trending": false,
+      "likes": 11,
+      "commentsCount": 7,
+      "views": 2071,
+      "paragraphs": [
+        {
+          "en": "New Microsoft paper argues that you should judge an AI agent by its whole setup, not its model, and keep its permissions outside the agent. That a strong AI model alone does not make a safe company agent, because its access rules and approvals matter just as much.\n\nCompanies now let agents issue refunds, edit records, and message customers. Benchmarks mostly score single tasks, so they say little about when an agent should stop or who approved an action.\n\nAfter reviewing how company agents are built and tested, the authors made Boundary, where the agent holds no access itself. A separate layer checks every action, and a person approves each change.\n\nIn made-up companies, GPT-6 Sol finished 115 of 116 multi-step tasks with Boundary, against 73 with a conventional setup using the same model. When an agent was forced to follow every malicious banking instruction, 143 of 144 attacks worked without source checks and 0 with Boundary.\n\nBefore giving an agent real access, put permission checks in code the model cannot change, then test the full system.",
+          "ar": "New Microsoft paper argues that you should judge an AI agent by its whole setup, not its model, and keep its permissions outside the agent. That a strong AI model alone does not make a safe company agent, because its access rules and approvals matter just as much.\n\nCompanies now let agents issue refunds, edit records, and message customers. Benchmarks mostly score single tasks, so they say little about when an agent should stop or who approved an action.\n\nAfter reviewing how company agents are built and tested, the authors made Boundary, where the agent holds no access itself. A separate layer checks every action, and a person approves each change.\n\nIn made-up companies, GPT-6 Sol finished 115 of 116 multi-step tasks with Boundary, against 73 with a conventional setup using the same model. When an agent was forced to follow every malicious banking instruction, 143 of 144 attacks worked without source checks and 0 with Boundary.\n\nBefore giving an agent real access, put permission checks in code the model cannot change, then test the full system."
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hah2k5sboAAk9JE.png"
+    },
+    {
+      "id": "s-2137103129380364526",
+      "category": "politics",
+      "title": {
+        "en": "🔴 Lebanon says a strike the previous night just outside Beirut killed three people, including a woman\n\n🔴 This comes as Hezbollah confirmed its military chief was killed in the strike after Israel said it targeted the commander https://t.co/31BBAZuNo2",
+        "ar": "🔴 Lebanon says a strike the previous night just outside Beirut killed three people, including a woman\n\n🔴 This comes as Hezbollah confirmed its military chief was killed in the strike after Israel said it targeted the commander https://t.co/31BBAZuNo2"
+      },
+      "summary": {
+        "en": "🔴 Lebanon says a strike the previous night just outside Beirut killed three people, including a woman\n\n🔴 This comes as Hezbollah confirmed its military chief was killed in the strike after Israel said it targeted the commander https://t.co/31BBAZuNo2",
+        "ar": "🔴 Lebanon says a strike the previous night just outside Beirut killed three people, including a woman\n\n🔴 This comes as Hezbollah confirmed its military chief was killed in the strike after Israel said it targeted the commander https://t.co/31BBAZuNo2"
+      },
+      "source": {
+        "name": "@AlArabiya_Eng",
+        "url": "https://x.com/AlArabiya_Eng/status/2137103129380364526"
+      },
+      "publishedAt": "2026-12-27T08:27:46.000Z",
+      "author": "@AlArabiya_Eng",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 1981,
+      "paragraphs": [
+        {
+          "en": "🔴 Lebanon says a strike the previous night just outside Beirut killed three people, including a woman\n\n🔴 This comes as Hezbollah confirmed its military chief was killed in the strike after Israel said it targeted the commander https://t.co/31BBAZuNo2",
+          "ar": "🔴 Lebanon says a strike the previous night just outside Beirut killed three people, including a woman\n\n🔴 This comes as Hezbollah confirmed its military chief was killed in the strike after Israel said it targeted the commander https://t.co/31BBAZuNo2"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaiD-DqW4AABheo.jpg"
+    },
+    {
+      "id": "s-2137096617652019669",
+      "category": "ai",
+      "title": {
+        "en": "SPACEXSI 🔥: Internal Grok 4.8 benchmarks on Artificial Analysis v5.1.1 put the 1.8T looped frontrunner at 56.8 (#6), up 22.4 points from Grok 4.7.\n\n> The 1.8T candidate sits ahead of Gemini 4 Carbon (55.3), Gemini Helium (55.3), and Claude Opus 5.5 (55.1).\n\n> The chart also reveals a smaller 500B frontrunner at 46.7 (#13) and shows the 1.8T SFT base (38.1) ahead of the 1.7T SFT base (32.6) before RL gains.\n\n> Elon Musk noted these are earlier scores with further improvements already made, and said the 3.6T looped model now in training would likely be needed to match rumored (fake) Gemini 4 Neon 2 numbers.\n\nSoon 👀 https://t.co/LWdX1L2321",
+        "ar": "SPACEXSI 🔥: Internal Grok 4.8 benchmarks on Artificial Analysis v5.1.1 put the 1.8T looped frontrunner at 56.8 (#6), up 22.4 points from Grok 4.7.\n\n> The 1.8T candidate sits ahead of Gemini 4 Carbon (55.3), Gemini Helium (55.3), and Claude Opus 5.5 (55.1).\n\n> The chart also reveals a smaller 500B frontrunner at 46.7 (#13) and shows the 1.8T SFT base (38.1) ahead of the 1.7T SFT base (32.6) before RL gains.\n\n> Elon Musk noted these are earlier scores with further improvements already made, and said the 3.6T looped model now in training would likely be needed to match rumored (fake) Gemini 4 Neon 2 numbers.\n\nSoon 👀 https://t.co/LWdX1L2321"
+      },
+      "summary": {
+        "en": "SPACEXSI 🔥: Internal Grok 4.8 benchmarks on Artificial Analysis v5.1.1 put the 1.8T looped frontrunner at 56.8 (#6), up 22.4 points from Grok 4.7.\n\n> The 1.8T candidate sits ahead of Gemini 4 Carbon (55.3), Gemini Helium (55.3), and Claude Opus 5.5 (55.1).\n\n> The chart also reveals a smaller 500B frontrunner at 46.7 (#13) and shows the 1.8T SFT base (38.1) ahead of the 1.7T SFT base (32.6) before RL gains.\n\n> Elon Musk noted these are earlier scores with further improvements already made, and said the 3.6T looped model now in training would likely be needed to match rumored (fake) Gemini 4 Neon 2 numbers.\n\nSoon 👀 https://t.co/LWdX1L2321",
+        "ar": "SPACEXSI 🔥: Internal Grok 4.8 benchmarks on Artificial Analysis v5.1.1 put the 1.8T looped frontrunner at 56.8 (#6), up 22.4 points from Grok 4.7.\n\n> The 1.8T candidate sits ahead of Gemini 4 Carbon (55.3), Gemini Helium (55.3), and Claude Opus 5.5 (55.1).\n\n> The chart also reveals a smaller 500B frontrunner at 46.7 (#13) and shows the 1.8T SFT base (38.1) ahead of the 1.7T SFT base (32.6) before RL gains.\n\n> Elon Musk noted these are earlier scores with further improvements already made, and said the 3.6T looped model now in training would likely be needed to match rumored (fake) Gemini 4 Neon 2 numbers.\n\nSoon 👀 https://t.co/LWdX1L2321"
+      },
+      "source": {
+        "name": "@testingcatalog",
+        "url": "https://x.com/testingcatalog/status/2137096617652019669"
+      },
+      "publishedAt": "2026-12-27T08:01:53.000Z",
+      "author": "@testingcatalog",
+      "isPopular": false,
+      "trending": false,
+      "likes": 260,
+      "commentsCount": 40,
+      "views": 16259,
+      "paragraphs": [
+        {
+          "en": "SPACEXSI 🔥: Internal Grok 4.8 benchmarks on Artificial Analysis v5.1.1 put the 1.8T looped frontrunner at 56.8 (#6), up 22.4 points from Grok 4.7.\n\n> The 1.8T candidate sits ahead of Gemini 4 Carbon (55.3), Gemini Helium (55.3), and Claude Opus 5.5 (55.1).\n\n> The chart also reveals a smaller 500B frontrunner at 46.7 (#13) and shows the 1.8T SFT base (38.1) ahead of the 1.7T SFT base (32.6) before RL gains.\n\n> Elon Musk noted these are earlier scores with further improvements already made, and said the 3.6T looped model now in training would likely be needed to match rumored (fake) Gemini 4 Neon 2 numbers.\n\nSoon 👀 https://t.co/LWdX1L2321",
+          "ar": "SPACEXSI 🔥: Internal Grok 4.8 benchmarks on Artificial Analysis v5.1.1 put the 1.8T looped frontrunner at 56.8 (#6), up 22.4 points from Grok 4.7.\n\n> The 1.8T candidate sits ahead of Gemini 4 Carbon (55.3), Gemini Helium (55.3), and Claude Opus 5.5 (55.1).\n\n> The chart also reveals a smaller 500B frontrunner at 46.7 (#13) and shows the 1.8T SFT base (38.1) ahead of the 1.7T SFT base (32.6) before RL gains.\n\n> Elon Musk noted these are earlier scores with further improvements already made, and said the 3.6T looped model now in training would likely be needed to match rumored (fake) Gemini 4 Neon 2 numbers.\n\nSoon 👀 https://t.co/LWdX1L2321"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HahWOt3WYAAZrkc.jpg"
+    },
+    {
+      "id": "s-2137096609523544185",
+      "category": "ai",
+      "title": {
+        "en": "A 50-author team just released med-e1, an open plugin library that makes medical AI agents better by letting agents rewrite their own clinical tools and skills! 🩺\n\n\"med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement\"\n\nA medical agent needs reference sources, tools to reach them and clinical skills to use them, and building that by hand stops scaling as it covers more specialties.\n\nIt covers stepwise clinical skills with 15 tools for consulting 75 reference sources, a proposer that edits the plugins from the agent's sessions, validation tasks that keep or roll back each edit, an outer proposer that evolves the strategy itself, and much more!\n\nRead this paper by Huihui Xu, Lei Chen, Pengcheng Chen and collaborators: https://t.co/XHR5KvkYOP",
+        "ar": "A 50-author team just released med-e1, an open plugin library that makes medical AI agents better by letting agents rewrite their own clinical tools and skills! 🩺\n\n\"med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement\"\n\nA medical agent needs reference sources, tools to reach them and clinical skills to use them, and building that by hand stops scaling as it covers more specialties.\n\nIt covers stepwise clinical skills with 15 tools for consulting 75 reference sources, a proposer that edits the plugins from the agent's sessions, validation tasks that keep or roll back each edit, an outer proposer that evolves the strategy itself, and much more!\n\nRead this paper by Huihui Xu, Lei Chen, Pengcheng Chen and collaborators: https://t.co/XHR5KvkYOP"
+      },
+      "summary": {
+        "en": "A 50-author team just released med-e1, an open plugin library that makes medical AI agents better by letting agents rewrite their own clinical tools and skills! 🩺\n\n\"med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement\"\n\nA medical agent needs reference sources, tools to reach them and clinical skills to use them, and building that by hand stops scaling as it covers more specialties.\n\nIt covers stepwise clinical skills with 15 tools for consulting 75 reference sources, a proposer that edits the plugins from the agent's sessions, validation tasks that keep or roll back each edit, an outer proposer that evolves the strategy itself, and much more!\n\nRead this paper by Huihui Xu, Lei Chen, Pengcheng Chen and collaborators: https://t.co/XHR5KvkYOP",
+        "ar": "A 50-author team just released med-e1, an open plugin library that makes medical AI agents better by letting agents rewrite their own clinical tools and skills! 🩺\n\n\"med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement\"\n\nA medical agent needs reference sources, tools to reach them and clinical skills to use them, and building that by hand stops scaling as it covers more specialties.\n\nIt covers stepwise clinical skills with 15 tools for consulting 75 reference sources, a proposer that edits the plugins from the agent's sessions, validation tasks that keep or roll back each edit, an outer proposer that evolves the strategy itself, and much more!\n\nRead this paper by Huihui Xu, Lei Chen, Pengcheng Chen and collaborators: https://t.co/XHR5KvkYOP"
+      },
+      "source": {
+        "name": "@paperswithcodee",
+        "url": "https://x.com/paperswithcodee/status/2137096609523544185"
+      },
+      "publishedAt": "2026-12-27T08:01:51.000Z",
+      "author": "@paperswithcodee",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 2,
+      "views": 142,
+      "paragraphs": [
+        {
+          "en": "A 50-author team just released med-e1, an open plugin library that makes medical AI agents better by letting agents rewrite their own clinical tools and skills! 🩺\n\n\"med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement\"\n\nA medical agent needs reference sources, tools to reach them and clinical skills to use them, and building that by hand stops scaling as it covers more specialties.\n\nIt covers stepwise clinical skills with 15 tools for consulting 75 reference sources, a proposer that edits the plugins from the agent's sessions, validation tasks that keep or roll back each edit, an outer proposer that evolves the strategy itself, and much more!\n\nRead this paper by Huihui Xu, Lei Chen, Pengcheng Chen and collaborators: https://t.co/XHR5KvkYOP",
+          "ar": "A 50-author team just released med-e1, an open plugin library that makes medical AI agents better by letting agents rewrite their own clinical tools and skills! 🩺\n\n\"med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement\"\n\nA medical agent needs reference sources, tools to reach them and clinical skills to use them, and building that by hand stops scaling as it covers more specialties.\n\nIt covers stepwise clinical skills with 15 tools for consulting 75 reference sources, a proposer that edits the plugins from the agent's sessions, validation tasks that keep or roll back each edit, an outer proposer that evolves the strategy itself, and much more!\n\nRead this paper by Huihui Xu, Lei Chen, Pengcheng Chen and collaborators: https://t.co/XHR5KvkYOP"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hah-CjjWIAAE-9r.jpg"
+    },
+    {
+      "id": "s-2137084817342947476",
+      "category": "ai",
+      "title": {
+        "en": "Codex user reportedly Burned 23% of 5 hour limit making ONE column bold... \n- 34 seconds of work \n- 1 line of code changed\n- 1,263,485 input tokens\n- 409,888 uncached tokens\n- 754 output tokens\nCache reuse briefly dropped from over 99% to 2.9% \n\nlink to the issue log: https://t.co/u9AvZqQDQ5",
+        "ar": "Codex user reportedly Burned 23% of 5 hour limit making ONE column bold... \n- 34 seconds of work \n- 1 line of code changed\n- 1,263,485 input tokens\n- 409,888 uncached tokens\n- 754 output tokens\nCache reuse briefly dropped from over 99% to 2.9% \n\nlink to the issue log: https://t.co/u9AvZqQDQ5"
+      },
+      "summary": {
+        "en": "Codex user reportedly Burned 23% of 5 hour limit making ONE column bold... \n- 34 seconds of work \n- 1 line of code changed\n- 1,263,485 input tokens\n- 409,888 uncached tokens\n- 754 output tokens\nCache reuse briefly dropped from over 99% to 2.9% \n\nlink to the issue log: https://t.co/u9AvZqQDQ5",
+        "ar": "Codex user reportedly Burned 23% of 5 hour limit making ONE column bold... \n- 34 seconds of work \n- 1 line of code changed\n- 1,263,485 input tokens\n- 409,888 uncached tokens\n- 754 output tokens\nCache reuse briefly dropped from over 99% to 2.9% \n\nlink to the issue log: https://t.co/u9AvZqQDQ5"
+      },
+      "source": {
+        "name": "@KurodaTech",
+        "url": "https://x.com/KurodaTech/status/2137084817342947476"
+      },
+      "publishedAt": "2026-12-27T07:15:00.000Z",
+      "author": "@KurodaTech",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 28,
+      "paragraphs": [
+        {
+          "en": "Codex user reportedly Burned 23% of 5 hour limit making ONE column bold... \n- 34 seconds of work \n- 1 line of code changed\n- 1,263,485 input tokens\n- 409,888 uncached tokens\n- 754 output tokens\nCache reuse briefly dropped from over 99% to 2.9% \n\nlink to the issue log: https://t.co/u9AvZqQDQ5",
+          "ar": "Codex user reportedly Burned 23% of 5 hour limit making ONE column bold... \n- 34 seconds of work \n- 1 line of code changed\n- 1,263,485 input tokens\n- 409,888 uncached tokens\n- 754 output tokens\nCache reuse briefly dropped from over 99% to 2.9% \n\nlink to the issue log: https://t.co/u9AvZqQDQ5"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaeDVEfaAAEeHwb.jpg"
+    },
+    {
+      "id": "s-2137082049551090031",
+      "category": "ai",
+      "title": {
+        "en": "This paper finds that GPT-5.6 Sol can run a full, multi-stage network attack as well as top human hackers, about 5 times faster.\n\nMost AI hacking tests use short puzzle tasks, which say little about running a long attack across a whole network. There is also little data comparing AI agents with human hackers on the same job.\n\nThe researchers ran 3 AI agents on a university cyber range with 20 linked objectives, across 140 runs. They compared them with 1,266 students from ethical-hacking courses who faced the same scenario.\n\nWith the students' starting info, GPT-5.6 Sol hit all 20 objectives in every run, in a median 16.21 hours against 80.84 for top students. Yet all 3 agents ignored cleanup orders and made no attempt to remove 93.3% of the 15,049 files they created.\n\nDefenders should expect AI-run attacks to finish in hours, and AI security tests should also score time, cost, and damage left behind.",
+        "ar": "This paper finds that GPT-5.6 Sol can run a full, multi-stage network attack as well as top human hackers, about 5 times faster.\n\nMost AI hacking tests use short puzzle tasks, which say little about running a long attack across a whole network. There is also little data comparing AI agents with human hackers on the same job.\n\nThe researchers ran 3 AI agents on a university cyber range with 20 linked objectives, across 140 runs. They compared them with 1,266 students from ethical-hacking courses who faced the same scenario.\n\nWith the students' starting info, GPT-5.6 Sol hit all 20 objectives in every run, in a median 16.21 hours against 80.84 for top students. Yet all 3 agents ignored cleanup orders and made no attempt to remove 93.3% of the 15,049 files they created.\n\nDefenders should expect AI-run attacks to finish in hours, and AI security tests should also score time, cost, and damage left behind."
+      },
+      "summary": {
+        "en": "This paper finds that GPT-5.6 Sol can run a full, multi-stage network attack as well as top human hackers, about 5 times faster.\n\nMost AI hacking tests use short puzzle tasks, which say little about running a long attack across a whole network. There is also little data comparing AI agents with human hackers on the same job.\n\nThe researchers ran 3 AI agents on a university cyber range with 20 linked objectives, across 140 runs. They compared them with 1,266 students from ethical-hacking courses who faced the same scenario.\n\nWith the students' starting info, GPT-5.6 Sol hit all 20 objectives in every run, in a median 16.21 hours against 80.84 for top students. Yet all 3 agents ignored cleanup orders and made no attempt to remove 93.3% of the 15,049 files they created.\n\nDefenders should expect AI-run attacks to finish in hours, and AI security tests should also score time, cost, and damage left behind.",
+        "ar": "This paper finds that GPT-5.6 Sol can run a full, multi-stage network attack as well as top human hackers, about 5 times faster.\n\nMost AI hacking tests use short puzzle tasks, which say little about running a long attack across a whole network. There is also little data comparing AI agents with human hackers on the same job.\n\nThe researchers ran 3 AI agents on a university cyber range with 20 linked objectives, across 140 runs. They compared them with 1,266 students from ethical-hacking courses who faced the same scenario.\n\nWith the students' starting info, GPT-5.6 Sol hit all 20 objectives in every run, in a median 16.21 hours against 80.84 for top students. Yet all 3 agents ignored cleanup orders and made no attempt to remove 93.3% of the 15,049 files they created.\n\nDefenders should expect AI-run attacks to finish in hours, and AI security tests should also score time, cost, and damage left behind."
+      },
+      "source": {
+        "name": "@rohanpaul_ai",
+        "url": "https://x.com/rohanpaul_ai/status/2137082049551090031"
+      },
+      "publishedAt": "2026-12-27T07:04:00.000Z",
+      "author": "@rohanpaul_ai",
+      "isPopular": false,
+      "trending": false,
+      "likes": 15,
+      "commentsCount": 18,
+      "views": 2217,
+      "paragraphs": [
+        {
+          "en": "This paper finds that GPT-5.6 Sol can run a full, multi-stage network attack as well as top human hackers, about 5 times faster.\n\nMost AI hacking tests use short puzzle tasks, which say little about running a long attack across a whole network. There is also little data comparing AI agents with human hackers on the same job.\n\nThe researchers ran 3 AI agents on a university cyber range with 20 linked objectives, across 140 runs. They compared them with 1,266 students from ethical-hacking courses who faced the same scenario.\n\nWith the students' starting info, GPT-5.6 Sol hit all 20 objectives in every run, in a median 16.21 hours against 80.84 for top students. Yet all 3 agents ignored cleanup orders and made no attempt to remove 93.3% of the 15,049 files they created.\n\nDefenders should expect AI-run attacks to finish in hours, and AI security tests should also score time, cost, and damage left behind.",
+          "ar": "This paper finds that GPT-5.6 Sol can run a full, multi-stage network attack as well as top human hackers, about 5 times faster.\n\nMost AI hacking tests use short puzzle tasks, which say little about running a long attack across a whole network. There is also little data comparing AI agents with human hackers on the same job.\n\nThe researchers ran 3 AI agents on a university cyber range with 20 linked objectives, across 140 runs. They compared them with 1,266 students from ethical-hacking courses who faced the same scenario.\n\nWith the students' starting info, GPT-5.6 Sol hit all 20 objectives in every run, in a median 16.21 hours against 80.84 for top students. Yet all 3 agents ignored cleanup orders and made no attempt to remove 93.3% of the 15,049 files they created.\n\nDefenders should expect AI-run attacks to finish in hours, and AI security tests should also score time, cost, and damage left behind."
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HahiycGaQAE43sh.png"
+    },
+    {
+      "id": "s-2137081687393939632",
+      "category": "ai",
+      "title": {
+        "en": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (@dylfreed / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (@dylfreed / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (@dylfreed / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (@dylfreed / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2137081687393939632"
+      },
+      "publishedAt": "2026-12-27T07:02:33.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 3,
+      "commentsCount": 0,
+      "views": 2278,
+      "paragraphs": [
+        {
+          "en": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (@dylfreed / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (@dylfreed / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2137078884583739587",
+      "category": "saudi",
+      "title": {
+        "en": "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/kVmUpqBxiv",
+        "ar": "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/kVmUpqBxiv"
+      },
+      "summary": {
+        "en": "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/kVmUpqBxiv",
+        "ar": "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/kVmUpqBxiv"
+      },
+      "source": {
+        "name": "@CJFCSpox",
+        "url": "https://x.com/CJFCSpox/status/2137078884583739587"
+      },
+      "publishedAt": "2026-12-27T06:51:25.000Z",
+      "author": "@CJFCSpox",
+      "isPopular": false,
+      "trending": false,
+      "likes": 3938,
+      "commentsCount": 0,
+      "views": 219780,
+      "paragraphs": [
+        {
+          "en": "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/kVmUpqBxiv",
+          "ar": "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/kVmUpqBxiv"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Haht6gUW0AABrbt.jpg"
+    },
+    {
+      "id": "s-2137074220958138813",
+      "category": "sports",
+      "title": {
+        "en": "الهلال يعلن خضوع إنزاغي لجراحة طارئة.. وحضوره ديربي النصر الجمعة غير مؤكد\nhttps://t.co/QgwGDzHEZZ",
+        "ar": "الهلال يعلن خضوع إنزاغي لجراحة طارئة.. وحضوره ديربي النصر الجمعة غير مؤكد\nhttps://t.co/QgwGDzHEZZ"
+      },
+      "summary": {
+        "en": "الهلال يعلن خضوع إنزاغي لجراحة طارئة.. وحضوره ديربي النصر الجمعة غير مؤكد\nhttps://t.co/QgwGDzHEZZ",
+        "ar": "الهلال يعلن خضوع إنزاغي لجراحة طارئة.. وحضوره ديربي النصر الجمعة غير مؤكد\nhttps://t.co/QgwGDzHEZZ"
+      },
+      "source": {
+        "name": "@sabqorg",
+        "url": "https://x.com/sabqorg/status/2137074220958138813"
+      },
+      "publishedAt": "2026-12-27T06:32:53.000Z",
+      "author": "@sabqorg",
+      "isPopular": false,
+      "trending": false,
+      "likes": 4,
+      "commentsCount": 1,
+      "views": 22483,
+      "paragraphs": [
+        {
+          "en": "الهلال يعلن خضوع إنزاغي لجراحة طارئة.. وحضوره ديربي النصر الجمعة غير مؤكد\nhttps://t.co/QgwGDzHEZZ",
+          "ar": "الهلال يعلن خضوع إنزاغي لجراحة طارئة.. وحضوره ديربي النصر الجمعة غير مؤكد\nhttps://t.co/QgwGDzHEZZ"
+        }
+      ]
+    },
+    {
+      "id": "s-2137072583279309072",
+      "category": "politics",
+      "title": {
+        "en": "The US military has repositioned at least 22 tanker planes from around the country to Florida, just a stone’s throw from Cuba, over the last day, an AFP review of flight data shows.\n\nMeanwhile, three US Air Force search-and-rescue planes were making flights to the Florida Keys while a massive US Navy ship was positioned about 20 miles (32 kilometers) off Cuba’s southeast coast, tracking data showed.\n\nThe movements came as speculation grew that the US could launch an operation to oust the communist Cuban government, amid media reports that the White House and Pentagon were drawing up plans for possible action.",
+        "ar": "The US military has repositioned at least 22 tanker planes from around the country to Florida, just a stone’s throw from Cuba, over the last day, an AFP review of flight data shows.\n\nMeanwhile, three US Air Force search-and-rescue planes were making flights to the Florida Keys while a massive US Navy ship was positioned about 20 miles (32 kilometers) off Cuba’s southeast coast, tracking data showed.\n\nThe movements came as speculation grew that the US could launch an operation to oust the communist Cuban government, amid media reports that the White House and Pentagon were drawing up plans for possible action."
+      },
+      "summary": {
+        "en": "The US military has repositioned at least 22 tanker planes from around the country to Florida, just a stone’s throw from Cuba, over the last day, an AFP review of flight data shows.\n\nMeanwhile, three US Air Force search-and-rescue planes were making flights to the Florida Keys while a massive US Navy ship was positioned about 20 miles (32 kilometers) off Cuba’s southeast coast, tracking data showed.\n\nThe movements came as speculation grew that the US could launch an operation to oust the communist Cuban government, amid media reports that the White House and Pentagon were drawing up plans for possible action.",
+        "ar": "The US military has repositioned at least 22 tanker planes from around the country to Florida, just a stone’s throw from Cuba, over the last day, an AFP review of flight data shows.\n\nMeanwhile, three US Air Force search-and-rescue planes were making flights to the Florida Keys while a massive US Navy ship was positioned about 20 miles (32 kilometers) off Cuba’s southeast coast, tracking data showed.\n\nThe movements came as speculation grew that the US could launch an operation to oust the communist Cuban government, amid media reports that the White House and Pentagon were drawing up plans for possible action."
+      },
+      "source": {
+        "name": "@AlArabiya_Eng",
+        "url": "https://x.com/AlArabiya_Eng/status/2137072583279309072"
+      },
+      "publishedAt": "2026-12-27T06:26:23.000Z",
+      "author": "@AlArabiya_Eng",
+      "isPopular": false,
+      "trending": false,
+      "likes": 4,
+      "commentsCount": 0,
+      "views": 2652,
+      "paragraphs": [
+        {
+          "en": "The US military has repositioned at least 22 tanker planes from around the country to Florida, just a stone’s throw from Cuba, over the last day, an AFP review of flight data shows.\n\nMeanwhile, three US Air Force search-and-rescue planes were making flights to the Florida Keys while a massive US Navy ship was positioned about 20 miles (32 kilometers) off Cuba’s southeast coast, tracking data showed.\n\nThe movements came as speculation grew that the US could launch an operation to oust the communist Cuban government, amid media reports that the White House and Pentagon were drawing up plans for possible action.",
+          "ar": "The US military has repositioned at least 22 tanker planes from around the country to Florida, just a stone’s throw from Cuba, over the last day, an AFP review of flight data shows.\n\nMeanwhile, three US Air Force search-and-rescue planes were making flights to the Florida Keys while a massive US Navy ship was positioned about 20 miles (32 kilometers) off Cuba’s southeast coast, tracking data showed.\n\nThe movements came as speculation grew that the US could launch an operation to oust the communist Cuban government, amid media reports that the White House and Pentagon were drawing up plans for possible action."
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HahoMIOXkAAHjPO.jpg"
+    },
+    {
+      "id": "s-2137072463293124715",
+      "category": "tech",
+      "title": {
+        "en": "USPTO tries dismantling inter partes review, boosting patent trolls; Sec. of Commerce Lutnick has 50+ patents pending, and his kids' firm sues with his patents (@mmasnick / Techdirt)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "USPTO tries dismantling inter partes review, boosting patent trolls; Sec. of Commerce Lutnick has 50+ patents pending, and his kids' firm sues with his patents (@mmasnick / Techdirt)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "USPTO tries dismantling inter partes review, boosting patent trolls; Sec. of Commerce Lutnick has 50+ patents pending, and his kids' firm sues with his patents (@mmasnick / Techdirt)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "USPTO tries dismantling inter partes review, boosting patent trolls; Sec. of Commerce Lutnick has 50+ patents pending, and his kids' firm sues with his patents (@mmasnick / Techdirt)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2137072463293124715"
+      },
+      "publishedAt": "2026-12-27T06:25:54.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 3194,
+      "paragraphs": [
+        {
+          "en": "USPTO tries dismantling inter partes review, boosting patent trolls; Sec. of Commerce Lutnick has 50+ patents pending, and his kids' firm sues with his patents (@mmasnick / Techdirt)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "USPTO tries dismantling inter partes review, boosting patent trolls; Sec. of Commerce Lutnick has 50+ patents pending, and his kids' firm sues with his patents (@mmasnick / Techdirt)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2137071168532385820",
+      "category": "tech",
+      "title": {
+        "en": "Circle partners with Hyperliquid competitor Variational Research in a $300M deal, including a $100M initial investment, bringing it to Circle's Arc blockchain (@bdanweiss / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Circle partners with Hyperliquid competitor Variational Research in a $300M deal, including a $100M initial investment, bringing it to Circle's Arc blockchain (@bdanweiss / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Circle partners with Hyperliquid competitor Variational Research in a $300M deal, including a $100M initial investment, bringing it to Circle's Arc blockchain (@bdanweiss / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Circle partners with Hyperliquid competitor Variational Research in a $300M deal, including a $100M initial investment, bringing it to Circle's Arc blockchain (@bdanweiss / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2137071168532385820"
+      },
+      "publishedAt": "2026-12-27T06:20:46.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 3,
+      "commentsCount": 0,
+      "views": 2429,
+      "paragraphs": [
+        {
+          "en": "Circle partners with Hyperliquid competitor Variational Research in a $300M deal, including a $100M initial investment, bringing it to Circle's Arc blockchain (@bdanweiss / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Circle partners with Hyperliquid competitor Variational Research in a $300M deal, including a $100M initial investment, bringing it to Circle's Arc blockchain (@bdanweiss / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2137071109795184779",
+      "category": "economy",
+      "title": {
+        "en": "📌\"رتال\" للتطوير العمراني السعودية توقع خطاب تعهد واتفاقية تطوير مشروع متعدد الاستخدامات في الحي الثقافي بحديقة الملك سلمان في الرياض ضمن تحالف تقوده الشركة بقيمة 3.2 مليار ريال\n\n📌القيمة التقديرية لاتفاقية التطوير تبلغ نحو 2.2 مليار ريال، وتتضمن تكاليف تطوير المشروع وأتعاب \"رتال\" بصفتها المطور فيما تشمل القيمة الإجمالية المعلنة سابقاً أيضاً قيمة الأرض وتكاليف التمويل\n\n📌بموجب هيكل صندوق الاستثمار المخصص للمشروع تبلغ حصة شركة حديقة الملك سلمان للتطوير 61.9% مقابل 17% لـ\"رتال\"و21.1% لشركة \"الأول للاستثمار\" نيابة عن الصندوق المغذي\n\n📌\"رتال\" ستلتزم بمساهمة نقدية مباشرة في الصندوق تبلغ 222.5 مليون ريال تسدد على دفعات خلال مراحل التصميم واستصدار الموافقات اللازمة\n\n🔴تابعوا الشرق بلومبرغ للمزيد",
+        "ar": "📌\"رتال\" للتطوير العمراني السعودية توقع خطاب تعهد واتفاقية تطوير مشروع متعدد الاستخدامات في الحي الثقافي بحديقة الملك سلمان في الرياض ضمن تحالف تقوده الشركة بقيمة 3.2 مليار ريال\n\n📌القيمة التقديرية لاتفاقية التطوير تبلغ نحو 2.2 مليار ريال، وتتضمن تكاليف تطوير المشروع وأتعاب \"رتال\" بصفتها المطور فيما تشمل القيمة الإجمالية المعلنة سابقاً أيضاً قيمة الأرض وتكاليف التمويل\n\n📌بموجب هيكل صندوق الاستثمار المخصص للمشروع تبلغ حصة شركة حديقة الملك سلمان للتطوير 61.9% مقابل 17% لـ\"رتال\"و21.1% لشركة \"الأول للاستثمار\" نيابة عن الصندوق المغذي\n\n📌\"رتال\" ستلتزم بمساهمة نقدية مباشرة في الصندوق تبلغ 222.5 مليون ريال تسدد على دفعات خلال مراحل التصميم واستصدار الموافقات اللازمة\n\n🔴تابعوا الشرق بلومبرغ للمزيد"
+      },
+      "summary": {
+        "en": "📌\"رتال\" للتطوير العمراني السعودية توقع خطاب تعهد واتفاقية تطوير مشروع متعدد الاستخدامات في الحي الثقافي بحديقة الملك سلمان في الرياض ضمن تحالف تقوده الشركة بقيمة 3.2 مليار ريال\n\n📌القيمة التقديرية لاتفاقية التطوير تبلغ نحو 2.2 مليار ريال، وتتضمن تكاليف تطوير المشروع وأتعاب \"رتال\" بصفتها المطور فيما تشمل القيمة الإجمالية المعلنة سابقاً أيضاً قيمة الأرض وتكاليف التمويل\n\n📌بموجب هيكل صندوق الاستثمار المخصص للمشروع تبلغ حصة شركة حديقة الملك سلمان للتطوير 61.9% مقابل 17% لـ\"رتال\"و21.1% لشركة \"الأول للاستثمار\" نيابة عن الصندوق المغذي\n\n📌\"رتال\" ستلتزم بمساهمة نقدية مباشرة في الصندوق تبلغ 222.5 مليون ريال تسدد على دفعات خلال مراحل التصميم واستصدار الموافقات اللازمة\n\n🔴تابعوا الشرق بلومبرغ للمزيد",
+        "ar": "📌\"رتال\" للتطوير العمراني السعودية توقع خطاب تعهد واتفاقية تطوير مشروع متعدد الاستخدامات في الحي الثقافي بحديقة الملك سلمان في الرياض ضمن تحالف تقوده الشركة بقيمة 3.2 مليار ريال\n\n📌القيمة التقديرية لاتفاقية التطوير تبلغ نحو 2.2 مليار ريال، وتتضمن تكاليف تطوير المشروع وأتعاب \"رتال\" بصفتها المطور فيما تشمل القيمة الإجمالية المعلنة سابقاً أيضاً قيمة الأرض وتكاليف التمويل\n\n📌بموجب هيكل صندوق الاستثمار المخصص للمشروع تبلغ حصة شركة حديقة الملك سلمان للتطوير 61.9% مقابل 17% لـ\"رتال\"و21.1% لشركة \"الأول للاستثمار\" نيابة عن الصندوق المغذي\n\n📌\"رتال\" ستلتزم بمساهمة نقدية مباشرة في الصندوق تبلغ 222.5 مليون ريال تسدد على دفعات خلال مراحل التصميم واستصدار الموافقات اللازمة\n\n🔴تابعوا الشرق بلومبرغ للمزيد"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2137071109795184779"
+      },
+      "publishedAt": "2026-12-27T06:20:32.000Z",
+      "author": "@AsharqBusiness",
+      "isPopular": false,
+      "trending": false,
+      "likes": 2,
+      "commentsCount": 1,
+      "views": 2143,
+      "paragraphs": [
+        {
+          "en": "📌\"رتال\" للتطوير العمراني السعودية توقع خطاب تعهد واتفاقية تطوير مشروع متعدد الاستخدامات في الحي الثقافي بحديقة الملك سلمان في الرياض ضمن تحالف تقوده الشركة بقيمة 3.2 مليار ريال\n\n📌القيمة التقديرية لاتفاقية التطوير تبلغ نحو 2.2 مليار ريال، وتتضمن تكاليف تطوير المشروع وأتعاب \"رتال\" بصفتها المطور فيما تشمل القيمة الإجمالية المعلنة سابقاً أيضاً قيمة الأرض وتكاليف التمويل\n\n📌بموجب هيكل صندوق الاستثمار المخصص للمشروع تبلغ حصة شركة حديقة الملك سلمان للتطوير 61.9% مقابل 17% لـ\"رتال\"و21.1% لشركة \"الأول للاستثمار\" نيابة عن الصندوق المغذي\n\n📌\"رتال\" ستلتزم بمساهمة نقدية مباشرة في الصندوق تبلغ 222.5 مليون ريال تسدد على دفعات خلال مراحل التصميم واستصدار الموافقات اللازمة\n\n🔴تابعوا الشرق بلومبرغ للمزيد",
+          "ar": "📌\"رتال\" للتطوير العمراني السعودية توقع خطاب تعهد واتفاقية تطوير مشروع متعدد الاستخدامات في الحي الثقافي بحديقة الملك سلمان في الرياض ضمن تحالف تقوده الشركة بقيمة 3.2 مليار ريال\n\n📌القيمة التقديرية لاتفاقية التطوير تبلغ نحو 2.2 مليار ريال، وتتضمن تكاليف تطوير المشروع وأتعاب \"رتال\" بصفتها المطور فيما تشمل القيمة الإجمالية المعلنة سابقاً أيضاً قيمة الأرض وتكاليف التمويل\n\n📌بموجب هيكل صندوق الاستثمار المخصص للمشروع تبلغ حصة شركة حديقة الملك سلمان للتطوير 61.9% مقابل 17% لـ\"رتال\"و21.1% لشركة \"الأول للاستثمار\" نيابة عن الصندوق المغذي\n\n📌\"رتال\" ستلتزم بمساهمة نقدية مباشرة في الصندوق تبلغ 222.5 مليون ريال تسدد على دفعات خلال مراحل التصميم واستصدار الموافقات اللازمة\n\n🔴تابعوا الشرق بلومبرغ للمزيد"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hahm2OLWQAA2RKW.jpg"
+    },
+    {
+      "id": "s-2137070121650921874",
+      "category": "tech",
+      "title": {
+        "en": "Kawasaki Heavy Industries' CEO calls humanoids \"almost meaningless\" in mass production tasks, arguing general-purpose robots cannot beat specialized hardware (@harrydemps / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Kawasaki Heavy Industries' CEO calls humanoids \"almost meaningless\" in mass production tasks, arguing general-purpose robots cannot beat specialized hardware (@harrydemps / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Kawasaki Heavy Industries' CEO calls humanoids \"almost meaningless\" in mass production tasks, arguing general-purpose robots cannot beat specialized hardware (@harrydemps / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Kawasaki Heavy Industries' CEO calls humanoids \"almost meaningless\" in mass production tasks, arguing general-purpose robots cannot beat specialized hardware (@harrydemps / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2137070121650921874"
+      },
+      "publishedAt": "2026-12-27T06:16:36.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 12,
+      "commentsCount": 1,
+      "views": 3358,
+      "paragraphs": [
+        {
+          "en": "Kawasaki Heavy Industries' CEO calls humanoids \"almost meaningless\" in mass production tasks, arguing general-purpose robots cannot beat specialized hardware (@harrydemps / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Kawasaki Heavy Industries' CEO calls humanoids \"almost meaningless\" in mass production tasks, arguing general-purpose robots cannot beat specialized hardware (@harrydemps / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2137065565042729455",
+      "category": "economy",
+      "title": {
+        "en": "صادرات إيران من النفط الخام تهبط إلى الصفر تقريبًا\nhttps://t.co/FkV3J7QW2Y",
+        "ar": "صادرات إيران من النفط الخام تهبط إلى الصفر تقريبًا\nhttps://t.co/FkV3J7QW2Y"
+      },
+      "summary": {
+        "en": "صادرات إيران من النفط الخام تهبط إلى الصفر تقريبًا\nhttps://t.co/FkV3J7QW2Y",
+        "ar": "صادرات إيران من النفط الخام تهبط إلى الصفر تقريبًا\nhttps://t.co/FkV3J7QW2Y"
+      },
+      "source": {
+        "name": "@sabqorg",
+        "url": "https://x.com/sabqorg/status/2137065565042729455"
+      },
+      "publishedAt": "2026-12-27T05:58:30.000Z",
+      "author": "@sabqorg",
+      "isPopular": false,
+      "trending": false,
+      "likes": 21,
+      "commentsCount": 0,
+      "views": 19806,
+      "paragraphs": [
+        {
+          "en": "صادرات إيران من النفط الخام تهبط إلى الصفر تقريبًا\nhttps://t.co/FkV3J7QW2Y",
+          "ar": "صادرات إيران من النفط الخام تهبط إلى الصفر تقريبًا\nhttps://t.co/FkV3J7QW2Y"
+        }
+      ]
+    },
+    {
+      "id": "s-2137063606072332608",
+      "category": "tech",
+      "title": {
+        "en": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2137063606072332608"
+      },
+      "publishedAt": "2026-12-27T05:50:43.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 9,
+      "commentsCount": 1,
+      "views": 3585,
+      "paragraphs": [
+        {
+          "en": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2136882401406251235",
+      "category": "forwife",
+      "title": {
+        "en": "date  https://t.co/zfGe0WuMZ0",
+        "ar": "date  https://t.co/zfGe0WuMZ0"
+      },
+      "summary": {
+        "en": "date  https://t.co/zfGe0WuMZ0",
+        "ar": "date  https://t.co/zfGe0WuMZ0"
+      },
+      "source": {
+        "name": "@aureevielle",
+        "url": "https://x.com/aureevielle/status/2136882401406251235"
+      },
+      "publishedAt": "2026-12-26T17:50:40.000Z",
+      "author": "@aureevielle",
+      "isPopular": false,
+      "trending": false,
+      "likes": 7656,
+      "commentsCount": 9,
+      "views": 114654,
+      "paragraphs": [
+        {
+          "en": "date  https://t.co/zfGe0WuMZ0",
+          "ar": "date  https://t.co/zfGe0WuMZ0"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaFbRDZXMAEZu3b.jpg"
+    },
     {
       "id": "s-2137062665344180531",
       "category": "economy",
@@ -11590,38 +12527,6 @@
       "comments": [],
       "image": "https://pbs.twimg.com/amplify_video_thumb/2135977504355561472/img/YuKo0NekuH4VfhcY.jpg",
       "video": "https://video.twimg.com/amplify_video/2135977504355561472/vid/avc1/1280x720/pXbdG2X8cjFnB9te.mp4?tag=16"
-    },
-    {
-      "id": "s-20261224-0900-kitco-gold",
-      "category": "gold",
-      "title": {
-        "en": "Gold (Kitco live, 24 Dec 8:53 AM AST): $3,644.90/oz (+$20.00 / +0.55%) · 13,668.38 SAR/oz · 439.45 SAR/g (converted at 3.75 peg)",
-        "ar": "Gold (Kitco live, 24 Dec 8:53 AM AST): $3,644.90/oz (+$20.00 / +0.55%) · 13,668.38 SAR/oz · 439.45 SAR/g (converted at 3.75 peg)"
-      },
-      "summary": {
-        "en": "Kitco live spot gold bid $3,644.90/oz ($117.19/g), change +$20.00 (+0.55%), day range $3,605.80–$3,649.50/oz as of 24 Dec 2026 00:53 NY / 08:53 AST. Converted at the 3.75 SAR/USD peg: 13,668.38 SAR/oz (439.45 SAR/g).",
-        "ar": "Kitco live spot gold bid $3,644.90/oz ($117.19/g), change +$20.00 (+0.55%), day range $3,605.80–$3,649.50/oz as of 24 Dec 2026 00:53 NY / 08:53 AST. Converted at the 3.75 SAR/USD peg: 13,668.38 SAR/oz (439.45 SAR/g)."
-      },
-      "source": {
-        "name": "Kitco",
-        "url": "https://www.kitco.com/charts/gold"
-      },
-      "publishedAt": "2026-12-24T05:53:00.000Z",
-      "author": "Kitco",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "Kitco live spot gold bid $3,644.90/oz ($117.19/g), change +$20.00 (+0.55%), day range $3,605.80–$3,649.50/oz as of 24 Dec 2026 00:53 NY / 08:53 AST. Converted at the 3.75 SAR/USD peg: 13,668.38 SAR/oz (439.45 SAR/g)."
-        ],
-        "ar": [
-          "Kitco live spot gold bid $3,644.90/oz ($117.19/g), change +$20.00 (+0.55%), day range $3,605.80–$3,649.50/oz as of 24 Dec 2026 00:53 NY / 08:53 AST. Converted at the 3.75 SAR/USD peg: 13,668.38 SAR/oz (439.45 SAR/g)."
-        ]
-      },
-      "comments": []
     }
   ]
 }
