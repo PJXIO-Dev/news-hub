@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-27T16:00:00+03:00",
+  "lastUpdated": "2026-12-27T20:00:00+03:00",
   "alerts": [
+    {
+      "id": "alert-2137179129028264359",
+      "title": {
+        "en": "التحالف:\n\n- تعرضت إحدى المحولات الكهربائية بمحطة نقل كهرباء في جدة لاعتداء من قبل الميليشيا الحوثية الإرهابية.\n\n- الاعتداءات الحوثية الممنهجة لاستهداف المدنيين والأعيان المدنية سيتم الرد عليها بحزم. https://t.co/XpRus1E35T",
+        "ar": "التحالف:\n\n- تعرضت إحدى المحولات الكهربائية بمحطة نقل كهرباء في جدة لاعتداء من قبل الميليشيا الحوثية الإرهابية.\n\n- الاعتداءات الحوثية الممنهجة لاستهداف المدنيين والأعيان المدنية سيتم الرد عليها بحزم. https://t.co/XpRus1E35T"
+      },
+      "publishedAt": "2026-12-27T13:29:45.000Z"
+    },
     {
       "id": "alert-2137163888240083295",
       "title": {
@@ -184,17 +192,872 @@
         "ar": "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan killed at least 19 people, police said, underscoring domestic security challenges. Inaam Gul, a witness, said the blast occurred as soon as the prayers concluded https://t.co/CJj8Tg8Wjk https://t.co/FfdVlvZhSa"
       },
       "publishedAt": "2026-12-24T15:40:00.000Z"
-    },
-    {
-      "id": "alert-2136063139607183474",
-      "title": {
-        "en": "عاجل:\n\nإطلاق الإنذار المبكر في جازان.\n\n(الدفاع المدني)",
-        "ar": "عاجل:\n\nإطلاق الإنذار المبكر في جازان.\n\n(الدفاع المدني)"
-      },
-      "publishedAt": "2026-12-24T11:35:13.000Z"
     }
   ],
   "stories": [
+    {
+      "id": "s-2137228306319892762",
+      "category": "tech",
+      "title": {
+        "en": "🚨هواوي تستعد لإطلاق HarmonyOS عالميًا \n\nأكد رئيس قطاع المستهلكين ان الخطوة القادمة هي إطلاق نظام هارموني على مستوى العالم.\nوأضاف أن الشركة تستهدف الوصول إلى 30 مليون مستخدم عالمي خلال خمس سنوات، مشيرًا إلى أن دعم التطبيقات العالمية يُعد أحد أبرز التحديات التي تواجه الشركة.🔥⏳ https://t.co/yd9poc4gQw",
+        "ar": "🚨هواوي تستعد لإطلاق HarmonyOS عالميًا \n\nأكد رئيس قطاع المستهلكين ان الخطوة القادمة هي إطلاق نظام هارموني على مستوى العالم.\nوأضاف أن الشركة تستهدف الوصول إلى 30 مليون مستخدم عالمي خلال خمس سنوات، مشيرًا إلى أن دعم التطبيقات العالمية يُعد أحد أبرز التحديات التي تواجه الشركة.🔥⏳ https://t.co/yd9poc4gQw"
+      },
+      "summary": {
+        "en": "🚨هواوي تستعد لإطلاق HarmonyOS عالميًا \n\nأكد رئيس قطاع المستهلكين ان الخطوة القادمة هي إطلاق نظام هارموني على مستوى العالم.\nوأضاف أن الشركة تستهدف الوصول إلى 30 مليون مستخدم عالمي خلال خمس سنوات، مشيرًا إلى أن دعم التطبيقات العالمية يُعد أحد أبرز التحديات التي تواجه الشركة.🔥⏳ https://t.co/yd9poc4gQw",
+        "ar": "🚨هواوي تستعد لإطلاق HarmonyOS عالميًا \n\nأكد رئيس قطاع المستهلكين ان الخطوة القادمة هي إطلاق نظام هارموني على مستوى العالم.\nوأضاف أن الشركة تستهدف الوصول إلى 30 مليون مستخدم عالمي خلال خمس سنوات، مشيرًا إلى أن دعم التطبيقات العالمية يُعد أحد أبرز التحديات التي تواجه الشركة.🔥⏳ https://t.co/yd9poc4gQw"
+      },
+      "source": {
+        "name": "@SaudiAndroid",
+        "url": "https://x.com/SaudiAndroid/status/2137228306319892762"
+      },
+      "publishedAt": "2026-12-27T16:45:10.000Z",
+      "author": "@SaudiAndroid",
+      "isPopular": false,
+      "trending": false,
+      "likes": 3,
+      "commentsCount": 0,
+      "views": 2086,
+      "paragraphs": [
+        {
+          "en": "🚨هواوي تستعد لإطلاق HarmonyOS عالميًا \n\nأكد رئيس قطاع المستهلكين ان الخطوة القادمة هي إطلاق نظام هارموني على مستوى العالم.\nوأضاف أن الشركة تستهدف الوصول إلى 30 مليون مستخدم عالمي خلال خمس سنوات، مشيرًا إلى أن دعم التطبيقات العالمية يُعد أحد أبرز التحديات التي تواجه الشركة.🔥⏳ https://t.co/yd9poc4gQw",
+          "ar": "🚨هواوي تستعد لإطلاق HarmonyOS عالميًا \n\nأكد رئيس قطاع المستهلكين ان الخطوة القادمة هي إطلاق نظام هارموني على مستوى العالم.\nوأضاف أن الشركة تستهدف الوصول إلى 30 مليون مستخدم عالمي خلال خمس سنوات، مشيرًا إلى أن دعم التطبيقات العالمية يُعد أحد أبرز التحديات التي تواجه الشركة.🔥⏳ https://t.co/yd9poc4gQw"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Haj0wbkXsAAf4hU.jpg"
+    },
+    {
+      "id": "s-2137228282789564636",
+      "category": "economy",
+      "title": {
+        "en": "Sumitomo Mitsui is planning to acquire a controlling stake in Yes Bank and will subscribe at least ¥800 billion ($4.9 billion) to a planned capital increase by the Indian lender https://t.co/T88W0WYWfv",
+        "ar": "Sumitomo Mitsui is planning to acquire a controlling stake in Yes Bank and will subscribe at least ¥800 billion ($4.9 billion) to a planned capital increase by the Indian lender https://t.co/T88W0WYWfv"
+      },
+      "summary": {
+        "en": "Sumitomo Mitsui is planning to acquire a controlling stake in Yes Bank and will subscribe at least ¥800 billion ($4.9 billion) to a planned capital increase by the Indian lender https://t.co/T88W0WYWfv",
+        "ar": "Sumitomo Mitsui is planning to acquire a controlling stake in Yes Bank and will subscribe at least ¥800 billion ($4.9 billion) to a planned capital increase by the Indian lender https://t.co/T88W0WYWfv"
+      },
+      "source": {
+        "name": "@business",
+        "url": "https://x.com/business/status/2137228282789564636"
+      },
+      "publishedAt": "2026-12-27T16:45:05.000Z",
+      "author": "@business",
+      "isPopular": false,
+      "trending": false,
+      "likes": 3,
+      "commentsCount": 0,
+      "views": 8952,
+      "paragraphs": [
+        {
+          "en": "Sumitomo Mitsui is planning to acquire a controlling stake in Yes Bank and will subscribe at least ¥800 billion ($4.9 billion) to a planned capital increase by the Indian lender https://t.co/T88W0WYWfv",
+          "ar": "Sumitomo Mitsui is planning to acquire a controlling stake in Yes Bank and will subscribe at least ¥800 billion ($4.9 billion) to a planned capital increase by the Indian lender https://t.co/T88W0WYWfv"
+        }
+      ],
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/idpVh6uhfvTE/v1/1200x800.jpg"
+    },
+    {
+      "id": "s-2137227316795150417",
+      "category": "tech",
+      "title": {
+        "en": "Vodafone data breach exposes banking details of some UK customers\nhttps://t.co/mRpsJxrKuv\n\nhttps://t.co/mRpsJxrKuv",
+        "ar": "Vodafone data breach exposes banking details of some UK customers\nhttps://t.co/mRpsJxrKuv\n\nhttps://t.co/mRpsJxrKuv"
+      },
+      "summary": {
+        "en": "Vodafone data breach exposes banking details of some UK customers\nhttps://t.co/mRpsJxrKuv\n\nhttps://t.co/mRpsJxrKuv",
+        "ar": "Vodafone data breach exposes banking details of some UK customers\nhttps://t.co/mRpsJxrKuv\n\nhttps://t.co/mRpsJxrKuv"
+      },
+      "source": {
+        "name": "@BleepinComputer",
+        "url": "https://x.com/BleepinComputer/status/2137227316795150417"
+      },
+      "publishedAt": "2026-12-27T16:41:14.000Z",
+      "author": "@BleepinComputer",
+      "isPopular": false,
+      "trending": false,
+      "likes": 3,
+      "commentsCount": 0,
+      "views": 1755,
+      "paragraphs": [
+        {
+          "en": "Vodafone data breach exposes banking details of some UK customers\nhttps://t.co/mRpsJxrKuv\n\nhttps://t.co/mRpsJxrKuv",
+          "ar": "Vodafone data breach exposes banking details of some UK customers\nhttps://t.co/mRpsJxrKuv\n\nhttps://t.co/mRpsJxrKuv"
+        }
+      ]
+    },
+    {
+      "id": "s-2137225768224674112",
+      "category": "sports",
+      "title": {
+        "en": "Joao Pedro treble as Lampard suffers unhappy Chelsea reunion https://t.co/XDLXKAaYSt",
+        "ar": "Joao Pedro treble as Lampard suffers unhappy Chelsea reunion https://t.co/XDLXKAaYSt"
+      },
+      "summary": {
+        "en": "Joao Pedro treble as Lampard suffers unhappy Chelsea reunion https://t.co/XDLXKAaYSt",
+        "ar": "Joao Pedro treble as Lampard suffers unhappy Chelsea reunion https://t.co/XDLXKAaYSt"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2137225768224674112"
+      },
+      "publishedAt": "2026-12-27T16:35:05.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 7,
+      "commentsCount": 3,
+      "views": 21662,
+      "paragraphs": [
+        {
+          "en": "Joao Pedro treble as Lampard suffers unhappy Chelsea reunion https://t.co/XDLXKAaYSt",
+          "ar": "Joao Pedro treble as Lampard suffers unhappy Chelsea reunion https://t.co/XDLXKAaYSt"
+        }
+      ]
+    },
+    {
+      "id": "s-2137224520775729280",
+      "category": "politics",
+      "title": {
+        "en": "At least 21 dead in crowd crush at rapper's concert in Cameroon https://t.co/gVacru7HB0",
+        "ar": "At least 21 dead in crowd crush at rapper's concert in Cameroon https://t.co/gVacru7HB0"
+      },
+      "summary": {
+        "en": "At least 21 dead in crowd crush at rapper's concert in Cameroon https://t.co/gVacru7HB0",
+        "ar": "At least 21 dead in crowd crush at rapper's concert in Cameroon https://t.co/gVacru7HB0"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2137224520775729280"
+      },
+      "publishedAt": "2026-12-27T16:30:08.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 9,
+      "commentsCount": 3,
+      "views": 23054,
+      "paragraphs": [
+        {
+          "en": "At least 21 dead in crowd crush at rapper's concert in Cameroon https://t.co/gVacru7HB0",
+          "ar": "At least 21 dead in crowd crush at rapper's concert in Cameroon https://t.co/gVacru7HB0"
+        }
+      ]
+    },
+    {
+      "id": "s-2137217400017752383",
+      "category": "saudi",
+      "title": {
+        "en": "#بيان | تعرب المملكة العربية السعودية وجمهورية مصر العربية ودولة الكويت وجمهورية باكستان الإسلامية ودولة قطر وجمهورية تركيا عن بالغ قلقهم إزاء التطورات الأخيرة على الحدود الشرقية لجمهورية السودان الشقيق، بشأن عبور عناصر مسلحة تابعة للدعم السريع من الأراضي الإثيوبية إلى داخل الأراضي السودانية، وما قد يرتبط بذلك من تصعيد عسكري وتداعيات خطيرة على أمن واستقرار السودان والمنطقة.",
+        "ar": "#بيان | تعرب المملكة العربية السعودية وجمهورية مصر العربية ودولة الكويت وجمهورية باكستان الإسلامية ودولة قطر وجمهورية تركيا عن بالغ قلقهم إزاء التطورات الأخيرة على الحدود الشرقية لجمهورية السودان الشقيق، بشأن عبور عناصر مسلحة تابعة للدعم السريع من الأراضي الإثيوبية إلى داخل الأراضي السودانية، وما قد يرتبط بذلك من تصعيد عسكري وتداعيات خطيرة على أمن واستقرار السودان والمنطقة."
+      },
+      "summary": {
+        "en": "#بيان | تعرب المملكة العربية السعودية وجمهورية مصر العربية ودولة الكويت وجمهورية باكستان الإسلامية ودولة قطر وجمهورية تركيا عن بالغ قلقهم إزاء التطورات الأخيرة على الحدود الشرقية لجمهورية السودان الشقيق، بشأن عبور عناصر مسلحة تابعة للدعم السريع من الأراضي الإثيوبية إلى داخل الأراضي السودانية، وما قد يرتبط بذلك من تصعيد عسكري وتداعيات خطيرة على أمن واستقرار السودان والمنطقة.",
+        "ar": "#بيان | تعرب المملكة العربية السعودية وجمهورية مصر العربية ودولة الكويت وجمهورية باكستان الإسلامية ودولة قطر وجمهورية تركيا عن بالغ قلقهم إزاء التطورات الأخيرة على الحدود الشرقية لجمهورية السودان الشقيق، بشأن عبور عناصر مسلحة تابعة للدعم السريع من الأراضي الإثيوبية إلى داخل الأراضي السودانية، وما قد يرتبط بذلك من تصعيد عسكري وتداعيات خطيرة على أمن واستقرار السودان والمنطقة."
+      },
+      "source": {
+        "name": "@KSAMOFA",
+        "url": "https://x.com/KSAMOFA/status/2137217400017752383"
+      },
+      "publishedAt": "2026-12-27T16:01:50.000Z",
+      "author": "@KSAMOFA",
+      "isPopular": false,
+      "trending": false,
+      "likes": 835,
+      "commentsCount": 49,
+      "views": 38757,
+      "paragraphs": [
+        {
+          "en": "#بيان | تعرب المملكة العربية السعودية وجمهورية مصر العربية ودولة الكويت وجمهورية باكستان الإسلامية ودولة قطر وجمهورية تركيا عن بالغ قلقهم إزاء التطورات الأخيرة على الحدود الشرقية لجمهورية السودان الشقيق، بشأن عبور عناصر مسلحة تابعة للدعم السريع من الأراضي الإثيوبية إلى داخل الأراضي السودانية، وما قد يرتبط بذلك من تصعيد عسكري وتداعيات خطيرة على أمن واستقرار السودان والمنطقة.",
+          "ar": "#بيان | تعرب المملكة العربية السعودية وجمهورية مصر العربية ودولة الكويت وجمهورية باكستان الإسلامية ودولة قطر وجمهورية تركيا عن بالغ قلقهم إزاء التطورات الأخيرة على الحدود الشرقية لجمهورية السودان الشقيق، بشأن عبور عناصر مسلحة تابعة للدعم السريع من الأراضي الإثيوبية إلى داخل الأراضي السودانية، وما قد يرتبط بذلك من تصعيد عسكري وتداعيات خطيرة على أمن واستقرار السودان والمنطقة."
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hajr5LQXgAAF9jC.jpg"
+    },
+    {
+      "id": "s-2137217398310654391",
+      "category": "ai",
+      "title": {
+        "en": "@NVIDIAAIDev just released Dory2.0 4B, an open-weights looped language model that gets better the more times it runs through its own layers! 🔁\n\n\"Dory2.0 4B: A Looped Language Model That Teaches Itself\"\n\nOne checkpoint serves several compute budgets: you choose from one to four loops per request.\n\nGoing from one to four loops, AIME25 rises from 74.8 to 94.6 and SWE-bench Verified from 47.1 to 65.5, so with four loops this 4B model competes with models several times its size.\n\nRead more about this model by NVIDIA: https://t.co/hFeLVyLgqu",
+        "ar": "@NVIDIAAIDev just released Dory2.0 4B, an open-weights looped language model that gets better the more times it runs through its own layers! 🔁\n\n\"Dory2.0 4B: A Looped Language Model That Teaches Itself\"\n\nOne checkpoint serves several compute budgets: you choose from one to four loops per request.\n\nGoing from one to four loops, AIME25 rises from 74.8 to 94.6 and SWE-bench Verified from 47.1 to 65.5, so with four loops this 4B model competes with models several times its size.\n\nRead more about this model by NVIDIA: https://t.co/hFeLVyLgqu"
+      },
+      "summary": {
+        "en": "@NVIDIAAIDev just released Dory2.0 4B, an open-weights looped language model that gets better the more times it runs through its own layers! 🔁\n\n\"Dory2.0 4B: A Looped Language Model That Teaches Itself\"\n\nOne checkpoint serves several compute budgets: you choose from one to four loops per request.\n\nGoing from one to four loops, AIME25 rises from 74.8 to 94.6 and SWE-bench Verified from 47.1 to 65.5, so with four loops this 4B model competes with models several times its size.\n\nRead more about this model by NVIDIA: https://t.co/hFeLVyLgqu",
+        "ar": "@NVIDIAAIDev just released Dory2.0 4B, an open-weights looped language model that gets better the more times it runs through its own layers! 🔁\n\n\"Dory2.0 4B: A Looped Language Model That Teaches Itself\"\n\nOne checkpoint serves several compute budgets: you choose from one to four loops per request.\n\nGoing from one to four loops, AIME25 rises from 74.8 to 94.6 and SWE-bench Verified from 47.1 to 65.5, so with four loops this 4B model competes with models several times its size.\n\nRead more about this model by NVIDIA: https://t.co/hFeLVyLgqu"
+      },
+      "source": {
+        "name": "@paperswithcodee",
+        "url": "https://x.com/paperswithcodee/status/2137217398310654391"
+      },
+      "publishedAt": "2026-12-27T16:01:49.000Z",
+      "author": "@paperswithcodee",
+      "isPopular": false,
+      "trending": false,
+      "likes": 6,
+      "commentsCount": 1,
+      "views": 99,
+      "paragraphs": [
+        {
+          "en": "@NVIDIAAIDev just released Dory2.0 4B, an open-weights looped language model that gets better the more times it runs through its own layers! 🔁\n\n\"Dory2.0 4B: A Looped Language Model That Teaches Itself\"\n\nOne checkpoint serves several compute budgets: you choose from one to four loops per request.\n\nGoing from one to four loops, AIME25 rises from 74.8 to 94.6 and SWE-bench Verified from 47.1 to 65.5, so with four loops this 4B model competes with models several times its size.\n\nRead more about this model by NVIDIA: https://t.co/hFeLVyLgqu",
+          "ar": "@NVIDIAAIDev just released Dory2.0 4B, an open-weights looped language model that gets better the more times it runs through its own layers! 🔁\n\n\"Dory2.0 4B: A Looped Language Model That Teaches Itself\"\n\nOne checkpoint serves several compute budgets: you choose from one to four loops per request.\n\nGoing from one to four loops, AIME25 rises from 74.8 to 94.6 and SWE-bench Verified from 47.1 to 65.5, so with four loops this 4B model competes with models several times its size.\n\nRead more about this model by NVIDIA: https://t.co/hFeLVyLgqu"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hajr5dzXcAE-Z55.jpg"
+    },
+    {
+      "id": "s-2137216989022048605",
+      "category": "tech",
+      "title": {
+        "en": "U.S. officials have investigated whether Nvidia servers sold by Dell were diverted to China, The Information has learned. Officials have also looked into servers sold by Taiwanese manufacturers Gigabyte and Asustek.\n\nRead more: https://t.co/9sUWPzgzch",
+        "ar": "U.S. officials have investigated whether Nvidia servers sold by Dell were diverted to China, The Information has learned. Officials have also looked into servers sold by Taiwanese manufacturers Gigabyte and Asustek.\n\nRead more: https://t.co/9sUWPzgzch"
+      },
+      "summary": {
+        "en": "U.S. officials have investigated whether Nvidia servers sold by Dell were diverted to China, The Information has learned. Officials have also looked into servers sold by Taiwanese manufacturers Gigabyte and Asustek.\n\nRead more: https://t.co/9sUWPzgzch",
+        "ar": "U.S. officials have investigated whether Nvidia servers sold by Dell were diverted to China, The Information has learned. Officials have also looked into servers sold by Taiwanese manufacturers Gigabyte and Asustek.\n\nRead more: https://t.co/9sUWPzgzch"
+      },
+      "source": {
+        "name": "@theinformation",
+        "url": "https://x.com/theinformation/status/2137216989022048605"
+      },
+      "publishedAt": "2026-12-27T16:00:12.000Z",
+      "author": "@theinformation",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 2320,
+      "paragraphs": [
+        {
+          "en": "U.S. officials have investigated whether Nvidia servers sold by Dell were diverted to China, The Information has learned. Officials have also looked into servers sold by Taiwanese manufacturers Gigabyte and Asustek.\n\nRead more: https://t.co/9sUWPzgzch",
+          "ar": "U.S. officials have investigated whether Nvidia servers sold by Dell were diverted to China, The Information has learned. Officials have also looked into servers sold by Taiwanese manufacturers Gigabyte and Asustek.\n\nRead more: https://t.co/9sUWPzgzch"
+        }
+      ]
+    },
+    {
+      "id": "s-2137216877952667752",
+      "category": "politics",
+      "title": {
+        "en": "مجلس الأمن والدفاع السوداني يعلن إثيوبيا \"دولة معتدية\".\n\n- https://t.co/2rFwpr7Rs1",
+        "ar": "مجلس الأمن والدفاع السوداني يعلن إثيوبيا \"دولة معتدية\".\n\n- https://t.co/2rFwpr7Rs1"
+      },
+      "summary": {
+        "en": "مجلس الأمن والدفاع السوداني يعلن إثيوبيا \"دولة معتدية\".\n\n- https://t.co/2rFwpr7Rs1",
+        "ar": "مجلس الأمن والدفاع السوداني يعلن إثيوبيا \"دولة معتدية\".\n\n- https://t.co/2rFwpr7Rs1"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2137216877952667752"
+      },
+      "publishedAt": "2026-12-27T15:59:45.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 420,
+      "commentsCount": 27,
+      "views": 44617,
+      "paragraphs": [
+        {
+          "en": "مجلس الأمن والدفاع السوداني يعلن إثيوبيا \"دولة معتدية\".\n\n- https://t.co/2rFwpr7Rs1",
+          "ar": "مجلس الأمن والدفاع السوداني يعلن إثيوبيا \"دولة معتدية\".\n\n- https://t.co/2rFwpr7Rs1"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HajragdXAAEZr7M.jpg"
+    },
+    {
+      "id": "s-2137213185895670249",
+      "category": "politics",
+      "title": {
+        "en": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander https://t.co/XyxphMnfDG",
+        "ar": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander https://t.co/XyxphMnfDG"
+      },
+      "summary": {
+        "en": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander https://t.co/XyxphMnfDG",
+        "ar": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander https://t.co/XyxphMnfDG"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2137213185895670249"
+      },
+      "publishedAt": "2026-12-27T15:45:05.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 11,
+      "commentsCount": 6,
+      "views": 33697,
+      "paragraphs": [
+        {
+          "en": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander https://t.co/XyxphMnfDG",
+          "ar": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander https://t.co/XyxphMnfDG"
+        }
+      ]
+    },
+    {
+      "id": "s-2137211445175787750",
+      "category": "forwife",
+      "title": {
+        "en": "One day  https://t.co/cNpWDgNP3l",
+        "ar": "One day  https://t.co/cNpWDgNP3l"
+      },
+      "summary": {
+        "en": "One day  https://t.co/cNpWDgNP3l",
+        "ar": "One day  https://t.co/cNpWDgNP3l"
+      },
+      "source": {
+        "name": "@aureevielle",
+        "url": "https://x.com/aureevielle/status/2137211445175787750"
+      },
+      "publishedAt": "2026-12-27T15:38:10.000Z",
+      "author": "@aureevielle",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 194,
+      "paragraphs": [
+        {
+          "en": "One day  https://t.co/cNpWDgNP3l",
+          "ar": "One day  https://t.co/cNpWDgNP3l"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2013962923807272960/img/YdTCYSo_O5ermuTq.jpg",
+      "video": "https://video.twimg.com/amplify_video/2013962923807272960/vid/avc1/1280x720/jp_aqIx5g_uabGbe.mp4"
+    },
+    {
+      "id": "s-2137209640178037087",
+      "category": "ai",
+      "title": {
+        "en": "Steam Deck running Qwen4-35B-A3B at just 15W! 🎮\n\nA proposed llama.cpp Vulkan patch Accelerated prompt processing by 15.9% \n\n128 Token prompt: 92.8 → 107.5 tok/s\n\nThe model used UD-IQ2_XS Quantisation. Generation speed remained unchanged.\n\noriginal PR: https://t.co/joib9pZMdf\nReddit post: https://t.co/vifpgeseRF",
+        "ar": "Steam Deck running Qwen4-35B-A3B at just 15W! 🎮\n\nA proposed llama.cpp Vulkan patch Accelerated prompt processing by 15.9% \n\n128 Token prompt: 92.8 → 107.5 tok/s\n\nThe model used UD-IQ2_XS Quantisation. Generation speed remained unchanged.\n\noriginal PR: https://t.co/joib9pZMdf\nReddit post: https://t.co/vifpgeseRF"
+      },
+      "summary": {
+        "en": "Steam Deck running Qwen4-35B-A3B at just 15W! 🎮\n\nA proposed llama.cpp Vulkan patch Accelerated prompt processing by 15.9% \n\n128 Token prompt: 92.8 → 107.5 tok/s\n\nThe model used UD-IQ2_XS Quantisation. Generation speed remained unchanged.\n\noriginal PR: https://t.co/joib9pZMdf\nReddit post: https://t.co/vifpgeseRF",
+        "ar": "Steam Deck running Qwen4-35B-A3B at just 15W! 🎮\n\nA proposed llama.cpp Vulkan patch Accelerated prompt processing by 15.9% \n\n128 Token prompt: 92.8 → 107.5 tok/s\n\nThe model used UD-IQ2_XS Quantisation. Generation speed remained unchanged.\n\noriginal PR: https://t.co/joib9pZMdf\nReddit post: https://t.co/vifpgeseRF"
+      },
+      "source": {
+        "name": "@KurodaTech",
+        "url": "https://x.com/KurodaTech/status/2137209640178037087"
+      },
+      "publishedAt": "2026-12-27T15:31:00.000Z",
+      "author": "@KurodaTech",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 4,
+      "views": 75,
+      "paragraphs": [
+        {
+          "en": "Steam Deck running Qwen4-35B-A3B at just 15W! 🎮\n\nA proposed llama.cpp Vulkan patch Accelerated prompt processing by 15.9% \n\n128 Token prompt: 92.8 → 107.5 tok/s\n\nThe model used UD-IQ2_XS Quantisation. Generation speed remained unchanged.\n\noriginal PR: https://t.co/joib9pZMdf\nReddit post: https://t.co/vifpgeseRF",
+          "ar": "Steam Deck running Qwen4-35B-A3B at just 15W! 🎮\n\nA proposed llama.cpp Vulkan patch Accelerated prompt processing by 15.9% \n\n128 Token prompt: 92.8 → 107.5 tok/s\n\nThe model used UD-IQ2_XS Quantisation. Generation speed remained unchanged.\n\noriginal PR: https://t.co/joib9pZMdf\nReddit post: https://t.co/vifpgeseRF"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137043087214219264/img/I3JioNK1G7BRZvIZ.jpg",
+      "video": "https://video.twimg.com/amplify_video/2137043087214219264/vid/avc1/1280x720/PIpba69yxFimL9HY.mp4"
+    },
+    {
+      "id": "s-2137209637464125535",
+      "category": "saudi",
+      "title": {
+        "en": "أدى صاحب السمو الملكي الأمير محمد بن عبدالرحمن بن عبدالعزيز نائب أمير منطقة الرياض، عقب صلاة العصر اليوم، صلاة الميت على شهيدتي الاستهداف الآثم للميليشيا الحوثية الإرهابية للأعيان المدنية بالرياض الشهيدة رانيا محمد جاد عبدربه (مصرية الجنسية)، والشهيدة فاطمة أحمد ترو (سورية الجنسية) -رحمهما الله-، وذلك في جامع الراجحي بمدينة الرياض.\n\n وأدى الصلاة مع سموه سفير جمهورية مصر العربية لدى المملكة حاتم عبدالقادر، والقنصل العام في سفارة الجمهورية العربية السورية محمد ناهض محياري، وذوو الشهيدتين، وعدد من المسؤولين وجمع من المواطنين.\n\n وعقب الصلاة نقل سموه تعازي ومواساة خادم الحرمين الشريفين الملك سلمان بن عبدالعزيز آل سعود وصاحب السمو الملكي الأمير محمد بن سلمان بن عبدالعزيز آل سعود ولي العهد رئيس مجلس الوزراء -حفظهما الله- لذوي الشهيدتين، سائلًا الله العلي القدير أن يتغمد الشهيدتين بواسع رحمته، ويسكنهما فسيح جناته، وأن يديم على وطننا أمنه واستقراره في ظل قيادته الرشيدة.\n\n من جانبهم، أعرب ذوو الشهيدتين عن الشكر والتقدير للقيادة الرشيدة في المملكة -أيدها الله- على تعازيهم ومواساتهم، مثمنين ما توليه قيادة المملكة من اهتمام ورعاية لأسر الشهداء، ومقدمين الشكر لسمو نائب أمير منطقة الرياض على تعازيه ومواساته.\n\n-",
+        "ar": "أدى صاحب السمو الملكي الأمير محمد بن عبدالرحمن بن عبدالعزيز نائب أمير منطقة الرياض، عقب صلاة العصر اليوم، صلاة الميت على شهيدتي الاستهداف الآثم للميليشيا الحوثية الإرهابية للأعيان المدنية بالرياض الشهيدة رانيا محمد جاد عبدربه (مصرية الجنسية)، والشهيدة فاطمة أحمد ترو (سورية الجنسية) -رحمهما الله-، وذلك في جامع الراجحي بمدينة الرياض.\n\n وأدى الصلاة مع سموه سفير جمهورية مصر العربية لدى المملكة حاتم عبدالقادر، والقنصل العام في سفارة الجمهورية العربية السورية محمد ناهض محياري، وذوو الشهيدتين، وعدد من المسؤولين وجمع من المواطنين.\n\n وعقب الصلاة نقل سموه تعازي ومواساة خادم الحرمين الشريفين الملك سلمان بن عبدالعزيز آل سعود وصاحب السمو الملكي الأمير محمد بن سلمان بن عبدالعزيز آل سعود ولي العهد رئيس مجلس الوزراء -حفظهما الله- لذوي الشهيدتين، سائلًا الله العلي القدير أن يتغمد الشهيدتين بواسع رحمته، ويسكنهما فسيح جناته، وأن يديم على وطننا أمنه واستقراره في ظل قيادته الرشيدة.\n\n من جانبهم، أعرب ذوو الشهيدتين عن الشكر والتقدير للقيادة الرشيدة في المملكة -أيدها الله- على تعازيهم ومواساتهم، مثمنين ما توليه قيادة المملكة من اهتمام ورعاية لأسر الشهداء، ومقدمين الشكر لسمو نائب أمير منطقة الرياض على تعازيه ومواساته.\n\n-"
+      },
+      "summary": {
+        "en": "أدى صاحب السمو الملكي الأمير محمد بن عبدالرحمن بن عبدالعزيز نائب أمير منطقة الرياض، عقب صلاة العصر اليوم، صلاة الميت على شهيدتي الاستهداف الآثم للميليشيا الحوثية الإرهابية للأعيان المدنية بالرياض الشهيدة رانيا محمد جاد عبدربه (مصرية الجنسية)، والشهيدة فاطمة أحمد ترو (سورية الجنسية) -رحمهما الله-، وذلك في جامع الراجحي بمدينة الرياض.\n\n وأدى الصلاة مع سموه سفير جمهورية مصر العربية لدى المملكة حاتم عبدالقادر، والقنصل العام في سفارة الجمهورية العربية السورية محمد ناهض محياري، وذوو الشهيدتين، وعدد من المسؤولين وجمع من المواطنين.\n\n وعقب الصلاة نقل سموه تعازي ومواساة خادم الحرمين الشريفين الملك سلمان بن عبدالعزيز آل سعود وصاحب السمو الملكي الأمير محمد بن سلمان بن عبدالعزيز آل سعود ولي العهد رئيس مجلس الوزراء -حفظهما الله- لذوي الشهيدتين، سائلًا الله العلي القدير أن يتغمد الشهيدتين بواسع رحمته، ويسكنهما فسيح جناته، وأن يديم على وطننا أمنه واستقراره في ظل قيادته الرشيدة.\n\n من جانبهم، أعرب ذوو الشهيدتين عن الشكر والتقدير للقيادة الرشيدة في المملكة -أيدها الله- على تعازيهم ومواساتهم، مثمنين ما توليه قيادة المملكة من اهتمام ورعاية لأسر الشهداء، ومقدمين الشكر لسمو نائب أمير منطقة الرياض على تعازيه ومواساته.\n\n-",
+        "ar": "أدى صاحب السمو الملكي الأمير محمد بن عبدالرحمن بن عبدالعزيز نائب أمير منطقة الرياض، عقب صلاة العصر اليوم، صلاة الميت على شهيدتي الاستهداف الآثم للميليشيا الحوثية الإرهابية للأعيان المدنية بالرياض الشهيدة رانيا محمد جاد عبدربه (مصرية الجنسية)، والشهيدة فاطمة أحمد ترو (سورية الجنسية) -رحمهما الله-، وذلك في جامع الراجحي بمدينة الرياض.\n\n وأدى الصلاة مع سموه سفير جمهورية مصر العربية لدى المملكة حاتم عبدالقادر، والقنصل العام في سفارة الجمهورية العربية السورية محمد ناهض محياري، وذوو الشهيدتين، وعدد من المسؤولين وجمع من المواطنين.\n\n وعقب الصلاة نقل سموه تعازي ومواساة خادم الحرمين الشريفين الملك سلمان بن عبدالعزيز آل سعود وصاحب السمو الملكي الأمير محمد بن سلمان بن عبدالعزيز آل سعود ولي العهد رئيس مجلس الوزراء -حفظهما الله- لذوي الشهيدتين، سائلًا الله العلي القدير أن يتغمد الشهيدتين بواسع رحمته، ويسكنهما فسيح جناته، وأن يديم على وطننا أمنه واستقراره في ظل قيادته الرشيدة.\n\n من جانبهم، أعرب ذوو الشهيدتين عن الشكر والتقدير للقيادة الرشيدة في المملكة -أيدها الله- على تعازيهم ومواساتهم، مثمنين ما توليه قيادة المملكة من اهتمام ورعاية لأسر الشهداء، ومقدمين الشكر لسمو نائب أمير منطقة الرياض على تعازيه ومواساته.\n\n-"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2137209637464125535"
+      },
+      "publishedAt": "2026-12-27T15:30:59.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 407,
+      "commentsCount": 62,
+      "views": 123751,
+      "paragraphs": [
+        {
+          "en": "أدى صاحب السمو الملكي الأمير محمد بن عبدالرحمن بن عبدالعزيز نائب أمير منطقة الرياض، عقب صلاة العصر اليوم، صلاة الميت على شهيدتي الاستهداف الآثم للميليشيا الحوثية الإرهابية للأعيان المدنية بالرياض الشهيدة رانيا محمد جاد عبدربه (مصرية الجنسية)، والشهيدة فاطمة أحمد ترو (سورية الجنسية) -رحمهما الله-، وذلك في جامع الراجحي بمدينة الرياض.\n\n وأدى الصلاة مع سموه سفير جمهورية مصر العربية لدى المملكة حاتم عبدالقادر، والقنصل العام في سفارة الجمهورية العربية السورية محمد ناهض محياري، وذوو الشهيدتين، وعدد من المسؤولين وجمع من المواطنين.\n\n وعقب الصلاة نقل سموه تعازي ومواساة خادم الحرمين الشريفين الملك سلمان بن عبدالعزيز آل سعود وصاحب السمو الملكي الأمير محمد بن سلمان بن عبدالعزيز آل سعود ولي العهد رئيس مجلس الوزراء -حفظهما الله- لذوي الشهيدتين، سائلًا الله العلي القدير أن يتغمد الشهيدتين بواسع رحمته، ويسكنهما فسيح جناته، وأن يديم على وطننا أمنه واستقراره في ظل قيادته الرشيدة.\n\n من جانبهم، أعرب ذوو الشهيدتين عن الشكر والتقدير للقيادة الرشيدة في المملكة -أيدها الله- على تعازيهم ومواساتهم، مثمنين ما توليه قيادة المملكة من اهتمام ورعاية لأسر الشهداء، ومقدمين الشكر لسمو نائب أمير منطقة الرياض على تعازيه ومواساته.\n\n-",
+          "ar": "أدى صاحب السمو الملكي الأمير محمد بن عبدالرحمن بن عبدالعزيز نائب أمير منطقة الرياض، عقب صلاة العصر اليوم، صلاة الميت على شهيدتي الاستهداف الآثم للميليشيا الحوثية الإرهابية للأعيان المدنية بالرياض الشهيدة رانيا محمد جاد عبدربه (مصرية الجنسية)، والشهيدة فاطمة أحمد ترو (سورية الجنسية) -رحمهما الله-، وذلك في جامع الراجحي بمدينة الرياض.\n\n وأدى الصلاة مع سموه سفير جمهورية مصر العربية لدى المملكة حاتم عبدالقادر، والقنصل العام في سفارة الجمهورية العربية السورية محمد ناهض محياري، وذوو الشهيدتين، وعدد من المسؤولين وجمع من المواطنين.\n\n وعقب الصلاة نقل سموه تعازي ومواساة خادم الحرمين الشريفين الملك سلمان بن عبدالعزيز آل سعود وصاحب السمو الملكي الأمير محمد بن سلمان بن عبدالعزيز آل سعود ولي العهد رئيس مجلس الوزراء -حفظهما الله- لذوي الشهيدتين، سائلًا الله العلي القدير أن يتغمد الشهيدتين بواسع رحمته، ويسكنهما فسيح جناته، وأن يديم على وطننا أمنه واستقراره في ظل قيادته الرشيدة.\n\n من جانبهم، أعرب ذوو الشهيدتين عن الشكر والتقدير للقيادة الرشيدة في المملكة -أيدها الله- على تعازيهم ومواساتهم، مثمنين ما توليه قيادة المملكة من اهتمام ورعاية لأسر الشهداء، ومقدمين الشكر لسمو نائب أمير منطقة الرياض على تعازيه ومواساته.\n\n-"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HajkyO2X0AAVIeg.jpg"
+    },
+    {
+      "id": "s-2137209400246837293",
+      "category": "ai",
+      "title": {
+        "en": "Exclusive: OpenAI faces a looming $90 billion compute bill from deals with Microsoft, Oracle, Amazon and others, adding pressure on the ChatGPT maker to go public as soon as next spring. \n\nBut with growth slowing and some investors balking at its finances, a high valuation could be a tough sell.\n\nFull story: https://t.co/JD5AAxRldK",
+        "ar": "Exclusive: OpenAI faces a looming $90 billion compute bill from deals with Microsoft, Oracle, Amazon and others, adding pressure on the ChatGPT maker to go public as soon as next spring. \n\nBut with growth slowing and some investors balking at its finances, a high valuation could be a tough sell.\n\nFull story: https://t.co/JD5AAxRldK"
+      },
+      "summary": {
+        "en": "Exclusive: OpenAI faces a looming $90 billion compute bill from deals with Microsoft, Oracle, Amazon and others, adding pressure on the ChatGPT maker to go public as soon as next spring. \n\nBut with growth slowing and some investors balking at its finances, a high valuation could be a tough sell.\n\nFull story: https://t.co/JD5AAxRldK",
+        "ar": "Exclusive: OpenAI faces a looming $90 billion compute bill from deals with Microsoft, Oracle, Amazon and others, adding pressure on the ChatGPT maker to go public as soon as next spring. \n\nBut with growth slowing and some investors balking at its finances, a high valuation could be a tough sell.\n\nFull story: https://t.co/JD5AAxRldK"
+      },
+      "source": {
+        "name": "@theinformation",
+        "url": "https://x.com/theinformation/status/2137209400246837293"
+      },
+      "publishedAt": "2026-12-27T15:30:03.000Z",
+      "author": "@theinformation",
+      "isPopular": false,
+      "trending": false,
+      "likes": 7,
+      "commentsCount": 3,
+      "views": 3425,
+      "paragraphs": [
+        {
+          "en": "Exclusive: OpenAI faces a looming $90 billion compute bill from deals with Microsoft, Oracle, Amazon and others, adding pressure on the ChatGPT maker to go public as soon as next spring. \n\nBut with growth slowing and some investors balking at its finances, a high valuation could be a tough sell.\n\nFull story: https://t.co/JD5AAxRldK",
+          "ar": "Exclusive: OpenAI faces a looming $90 billion compute bill from deals with Microsoft, Oracle, Amazon and others, adding pressure on the ChatGPT maker to go public as soon as next spring. \n\nBut with growth slowing and some investors balking at its finances, a high valuation could be a tough sell.\n\nFull story: https://t.co/JD5AAxRldK"
+        }
+      ]
+    },
+    {
+      "id": "s-2137208818207428914",
+      "category": "politics",
+      "title": {
+        "en": "بالأرقام..\n\nإسناد جوي متواصل وعمليات عسكرية واسعة تدك الحوثيين:\n\n• 1023 عملية استهداف.\n\n• 161 غارة جوية.\n\n• 785 استهدافًا بمدفعية الميدان.\n\n• 20 استهدافًا بالطيران المسيّر.\n\n• 25 استهدافًا بالراجمات.\n\n• 32 استهدافًا بأسلحة القنص.\n\n• تحييد 509 من قيادات وعناصر الحوثيين.\n\n• تدمير وإعطاب 176 وسيلة ومعدة قتالية.\n\nفي جبهات تعز:\n\n• تنفيذ 86 غارة جوية.\n\n• تحييد نحو 265 عنصرًا حوثيًا.\n\n• كسر هجوم حوثي عنيف على الجبهة الشرقية.\n\n• منع الحوثيين من تحقيق أي تقدم ميداني.\n\nالانتهاكات بحق المدنيين في تعز:\n\n• نزوح جماعي للأهالي في مديرية مشرعة وحدنان.\n\n• تهديد المواطنين عبر مكبرات الصوت.\n\n• قصف منازل المواطنين في منطقة ثعبات وإصابة أحد المدنيين.\n\n• استهداف المركز الثقافي بـ13 قذيفة هاون.\n\n• استمرار استهداف الأحياء السكنية بنيران القناصة.\n\nالقوات المسلحة اليمنية تؤكد:\n\n• استمرار الإسناد الجوي من التحالف بقيادة السعودية على مدار الساعة.\n\n• استمرار عملية «فجر اليمن» حتى تحقيق أهدافها كاملة.\n\n• الالتزام بالقانون الدولي الإنساني وحماية المدنيين والأعيان المدنية.\n\n-",
+        "ar": "بالأرقام..\n\nإسناد جوي متواصل وعمليات عسكرية واسعة تدك الحوثيين:\n\n• 1023 عملية استهداف.\n\n• 161 غارة جوية.\n\n• 785 استهدافًا بمدفعية الميدان.\n\n• 20 استهدافًا بالطيران المسيّر.\n\n• 25 استهدافًا بالراجمات.\n\n• 32 استهدافًا بأسلحة القنص.\n\n• تحييد 509 من قيادات وعناصر الحوثيين.\n\n• تدمير وإعطاب 176 وسيلة ومعدة قتالية.\n\nفي جبهات تعز:\n\n• تنفيذ 86 غارة جوية.\n\n• تحييد نحو 265 عنصرًا حوثيًا.\n\n• كسر هجوم حوثي عنيف على الجبهة الشرقية.\n\n• منع الحوثيين من تحقيق أي تقدم ميداني.\n\nالانتهاكات بحق المدنيين في تعز:\n\n• نزوح جماعي للأهالي في مديرية مشرعة وحدنان.\n\n• تهديد المواطنين عبر مكبرات الصوت.\n\n• قصف منازل المواطنين في منطقة ثعبات وإصابة أحد المدنيين.\n\n• استهداف المركز الثقافي بـ13 قذيفة هاون.\n\n• استمرار استهداف الأحياء السكنية بنيران القناصة.\n\nالقوات المسلحة اليمنية تؤكد:\n\n• استمرار الإسناد الجوي من التحالف بقيادة السعودية على مدار الساعة.\n\n• استمرار عملية «فجر اليمن» حتى تحقيق أهدافها كاملة.\n\n• الالتزام بالقانون الدولي الإنساني وحماية المدنيين والأعيان المدنية.\n\n-"
+      },
+      "summary": {
+        "en": "بالأرقام..\n\nإسناد جوي متواصل وعمليات عسكرية واسعة تدك الحوثيين:\n\n• 1023 عملية استهداف.\n\n• 161 غارة جوية.\n\n• 785 استهدافًا بمدفعية الميدان.\n\n• 20 استهدافًا بالطيران المسيّر.\n\n• 25 استهدافًا بالراجمات.\n\n• 32 استهدافًا بأسلحة القنص.\n\n• تحييد 509 من قيادات وعناصر الحوثيين.\n\n• تدمير وإعطاب 176 وسيلة ومعدة قتالية.\n\nفي جبهات تعز:\n\n• تنفيذ 86 غارة جوية.\n\n• تحييد نحو 265 عنصرًا حوثيًا.\n\n• كسر هجوم حوثي عنيف على الجبهة الشرقية.\n\n• منع الحوثيين من تحقيق أي تقدم ميداني.\n\nالانتهاكات بحق المدنيين في تعز:\n\n• نزوح جماعي للأهالي في مديرية مشرعة وحدنان.\n\n• تهديد المواطنين عبر مكبرات الصوت.\n\n• قصف منازل المواطنين في منطقة ثعبات وإصابة أحد المدنيين.\n\n• استهداف المركز الثقافي بـ13 قذيفة هاون.\n\n• استمرار استهداف الأحياء السكنية بنيران القناصة.\n\nالقوات المسلحة اليمنية تؤكد:\n\n• استمرار الإسناد الجوي من التحالف بقيادة السعودية على مدار الساعة.\n\n• استمرار عملية «فجر اليمن» حتى تحقيق أهدافها كاملة.\n\n• الالتزام بالقانون الدولي الإنساني وحماية المدنيين والأعيان المدنية.\n\n-",
+        "ar": "بالأرقام..\n\nإسناد جوي متواصل وعمليات عسكرية واسعة تدك الحوثيين:\n\n• 1023 عملية استهداف.\n\n• 161 غارة جوية.\n\n• 785 استهدافًا بمدفعية الميدان.\n\n• 20 استهدافًا بالطيران المسيّر.\n\n• 25 استهدافًا بالراجمات.\n\n• 32 استهدافًا بأسلحة القنص.\n\n• تحييد 509 من قيادات وعناصر الحوثيين.\n\n• تدمير وإعطاب 176 وسيلة ومعدة قتالية.\n\nفي جبهات تعز:\n\n• تنفيذ 86 غارة جوية.\n\n• تحييد نحو 265 عنصرًا حوثيًا.\n\n• كسر هجوم حوثي عنيف على الجبهة الشرقية.\n\n• منع الحوثيين من تحقيق أي تقدم ميداني.\n\nالانتهاكات بحق المدنيين في تعز:\n\n• نزوح جماعي للأهالي في مديرية مشرعة وحدنان.\n\n• تهديد المواطنين عبر مكبرات الصوت.\n\n• قصف منازل المواطنين في منطقة ثعبات وإصابة أحد المدنيين.\n\n• استهداف المركز الثقافي بـ13 قذيفة هاون.\n\n• استمرار استهداف الأحياء السكنية بنيران القناصة.\n\nالقوات المسلحة اليمنية تؤكد:\n\n• استمرار الإسناد الجوي من التحالف بقيادة السعودية على مدار الساعة.\n\n• استمرار عملية «فجر اليمن» حتى تحقيق أهدافها كاملة.\n\n• الالتزام بالقانون الدولي الإنساني وحماية المدنيين والأعيان المدنية.\n\n-"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2137208818207428914"
+      },
+      "publishedAt": "2026-12-27T15:27:44.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 168,
+      "commentsCount": 41,
+      "views": 66495,
+      "paragraphs": [
+        {
+          "en": "بالأرقام..\n\nإسناد جوي متواصل وعمليات عسكرية واسعة تدك الحوثيين:\n\n• 1023 عملية استهداف.\n\n• 161 غارة جوية.\n\n• 785 استهدافًا بمدفعية الميدان.\n\n• 20 استهدافًا بالطيران المسيّر.\n\n• 25 استهدافًا بالراجمات.\n\n• 32 استهدافًا بأسلحة القنص.\n\n• تحييد 509 من قيادات وعناصر الحوثيين.\n\n• تدمير وإعطاب 176 وسيلة ومعدة قتالية.\n\nفي جبهات تعز:\n\n• تنفيذ 86 غارة جوية.\n\n• تحييد نحو 265 عنصرًا حوثيًا.\n\n• كسر هجوم حوثي عنيف على الجبهة الشرقية.\n\n• منع الحوثيين من تحقيق أي تقدم ميداني.\n\nالانتهاكات بحق المدنيين في تعز:\n\n• نزوح جماعي للأهالي في مديرية مشرعة وحدنان.\n\n• تهديد المواطنين عبر مكبرات الصوت.\n\n• قصف منازل المواطنين في منطقة ثعبات وإصابة أحد المدنيين.\n\n• استهداف المركز الثقافي بـ13 قذيفة هاون.\n\n• استمرار استهداف الأحياء السكنية بنيران القناصة.\n\nالقوات المسلحة اليمنية تؤكد:\n\n• استمرار الإسناد الجوي من التحالف بقيادة السعودية على مدار الساعة.\n\n• استمرار عملية «فجر اليمن» حتى تحقيق أهدافها كاملة.\n\n• الالتزام بالقانون الدولي الإنساني وحماية المدنيين والأعيان المدنية.\n\n-",
+          "ar": "بالأرقام..\n\nإسناد جوي متواصل وعمليات عسكرية واسعة تدك الحوثيين:\n\n• 1023 عملية استهداف.\n\n• 161 غارة جوية.\n\n• 785 استهدافًا بمدفعية الميدان.\n\n• 20 استهدافًا بالطيران المسيّر.\n\n• 25 استهدافًا بالراجمات.\n\n• 32 استهدافًا بأسلحة القنص.\n\n• تحييد 509 من قيادات وعناصر الحوثيين.\n\n• تدمير وإعطاب 176 وسيلة ومعدة قتالية.\n\nفي جبهات تعز:\n\n• تنفيذ 86 غارة جوية.\n\n• تحييد نحو 265 عنصرًا حوثيًا.\n\n• كسر هجوم حوثي عنيف على الجبهة الشرقية.\n\n• منع الحوثيين من تحقيق أي تقدم ميداني.\n\nالانتهاكات بحق المدنيين في تعز:\n\n• نزوح جماعي للأهالي في مديرية مشرعة وحدنان.\n\n• تهديد المواطنين عبر مكبرات الصوت.\n\n• قصف منازل المواطنين في منطقة ثعبات وإصابة أحد المدنيين.\n\n• استهداف المركز الثقافي بـ13 قذيفة هاون.\n\n• استمرار استهداف الأحياء السكنية بنيران القناصة.\n\nالقوات المسلحة اليمنية تؤكد:\n\n• استمرار الإسناد الجوي من التحالف بقيادة السعودية على مدار الساعة.\n\n• استمرار عملية «فجر اليمن» حتى تحقيق أهدافها كاملة.\n\n• الالتزام بالقانون الدولي الإنساني وحماية المدنيين والأعيان المدنية.\n\n-"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HajkFwiXwAEBqgE.jpg"
+    },
+    {
+      "id": "s-2137206228300300321",
+      "category": "ai",
+      "title": {
+        "en": "GOOGLE 🔥: DeepMind is rolling out cryptanalysis safeguards on Gemini Carbon and Neon to block attempts to break widely used encryption.\n\n> The rollout comes with a Prohibited Use Policy update banning use of Gemini to break cryptographic schemes, weaken hardness assumptions, or narrow computational complexity gaps that affect cryptography.\n\n> DeepMind cites AI-assisted cryptanalysis accelerating risks to existing encryption, following a December 2 NSA, CISA, and ONCD advisory urging a faster move to post-quantum cryptography.\n\n> Defensive security work, post-quantum migration, textbook study, and mathematical proof checks remain allowed, though DeepMind notes occasional false-positive refusals may occur while guardrails are refined.",
+        "ar": "GOOGLE 🔥: DeepMind is rolling out cryptanalysis safeguards on Gemini Carbon and Neon to block attempts to break widely used encryption.\n\n> The rollout comes with a Prohibited Use Policy update banning use of Gemini to break cryptographic schemes, weaken hardness assumptions, or narrow computational complexity gaps that affect cryptography.\n\n> DeepMind cites AI-assisted cryptanalysis accelerating risks to existing encryption, following a December 2 NSA, CISA, and ONCD advisory urging a faster move to post-quantum cryptography.\n\n> Defensive security work, post-quantum migration, textbook study, and mathematical proof checks remain allowed, though DeepMind notes occasional false-positive refusals may occur while guardrails are refined."
+      },
+      "summary": {
+        "en": "GOOGLE 🔥: DeepMind is rolling out cryptanalysis safeguards on Gemini Carbon and Neon to block attempts to break widely used encryption.\n\n> The rollout comes with a Prohibited Use Policy update banning use of Gemini to break cryptographic schemes, weaken hardness assumptions, or narrow computational complexity gaps that affect cryptography.\n\n> DeepMind cites AI-assisted cryptanalysis accelerating risks to existing encryption, following a December 2 NSA, CISA, and ONCD advisory urging a faster move to post-quantum cryptography.\n\n> Defensive security work, post-quantum migration, textbook study, and mathematical proof checks remain allowed, though DeepMind notes occasional false-positive refusals may occur while guardrails are refined.",
+        "ar": "GOOGLE 🔥: DeepMind is rolling out cryptanalysis safeguards on Gemini Carbon and Neon to block attempts to break widely used encryption.\n\n> The rollout comes with a Prohibited Use Policy update banning use of Gemini to break cryptographic schemes, weaken hardness assumptions, or narrow computational complexity gaps that affect cryptography.\n\n> DeepMind cites AI-assisted cryptanalysis accelerating risks to existing encryption, following a December 2 NSA, CISA, and ONCD advisory urging a faster move to post-quantum cryptography.\n\n> Defensive security work, post-quantum migration, textbook study, and mathematical proof checks remain allowed, though DeepMind notes occasional false-positive refusals may occur while guardrails are refined."
+      },
+      "source": {
+        "name": "@testingcatalog",
+        "url": "https://x.com/testingcatalog/status/2137206228300300321"
+      },
+      "publishedAt": "2026-12-27T15:17:26.000Z",
+      "author": "@testingcatalog",
+      "isPopular": false,
+      "trending": false,
+      "likes": 253,
+      "commentsCount": 44,
+      "views": 13692,
+      "paragraphs": [
+        {
+          "en": "GOOGLE 🔥: DeepMind is rolling out cryptanalysis safeguards on Gemini Carbon and Neon to block attempts to break widely used encryption.\n\n> The rollout comes with a Prohibited Use Policy update banning use of Gemini to break cryptographic schemes, weaken hardness assumptions, or narrow computational complexity gaps that affect cryptography.\n\n> DeepMind cites AI-assisted cryptanalysis accelerating risks to existing encryption, following a December 2 NSA, CISA, and ONCD advisory urging a faster move to post-quantum cryptography.\n\n> Defensive security work, post-quantum migration, textbook study, and mathematical proof checks remain allowed, though DeepMind notes occasional false-positive refusals may occur while guardrails are refined.",
+          "ar": "GOOGLE 🔥: DeepMind is rolling out cryptanalysis safeguards on Gemini Carbon and Neon to block attempts to break widely used encryption.\n\n> The rollout comes with a Prohibited Use Policy update banning use of Gemini to break cryptographic schemes, weaken hardness assumptions, or narrow computational complexity gaps that affect cryptography.\n\n> DeepMind cites AI-assisted cryptanalysis accelerating risks to existing encryption, following a December 2 NSA, CISA, and ONCD advisory urging a faster move to post-quantum cryptography.\n\n> Defensive security work, post-quantum migration, textbook study, and mathematical proof checks remain allowed, though DeepMind notes occasional false-positive refusals may occur while guardrails are refined."
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HajhvI9WgAE7QBj.jpg"
+    },
+    {
+      "id": "s-2137203563944149296",
+      "category": "politics",
+      "title": {
+        "en": "🔴 The Joint Maritime Information Center says 35 tankers passed through the Strait of Hormuz daily over the past three days\n\n🔴 The center also reported that 16 tankers were attacked in the strait in December https://t.co/mFUxEyltta",
+        "ar": "🔴 The Joint Maritime Information Center says 35 tankers passed through the Strait of Hormuz daily over the past three days\n\n🔴 The center also reported that 16 tankers were attacked in the strait in December https://t.co/mFUxEyltta"
+      },
+      "summary": {
+        "en": "🔴 The Joint Maritime Information Center says 35 tankers passed through the Strait of Hormuz daily over the past three days\n\n🔴 The center also reported that 16 tankers were attacked in the strait in December https://t.co/mFUxEyltta",
+        "ar": "🔴 The Joint Maritime Information Center says 35 tankers passed through the Strait of Hormuz daily over the past three days\n\n🔴 The center also reported that 16 tankers were attacked in the strait in December https://t.co/mFUxEyltta"
+      },
+      "source": {
+        "name": "@AlArabiya_Eng",
+        "url": "https://x.com/AlArabiya_Eng/status/2137203563944149296"
+      },
+      "publishedAt": "2026-12-27T15:06:51.000Z",
+      "author": "@AlArabiya_Eng",
+      "isPopular": false,
+      "trending": false,
+      "likes": 3,
+      "commentsCount": 0,
+      "views": 2391,
+      "paragraphs": [
+        {
+          "en": "🔴 The Joint Maritime Information Center says 35 tankers passed through the Strait of Hormuz daily over the past three days\n\n🔴 The center also reported that 16 tankers were attacked in the strait in December https://t.co/mFUxEyltta",
+          "ar": "🔴 The Joint Maritime Information Center says 35 tankers passed through the Strait of Hormuz daily over the past three days\n\n🔴 The center also reported that 16 tankers were attacked in the strait in December https://t.co/mFUxEyltta"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HajfUHRXcAAK6jR.jpg"
+    },
+    {
+      "id": "s-2137199623512928407",
+      "category": "forwife",
+      "title": {
+        "en": "盛装出场 快乐加倍🐼🐻 https://t.co/Pw8wpoCD5H",
+        "ar": "盛装出场 快乐加倍🐼🐻 https://t.co/Pw8wpoCD5H"
+      },
+      "summary": {
+        "en": "盛装出场 快乐加倍🐼🐻 https://t.co/Pw8wpoCD5H",
+        "ar": "盛装出场 快乐加倍🐼🐻 https://t.co/Pw8wpoCD5H"
+      },
+      "source": {
+        "name": "@zzpsr",
+        "url": "https://x.com/zzpsr/status/2137199623512928407"
+      },
+      "publishedAt": "2026-12-27T14:51:12.000Z",
+      "author": "@zzpsr",
+      "isPopular": false,
+      "trending": false,
+      "likes": 12,
+      "commentsCount": 0,
+      "views": 254,
+      "paragraphs": [
+        {
+          "en": "盛装出场 快乐加倍🐼🐻 https://t.co/Pw8wpoCD5H",
+          "ar": "盛装出场 快乐加倍🐼🐻 https://t.co/Pw8wpoCD5H"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137199568525627392/img/dGC7O90FYW-2ZViZ.jpg",
+      "video": "https://video.twimg.com/amplify_video/2137199568525627392/vid/avc1/960x720/8_lFOOSqtTBcLkaj.mp4"
+    },
+    {
+      "id": "s-2137198622496157718",
+      "category": "saudi",
+      "title": {
+        "en": "وزير الخارجية يستقبل نظيره العماني، ويترأسان الاجتماع الرابع لمجلس التنسيق السعودي العماني، ومن أبرز مخرجات الاجتماع:\n\n• إقرار مستهدفات اللجان المنبثقة عن المجلس.\n\n• تحديد المبادرات ذات الأولوية للمرحلة المقبلة.\n\n• تطوير التعاون الثنائي وفق رؤية السعودية 2030 ورؤية عمان 2040.\n\n• تعزيز التكامل والشراكة الاستراتيجية بين البلدين.\n\n• استحداث لجنة النقل والخدمات اللوجستية.\n\n• تعزيز التكامل في منظومات النقل والربط اللوجستي.\n\n• رفع كفاءة حركة التجارة وسلاسل الإمداد.\n\n• تعزيز الاستفادة من الفرص الواعدة في قطاع النقل والخدمات اللوجستية.\n\n-",
+        "ar": "وزير الخارجية يستقبل نظيره العماني، ويترأسان الاجتماع الرابع لمجلس التنسيق السعودي العماني، ومن أبرز مخرجات الاجتماع:\n\n• إقرار مستهدفات اللجان المنبثقة عن المجلس.\n\n• تحديد المبادرات ذات الأولوية للمرحلة المقبلة.\n\n• تطوير التعاون الثنائي وفق رؤية السعودية 2030 ورؤية عمان 2040.\n\n• تعزيز التكامل والشراكة الاستراتيجية بين البلدين.\n\n• استحداث لجنة النقل والخدمات اللوجستية.\n\n• تعزيز التكامل في منظومات النقل والربط اللوجستي.\n\n• رفع كفاءة حركة التجارة وسلاسل الإمداد.\n\n• تعزيز الاستفادة من الفرص الواعدة في قطاع النقل والخدمات اللوجستية.\n\n-"
+      },
+      "summary": {
+        "en": "وزير الخارجية يستقبل نظيره العماني، ويترأسان الاجتماع الرابع لمجلس التنسيق السعودي العماني، ومن أبرز مخرجات الاجتماع:\n\n• إقرار مستهدفات اللجان المنبثقة عن المجلس.\n\n• تحديد المبادرات ذات الأولوية للمرحلة المقبلة.\n\n• تطوير التعاون الثنائي وفق رؤية السعودية 2030 ورؤية عمان 2040.\n\n• تعزيز التكامل والشراكة الاستراتيجية بين البلدين.\n\n• استحداث لجنة النقل والخدمات اللوجستية.\n\n• تعزيز التكامل في منظومات النقل والربط اللوجستي.\n\n• رفع كفاءة حركة التجارة وسلاسل الإمداد.\n\n• تعزيز الاستفادة من الفرص الواعدة في قطاع النقل والخدمات اللوجستية.\n\n-",
+        "ar": "وزير الخارجية يستقبل نظيره العماني، ويترأسان الاجتماع الرابع لمجلس التنسيق السعودي العماني، ومن أبرز مخرجات الاجتماع:\n\n• إقرار مستهدفات اللجان المنبثقة عن المجلس.\n\n• تحديد المبادرات ذات الأولوية للمرحلة المقبلة.\n\n• تطوير التعاون الثنائي وفق رؤية السعودية 2030 ورؤية عمان 2040.\n\n• تعزيز التكامل والشراكة الاستراتيجية بين البلدين.\n\n• استحداث لجنة النقل والخدمات اللوجستية.\n\n• تعزيز التكامل في منظومات النقل والربط اللوجستي.\n\n• رفع كفاءة حركة التجارة وسلاسل الإمداد.\n\n• تعزيز الاستفادة من الفرص الواعدة في قطاع النقل والخدمات اللوجستية.\n\n-"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2137198622496157718"
+      },
+      "publishedAt": "2026-12-27T14:47:13.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 185,
+      "commentsCount": 31,
+      "views": 94381,
+      "paragraphs": [
+        {
+          "en": "وزير الخارجية يستقبل نظيره العماني، ويترأسان الاجتماع الرابع لمجلس التنسيق السعودي العماني، ومن أبرز مخرجات الاجتماع:\n\n• إقرار مستهدفات اللجان المنبثقة عن المجلس.\n\n• تحديد المبادرات ذات الأولوية للمرحلة المقبلة.\n\n• تطوير التعاون الثنائي وفق رؤية السعودية 2030 ورؤية عمان 2040.\n\n• تعزيز التكامل والشراكة الاستراتيجية بين البلدين.\n\n• استحداث لجنة النقل والخدمات اللوجستية.\n\n• تعزيز التكامل في منظومات النقل والربط اللوجستي.\n\n• رفع كفاءة حركة التجارة وسلاسل الإمداد.\n\n• تعزيز الاستفادة من الفرص الواعدة في قطاع النقل والخدمات اللوجستية.\n\n-",
+          "ar": "وزير الخارجية يستقبل نظيره العماني، ويترأسان الاجتماع الرابع لمجلس التنسيق السعودي العماني، ومن أبرز مخرجات الاجتماع:\n\n• إقرار مستهدفات اللجان المنبثقة عن المجلس.\n\n• تحديد المبادرات ذات الأولوية للمرحلة المقبلة.\n\n• تطوير التعاون الثنائي وفق رؤية السعودية 2030 ورؤية عمان 2040.\n\n• تعزيز التكامل والشراكة الاستراتيجية بين البلدين.\n\n• استحداث لجنة النقل والخدمات اللوجستية.\n\n• تعزيز التكامل في منظومات النقل والربط اللوجستي.\n\n• رفع كفاءة حركة التجارة وسلاسل الإمداد.\n\n• تعزيز الاستفادة من الفرص الواعدة في قطاع النقل والخدمات اللوجستية.\n\n-"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HajazIvWsAASX6s.jpg"
+    },
+    {
+      "id": "s-2137196824083488869",
+      "category": "economy",
+      "title": {
+        "en": "China completes US trade barrier probes, holds back findings https://t.co/zCV36BvP0H",
+        "ar": "China completes US trade barrier probes, holds back findings https://t.co/zCV36BvP0H"
+      },
+      "summary": {
+        "en": "China completes US trade barrier probes, holds back findings https://t.co/zCV36BvP0H",
+        "ar": "China completes US trade barrier probes, holds back findings https://t.co/zCV36BvP0H"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2137196824083488869"
+      },
+      "publishedAt": "2026-12-27T14:40:04.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 24,
+      "commentsCount": 8,
+      "views": 42866,
+      "paragraphs": [
+        {
+          "en": "China completes US trade barrier probes, holds back findings https://t.co/zCV36BvP0H",
+          "ar": "China completes US trade barrier probes, holds back findings https://t.co/zCV36BvP0H"
+        }
+      ]
+    },
+    {
+      "id": "s-2137191848154169639",
+      "category": "politics",
+      "title": {
+        "en": "🔴 Iraqi officials hold tense talks with their Iranian counterparts in Tehran, Al Arabiya sources say\n\n🔴 The Iraqi delegation stresses that there will be no compromise on Iraq’s sovereignty\n\n🔴 It informs Tehran that Iraqi territory will not be used to launch attacks\n\n🔴 The https://t.co/tPlA1zCdOJ",
+        "ar": "🔴 Iraqi officials hold tense talks with their Iranian counterparts in Tehran, Al Arabiya sources say\n\n🔴 The Iraqi delegation stresses that there will be no compromise on Iraq’s sovereignty\n\n🔴 It informs Tehran that Iraqi territory will not be used to launch attacks\n\n🔴 The https://t.co/tPlA1zCdOJ"
+      },
+      "summary": {
+        "en": "🔴 Iraqi officials hold tense talks with their Iranian counterparts in Tehran, Al Arabiya sources say\n\n🔴 The Iraqi delegation stresses that there will be no compromise on Iraq’s sovereignty\n\n🔴 It informs Tehran that Iraqi territory will not be used to launch attacks\n\n🔴 The https://t.co/tPlA1zCdOJ",
+        "ar": "🔴 Iraqi officials hold tense talks with their Iranian counterparts in Tehran, Al Arabiya sources say\n\n🔴 The Iraqi delegation stresses that there will be no compromise on Iraq’s sovereignty\n\n🔴 It informs Tehran that Iraqi territory will not be used to launch attacks\n\n🔴 The https://t.co/tPlA1zCdOJ"
+      },
+      "source": {
+        "name": "@AlArabiya_Eng",
+        "url": "https://x.com/AlArabiya_Eng/status/2137191848154169639"
+      },
+      "publishedAt": "2026-12-27T14:20:18.000Z",
+      "author": "@AlArabiya_Eng",
+      "isPopular": false,
+      "trending": false,
+      "likes": 20,
+      "commentsCount": 1,
+      "views": 3653,
+      "paragraphs": [
+        {
+          "en": "🔴 Iraqi officials hold tense talks with their Iranian counterparts in Tehran, Al Arabiya sources say\n\n🔴 The Iraqi delegation stresses that there will be no compromise on Iraq’s sovereignty\n\n🔴 It informs Tehran that Iraqi territory will not be used to launch attacks\n\n🔴 The https://t.co/tPlA1zCdOJ",
+          "ar": "🔴 Iraqi officials hold tense talks with their Iranian counterparts in Tehran, Al Arabiya sources say\n\n🔴 The Iraqi delegation stresses that there will be no compromise on Iraq’s sovereignty\n\n🔴 It informs Tehran that Iraqi territory will not be used to launch attacks\n\n🔴 The https://t.co/tPlA1zCdOJ"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HajUqKJXAAAr7MU.jpg"
+    },
+    {
+      "id": "s-2137191357512835193",
+      "category": "saudi",
+      "title": {
+        "en": "أمر ملكي:\n\nتسمية خمسة من أصحاب الفضيلة قضاة ديوان المظالم، من شاغلي درجة (رئيس محكمة استئناف)، أعضاءً في المحكمة الإدارية العليا، وهم:\n\nمنصور بن عبدالعزيز المنصور\n\nخالد بن عبدالله الخضير\n\nأحمد بن صالح الغفيص\n\nيوسف بن محمد العويد\n\nقاسم بن محمد القاسم\n\n- https://t.co/RGMuAIvqRO",
+        "ar": "أمر ملكي:\n\nتسمية خمسة من أصحاب الفضيلة قضاة ديوان المظالم، من شاغلي درجة (رئيس محكمة استئناف)، أعضاءً في المحكمة الإدارية العليا، وهم:\n\nمنصور بن عبدالعزيز المنصور\n\nخالد بن عبدالله الخضير\n\nأحمد بن صالح الغفيص\n\nيوسف بن محمد العويد\n\nقاسم بن محمد القاسم\n\n- https://t.co/RGMuAIvqRO"
+      },
+      "summary": {
+        "en": "أمر ملكي:\n\nتسمية خمسة من أصحاب الفضيلة قضاة ديوان المظالم، من شاغلي درجة (رئيس محكمة استئناف)، أعضاءً في المحكمة الإدارية العليا، وهم:\n\nمنصور بن عبدالعزيز المنصور\n\nخالد بن عبدالله الخضير\n\nأحمد بن صالح الغفيص\n\nيوسف بن محمد العويد\n\nقاسم بن محمد القاسم\n\n- https://t.co/RGMuAIvqRO",
+        "ar": "أمر ملكي:\n\nتسمية خمسة من أصحاب الفضيلة قضاة ديوان المظالم، من شاغلي درجة (رئيس محكمة استئناف)، أعضاءً في المحكمة الإدارية العليا، وهم:\n\nمنصور بن عبدالعزيز المنصور\n\nخالد بن عبدالله الخضير\n\nأحمد بن صالح الغفيص\n\nيوسف بن محمد العويد\n\nقاسم بن محمد القاسم\n\n- https://t.co/RGMuAIvqRO"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2137191357512835193"
+      },
+      "publishedAt": "2026-12-27T14:18:21.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 263,
+      "commentsCount": 24,
+      "views": 209993,
+      "paragraphs": [
+        {
+          "en": "أمر ملكي:\n\nتسمية خمسة من أصحاب الفضيلة قضاة ديوان المظالم، من شاغلي درجة (رئيس محكمة استئناف)، أعضاءً في المحكمة الإدارية العليا، وهم:\n\nمنصور بن عبدالعزيز المنصور\n\nخالد بن عبدالله الخضير\n\nأحمد بن صالح الغفيص\n\nيوسف بن محمد العويد\n\nقاسم بن محمد القاسم\n\n- https://t.co/RGMuAIvqRO",
+          "ar": "أمر ملكي:\n\nتسمية خمسة من أصحاب الفضيلة قضاة ديوان المظالم، من شاغلي درجة (رئيس محكمة استئناف)، أعضاءً في المحكمة الإدارية العليا، وهم:\n\nمنصور بن عبدالعزيز المنصور\n\nخالد بن عبدالله الخضير\n\nأحمد بن صالح الغفيص\n\nيوسف بن محمد العويد\n\nقاسم بن محمد القاسم\n\n- https://t.co/RGMuAIvqRO"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HajUM_7X0AANKaf.jpg"
+    },
+    {
+      "id": "s-2137189289511240124",
+      "category": "economy",
+      "title": {
+        "en": "Israel's central bank governor Amir Yaron announces his resignation https://t.co/k0TeVG0frv",
+        "ar": "Israel's central bank governor Amir Yaron announces his resignation https://t.co/k0TeVG0frv"
+      },
+      "summary": {
+        "en": "Israel's central bank governor Amir Yaron announces his resignation https://t.co/k0TeVG0frv",
+        "ar": "Israel's central bank governor Amir Yaron announces his resignation https://t.co/k0TeVG0frv"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2137189289511240124"
+      },
+      "publishedAt": "2026-12-27T14:10:08.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 35,
+      "commentsCount": 13,
+      "views": 45403,
+      "paragraphs": [
+        {
+          "en": "Israel's central bank governor Amir Yaron announces his resignation https://t.co/k0TeVG0frv",
+          "ar": "Israel's central bank governor Amir Yaron announces his resignation https://t.co/k0TeVG0frv"
+        }
+      ]
+    },
+    {
+      "id": "s-2137184626217013299",
+      "category": "economy",
+      "title": {
+        "en": "أقر المجلس التنفيذي لصندوق النقد الدولي اختيار المدير التنفيذي للمملكة العربية السعودية لدى الصندوق، محمد الراشد، رئيسًا للجنة \"التقييم\" التابعة للمجلس، وعضوًا في لجنة \"شؤون أعمال المجلس التنفيذي وإجراءاته\".\n\n🟠 الراشد يستمر بوصفه أحد عميدي مجلس المديرين التنفيذيين https://t.co/AtefjPX6YI",
+        "ar": "أقر المجلس التنفيذي لصندوق النقد الدولي اختيار المدير التنفيذي للمملكة العربية السعودية لدى الصندوق، محمد الراشد، رئيسًا للجنة \"التقييم\" التابعة للمجلس، وعضوًا في لجنة \"شؤون أعمال المجلس التنفيذي وإجراءاته\".\n\n🟠 الراشد يستمر بوصفه أحد عميدي مجلس المديرين التنفيذيين https://t.co/AtefjPX6YI"
+      },
+      "summary": {
+        "en": "أقر المجلس التنفيذي لصندوق النقد الدولي اختيار المدير التنفيذي للمملكة العربية السعودية لدى الصندوق، محمد الراشد، رئيسًا للجنة \"التقييم\" التابعة للمجلس، وعضوًا في لجنة \"شؤون أعمال المجلس التنفيذي وإجراءاته\".\n\n🟠 الراشد يستمر بوصفه أحد عميدي مجلس المديرين التنفيذيين https://t.co/AtefjPX6YI",
+        "ar": "أقر المجلس التنفيذي لصندوق النقد الدولي اختيار المدير التنفيذي للمملكة العربية السعودية لدى الصندوق، محمد الراشد، رئيسًا للجنة \"التقييم\" التابعة للمجلس، وعضوًا في لجنة \"شؤون أعمال المجلس التنفيذي وإجراءاته\".\n\n🟠 الراشد يستمر بوصفه أحد عميدي مجلس المديرين التنفيذيين https://t.co/AtefjPX6YI"
+      },
+      "source": {
+        "name": "@aleqtisadiah",
+        "url": "https://x.com/aleqtisadiah/status/2137184626217013299"
+      },
+      "publishedAt": "2026-12-27T13:51:36.000Z",
+      "author": "@aleqtisadiah",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 2602,
+      "paragraphs": [
+        {
+          "en": "أقر المجلس التنفيذي لصندوق النقد الدولي اختيار المدير التنفيذي للمملكة العربية السعودية لدى الصندوق، محمد الراشد، رئيسًا للجنة \"التقييم\" التابعة للمجلس، وعضوًا في لجنة \"شؤون أعمال المجلس التنفيذي وإجراءاته\".\n\n🟠 الراشد يستمر بوصفه أحد عميدي مجلس المديرين التنفيذيين https://t.co/AtefjPX6YI",
+          "ar": "أقر المجلس التنفيذي لصندوق النقد الدولي اختيار المدير التنفيذي للمملكة العربية السعودية لدى الصندوق، محمد الراشد، رئيسًا للجنة \"التقييم\" التابعة للمجلس، وعضوًا في لجنة \"شؤون أعمال المجلس التنفيذي وإجراءاته\".\n\n🟠 الراشد يستمر بوصفه أحد عميدي مجلس المديرين التنفيذيين https://t.co/AtefjPX6YI"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HajOF4GXsAEGGnv.jpg"
+    },
+    {
+      "id": "s-2137179258703274245",
+      "category": "economy",
+      "title": {
+        "en": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh https://t.co/vWJuZFnKjw",
+        "ar": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh https://t.co/vWJuZFnKjw"
+      },
+      "summary": {
+        "en": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh https://t.co/vWJuZFnKjw",
+        "ar": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh https://t.co/vWJuZFnKjw"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2137179258703274245"
+      },
+      "publishedAt": "2026-12-27T13:30:16.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 75,
+      "commentsCount": 11,
+      "views": 235466,
+      "paragraphs": [
+        {
+          "en": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh https://t.co/vWJuZFnKjw",
+          "ar": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh https://t.co/vWJuZFnKjw"
+        }
+      ]
+    },
+    {
+      "id": "s-2137179129028264359",
+      "category": "saudi",
+      "title": {
+        "en": "التحالف:\n\n- تعرضت إحدى المحولات الكهربائية بمحطة نقل كهرباء في جدة لاعتداء من قبل الميليشيا الحوثية الإرهابية.\n\n- الاعتداءات الحوثية الممنهجة لاستهداف المدنيين والأعيان المدنية سيتم الرد عليها بحزم. https://t.co/XpRus1E35T",
+        "ar": "التحالف:\n\n- تعرضت إحدى المحولات الكهربائية بمحطة نقل كهرباء في جدة لاعتداء من قبل الميليشيا الحوثية الإرهابية.\n\n- الاعتداءات الحوثية الممنهجة لاستهداف المدنيين والأعيان المدنية سيتم الرد عليها بحزم. https://t.co/XpRus1E35T"
+      },
+      "summary": {
+        "en": "التحالف:\n\n- تعرضت إحدى المحولات الكهربائية بمحطة نقل كهرباء في جدة لاعتداء من قبل الميليشيا الحوثية الإرهابية.\n\n- الاعتداءات الحوثية الممنهجة لاستهداف المدنيين والأعيان المدنية سيتم الرد عليها بحزم. https://t.co/XpRus1E35T",
+        "ar": "التحالف:\n\n- تعرضت إحدى المحولات الكهربائية بمحطة نقل كهرباء في جدة لاعتداء من قبل الميليشيا الحوثية الإرهابية.\n\n- الاعتداءات الحوثية الممنهجة لاستهداف المدنيين والأعيان المدنية سيتم الرد عليها بحزم. https://t.co/XpRus1E35T"
+      },
+      "source": {
+        "name": "@CJFCSpox",
+        "url": "https://x.com/CJFCSpox/status/2137179129028264359"
+      },
+      "publishedAt": "2026-12-27T13:29:45.000Z",
+      "author": "@CJFCSpox",
+      "isPopular": false,
+      "trending": false,
+      "likes": 7437,
+      "commentsCount": 0,
+      "views": 637270,
+      "paragraphs": [
+        {
+          "en": "التحالف:\n\n- تعرضت إحدى المحولات الكهربائية بمحطة نقل كهرباء في جدة لاعتداء من قبل الميليشيا الحوثية الإرهابية.\n\n- الاعتداءات الحوثية الممنهجة لاستهداف المدنيين والأعيان المدنية سيتم الرد عليها بحزم. https://t.co/XpRus1E35T",
+          "ar": "التحالف:\n\n- تعرضت إحدى المحولات الكهربائية بمحطة نقل كهرباء في جدة لاعتداء من قبل الميليشيا الحوثية الإرهابية.\n\n- الاعتداءات الحوثية الممنهجة لاستهداف المدنيين والأعيان المدنية سيتم الرد عليها بحزم. https://t.co/XpRus1E35T"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HajJFkoWQAAknTi.jpg"
+    },
+    {
+      "id": "s-2137178733479874903",
+      "category": "sports",
+      "title": {
+        "en": "🚨🇪🇸 Manchester City reach verbal agreement to sign 17 year old centre back Junior Holmes Zamorano from Girona.\n\nCity to pay €10m release clause to parent club in 2027; when Junior turns 18.\n\nDecision next on where he plays next season; after @Nilsola10.\n\n🎥➕ https://t.co/Cziv9alcgW",
+        "ar": "🚨🇪🇸 Manchester City reach verbal agreement to sign 17 year old centre back Junior Holmes Zamorano from Girona.\n\nCity to pay €10m release clause to parent club in 2027; when Junior turns 18.\n\nDecision next on where he plays next season; after @Nilsola10.\n\n🎥➕ https://t.co/Cziv9alcgW"
+      },
+      "summary": {
+        "en": "🚨🇪🇸 Manchester City reach verbal agreement to sign 17 year old centre back Junior Holmes Zamorano from Girona.\n\nCity to pay €10m release clause to parent club in 2027; when Junior turns 18.\n\nDecision next on where he plays next season; after @Nilsola10.\n\n🎥➕ https://t.co/Cziv9alcgW",
+        "ar": "🚨🇪🇸 Manchester City reach verbal agreement to sign 17 year old centre back Junior Holmes Zamorano from Girona.\n\nCity to pay €10m release clause to parent club in 2027; when Junior turns 18.\n\nDecision next on where he plays next season; after @Nilsola10.\n\n🎥➕ https://t.co/Cziv9alcgW"
+      },
+      "source": {
+        "name": "@FabrizioRomano",
+        "url": "https://x.com/FabrizioRomano/status/2137178733479874903"
+      },
+      "publishedAt": "2026-12-27T13:28:11.000Z",
+      "author": "@FabrizioRomano",
+      "isPopular": false,
+      "trending": false,
+      "likes": 16424,
+      "commentsCount": 441,
+      "views": 1553671,
+      "paragraphs": [
+        {
+          "en": "🚨🇪🇸 Manchester City reach verbal agreement to sign 17 year old centre back Junior Holmes Zamorano from Girona.\n\nCity to pay €10m release clause to parent club in 2027; when Junior turns 18.\n\nDecision next on where he plays next season; after @Nilsola10.\n\n🎥➕ https://t.co/Cziv9alcgW",
+          "ar": "🚨🇪🇸 Manchester City reach verbal agreement to sign 17 year old centre back Junior Holmes Zamorano from Girona.\n\nCity to pay €10m release clause to parent club in 2027; when Junior turns 18.\n\nDecision next on where he plays next season; after @Nilsola10.\n\n🎥➕ https://t.co/Cziv9alcgW"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HajIuXgWIAA2rr7.jpg"
+    },
+    {
+      "id": "s-2137176924577321164",
+      "category": "ai",
+      "title": {
+        "en": "Mistral 5 Nano finished ONE correct answer behind Flash on 1,319 GSM8K maths problems \n\n- Nano (95B):   1,287 correct\n- Flash (422B):   1,288 correct\nBoth ran on Ascend 950DT using different weight formats.\nOn GPQA Diamond benchmark, Flash model led by 5 answers \n\nlink to the PR: https://t.co/oDcVvpuGfo",
+        "ar": "Mistral 5 Nano finished ONE correct answer behind Flash on 1,319 GSM8K maths problems \n\n- Nano (95B):   1,287 correct\n- Flash (422B):   1,288 correct\nBoth ran on Ascend 950DT using different weight formats.\nOn GPQA Diamond benchmark, Flash model led by 5 answers \n\nlink to the PR: https://t.co/oDcVvpuGfo"
+      },
+      "summary": {
+        "en": "Mistral 5 Nano finished ONE correct answer behind Flash on 1,319 GSM8K maths problems \n\n- Nano (95B):   1,287 correct\n- Flash (422B):   1,288 correct\nBoth ran on Ascend 950DT using different weight formats.\nOn GPQA Diamond benchmark, Flash model led by 5 answers \n\nlink to the PR: https://t.co/oDcVvpuGfo",
+        "ar": "Mistral 5 Nano finished ONE correct answer behind Flash on 1,319 GSM8K maths problems \n\n- Nano (95B):   1,287 correct\n- Flash (422B):   1,288 correct\nBoth ran on Ascend 950DT using different weight formats.\nOn GPQA Diamond benchmark, Flash model led by 5 answers \n\nlink to the PR: https://t.co/oDcVvpuGfo"
+      },
+      "source": {
+        "name": "@KurodaTech",
+        "url": "https://x.com/KurodaTech/status/2137176924577321164"
+      },
+      "publishedAt": "2026-12-27T13:21:00.000Z",
+      "author": "@KurodaTech",
+      "isPopular": false,
+      "trending": false,
+      "likes": 2,
+      "commentsCount": 1,
+      "views": 37,
+      "paragraphs": [
+        {
+          "en": "Mistral 5 Nano finished ONE correct answer behind Flash on 1,319 GSM8K maths problems \n\n- Nano (95B):   1,287 correct\n- Flash (422B):   1,288 correct\nBoth ran on Ascend 950DT using different weight formats.\nOn GPQA Diamond benchmark, Flash model led by 5 answers \n\nlink to the PR: https://t.co/oDcVvpuGfo",
+          "ar": "Mistral 5 Nano finished ONE correct answer behind Flash on 1,319 GSM8K maths problems \n\n- Nano (95B):   1,287 correct\n- Flash (422B):   1,288 correct\nBoth ran on Ascend 950DT using different weight formats.\nOn GPQA Diamond benchmark, Flash model led by 5 answers \n\nlink to the PR: https://t.co/oDcVvpuGfo"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaeI0fTb0AAjNm8.jpg"
+    },
+    {
+      "id": "s-2137171911687999770",
+      "category": "tech",
+      "title": {
+        "en": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (@humza_jilani / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (@humza_jilani / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (@humza_jilani / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (@humza_jilani / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2137171911687999770"
+      },
+      "publishedAt": "2026-12-27T13:01:05.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 1,
+      "views": 3632,
+      "paragraphs": [
+        {
+          "en": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (@humza_jilani / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (@humza_jilani / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
     {
       "id": "s-2137169947071562128",
       "category": "economy",
@@ -11605,870 +12468,6 @@
           "ar": "Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed (The Information)\n\n(Visit Techmeme dot com for the link and full context!)"
         }
       ]
-    },
-    {
-      "id": "s-20261224-1600-kitco-gold",
-      "category": "gold",
-      "title": {
-        "en": "Gold Spot (Kitco, Dec 24, 2026 · 7:52 AM NY / 3:52 PM AST): $3,636.20/oz (+$11.30 / +0.31%) · 13,635.75 SAR/oz (converted at 3.75 peg)",
-        "ar": "Gold Spot (Kitco, Dec 24, 2026 · 7:52 AM NY / 3:52 PM AST): $3,636.20/oz (+$11.30 / +0.31%) · 13,635.75 SAR/oz (converted at 3.75 peg)"
-      },
-      "summary": {
-        "en": "Kitco live bid $3,636.20/oz (+$11.30, +0.31%; day range $3,605.80–$3,663.30; $116.91/g, +$0.36). Converted to SAR at 3.75 peg: 13,635.75 SAR/oz, 438.41 SAR/g.",
-        "ar": "Kitco live bid $3,636.20/oz (+$11.30, +0.31%; day range $3,605.80–$3,663.30; $116.91/g, +$0.36). Converted to SAR at 3.75 peg: 13,635.75 SAR/oz, 438.41 SAR/g."
-      },
-      "source": {
-        "name": "Kitco",
-        "url": "https://www.kitco.com/charts/gold"
-      },
-      "publishedAt": "2026-12-24T12:52:00.000Z",
-      "author": "Kitco",
-      "isPopular": false,
-      "trending": true,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "Kitco live bid $3,636.20/oz (+$11.30, +0.31%; day range $3,605.80–$3,663.30; $116.91/g, +$0.36). Converted to SAR at 3.75 peg: 13,635.75 SAR/oz, 438.41 SAR/g.",
-          "ar": "Kitco live bid $3,636.20/oz (+$11.30, +0.31%; day range $3,605.80–$3,663.30; $116.91/g, +$0.36). Converted to SAR at 3.75 peg: 13,635.75 SAR/oz, 438.41 SAR/g."
-        }
-      ]
-    },
-    {
-      "id": "s-2136064551317545168",
-      "category": "saudi",
-      "title": {
-        "en": "عاجل:\n\nزوال الخطر عن جازان. https://t.co/2CgcRT91xL",
-        "ar": "عاجل:\n\nزوال الخطر عن جازان. https://t.co/2CgcRT91xL"
-      },
-      "summary": {
-        "en": "عاجل:\n\nزوال الخطر عن جازان. https://t.co/2CgcRT91xL",
-        "ar": "عاجل:\n\nزوال الخطر عن جازان. https://t.co/2CgcRT91xL"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2136064551317545168"
-      },
-      "publishedAt": "2026-12-24T11:40:49.000Z",
-      "author": "@SaudiNews50",
-      "isPopular": false,
-      "trending": true,
-      "likes": 128,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "عاجل:\n\nزوال الخطر عن جازان. https://t.co/2CgcRT91xL",
-          "ar": "عاجل:\n\nزوال الخطر عن جازان. https://t.co/2CgcRT91xL"
-        }
-      ]
-    },
-    {
-      "id": "s-2136063139607183474",
-      "category": "saudi",
-      "title": {
-        "en": "عاجل:\n\nإطلاق الإنذار المبكر في جازان.\n\n(الدفاع المدني)",
-        "ar": "عاجل:\n\nإطلاق الإنذار المبكر في جازان.\n\n(الدفاع المدني)"
-      },
-      "summary": {
-        "en": "عاجل:\n\nإطلاق الإنذار المبكر في جازان.\n\n(الدفاع المدني)",
-        "ar": "عاجل:\n\nإطلاق الإنذار المبكر في جازان.\n\n(الدفاع المدني)"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2136063139607183474"
-      },
-      "publishedAt": "2026-12-24T11:35:13.000Z",
-      "author": "@SaudiNews50",
-      "isPopular": false,
-      "trending": true,
-      "likes": 187,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "عاجل:\n\nإطلاق الإنذار المبكر في جازان.\n\n(الدفاع المدني)",
-          "ar": "عاجل:\n\nإطلاق الإنذار المبكر في جازان.\n\n(الدفاع المدني)"
-        }
-      ]
-    },
-    {
-      "id": "s-2136061488703930581",
-      "category": "saudi",
-      "title": {
-        "en": "فيديو:\n\nولي العهد يؤدي صلاة الميت على صاحبة السمو الملكي الأميرة مشاعل بنت عبدالعزيز بن عبدالرحمن آل سعود.\n\n-\n\n https://t.co/CVQff8P5cY",
-        "ar": "فيديو:\n\nولي العهد يؤدي صلاة الميت على صاحبة السمو الملكي الأميرة مشاعل بنت عبدالعزيز بن عبدالرحمن آل سعود.\n\n-\n\n https://t.co/CVQff8P5cY"
-      },
-      "summary": {
-        "en": "فيديو:\n\nولي العهد يؤدي صلاة الميت على صاحبة السمو الملكي الأميرة مشاعل بنت عبدالعزيز بن عبدالرحمن آل سعود.\n\n-\n\n https://t.co/CVQff8P5cY",
-        "ar": "فيديو:\n\nولي العهد يؤدي صلاة الميت على صاحبة السمو الملكي الأميرة مشاعل بنت عبدالعزيز بن عبدالرحمن آل سعود.\n\n-\n\n https://t.co/CVQff8P5cY"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2136061488703930581"
-      },
-      "publishedAt": "2026-12-24T11:28:39.000Z",
-      "author": "@SaudiNews50",
-      "isPopular": true,
-      "trending": true,
-      "likes": 1961,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "فيديو:\n\nولي العهد يؤدي صلاة الميت على صاحبة السمو الملكي الأميرة مشاعل بنت عبدالعزيز بن عبدالرحمن آل سعود.\n\n-\n\n https://t.co/CVQff8P5cY",
-          "ar": "فيديو:\n\nولي العهد يؤدي صلاة الميت على صاحبة السمو الملكي الأميرة مشاعل بنت عبدالعزيز بن عبدالرحمن آل سعود.\n\n-\n\n https://t.co/CVQff8P5cY"
-        }
-      ],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2136061021550751744/img/cmOh8usB7qrcXT72.jpg",
-      "video": "https://video.twimg.com/amplify_video/2136061021550751744/vid/avc1/1280x720/eDgt4DTdInNbTjh9.mp4"
-    },
-    {
-      "id": "s-2136070886163701963",
-      "category": "saudi",
-      "title": {
-        "en": "احذروا المتاجر الإلكترونية غير الموثوقة..\n\nضبط منتجات مغشوشة وهواتف آيفون مقلدة داخل مستودع مخالف بالرياض، تُباع عبر متاجر إلكترونية غير موثوقة، وإحالة المخالفين لاتخاذ الإجراءات النظامية وتطبيق العقوبات بحقهم.\n\n- https://t.co/75iQ5x6u8l",
-        "ar": "احذروا المتاجر الإلكترونية غير الموثوقة..\n\nضبط منتجات مغشوشة وهواتف آيفون مقلدة داخل مستودع مخالف بالرياض، تُباع عبر متاجر إلكترونية غير موثوقة، وإحالة المخالفين لاتخاذ الإجراءات النظامية وتطبيق العقوبات بحقهم.\n\n- https://t.co/75iQ5x6u8l"
-      },
-      "summary": {
-        "en": "احذروا المتاجر الإلكترونية غير الموثوقة..\n\nضبط منتجات مغشوشة وهواتف آيفون مقلدة داخل مستودع مخالف بالرياض، تُباع عبر متاجر إلكترونية غير موثوقة، وإحالة المخالفين لاتخاذ الإجراءات النظامية وتطبيق العقوبات بحقهم.\n\n- https://t.co/75iQ5x6u8l",
-        "ar": "احذروا المتاجر الإلكترونية غير الموثوقة..\n\nضبط منتجات مغشوشة وهواتف آيفون مقلدة داخل مستودع مخالف بالرياض، تُباع عبر متاجر إلكترونية غير موثوقة، وإحالة المخالفين لاتخاذ الإجراءات النظامية وتطبيق العقوبات بحقهم.\n\n- https://t.co/75iQ5x6u8l"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2136070886163701963"
-      },
-      "publishedAt": "2026-12-24T12:06:00.000Z",
-      "author": "@SaudiNews50",
-      "isPopular": false,
-      "trending": true,
-      "likes": 95,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "احذروا المتاجر الإلكترونية غير الموثوقة..\n\nضبط منتجات مغشوشة وهواتف آيفون مقلدة داخل مستودع مخالف بالرياض، تُباع عبر متاجر إلكترونية غير موثوقة، وإحالة المخالفين لاتخاذ الإجراءات النظامية وتطبيق العقوبات بحقهم.\n\n- https://t.co/75iQ5x6u8l",
-          "ar": "احذروا المتاجر الإلكترونية غير الموثوقة..\n\nضبط منتجات مغشوشة وهواتف آيفون مقلدة داخل مستودع مخالف بالرياض، تُباع عبر متاجر إلكترونية غير موثوقة، وإحالة المخالفين لاتخاذ الإجراءات النظامية وتطبيق العقوبات بحقهم.\n\n- https://t.co/75iQ5x6u8l"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaTZI99XAAAdoqo.jpg"
-    },
-    {
-      "id": "s-2136051591585120568",
-      "category": "saudi",
-      "title": {
-        "en": "غرامات وحجز مركبات وإبعاد مخالفين في تطبيقات النقل..\n\nهيئة النقل تكشف حصيلة مخالفات تطبيقات نقل الركاب خلال عام 2026:\n\n• إيقاف أكثر من 5 آلاف حساب مخالف لسائقين.\n\n• رصد أكثر من 13 ألف مخالفة.\n\n• حجب أكثر من 6 آلاف إعلان إلكتروني لحسابات سائقين.\n\n• فرض غرامات مالية ومضاعفتها وفقًا لنوع المخالفة.\n\n• حجز المركبات وإبعاد السائقين غير السعوديين وفقًا لنوع المخالفة.\n\n• إحالة الحالات التي تستدعي إجراءات أمنية إلى الجهات المعنية.\n\n• إطلاق منصة إلكترونية قريبًا للتحقق من هوية السائقين باستخدام تقنية مطابقة السمات الحيوية.\n\n-",
-        "ar": "غرامات وحجز مركبات وإبعاد مخالفين في تطبيقات النقل..\n\nهيئة النقل تكشف حصيلة مخالفات تطبيقات نقل الركاب خلال عام 2026:\n\n• إيقاف أكثر من 5 آلاف حساب مخالف لسائقين.\n\n• رصد أكثر من 13 ألف مخالفة.\n\n• حجب أكثر من 6 آلاف إعلان إلكتروني لحسابات سائقين.\n\n• فرض غرامات مالية ومضاعفتها وفقًا لنوع المخالفة.\n\n• حجز المركبات وإبعاد السائقين غير السعوديين وفقًا لنوع المخالفة.\n\n• إحالة الحالات التي تستدعي إجراءات أمنية إلى الجهات المعنية.\n\n• إطلاق منصة إلكترونية قريبًا للتحقق من هوية السائقين باستخدام تقنية مطابقة السمات الحيوية.\n\n-"
-      },
-      "summary": {
-        "en": "غرامات وحجز مركبات وإبعاد مخالفين في تطبيقات النقل..\n\nهيئة النقل تكشف حصيلة مخالفات تطبيقات نقل الركاب خلال عام 2026:\n\n• إيقاف أكثر من 5 آلاف حساب مخالف لسائقين.\n\n• رصد أكثر من 13 ألف مخالفة.\n\n• حجب أكثر من 6 آلاف إعلان إلكتروني لحسابات سائقين.\n\n• فرض غرامات مالية ومضاعفتها وفقًا لنوع المخالفة.\n\n• حجز المركبات وإبعاد السائقين غير السعوديين وفقًا لنوع المخالفة.\n\n• إحالة الحالات التي تستدعي إجراءات أمنية إلى الجهات المعنية.\n\n• إطلاق منصة إلكترونية قريبًا للتحقق من هوية السائقين باستخدام تقنية مطابقة السمات الحيوية.\n\n-",
-        "ar": "غرامات وحجز مركبات وإبعاد مخالفين في تطبيقات النقل..\n\nهيئة النقل تكشف حصيلة مخالفات تطبيقات نقل الركاب خلال عام 2026:\n\n• إيقاف أكثر من 5 آلاف حساب مخالف لسائقين.\n\n• رصد أكثر من 13 ألف مخالفة.\n\n• حجب أكثر من 6 آلاف إعلان إلكتروني لحسابات سائقين.\n\n• فرض غرامات مالية ومضاعفتها وفقًا لنوع المخالفة.\n\n• حجز المركبات وإبعاد السائقين غير السعوديين وفقًا لنوع المخالفة.\n\n• إحالة الحالات التي تستدعي إجراءات أمنية إلى الجهات المعنية.\n\n• إطلاق منصة إلكترونية قريبًا للتحقق من هوية السائقين باستخدام تقنية مطابقة السمات الحيوية.\n\n-"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2136051591585120568"
-      },
-      "publishedAt": "2026-12-24T10:49:20.000Z",
-      "author": "@SaudiNews50",
-      "isPopular": false,
-      "trending": true,
-      "likes": 188,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "غرامات وحجز مركبات وإبعاد مخالفين في تطبيقات النقل..\n\nهيئة النقل تكشف حصيلة مخالفات تطبيقات نقل الركاب خلال عام 2026:\n\n• إيقاف أكثر من 5 آلاف حساب مخالف لسائقين.\n\n• رصد أكثر من 13 ألف مخالفة.\n\n• حجب أكثر من 6 آلاف إعلان إلكتروني لحسابات سائقين.\n\n• فرض غرامات مالية ومضاعفتها وفقًا لنوع المخالفة.\n\n• حجز المركبات وإبعاد السائقين غير السعوديين وفقًا لنوع المخالفة.\n\n• إحالة الحالات التي تستدعي إجراءات أمنية إلى الجهات المعنية.\n\n• إطلاق منصة إلكترونية قريبًا للتحقق من هوية السائقين باستخدام تقنية مطابقة السمات الحيوية.\n\n-",
-          "ar": "غرامات وحجز مركبات وإبعاد مخالفين في تطبيقات النقل..\n\nهيئة النقل تكشف حصيلة مخالفات تطبيقات نقل الركاب خلال عام 2026:\n\n• إيقاف أكثر من 5 آلاف حساب مخالف لسائقين.\n\n• رصد أكثر من 13 ألف مخالفة.\n\n• حجب أكثر من 6 آلاف إعلان إلكتروني لحسابات سائقين.\n\n• فرض غرامات مالية ومضاعفتها وفقًا لنوع المخالفة.\n\n• حجز المركبات وإبعاد السائقين غير السعوديين وفقًا لنوع المخالفة.\n\n• إحالة الحالات التي تستدعي إجراءات أمنية إلى الجهات المعنية.\n\n• إطلاق منصة إلكترونية قريبًا للتحقق من هوية السائقين باستخدام تقنية مطابقة السمات الحيوية.\n\n-"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaTHmRKXMAARfEU.jpg"
-    },
-    {
-      "id": "s-2136075243324113383",
-      "category": "economy",
-      "title": {
-        "en": "أنهى مؤشر السوق الرئيسية – تاسي جلسة الخميس على انخفاض بنسبة 0.1%، ليغلق عند 9830 نقطة (- 9 نقاط)، بتداولات بلغت قيمتها الإجمالية نحو 1.7 مليار ريال.\n\nلمزيد من التفاصيل: https://t.co/HVUe1MQGgC https://t.co/n1m4w5lL6z",
-        "ar": "أنهى مؤشر السوق الرئيسية – تاسي جلسة الخميس على انخفاض بنسبة 0.1%، ليغلق عند 9830 نقطة (- 9 نقاط)، بتداولات بلغت قيمتها الإجمالية نحو 1.7 مليار ريال.\n\nلمزيد من التفاصيل: https://t.co/HVUe1MQGgC https://t.co/n1m4w5lL6z"
-      },
-      "summary": {
-        "en": "أنهى مؤشر السوق الرئيسية – تاسي جلسة الخميس على انخفاض بنسبة 0.1%، ليغلق عند 9830 نقطة (- 9 نقاط)، بتداولات بلغت قيمتها الإجمالية نحو 1.7 مليار ريال.\n\nلمزيد من التفاصيل: https://t.co/HVUe1MQGgC https://t.co/n1m4w5lL6z",
-        "ar": "أنهى مؤشر السوق الرئيسية – تاسي جلسة الخميس على انخفاض بنسبة 0.1%، ليغلق عند 9830 نقطة (- 9 نقاط)، بتداولات بلغت قيمتها الإجمالية نحو 1.7 مليار ريال.\n\nلمزيد من التفاصيل: https://t.co/HVUe1MQGgC https://t.co/n1m4w5lL6z"
-      },
-      "source": {
-        "name": "@Argaam",
-        "url": "https://x.com/Argaam/status/2136075243324113383"
-      },
-      "publishedAt": "2026-12-24T12:23:19.000Z",
-      "author": "@Argaam",
-      "isPopular": false,
-      "trending": true,
-      "likes": 1,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "أنهى مؤشر السوق الرئيسية – تاسي جلسة الخميس على انخفاض بنسبة 0.1%، ليغلق عند 9830 نقطة (- 9 نقاط)، بتداولات بلغت قيمتها الإجمالية نحو 1.7 مليار ريال.\n\nلمزيد من التفاصيل: https://t.co/HVUe1MQGgC https://t.co/n1m4w5lL6z",
-          "ar": "أنهى مؤشر السوق الرئيسية – تاسي جلسة الخميس على انخفاض بنسبة 0.1%، ليغلق عند 9830 نقطة (- 9 نقاط)، بتداولات بلغت قيمتها الإجمالية نحو 1.7 مليار ريال.\n\nلمزيد من التفاصيل: https://t.co/HVUe1MQGgC https://t.co/n1m4w5lL6z"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaTdHSEWEAAp-J8.png"
-    },
-    {
-      "id": "s-2136080641519210804",
-      "category": "economy",
-      "title": {
-        "en": "أعلنت شركة الخریف عن ترسية عقد تشغيل وصيانة شبكات المياه وشبكات الصرف الصحي بمدينة الدمام مع شركة المياه الوطنية بقيمة 300 مليون ريال.\n\nوأوضحت أنها ستقوم بتنفيذ أعمال التشغيل والصيانة خلال مدة 60 شهر، متوقعةً أن ينعكس الأثر المالي للمشروع في الربع الثاني من عام 2027.\n\nلمزيد من التفاصيل: https://t.co/CrWh3YzdW5",
-        "ar": "أعلنت شركة الخریف عن ترسية عقد تشغيل وصيانة شبكات المياه وشبكات الصرف الصحي بمدينة الدمام مع شركة المياه الوطنية بقيمة 300 مليون ريال.\n\nوأوضحت أنها ستقوم بتنفيذ أعمال التشغيل والصيانة خلال مدة 60 شهر، متوقعةً أن ينعكس الأثر المالي للمشروع في الربع الثاني من عام 2027.\n\nلمزيد من التفاصيل: https://t.co/CrWh3YzdW5"
-      },
-      "summary": {
-        "en": "أعلنت شركة الخریف عن ترسية عقد تشغيل وصيانة شبكات المياه وشبكات الصرف الصحي بمدينة الدمام مع شركة المياه الوطنية بقيمة 300 مليون ريال.\n\nوأوضحت أنها ستقوم بتنفيذ أعمال التشغيل والصيانة خلال مدة 60 شهر، متوقعةً أن ينعكس الأثر المالي للمشروع في الربع الثاني من عام 2027.\n\nلمزيد من التفاصيل: https://t.co/CrWh3YzdW5",
-        "ar": "أعلنت شركة الخریف عن ترسية عقد تشغيل وصيانة شبكات المياه وشبكات الصرف الصحي بمدينة الدمام مع شركة المياه الوطنية بقيمة 300 مليون ريال.\n\nوأوضحت أنها ستقوم بتنفيذ أعمال التشغيل والصيانة خلال مدة 60 شهر، متوقعةً أن ينعكس الأثر المالي للمشروع في الربع الثاني من عام 2027.\n\nلمزيد من التفاصيل: https://t.co/CrWh3YzdW5"
-      },
-      "source": {
-        "name": "@Argaam",
-        "url": "https://x.com/Argaam/status/2136080641519210804"
-      },
-      "publishedAt": "2026-12-24T12:44:46.000Z",
-      "author": "@Argaam",
-      "isPopular": false,
-      "trending": true,
-      "likes": 1,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "أعلنت شركة الخریف عن ترسية عقد تشغيل وصيانة شبكات المياه وشبكات الصرف الصحي بمدينة الدمام مع شركة المياه الوطنية بقيمة 300 مليون ريال.\n\nوأوضحت أنها ستقوم بتنفيذ أعمال التشغيل والصيانة خلال مدة 60 شهر، متوقعةً أن ينعكس الأثر المالي للمشروع في الربع الثاني من عام 2027.\n\nلمزيد من التفاصيل: https://t.co/CrWh3YzdW5",
-          "ar": "أعلنت شركة الخریف عن ترسية عقد تشغيل وصيانة شبكات المياه وشبكات الصرف الصحي بمدينة الدمام مع شركة المياه الوطنية بقيمة 300 مليون ريال.\n\nوأوضحت أنها ستقوم بتنفيذ أعمال التشغيل والصيانة خلال مدة 60 شهر، متوقعةً أن ينعكس الأثر المالي للمشروع في الربع الثاني من عام 2027.\n\nلمزيد من التفاصيل: https://t.co/CrWh3YzdW5"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaTiBh8WQAAORDV.png"
-    },
-    {
-      "id": "s-2136076935214342578",
-      "category": "economy",
-      "title": {
-        "en": "Oil prices extended losses after President Trump ruled out immediate military action against Iran, easing concerns over further disruptions. Energy Columnist Ron Bousso says the market has adapted well to the continued disruption in the Middle East https://t.co/gcVwSdCFAJ https://t.co/92cVMdiNGC",
-        "ar": "Oil prices extended losses after President Trump ruled out immediate military action against Iran, easing concerns over further disruptions. Energy Columnist Ron Bousso says the market has adapted well to the continued disruption in the Middle East https://t.co/gcVwSdCFAJ https://t.co/92cVMdiNGC"
-      },
-      "summary": {
-        "en": "Oil prices extended losses after President Trump ruled out immediate military action against Iran, easing concerns over further disruptions. Energy Columnist Ron Bousso says the market has adapted well to the continued disruption in the Middle East https://t.co/gcVwSdCFAJ https://t.co/92cVMdiNGC",
-        "ar": "Oil prices extended losses after President Trump ruled out immediate military action against Iran, easing concerns over further disruptions. Energy Columnist Ron Bousso says the market has adapted well to the continued disruption in the Middle East https://t.co/gcVwSdCFAJ https://t.co/92cVMdiNGC"
-      },
-      "source": {
-        "name": "@ReutersBiz",
-        "url": "https://x.com/ReutersBiz/status/2136076935214342578"
-      },
-      "publishedAt": "2026-12-24T12:30:02.000Z",
-      "author": "@ReutersBiz",
-      "isPopular": false,
-      "trending": true,
-      "likes": 5,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "Oil prices extended losses after President Trump ruled out immediate military action against Iran, easing concerns over further disruptions. Energy Columnist Ron Bousso says the market has adapted well to the continued disruption in the Middle East https://t.co/gcVwSdCFAJ https://t.co/92cVMdiNGC",
-          "ar": "Oil prices extended losses after President Trump ruled out immediate military action against Iran, easing concerns over further disruptions. Energy Columnist Ron Bousso says the market has adapted well to the continued disruption in the Middle East https://t.co/gcVwSdCFAJ https://t.co/92cVMdiNGC"
-        }
-      ],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2136053810892337153/img/fZDNyrh3qbtYMCwt.jpg",
-      "video": "https://video.twimg.com/amplify_video/2136053810892337153/vid/avc1/1280x720/HOHU50955VscQQ-L.mp4"
-    },
-    {
-      "id": "s-2136082224860496056",
-      "category": "economy",
-      "title": {
-        "en": "US equity-index futures rise as major tech stocks advance. Contracts on the S&amp;P 500 Index are up 0.2% at 7:28 a.m in New York. https://t.co/dM4l0Vuiz6",
-        "ar": "US equity-index futures rise as major tech stocks advance. Contracts on the S&amp;P 500 Index are up 0.2% at 7:28 a.m in New York. https://t.co/dM4l0Vuiz6"
-      },
-      "summary": {
-        "en": "US equity-index futures rise as major tech stocks advance. Contracts on the S&amp;P 500 Index are up 0.2% at 7:28 a.m in New York. https://t.co/dM4l0Vuiz6",
-        "ar": "US equity-index futures rise as major tech stocks advance. Contracts on the S&amp;P 500 Index are up 0.2% at 7:28 a.m in New York. https://t.co/dM4l0Vuiz6"
-      },
-      "source": {
-        "name": "@business",
-        "url": "https://x.com/business/status/2136082224860496056"
-      },
-      "publishedAt": "2026-12-24T12:51:03.000Z",
-      "author": "@business",
-      "isPopular": false,
-      "trending": true,
-      "likes": 2,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "US equity-index futures rise as major tech stocks advance. Contracts on the S&amp;P 500 Index are up 0.2% at 7:28 a.m in New York. https://t.co/dM4l0Vuiz6",
-          "ar": "US equity-index futures rise as major tech stocks advance. Contracts on the S&amp;P 500 Index are up 0.2% at 7:28 a.m in New York. https://t.co/dM4l0Vuiz6"
-        }
-      ]
-    },
-    {
-      "id": "s-2136080671684571520",
-      "category": "politics",
-      "title": {
-        "en": "الحوثيون يتكبدون خسائر واسعة على امتداد 7 محافظات:\n\n• تنفيذ 1112 عملية استهداف في مختلف الجبهات.\n\n• تنفيذ 162 غارة جوية.\n\n• تنفيذ 837 استهدافًا بمدفعية الميدان.\n\n• تنفيذ 30 استهدافًا بالطيران المسيّر.\n\n• تنفيذ 32 استهدافًا بالراجمات.\n\n• تنفيذ 51 استهدافًا بأسلحة القنص.\n\n• مقتل وإصابة 546 من عناصر الحوثيين وقياداتهم الميدانية.\n\n• تدمير وإعطاب 107 وسائل ومعدات قتالية.\n\n• تنفيذ 158 غارة جوية في محور تعز.\n\n• مقتل 140 حوثيًا وإصابة 296 آخرين في محور تعز.\n\n• التصدي لهجمات حوثية متتالية في تعز.\n\n• إحكام السيطرة على مواقع في قطاع العلم.\n\n• استمرار العمليات العسكرية في 7 محافظات.\n\n• سقوط قتلى وجرحى مدنيين جراء استهداف حوثي لتجمع نازحين في تعز.\n\n• تعرض مدرسة الشهيد علي جامل شرق تعز للقصف الحوثي.\n\n• التأكيد على استمرار العمليات حتى استعادة مؤسسات الدولة وتحرير صنعاء وإنهاء الانقلاب الحوثي.\n\n-",
-        "ar": "الحوثيون يتكبدون خسائر واسعة على امتداد 7 محافظات:\n\n• تنفيذ 1112 عملية استهداف في مختلف الجبهات.\n\n• تنفيذ 162 غارة جوية.\n\n• تنفيذ 837 استهدافًا بمدفعية الميدان.\n\n• تنفيذ 30 استهدافًا بالطيران المسيّر.\n\n• تنفيذ 32 استهدافًا بالراجمات.\n\n• تنفيذ 51 استهدافًا بأسلحة القنص.\n\n• مقتل وإصابة 546 من عناصر الحوثيين وقياداتهم الميدانية.\n\n• تدمير وإعطاب 107 وسائل ومعدات قتالية.\n\n• تنفيذ 158 غارة جوية في محور تعز.\n\n• مقتل 140 حوثيًا وإصابة 296 آخرين في محور تعز.\n\n• التصدي لهجمات حوثية متتالية في تعز.\n\n• إحكام السيطرة على مواقع في قطاع العلم.\n\n• استمرار العمليات العسكرية في 7 محافظات.\n\n• سقوط قتلى وجرحى مدنيين جراء استهداف حوثي لتجمع نازحين في تعز.\n\n• تعرض مدرسة الشهيد علي جامل شرق تعز للقصف الحوثي.\n\n• التأكيد على استمرار العمليات حتى استعادة مؤسسات الدولة وتحرير صنعاء وإنهاء الانقلاب الحوثي.\n\n-"
-      },
-      "summary": {
-        "en": "الحوثيون يتكبدون خسائر واسعة على امتداد 7 محافظات:\n\n• تنفيذ 1112 عملية استهداف في مختلف الجبهات.\n\n• تنفيذ 162 غارة جوية.\n\n• تنفيذ 837 استهدافًا بمدفعية الميدان.\n\n• تنفيذ 30 استهدافًا بالطيران المسيّر.\n\n• تنفيذ 32 استهدافًا بالراجمات.\n\n• تنفيذ 51 استهدافًا بأسلحة القنص.\n\n• مقتل وإصابة 546 من عناصر الحوثيين وقياداتهم الميدانية.\n\n• تدمير وإعطاب 107 وسائل ومعدات قتالية.\n\n• تنفيذ 158 غارة جوية في محور تعز.\n\n• مقتل 140 حوثيًا وإصابة 296 آخرين في محور تعز.\n\n• التصدي لهجمات حوثية متتالية في تعز.\n\n• إحكام السيطرة على مواقع في قطاع العلم.\n\n• استمرار العمليات العسكرية في 7 محافظات.\n\n• سقوط قتلى وجرحى مدنيين جراء استهداف حوثي لتجمع نازحين في تعز.\n\n• تعرض مدرسة الشهيد علي جامل شرق تعز للقصف الحوثي.\n\n• التأكيد على استمرار العمليات حتى استعادة مؤسسات الدولة وتحرير صنعاء وإنهاء الانقلاب الحوثي.\n\n-",
-        "ar": "الحوثيون يتكبدون خسائر واسعة على امتداد 7 محافظات:\n\n• تنفيذ 1112 عملية استهداف في مختلف الجبهات.\n\n• تنفيذ 162 غارة جوية.\n\n• تنفيذ 837 استهدافًا بمدفعية الميدان.\n\n• تنفيذ 30 استهدافًا بالطيران المسيّر.\n\n• تنفيذ 32 استهدافًا بالراجمات.\n\n• تنفيذ 51 استهدافًا بأسلحة القنص.\n\n• مقتل وإصابة 546 من عناصر الحوثيين وقياداتهم الميدانية.\n\n• تدمير وإعطاب 107 وسائل ومعدات قتالية.\n\n• تنفيذ 158 غارة جوية في محور تعز.\n\n• مقتل 140 حوثيًا وإصابة 296 آخرين في محور تعز.\n\n• التصدي لهجمات حوثية متتالية في تعز.\n\n• إحكام السيطرة على مواقع في قطاع العلم.\n\n• استمرار العمليات العسكرية في 7 محافظات.\n\n• سقوط قتلى وجرحى مدنيين جراء استهداف حوثي لتجمع نازحين في تعز.\n\n• تعرض مدرسة الشهيد علي جامل شرق تعز للقصف الحوثي.\n\n• التأكيد على استمرار العمليات حتى استعادة مؤسسات الدولة وتحرير صنعاء وإنهاء الانقلاب الحوثي.\n\n-"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2136080671684571520"
-      },
-      "publishedAt": "2026-12-24T12:44:53.000Z",
-      "author": "@SaudiNews50",
-      "isPopular": false,
-      "trending": true,
-      "likes": 24,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "الحوثيون يتكبدون خسائر واسعة على امتداد 7 محافظات:\n\n• تنفيذ 1112 عملية استهداف في مختلف الجبهات.\n\n• تنفيذ 162 غارة جوية.\n\n• تنفيذ 837 استهدافًا بمدفعية الميدان.\n\n• تنفيذ 30 استهدافًا بالطيران المسيّر.\n\n• تنفيذ 32 استهدافًا بالراجمات.\n\n• تنفيذ 51 استهدافًا بأسلحة القنص.\n\n• مقتل وإصابة 546 من عناصر الحوثيين وقياداتهم الميدانية.\n\n• تدمير وإعطاب 107 وسائل ومعدات قتالية.\n\n• تنفيذ 158 غارة جوية في محور تعز.\n\n• مقتل 140 حوثيًا وإصابة 296 آخرين في محور تعز.\n\n• التصدي لهجمات حوثية متتالية في تعز.\n\n• إحكام السيطرة على مواقع في قطاع العلم.\n\n• استمرار العمليات العسكرية في 7 محافظات.\n\n• سقوط قتلى وجرحى مدنيين جراء استهداف حوثي لتجمع نازحين في تعز.\n\n• تعرض مدرسة الشهيد علي جامل شرق تعز للقصف الحوثي.\n\n• التأكيد على استمرار العمليات حتى استعادة مؤسسات الدولة وتحرير صنعاء وإنهاء الانقلاب الحوثي.\n\n-",
-          "ar": "الحوثيون يتكبدون خسائر واسعة على امتداد 7 محافظات:\n\n• تنفيذ 1112 عملية استهداف في مختلف الجبهات.\n\n• تنفيذ 162 غارة جوية.\n\n• تنفيذ 837 استهدافًا بمدفعية الميدان.\n\n• تنفيذ 30 استهدافًا بالطيران المسيّر.\n\n• تنفيذ 32 استهدافًا بالراجمات.\n\n• تنفيذ 51 استهدافًا بأسلحة القنص.\n\n• مقتل وإصابة 546 من عناصر الحوثيين وقياداتهم الميدانية.\n\n• تدمير وإعطاب 107 وسائل ومعدات قتالية.\n\n• تنفيذ 158 غارة جوية في محور تعز.\n\n• مقتل 140 حوثيًا وإصابة 296 آخرين في محور تعز.\n\n• التصدي لهجمات حوثية متتالية في تعز.\n\n• إحكام السيطرة على مواقع في قطاع العلم.\n\n• استمرار العمليات العسكرية في 7 محافظات.\n\n• سقوط قتلى وجرحى مدنيين جراء استهداف حوثي لتجمع نازحين في تعز.\n\n• تعرض مدرسة الشهيد علي جامل شرق تعز للقصف الحوثي.\n\n• التأكيد على استمرار العمليات حتى استعادة مؤسسات الدولة وتحرير صنعاء وإنهاء الانقلاب الحوثي.\n\n-"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaTiC3XWgAAK78k.jpg"
-    },
-    {
-      "id": "s-2136082506986176839",
-      "category": "politics",
-      "title": {
-        "en": "القوات المسلحة اليمنية: ميليشيا الحوثي أطلقت صاروخين من الضالع باتجاه المحافظات الجنوبية #العربية_عاجل",
-        "ar": "القوات المسلحة اليمنية: ميليشيا الحوثي أطلقت صاروخين من الضالع باتجاه المحافظات الجنوبية #العربية_عاجل"
-      },
-      "summary": {
-        "en": "القوات المسلحة اليمنية: ميليشيا الحوثي أطلقت صاروخين من الضالع باتجاه المحافظات الجنوبية #العربية_عاجل",
-        "ar": "القوات المسلحة اليمنية: ميليشيا الحوثي أطلقت صاروخين من الضالع باتجاه المحافظات الجنوبية #العربية_عاجل"
-      },
-      "source": {
-        "name": "@AlArabiya_Brk",
-        "url": "https://x.com/AlArabiya_Brk/status/2136082506986176839"
-      },
-      "publishedAt": "2026-12-24T12:52:10.000Z",
-      "author": "@AlArabiya_Brk",
-      "isPopular": false,
-      "trending": true,
-      "likes": 1,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "القوات المسلحة اليمنية: ميليشيا الحوثي أطلقت صاروخين من الضالع باتجاه المحافظات الجنوبية #العربية_عاجل",
-          "ar": "القوات المسلحة اليمنية: ميليشيا الحوثي أطلقت صاروخين من الضالع باتجاه المحافظات الجنوبية #العربية_عاجل"
-        }
-      ]
-    },
-    {
-      "id": "s-2136081327166496911",
-      "category": "politics",
-      "title": {
-        "en": "وزير الدفاع البلجيكي يصادق على تسليم 10 مقاتلات إف 16 إلى أوكرانيا \n#العربية https://t.co/CJybJC54Lo",
-        "ar": "وزير الدفاع البلجيكي يصادق على تسليم 10 مقاتلات إف 16 إلى أوكرانيا \n#العربية https://t.co/CJybJC54Lo"
-      },
-      "summary": {
-        "en": "وزير الدفاع البلجيكي يصادق على تسليم 10 مقاتلات إف 16 إلى أوكرانيا \n#العربية https://t.co/CJybJC54Lo",
-        "ar": "وزير الدفاع البلجيكي يصادق على تسليم 10 مقاتلات إف 16 إلى أوكرانيا \n#العربية https://t.co/CJybJC54Lo"
-      },
-      "source": {
-        "name": "@AlArabiya",
-        "url": "https://x.com/AlArabiya/status/2136081327166496911"
-      },
-      "publishedAt": "2026-12-24T12:47:29.000Z",
-      "author": "@AlArabiya",
-      "isPopular": false,
-      "trending": true,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "وزير الدفاع البلجيكي يصادق على تسليم 10 مقاتلات إف 16 إلى أوكرانيا \n#العربية https://t.co/CJybJC54Lo",
-          "ar": "وزير الدفاع البلجيكي يصادق على تسليم 10 مقاتلات إف 16 إلى أوكرانيا \n#العربية https://t.co/CJybJC54Lo"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaTipAHWYAA4MDn.png"
-    },
-    {
-      "id": "s-2136081085175898620",
-      "category": "politics",
-      "title": {
-        "en": "زيلينسكي: وثقنا انتهاكات روسية للهدنة.. وسنطلب من الولايات المتحدة إجراء اتصالات مع روسيا لضمان وقف كامل لإطلاق النار\n\n=======\nالرئيس الأوكراني فولوديمير زيلينسكي:\n\n🔴 وثقنا انتهاكات روسية للهدنة شملت هجمات بمسيّرات وقصفا مدفعيا.\n\n🔴 سنطلب من أميركا إجراء اتصالات مع روسيا لضمان https://t.co/TqeBCtZThx",
-        "ar": "زيلينسكي: وثقنا انتهاكات روسية للهدنة.. وسنطلب من الولايات المتحدة إجراء اتصالات مع روسيا لضمان وقف كامل لإطلاق النار\n\n=======\nالرئيس الأوكراني فولوديمير زيلينسكي:\n\n🔴 وثقنا انتهاكات روسية للهدنة شملت هجمات بمسيّرات وقصفا مدفعيا.\n\n🔴 سنطلب من أميركا إجراء اتصالات مع روسيا لضمان https://t.co/TqeBCtZThx"
-      },
-      "summary": {
-        "en": "زيلينسكي: وثقنا انتهاكات روسية للهدنة.. وسنطلب من الولايات المتحدة إجراء اتصالات مع روسيا لضمان وقف كامل لإطلاق النار\n\n=======\nالرئيس الأوكراني فولوديمير زيلينسكي:\n\n🔴 وثقنا انتهاكات روسية للهدنة شملت هجمات بمسيّرات وقصفا مدفعيا.\n\n🔴 سنطلب من أميركا إجراء اتصالات مع روسيا لضمان https://t.co/TqeBCtZThx",
-        "ar": "زيلينسكي: وثقنا انتهاكات روسية للهدنة.. وسنطلب من الولايات المتحدة إجراء اتصالات مع روسيا لضمان وقف كامل لإطلاق النار\n\n=======\nالرئيس الأوكراني فولوديمير زيلينسكي:\n\n🔴 وثقنا انتهاكات روسية للهدنة شملت هجمات بمسيّرات وقصفا مدفعيا.\n\n🔴 سنطلب من أميركا إجراء اتصالات مع روسيا لضمان https://t.co/TqeBCtZThx"
-      },
-      "source": {
-        "name": "@AlArabiya",
-        "url": "https://x.com/AlArabiya/status/2136081085175898620"
-      },
-      "publishedAt": "2026-12-24T12:46:31.000Z",
-      "author": "@AlArabiya",
-      "isPopular": false,
-      "trending": true,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "زيلينسكي: وثقنا انتهاكات روسية للهدنة.. وسنطلب من الولايات المتحدة إجراء اتصالات مع روسيا لضمان وقف كامل لإطلاق النار\n\n=======\nالرئيس الأوكراني فولوديمير زيلينسكي:\n\n🔴 وثقنا انتهاكات روسية للهدنة شملت هجمات بمسيّرات وقصفا مدفعيا.\n\n🔴 سنطلب من أميركا إجراء اتصالات مع روسيا لضمان https://t.co/TqeBCtZThx",
-          "ar": "زيلينسكي: وثقنا انتهاكات روسية للهدنة.. وسنطلب من الولايات المتحدة إجراء اتصالات مع روسيا لضمان وقف كامل لإطلاق النار\n\n=======\nالرئيس الأوكراني فولوديمير زيلينسكي:\n\n🔴 وثقنا انتهاكات روسية للهدنة شملت هجمات بمسيّرات وقصفا مدفعيا.\n\n🔴 سنطلب من أميركا إجراء اتصالات مع روسيا لضمان https://t.co/TqeBCtZThx"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaTibShXAAA1Ze1.jpg"
-    },
-    {
-      "id": "s-2136082163523051835",
-      "category": "politics",
-      "title": {
-        "en": "نواف سلام للعربية: سنلاحق منفذي أعمال الشغب في لبنان https://t.co/ENa0ZtlgOe",
-        "ar": "نواف سلام للعربية: سنلاحق منفذي أعمال الشغب في لبنان https://t.co/ENa0ZtlgOe"
-      },
-      "summary": {
-        "en": "نواف سلام للعربية: سنلاحق منفذي أعمال الشغب في لبنان https://t.co/ENa0ZtlgOe",
-        "ar": "نواف سلام للعربية: سنلاحق منفذي أعمال الشغب في لبنان https://t.co/ENa0ZtlgOe"
-      },
-      "source": {
-        "name": "@AlArabiya",
-        "url": "https://x.com/AlArabiya/status/2136082163523051835"
-      },
-      "publishedAt": "2026-12-24T12:50:48.000Z",
-      "author": "@AlArabiya",
-      "isPopular": false,
-      "trending": true,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "نواف سلام للعربية: سنلاحق منفذي أعمال الشغب في لبنان https://t.co/ENa0ZtlgOe",
-          "ar": "نواف سلام للعربية: سنلاحق منفذي أعمال الشغب في لبنان https://t.co/ENa0ZtlgOe"
-        }
-      ]
-    },
-    {
-      "id": "s-2136077785777025092",
-      "category": "gold",
-      "title": {
-        "en": "🔘 لو كان على المستثمرين اختيار حصان رابح واحد في سباق 2027.. فالذهب -رغم الأداء الباهت في 2026- يمكن أن يتصدر المشهد! \n\n📌 رهانات الأسواق تكشف عن تحول لافت في بوصلة المستثمرين؛ فالذهب في المقدمة، والسندات تحجز موقعاً متقدماً، فيما تتراجع الأسهم الأوروبية إلى ذيل القائمة\n\n📌 لكن المفاجأة أن الأسهم الأميركية ليست الخيار الأول، والعملات المشفرة تحافظ على حضورها ضمن قائمة الرهانات\n\n📌 كيف يرى كبار المستثمرين فرص 2027؟ وإلى أين تتجه بوصلة الأموال؟\n\n📊 استطلاع CNBC عربية يرصد رهانات أكثر من 20 محللاً للأسواق العالمية ومديري الثروات من عواصم مختلفة\n\nللمزيد:\n\nhttps://t.co/uxN5lq6Z4a",
-        "ar": "🔘 لو كان على المستثمرين اختيار حصان رابح واحد في سباق 2027.. فالذهب -رغم الأداء الباهت في 2026- يمكن أن يتصدر المشهد! \n\n📌 رهانات الأسواق تكشف عن تحول لافت في بوصلة المستثمرين؛ فالذهب في المقدمة، والسندات تحجز موقعاً متقدماً، فيما تتراجع الأسهم الأوروبية إلى ذيل القائمة\n\n📌 لكن المفاجأة أن الأسهم الأميركية ليست الخيار الأول، والعملات المشفرة تحافظ على حضورها ضمن قائمة الرهانات\n\n📌 كيف يرى كبار المستثمرين فرص 2027؟ وإلى أين تتجه بوصلة الأموال؟\n\n📊 استطلاع CNBC عربية يرصد رهانات أكثر من 20 محللاً للأسواق العالمية ومديري الثروات من عواصم مختلفة\n\nللمزيد:\n\nhttps://t.co/uxN5lq6Z4a"
-      },
-      "summary": {
-        "en": "🔘 لو كان على المستثمرين اختيار حصان رابح واحد في سباق 2027.. فالذهب -رغم الأداء الباهت في 2026- يمكن أن يتصدر المشهد! \n\n📌 رهانات الأسواق تكشف عن تحول لافت في بوصلة المستثمرين؛ فالذهب في المقدمة، والسندات تحجز موقعاً متقدماً، فيما تتراجع الأسهم الأوروبية إلى ذيل القائمة\n\n📌 لكن المفاجأة أن الأسهم الأميركية ليست الخيار الأول، والعملات المشفرة تحافظ على حضورها ضمن قائمة الرهانات\n\n📌 كيف يرى كبار المستثمرين فرص 2027؟ وإلى أين تتجه بوصلة الأموال؟\n\n📊 استطلاع CNBC عربية يرصد رهانات أكثر من 20 محللاً للأسواق العالمية ومديري الثروات من عواصم مختلفة\n\nللمزيد:\n\nhttps://t.co/uxN5lq6Z4a",
-        "ar": "🔘 لو كان على المستثمرين اختيار حصان رابح واحد في سباق 2027.. فالذهب -رغم الأداء الباهت في 2026- يمكن أن يتصدر المشهد! \n\n📌 رهانات الأسواق تكشف عن تحول لافت في بوصلة المستثمرين؛ فالذهب في المقدمة، والسندات تحجز موقعاً متقدماً، فيما تتراجع الأسهم الأوروبية إلى ذيل القائمة\n\n📌 لكن المفاجأة أن الأسهم الأميركية ليست الخيار الأول، والعملات المشفرة تحافظ على حضورها ضمن قائمة الرهانات\n\n📌 كيف يرى كبار المستثمرين فرص 2027؟ وإلى أين تتجه بوصلة الأموال؟\n\n📊 استطلاع CNBC عربية يرصد رهانات أكثر من 20 محللاً للأسواق العالمية ومديري الثروات من عواصم مختلفة\n\nللمزيد:\n\nhttps://t.co/uxN5lq6Z4a"
-      },
-      "source": {
-        "name": "@CNBCArabia",
-        "url": "https://x.com/CNBCArabia/status/2136077785777025092"
-      },
-      "publishedAt": "2026-12-24T12:33:25.000Z",
-      "author": "@CNBCArabia",
-      "isPopular": false,
-      "trending": true,
-      "likes": 1,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "🔘 لو كان على المستثمرين اختيار حصان رابح واحد في سباق 2027.. فالذهب -رغم الأداء الباهت في 2026- يمكن أن يتصدر المشهد! \n\n📌 رهانات الأسواق تكشف عن تحول لافت في بوصلة المستثمرين؛ فالذهب في المقدمة، والسندات تحجز موقعاً متقدماً، فيما تتراجع الأسهم الأوروبية إلى ذيل القائمة\n\n📌 لكن المفاجأة أن الأسهم الأميركية ليست الخيار الأول، والعملات المشفرة تحافظ على حضورها ضمن قائمة الرهانات\n\n📌 كيف يرى كبار المستثمرين فرص 2027؟ وإلى أين تتجه بوصلة الأموال؟\n\n📊 استطلاع CNBC عربية يرصد رهانات أكثر من 20 محللاً للأسواق العالمية ومديري الثروات من عواصم مختلفة\n\nللمزيد:\n\nhttps://t.co/uxN5lq6Z4a",
-          "ar": "🔘 لو كان على المستثمرين اختيار حصان رابح واحد في سباق 2027.. فالذهب -رغم الأداء الباهت في 2026- يمكن أن يتصدر المشهد! \n\n📌 رهانات الأسواق تكشف عن تحول لافت في بوصلة المستثمرين؛ فالذهب في المقدمة، والسندات تحجز موقعاً متقدماً، فيما تتراجع الأسهم الأوروبية إلى ذيل القائمة\n\n📌 لكن المفاجأة أن الأسهم الأميركية ليست الخيار الأول، والعملات المشفرة تحافظ على حضورها ضمن قائمة الرهانات\n\n📌 كيف يرى كبار المستثمرين فرص 2027؟ وإلى أين تتجه بوصلة الأموال؟\n\n📊 استطلاع CNBC عربية يرصد رهانات أكثر من 20 محللاً للأسواق العالمية ومديري الثروات من عواصم مختلفة\n\nللمزيد:\n\nhttps://t.co/uxN5lq6Z4a"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaTfbUbWYAAWheV.jpg"
-    },
-    {
-      "id": "s-2136070832292315498",
-      "category": "tech",
-      "title": {
-        "en": "A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (@lbsterling / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (@lbsterling / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "summary": {
-        "en": "A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (@lbsterling / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (@lbsterling / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "source": {
-        "name": "@Techmeme",
-        "url": "https://x.com/Techmeme/status/2136070832292315498"
-      },
-      "publishedAt": "2026-12-24T12:05:47.000Z",
-      "author": "@Techmeme",
-      "isPopular": false,
-      "trending": true,
-      "likes": 3,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (@lbsterling / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
-          "ar": "A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (@lbsterling / Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
-        }
-      ]
-    },
-    {
-      "id": "s-2136082204476264738",
-      "category": "tech",
-      "title": {
-        "en": "هل تحل النظارات الذكية محل الجوال؟\n\nتبدأ «جوجل» و«سامسونج» بيع نظاراتهما الجديدة في كوريا الجنوبية، وسط سباق لتطوير نظارات أخف وزناً وأكثر ذكاءً، فهل تتغير طريقة تفاعلنا مع التكنولوجيا؟\n\nتعرفْ إلى التفاصيل مع عبد الله السبع في \"تك+\".. تشاهدون البرنامج كل سبت الـ7:30 مساءً بتوقيت السعودية، على شاشة \"الشرق بلومبرغ\".\n\n@asharqtech",
-        "ar": "هل تحل النظارات الذكية محل الجوال؟\n\nتبدأ «جوجل» و«سامسونج» بيع نظاراتهما الجديدة في كوريا الجنوبية، وسط سباق لتطوير نظارات أخف وزناً وأكثر ذكاءً، فهل تتغير طريقة تفاعلنا مع التكنولوجيا؟\n\nتعرفْ إلى التفاصيل مع عبد الله السبع في \"تك+\".. تشاهدون البرنامج كل سبت الـ7:30 مساءً بتوقيت السعودية، على شاشة \"الشرق بلومبرغ\".\n\n@asharqtech"
-      },
-      "summary": {
-        "en": "هل تحل النظارات الذكية محل الجوال؟\n\nتبدأ «جوجل» و«سامسونج» بيع نظاراتهما الجديدة في كوريا الجنوبية، وسط سباق لتطوير نظارات أخف وزناً وأكثر ذكاءً، فهل تتغير طريقة تفاعلنا مع التكنولوجيا؟\n\nتعرفْ إلى التفاصيل مع عبد الله السبع في \"تك+\".. تشاهدون البرنامج كل سبت الـ7:30 مساءً بتوقيت السعودية، على شاشة \"الشرق بلومبرغ\".\n\n@asharqtech",
-        "ar": "هل تحل النظارات الذكية محل الجوال؟\n\nتبدأ «جوجل» و«سامسونج» بيع نظاراتهما الجديدة في كوريا الجنوبية، وسط سباق لتطوير نظارات أخف وزناً وأكثر ذكاءً، فهل تتغير طريقة تفاعلنا مع التكنولوجيا؟\n\nتعرفْ إلى التفاصيل مع عبد الله السبع في \"تك+\".. تشاهدون البرنامج كل سبت الـ7:30 مساءً بتوقيت السعودية، على شاشة \"الشرق بلومبرغ\".\n\n@asharqtech"
-      },
-      "source": {
-        "name": "@AsharqBusiness",
-        "url": "https://x.com/AsharqBusiness/status/2136082204476264738"
-      },
-      "publishedAt": "2026-12-24T12:50:58.000Z",
-      "author": "@AsharqBusiness",
-      "isPopular": false,
-      "trending": true,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "هل تحل النظارات الذكية محل الجوال؟\n\nتبدأ «جوجل» و«سامسونج» بيع نظاراتهما الجديدة في كوريا الجنوبية، وسط سباق لتطوير نظارات أخف وزناً وأكثر ذكاءً، فهل تتغير طريقة تفاعلنا مع التكنولوجيا؟\n\nتعرفْ إلى التفاصيل مع عبد الله السبع في \"تك+\".. تشاهدون البرنامج كل سبت الـ7:30 مساءً بتوقيت السعودية، على شاشة \"الشرق بلومبرغ\".\n\n@asharqtech",
-          "ar": "هل تحل النظارات الذكية محل الجوال؟\n\nتبدأ «جوجل» و«سامسونج» بيع نظاراتهما الجديدة في كوريا الجنوبية، وسط سباق لتطوير نظارات أخف وزناً وأكثر ذكاءً، فهل تتغير طريقة تفاعلنا مع التكنولوجيا؟\n\nتعرفْ إلى التفاصيل مع عبد الله السبع في \"تك+\".. تشاهدون البرنامج كل سبت الـ7:30 مساءً بتوقيت السعودية، على شاشة \"الشرق بلومبرغ\".\n\n@asharqtech"
-        }
-      ],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2136082088319160320/img/DByw_ZC_UVxr4m3I.jpg",
-      "video": "https://video.twimg.com/amplify_video/2136082088319160320/vid/avc1/720x1280/iFIKKQRk4prSNU9s.mp4?tag=16"
-    },
-    {
-      "id": "s-2136066922517324221",
-      "category": "tech",
-      "title": {
-        "en": "واتساب WhatsApp تطرح تشفيرًا جديدًا لحماية رسائلك من تهديدات المستقبل .. إليك كل ما تحتاج إلى معرفته⬇️\nhttps://t.co/9faPSug9II https://t.co/aSDjMhDP4f",
-        "ar": "واتساب WhatsApp تطرح تشفيرًا جديدًا لحماية رسائلك من تهديدات المستقبل .. إليك كل ما تحتاج إلى معرفته⬇️\nhttps://t.co/9faPSug9II https://t.co/aSDjMhDP4f"
-      },
-      "summary": {
-        "en": "واتساب WhatsApp تطرح تشفيرًا جديدًا لحماية رسائلك من تهديدات المستقبل .. إليك كل ما تحتاج إلى معرفته⬇️\nhttps://t.co/9faPSug9II https://t.co/aSDjMhDP4f",
-        "ar": "واتساب WhatsApp تطرح تشفيرًا جديدًا لحماية رسائلك من تهديدات المستقبل .. إليك كل ما تحتاج إلى معرفته⬇️\nhttps://t.co/9faPSug9II https://t.co/aSDjMhDP4f"
-      },
-      "source": {
-        "name": "@SaudiAndroid",
-        "url": "https://x.com/SaudiAndroid/status/2136066922517324221"
-      },
-      "publishedAt": "2026-12-24T11:50:15.000Z",
-      "author": "@SaudiAndroid",
-      "isPopular": false,
-      "trending": true,
-      "likes": 5,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "واتساب WhatsApp تطرح تشفيرًا جديدًا لحماية رسائلك من تهديدات المستقبل .. إليك كل ما تحتاج إلى معرفته⬇️\nhttps://t.co/9faPSug9II https://t.co/aSDjMhDP4f",
-          "ar": "واتساب WhatsApp تطرح تشفيرًا جديدًا لحماية رسائلك من تهديدات المستقبل .. إليك كل ما تحتاج إلى معرفته⬇️\nhttps://t.co/9faPSug9II https://t.co/aSDjMhDP4f"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaTVeCgWgAAJUsn.jpg"
-    },
-    {
-      "id": "s-2136071908898550020",
-      "category": "tech",
-      "title": {
-        "en": "Nobody wants a data center in their backyard, so SpaceX wants to put 1 million of them in orbit instead. https://t.co/P97WIRGfgY",
-        "ar": "Nobody wants a data center in their backyard, so SpaceX wants to put 1 million of them in orbit instead. https://t.co/P97WIRGfgY"
-      },
-      "summary": {
-        "en": "Nobody wants a data center in their backyard, so SpaceX wants to put 1 million of them in orbit instead. https://t.co/P97WIRGfgY",
-        "ar": "Nobody wants a data center in their backyard, so SpaceX wants to put 1 million of them in orbit instead. https://t.co/P97WIRGfgY"
-      },
-      "source": {
-        "name": "@verge",
-        "url": "https://x.com/verge/status/2136071908898550020"
-      },
-      "publishedAt": "2026-12-24T12:10:04.000Z",
-      "author": "@verge",
-      "isPopular": false,
-      "trending": true,
-      "likes": 7,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "Nobody wants a data center in their backyard, so SpaceX wants to put 1 million of them in orbit instead. https://t.co/P97WIRGfgY",
-          "ar": "Nobody wants a data center in their backyard, so SpaceX wants to put 1 million of them in orbit instead. https://t.co/P97WIRGfgY"
-        }
-      ]
-    },
-    {
-      "id": "s-2136061986131882243",
-      "category": "ai",
-      "title": {
-        "en": "OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 (OpenAI)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 (OpenAI)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "summary": {
-        "en": "OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 (OpenAI)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 (OpenAI)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "source": {
-        "name": "@Techmeme",
-        "url": "https://x.com/Techmeme/status/2136061986131882243"
-      },
-      "publishedAt": "2026-12-24T11:30:38.000Z",
-      "author": "@Techmeme",
-      "isPopular": false,
-      "trending": true,
-      "likes": 1,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 (OpenAI)\n\n(Visit Techmeme dot com for the link and full context!)",
-          "ar": "OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 (OpenAI)\n\n(Visit Techmeme dot com for the link and full context!)"
-        }
-      ]
-    },
-    {
-      "id": "s-2136074519140053486",
-      "category": "ai",
-      "title": {
-        "en": "قوقل نشرت قائمة أكثر أوامر الذكاء الاصطناعي فائدة في عام 2026 وكيف تستفيد منها في تطبيقات وخدمات قوقل مثل جيميل و الخرائط وكروم وغيرها👇 https://t.co/rriodLrEeU",
-        "ar": "قوقل نشرت قائمة أكثر أوامر الذكاء الاصطناعي فائدة في عام 2026 وكيف تستفيد منها في تطبيقات وخدمات قوقل مثل جيميل و الخرائط وكروم وغيرها👇 https://t.co/rriodLrEeU"
-      },
-      "summary": {
-        "en": "قوقل نشرت قائمة أكثر أوامر الذكاء الاصطناعي فائدة في عام 2026 وكيف تستفيد منها في تطبيقات وخدمات قوقل مثل جيميل و الخرائط وكروم وغيرها👇 https://t.co/rriodLrEeU",
-        "ar": "قوقل نشرت قائمة أكثر أوامر الذكاء الاصطناعي فائدة في عام 2026 وكيف تستفيد منها في تطبيقات وخدمات قوقل مثل جيميل و الخرائط وكروم وغيرها👇 https://t.co/rriodLrEeU"
-      },
-      "source": {
-        "name": "@SaudiAndroid",
-        "url": "https://x.com/SaudiAndroid/status/2136074519140053486"
-      },
-      "publishedAt": "2026-12-24T12:20:26.000Z",
-      "author": "@SaudiAndroid",
-      "isPopular": false,
-      "trending": true,
-      "likes": 11,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "قوقل نشرت قائمة أكثر أوامر الذكاء الاصطناعي فائدة في عام 2026 وكيف تستفيد منها في تطبيقات وخدمات قوقل مثل جيميل و الخرائط وكروم وغيرها👇 https://t.co/rriodLrEeU",
-          "ar": "قوقل نشرت قائمة أكثر أوامر الذكاء الاصطناعي فائدة في عام 2026 وكيف تستفيد منها في تطبيقات وخدمات قوقل مثل جيميل و الخرائط وكروم وغيرها👇 https://t.co/rriodLrEeU"
-        }
-      ]
-    },
-    {
-      "id": "s-2136080702093299977",
-      "category": "ai",
-      "title": {
-        "en": "سامسونج تختبر نقلة كبيرة لمساعد بيكسبي Bixby .. سيستخدم 22 تطبيقًا وينفذ المهام نيابةً عنك بهذه الطريقة⬇️\nhttps://t.co/pvXFUss9UH https://t.co/2dKmhn7TPQ",
-        "ar": "سامسونج تختبر نقلة كبيرة لمساعد بيكسبي Bixby .. سيستخدم 22 تطبيقًا وينفذ المهام نيابةً عنك بهذه الطريقة⬇️\nhttps://t.co/pvXFUss9UH https://t.co/2dKmhn7TPQ"
-      },
-      "summary": {
-        "en": "سامسونج تختبر نقلة كبيرة لمساعد بيكسبي Bixby .. سيستخدم 22 تطبيقًا وينفذ المهام نيابةً عنك بهذه الطريقة⬇️\nhttps://t.co/pvXFUss9UH https://t.co/2dKmhn7TPQ",
-        "ar": "سامسونج تختبر نقلة كبيرة لمساعد بيكسبي Bixby .. سيستخدم 22 تطبيقًا وينفذ المهام نيابةً عنك بهذه الطريقة⬇️\nhttps://t.co/pvXFUss9UH https://t.co/2dKmhn7TPQ"
-      },
-      "source": {
-        "name": "@SaudiAndroid",
-        "url": "https://x.com/SaudiAndroid/status/2136080702093299977"
-      },
-      "publishedAt": "2026-12-24T12:45:00.000Z",
-      "author": "@SaudiAndroid",
-      "isPopular": false,
-      "trending": true,
-      "likes": 2,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "سامسونج تختبر نقلة كبيرة لمساعد بيكسبي Bixby .. سيستخدم 22 تطبيقًا وينفذ المهام نيابةً عنك بهذه الطريقة⬇️\nhttps://t.co/pvXFUss9UH https://t.co/2dKmhn7TPQ",
-          "ar": "سامسونج تختبر نقلة كبيرة لمساعد بيكسبي Bixby .. سيستخدم 22 تطبيقًا وينفذ المهام نيابةً عنك بهذه الطريقة⬇️\nhttps://t.co/pvXFUss9UH https://t.co/2dKmhn7TPQ"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaTVymMWUAELU9D.jpg"
-    },
-    {
-      "id": "s-2136057031647977908",
-      "category": "ai",
-      "title": {
-        "en": "Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT 6.3 Astra that have \"substantially different creative writing styles\" (Pangram)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT 6.3 Astra that have \"substantially different creative writing styles\" (Pangram)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "summary": {
-        "en": "Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT 6.3 Astra that have \"substantially different creative writing styles\" (Pangram)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT 6.3 Astra that have \"substantially different creative writing styles\" (Pangram)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "source": {
-        "name": "@Techmeme",
-        "url": "https://x.com/Techmeme/status/2136057031647977908"
-      },
-      "publishedAt": "2026-12-24T11:10:57.000Z",
-      "author": "@Techmeme",
-      "isPopular": false,
-      "trending": true,
-      "likes": 2,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT 6.3 Astra that have \"substantially different creative writing styles\" (Pangram)\n\n(Visit Techmeme dot com for the link and full context!)",
-          "ar": "Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT 6.3 Astra that have \"substantially different creative writing styles\" (Pangram)\n\n(Visit Techmeme dot com for the link and full context!)"
-        }
-      ]
-    },
-    {
-      "id": "s-2136081219787899210",
-      "category": "ai",
-      "title": {
-        "en": "شركة \"Partex AI\" توسّع طموحاتها في السعودية.. وتخطط لمضاعفة حضورها وتعزيز خدماتها الطبية بالذكاء الاصطناعي\n\nالرئيس التنفيذي لشركة Partex AI، غونجان بهاردواج لـ\"الشرق بلومبرغ\":\n\n📌 نخطط لمضاعفة حضورنا في السوق السعودية خلال الـ6 إلى 12 شهراً المقبلة\n\n📌 نستهدف توظيف قدرات الذكاء الاصطناعي لإطلاق خدمات طبية إضافية، من بينها خدمة الحصول على رأي طبي ثانٍ للمرضى في المنطقة\n\n📌 نعتزم تقديم استشارات طبية في مجالات متخصصة، تشمل الأورام والأمراض العصبية والأمراض النادرة مستقبلاً\n\n⬅️شركة Partex AI الألمانية استحوذت على منصة \"الطبي\" الأردنية في صفقة لم يُعلن عن قيمتها، يهدف الاستحواذ لتوسيع حلول الذكاء الاصطناعي في القطاع الصحي الرقمي بالشرق الأوسط، مع الحفاظ على حضور الطبي وتطوير خدمات الاستشارات الطبية المتقدمة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n@alsubaiae_\n@SaharElMizari",
-        "ar": "شركة \"Partex AI\" توسّع طموحاتها في السعودية.. وتخطط لمضاعفة حضورها وتعزيز خدماتها الطبية بالذكاء الاصطناعي\n\nالرئيس التنفيذي لشركة Partex AI، غونجان بهاردواج لـ\"الشرق بلومبرغ\":\n\n📌 نخطط لمضاعفة حضورنا في السوق السعودية خلال الـ6 إلى 12 شهراً المقبلة\n\n📌 نستهدف توظيف قدرات الذكاء الاصطناعي لإطلاق خدمات طبية إضافية، من بينها خدمة الحصول على رأي طبي ثانٍ للمرضى في المنطقة\n\n📌 نعتزم تقديم استشارات طبية في مجالات متخصصة، تشمل الأورام والأمراض العصبية والأمراض النادرة مستقبلاً\n\n⬅️شركة Partex AI الألمانية استحوذت على منصة \"الطبي\" الأردنية في صفقة لم يُعلن عن قيمتها، يهدف الاستحواذ لتوسيع حلول الذكاء الاصطناعي في القطاع الصحي الرقمي بالشرق الأوسط، مع الحفاظ على حضور الطبي وتطوير خدمات الاستشارات الطبية المتقدمة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n@alsubaiae_\n@SaharElMizari"
-      },
-      "summary": {
-        "en": "شركة \"Partex AI\" توسّع طموحاتها في السعودية.. وتخطط لمضاعفة حضورها وتعزيز خدماتها الطبية بالذكاء الاصطناعي\n\nالرئيس التنفيذي لشركة Partex AI، غونجان بهاردواج لـ\"الشرق بلومبرغ\":\n\n📌 نخطط لمضاعفة حضورنا في السوق السعودية خلال الـ6 إلى 12 شهراً المقبلة\n\n📌 نستهدف توظيف قدرات الذكاء الاصطناعي لإطلاق خدمات طبية إضافية، من بينها خدمة الحصول على رأي طبي ثانٍ للمرضى في المنطقة\n\n📌 نعتزم تقديم استشارات طبية في مجالات متخصصة، تشمل الأورام والأمراض العصبية والأمراض النادرة مستقبلاً\n\n⬅️شركة Partex AI الألمانية استحوذت على منصة \"الطبي\" الأردنية في صفقة لم يُعلن عن قيمتها، يهدف الاستحواذ لتوسيع حلول الذكاء الاصطناعي في القطاع الصحي الرقمي بالشرق الأوسط، مع الحفاظ على حضور الطبي وتطوير خدمات الاستشارات الطبية المتقدمة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n@alsubaiae_\n@SaharElMizari",
-        "ar": "شركة \"Partex AI\" توسّع طموحاتها في السعودية.. وتخطط لمضاعفة حضورها وتعزيز خدماتها الطبية بالذكاء الاصطناعي\n\nالرئيس التنفيذي لشركة Partex AI، غونجان بهاردواج لـ\"الشرق بلومبرغ\":\n\n📌 نخطط لمضاعفة حضورنا في السوق السعودية خلال الـ6 إلى 12 شهراً المقبلة\n\n📌 نستهدف توظيف قدرات الذكاء الاصطناعي لإطلاق خدمات طبية إضافية، من بينها خدمة الحصول على رأي طبي ثانٍ للمرضى في المنطقة\n\n📌 نعتزم تقديم استشارات طبية في مجالات متخصصة، تشمل الأورام والأمراض العصبية والأمراض النادرة مستقبلاً\n\n⬅️شركة Partex AI الألمانية استحوذت على منصة \"الطبي\" الأردنية في صفقة لم يُعلن عن قيمتها، يهدف الاستحواذ لتوسيع حلول الذكاء الاصطناعي في القطاع الصحي الرقمي بالشرق الأوسط، مع الحفاظ على حضور الطبي وتطوير خدمات الاستشارات الطبية المتقدمة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n@alsubaiae_\n@SaharElMizari"
-      },
-      "source": {
-        "name": "@AsharqBusiness",
-        "url": "https://x.com/AsharqBusiness/status/2136081219787899210"
-      },
-      "publishedAt": "2026-12-24T12:47:03.000Z",
-      "author": "@AsharqBusiness",
-      "isPopular": false,
-      "trending": true,
-      "likes": 1,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "شركة \"Partex AI\" توسّع طموحاتها في السعودية.. وتخطط لمضاعفة حضورها وتعزيز خدماتها الطبية بالذكاء الاصطناعي\n\nالرئيس التنفيذي لشركة Partex AI، غونجان بهاردواج لـ\"الشرق بلومبرغ\":\n\n📌 نخطط لمضاعفة حضورنا في السوق السعودية خلال الـ6 إلى 12 شهراً المقبلة\n\n📌 نستهدف توظيف قدرات الذكاء الاصطناعي لإطلاق خدمات طبية إضافية، من بينها خدمة الحصول على رأي طبي ثانٍ للمرضى في المنطقة\n\n📌 نعتزم تقديم استشارات طبية في مجالات متخصصة، تشمل الأورام والأمراض العصبية والأمراض النادرة مستقبلاً\n\n⬅️شركة Partex AI الألمانية استحوذت على منصة \"الطبي\" الأردنية في صفقة لم يُعلن عن قيمتها، يهدف الاستحواذ لتوسيع حلول الذكاء الاصطناعي في القطاع الصحي الرقمي بالشرق الأوسط، مع الحفاظ على حضور الطبي وتطوير خدمات الاستشارات الطبية المتقدمة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n@alsubaiae_\n@SaharElMizari",
-          "ar": "شركة \"Partex AI\" توسّع طموحاتها في السعودية.. وتخطط لمضاعفة حضورها وتعزيز خدماتها الطبية بالذكاء الاصطناعي\n\nالرئيس التنفيذي لشركة Partex AI، غونجان بهاردواج لـ\"الشرق بلومبرغ\":\n\n📌 نخطط لمضاعفة حضورنا في السوق السعودية خلال الـ6 إلى 12 شهراً المقبلة\n\n📌 نستهدف توظيف قدرات الذكاء الاصطناعي لإطلاق خدمات طبية إضافية، من بينها خدمة الحصول على رأي طبي ثانٍ للمرضى في المنطقة\n\n📌 نعتزم تقديم استشارات طبية في مجالات متخصصة، تشمل الأورام والأمراض العصبية والأمراض النادرة مستقبلاً\n\n⬅️شركة Partex AI الألمانية استحوذت على منصة \"الطبي\" الأردنية في صفقة لم يُعلن عن قيمتها، يهدف الاستحواذ لتوسيع حلول الذكاء الاصطناعي في القطاع الصحي الرقمي بالشرق الأوسط، مع الحفاظ على حضور الطبي وتطوير خدمات الاستشارات الطبية المتقدمة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد\n@alsubaiae_\n@SaharElMizari"
-        }
-      ],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2136081126766632960/img/OiqlqnX_M0aMA1wY.jpg",
-      "video": "https://video.twimg.com/amplify_video/2136081126766632960/vid/avc1/1280x720/mbwYcS-MfK6FjrLc.mp4?tag=16"
-    },
-    {
-      "id": "s-2136073481515077986",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nنادي طرابزون التركي يعلن التعاقد مع ريتشارليسون!!!!🇧🇷🇹🇷\n\n😱😱😱😱😱😱😱😱😱😱😱😱😱😱😱\n♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️ https://t.co/EM2Lj1gZk5",
-        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nنادي طرابزون التركي يعلن التعاقد مع ريتشارليسون!!!!🇧🇷🇹🇷\n\n😱😱😱😱😱😱😱😱😱😱😱😱😱😱😱\n♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️ https://t.co/EM2Lj1gZk5"
-      },
-      "summary": {
-        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nنادي طرابزون التركي يعلن التعاقد مع ريتشارليسون!!!!🇧🇷🇹🇷\n\n😱😱😱😱😱😱😱😱😱😱😱😱😱😱😱\n♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️ https://t.co/EM2Lj1gZk5",
-        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nنادي طرابزون التركي يعلن التعاقد مع ريتشارليسون!!!!🇧🇷🇹🇷\n\n😱😱😱😱😱😱😱😱😱😱😱😱😱😱😱\n♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️ https://t.co/EM2Lj1gZk5"
-      },
-      "source": {
-        "name": "@1SMi_",
-        "url": "https://x.com/1SMi_/status/2136073481515077986"
-      },
-      "publishedAt": "2026-12-24T12:16:18.000Z",
-      "author": "@1SMi_",
-      "isPopular": false,
-      "trending": true,
-      "likes": 46,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nنادي طرابزون التركي يعلن التعاقد مع ريتشارليسون!!!!🇧🇷🇹🇷\n\n😱😱😱😱😱😱😱😱😱😱😱😱😱😱😱\n♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️ https://t.co/EM2Lj1gZk5",
-          "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nنادي طرابزون التركي يعلن التعاقد مع ريتشارليسون!!!!🇧🇷🇹🇷\n\n😱😱😱😱😱😱😱😱😱😱😱😱😱😱😱\n♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️ https://t.co/EM2Lj1gZk5"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaTbbx5XsAA0tiQ.jpg"
-    },
-    {
-      "id": "s-2136043897742561705",
-      "category": "sports",
-      "title": {
-        "en": "🚨 Liverpool are closing in on the appointment of Manu Fajardo as new technical director from June 2027.\n\nCurrent Real Betis director expected to stay for the January window and lead Betis movements then leave in June.\n\nFormal steps next, not signed yet — follows @David_Ornstein. https://t.co/ZzkEuBjtau",
-        "ar": "🚨 Liverpool are closing in on the appointment of Manu Fajardo as new technical director from June 2027.\n\nCurrent Real Betis director expected to stay for the January window and lead Betis movements then leave in June.\n\nFormal steps next, not signed yet — follows @David_Ornstein. https://t.co/ZzkEuBjtau"
-      },
-      "summary": {
-        "en": "🚨 Liverpool are closing in on the appointment of Manu Fajardo as new technical director from June 2027.\n\nCurrent Real Betis director expected to stay for the January window and lead Betis movements then leave in June.\n\nFormal steps next, not signed yet — follows @David_Ornstein. https://t.co/ZzkEuBjtau",
-        "ar": "🚨 Liverpool are closing in on the appointment of Manu Fajardo as new technical director from June 2027.\n\nCurrent Real Betis director expected to stay for the January window and lead Betis movements then leave in June.\n\nFormal steps next, not signed yet — follows @David_Ornstein. https://t.co/ZzkEuBjtau"
-      },
-      "source": {
-        "name": "@FabrizioRomano",
-        "url": "https://x.com/FabrizioRomano/status/2136043897742561705"
-      },
-      "publishedAt": "2026-12-24T10:18:45.000Z",
-      "author": "@FabrizioRomano",
-      "isPopular": true,
-      "trending": true,
-      "likes": 9373,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "🚨 Liverpool are closing in on the appointment of Manu Fajardo as new technical director from June 2027.\n\nCurrent Real Betis director expected to stay for the January window and lead Betis movements then leave in June.\n\nFormal steps next, not signed yet — follows @David_Ornstein. https://t.co/ZzkEuBjtau",
-          "ar": "🚨 Liverpool are closing in on the appointment of Manu Fajardo as new technical director from June 2027.\n\nCurrent Real Betis director expected to stay for the January window and lead Betis movements then leave in June.\n\nFormal steps next, not signed yet — follows @David_Ornstein. https://t.co/ZzkEuBjtau"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaTAmcxXwAAvJvC.jpg"
-    },
-    {
-      "id": "s-2136055678049603795",
-      "category": "sports",
-      "title": {
-        "en": "🚨🔵 Mike Penders signs new deal at Chelsea until June 2033.\n\n“I think there is a very good future for me here. I have enjoyed my time at the club so far”.\n\n“I hope we can win a lot of trophies, and I hope to develop myself to the very best I can be”. https://t.co/cQFh8vzz5V",
-        "ar": "🚨🔵 Mike Penders signs new deal at Chelsea until June 2033.\n\n“I think there is a very good future for me here. I have enjoyed my time at the club so far”.\n\n“I hope we can win a lot of trophies, and I hope to develop myself to the very best I can be”. https://t.co/cQFh8vzz5V"
-      },
-      "summary": {
-        "en": "🚨🔵 Mike Penders signs new deal at Chelsea until June 2033.\n\n“I think there is a very good future for me here. I have enjoyed my time at the club so far”.\n\n“I hope we can win a lot of trophies, and I hope to develop myself to the very best I can be”. https://t.co/cQFh8vzz5V",
-        "ar": "🚨🔵 Mike Penders signs new deal at Chelsea until June 2033.\n\n“I think there is a very good future for me here. I have enjoyed my time at the club so far”.\n\n“I hope we can win a lot of trophies, and I hope to develop myself to the very best I can be”. https://t.co/cQFh8vzz5V"
-      },
-      "source": {
-        "name": "@FabrizioRomano",
-        "url": "https://x.com/FabrizioRomano/status/2136055678049603795"
-      },
-      "publishedAt": "2026-12-24T11:05:34.000Z",
-      "author": "@FabrizioRomano",
-      "isPopular": true,
-      "trending": true,
-      "likes": 8002,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "🚨🔵 Mike Penders signs new deal at Chelsea until June 2033.\n\n“I think there is a very good future for me here. I have enjoyed my time at the club so far”.\n\n“I hope we can win a lot of trophies, and I hope to develop myself to the very best I can be”. https://t.co/cQFh8vzz5V",
-          "ar": "🚨🔵 Mike Penders signs new deal at Chelsea until June 2033.\n\n“I think there is a very good future for me here. I have enjoyed my time at the club so far”.\n\n“I hope we can win a lot of trophies, and I hope to develop myself to the very best I can be”. https://t.co/cQFh8vzz5V"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaTLUNqWcAAoAmq.jpg"
-    },
-    {
-      "id": "s-2136054075338920377",
-      "category": "forwife",
-      "title": {
-        "en": "贴心的布布🐻 https://t.co/q3oD0alX6I",
-        "ar": "贴心的布布🐻 https://t.co/q3oD0alX6I"
-      },
-      "summary": {
-        "en": "贴心的布布🐻 https://t.co/q3oD0alX6I",
-        "ar": "贴心的布布🐻 https://t.co/q3oD0alX6I"
-      },
-      "source": {
-        "name": "@zzpsr",
-        "url": "https://x.com/zzpsr/status/2136054075338920377"
-      },
-      "publishedAt": "2026-12-24T10:59:12.000Z",
-      "author": "@zzpsr",
-      "isPopular": false,
-      "trending": true,
-      "likes": 45,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "贴心的布布🐻 https://t.co/q3oD0alX6I",
-          "ar": "贴心的布布🐻 https://t.co/q3oD0alX6I"
-        }
-      ],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2136053949073674240/img/c8BPCADtPxTKMhTd.jpg",
-      "video": "https://video.twimg.com/amplify_video/2136053949073674240/vid/avc1/1280x720/-BOrR-BAWQ7iXm0T.mp4"
     }
   ]
 }
