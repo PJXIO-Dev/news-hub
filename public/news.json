@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-27T13:00:00+03:00",
+  "lastUpdated": "2026-12-27T16:00:00+03:00",
   "alerts": [
+    {
+      "id": "alert-2137163888240083295",
+      "title": {
+        "en": "الجيش الإسرائيلي: استهدفنا موقعا لإنتاج الأسلحة ومستودعا لحزب الله في البقاع اللبناني #العربية_عاجل",
+        "ar": "الجيش الإسرائيلي: استهدفنا موقعا لإنتاج الأسلحة ومستودعا لحزب الله في البقاع اللبناني #العربية_عاجل"
+      },
+      "publishedAt": "2026-12-27T12:29:12.000Z"
+    },
     {
       "id": "alert-2137123356574965971",
       "title": {
@@ -184,25 +192,906 @@
         "ar": "عاجل:\n\nإطلاق الإنذار المبكر في جازان.\n\n(الدفاع المدني)"
       },
       "publishedAt": "2026-12-24T11:35:13.000Z"
-    },
-    {
-      "id": "alert-2136035997137932664",
-      "title": {
-        "en": "التلفزيون العراقي الرسمي: تعرض ناقلة نفط لهجوم بمسيّرة قرب البصرة \n#العربية https://t.co/hXKuXWiAoT",
-        "ar": "التلفزيون العراقي الرسمي: تعرض ناقلة نفط لهجوم بمسيّرة قرب البصرة \n#العربية https://t.co/hXKuXWiAoT"
-      },
-      "publishedAt": "2026-12-24T09:47:22.000Z"
-    },
-    {
-      "id": "alert-2136017511262961830",
-      "title": {
-        "en": "إصابة ناقلة نفط بمقذوف مجهول أثناء رسوها بمحيط شناص في عُمان.",
-        "ar": "إصابة ناقلة نفط بمقذوف مجهول أثناء رسوها بمحيط شناص في عُمان."
-      },
-      "publishedAt": "2026-12-24T08:33:54.000Z"
     }
   ],
   "stories": [
+    {
+      "id": "s-2137169947071562128",
+      "category": "economy",
+      "title": {
+        "en": "أغلقت الأسهم السعودية على تراجع 0.7% مواصلة انخفاضها للجلسة الخامسة، بضغط من قطاع البنوك والمواد الأساسية والطاقة، وسط سيولة هي الأدنى في 16 عاما\n\n- المؤشر يقل 15.8% عن القمة السنوية ويرتفع 4.2% عن القاع\n\n- مكرر الربحية 14.1 مرة بينما مكرر المستقبلي 13 مرة\n\n- السيولة تنخفض 62% عن متوسطها منذ بداية العام\n\n- عائد التوزيع النقدي لـ\"تاسي\" 4.1%\n\n@mmsh9",
+        "ar": "أغلقت الأسهم السعودية على تراجع 0.7% مواصلة انخفاضها للجلسة الخامسة، بضغط من قطاع البنوك والمواد الأساسية والطاقة، وسط سيولة هي الأدنى في 16 عاما\n\n- المؤشر يقل 15.8% عن القمة السنوية ويرتفع 4.2% عن القاع\n\n- مكرر الربحية 14.1 مرة بينما مكرر المستقبلي 13 مرة\n\n- السيولة تنخفض 62% عن متوسطها منذ بداية العام\n\n- عائد التوزيع النقدي لـ\"تاسي\" 4.1%\n\n@mmsh9"
+      },
+      "summary": {
+        "en": "أغلقت الأسهم السعودية على تراجع 0.7% مواصلة انخفاضها للجلسة الخامسة، بضغط من قطاع البنوك والمواد الأساسية والطاقة، وسط سيولة هي الأدنى في 16 عاما\n\n- المؤشر يقل 15.8% عن القمة السنوية ويرتفع 4.2% عن القاع\n\n- مكرر الربحية 14.1 مرة بينما مكرر المستقبلي 13 مرة\n\n- السيولة تنخفض 62% عن متوسطها منذ بداية العام\n\n- عائد التوزيع النقدي لـ\"تاسي\" 4.1%\n\n@mmsh9",
+        "ar": "أغلقت الأسهم السعودية على تراجع 0.7% مواصلة انخفاضها للجلسة الخامسة، بضغط من قطاع البنوك والمواد الأساسية والطاقة، وسط سيولة هي الأدنى في 16 عاما\n\n- المؤشر يقل 15.8% عن القمة السنوية ويرتفع 4.2% عن القاع\n\n- مكرر الربحية 14.1 مرة بينما مكرر المستقبلي 13 مرة\n\n- السيولة تنخفض 62% عن متوسطها منذ بداية العام\n\n- عائد التوزيع النقدي لـ\"تاسي\" 4.1%\n\n@mmsh9"
+      },
+      "source": {
+        "name": "@aleqtisadiah",
+        "url": "https://x.com/aleqtisadiah/status/2137169947071562128"
+      },
+      "publishedAt": "2026-12-27T12:53:16.000Z",
+      "author": "@aleqtisadiah",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 712,
+      "paragraphs": [
+        {
+          "en": "أغلقت الأسهم السعودية على تراجع 0.7% مواصلة انخفاضها للجلسة الخامسة، بضغط من قطاع البنوك والمواد الأساسية والطاقة، وسط سيولة هي الأدنى في 16 عاما\n\n- المؤشر يقل 15.8% عن القمة السنوية ويرتفع 4.2% عن القاع\n\n- مكرر الربحية 14.1 مرة بينما مكرر المستقبلي 13 مرة\n\n- السيولة تنخفض 62% عن متوسطها منذ بداية العام\n\n- عائد التوزيع النقدي لـ\"تاسي\" 4.1%\n\n@mmsh9",
+          "ar": "أغلقت الأسهم السعودية على تراجع 0.7% مواصلة انخفاضها للجلسة الخامسة، بضغط من قطاع البنوك والمواد الأساسية والطاقة، وسط سيولة هي الأدنى في 16 عاما\n\n- المؤشر يقل 15.8% عن القمة السنوية ويرتفع 4.2% عن القاع\n\n- مكرر الربحية 14.1 مرة بينما مكرر المستقبلي 13 مرة\n\n- السيولة تنخفض 62% عن متوسطها منذ بداية العام\n\n- عائد التوزيع النقدي لـ\"تاسي\" 4.1%\n\n@mmsh9"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HajAmxvWcAAe5al.jpg"
+    },
+    {
+      "id": "s-2137168320314912902",
+      "category": "politics",
+      "title": {
+        "en": "Iran plans to devote almost 13 percent of its public budget to bolstering its military capabilities next year, President Masoud Pezeshkian says, despite mounting financial pressure from the war with the US.\n\n“We have planned to strengthen our defense capabilities in such a way that the production of missiles and drones can continue around the clock,” Pezeshkian told parliament as he presented the draft budget.",
+        "ar": "Iran plans to devote almost 13 percent of its public budget to bolstering its military capabilities next year, President Masoud Pezeshkian says, despite mounting financial pressure from the war with the US.\n\n“We have planned to strengthen our defense capabilities in such a way that the production of missiles and drones can continue around the clock,” Pezeshkian told parliament as he presented the draft budget."
+      },
+      "summary": {
+        "en": "Iran plans to devote almost 13 percent of its public budget to bolstering its military capabilities next year, President Masoud Pezeshkian says, despite mounting financial pressure from the war with the US.\n\n“We have planned to strengthen our defense capabilities in such a way that the production of missiles and drones can continue around the clock,” Pezeshkian told parliament as he presented the draft budget.",
+        "ar": "Iran plans to devote almost 13 percent of its public budget to bolstering its military capabilities next year, President Masoud Pezeshkian says, despite mounting financial pressure from the war with the US.\n\n“We have planned to strengthen our defense capabilities in such a way that the production of missiles and drones can continue around the clock,” Pezeshkian told parliament as he presented the draft budget."
+      },
+      "source": {
+        "name": "@AlArabiya_Eng",
+        "url": "https://x.com/AlArabiya_Eng/status/2137168320314912902"
+      },
+      "publishedAt": "2026-12-27T12:46:48.000Z",
+      "author": "@AlArabiya_Eng",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 1,
+      "views": 1535,
+      "paragraphs": [
+        {
+          "en": "Iran plans to devote almost 13 percent of its public budget to bolstering its military capabilities next year, President Masoud Pezeshkian says, despite mounting financial pressure from the war with the US.\n\n“We have planned to strengthen our defense capabilities in such a way that the production of missiles and drones can continue around the clock,” Pezeshkian told parliament as he presented the draft budget.",
+          "ar": "Iran plans to devote almost 13 percent of its public budget to bolstering its military capabilities next year, President Masoud Pezeshkian says, despite mounting financial pressure from the war with the US.\n\n“We have planned to strengthen our defense capabilities in such a way that the production of missiles and drones can continue around the clock,” Pezeshkian told parliament as he presented the draft budget."
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hai_QxhXMAA1Po0.jpg"
+    },
+    {
+      "id": "s-2137168277755326629",
+      "category": "economy",
+      "title": {
+        "en": "وزارة النفط العراقية تعتمد سياسة تسويقية جديدة لضمان استمرار تصدير الخام وبيعه بأفضل الأسعار \n\nالمتحدث باسم وزارة النفط العراقية، سليم الركابي:\n\n📌\"سومو\" تنتهج سياسة تسويقية تقوم على أساس بيع النفط الخام وفق مبدأ التسليم في الموانئ مع تحمل الشركات المشترية مسؤولية إخراج الشحنات عبر ممرات آمنة خارج مضيق هرمز\n\n📌هذه العملية تكلف الشركات المشترية مبالغ كبيرة تتمثل في تكاليف النقل والشحن والتأمين إذ تجري الشركات حساباتها لتغطية هذه التكاليف من سعر الشراء\n\n🔴 تابعوا الشرق بلومبرغ للمزيد",
+        "ar": "وزارة النفط العراقية تعتمد سياسة تسويقية جديدة لضمان استمرار تصدير الخام وبيعه بأفضل الأسعار \n\nالمتحدث باسم وزارة النفط العراقية، سليم الركابي:\n\n📌\"سومو\" تنتهج سياسة تسويقية تقوم على أساس بيع النفط الخام وفق مبدأ التسليم في الموانئ مع تحمل الشركات المشترية مسؤولية إخراج الشحنات عبر ممرات آمنة خارج مضيق هرمز\n\n📌هذه العملية تكلف الشركات المشترية مبالغ كبيرة تتمثل في تكاليف النقل والشحن والتأمين إذ تجري الشركات حساباتها لتغطية هذه التكاليف من سعر الشراء\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
+      },
+      "summary": {
+        "en": "وزارة النفط العراقية تعتمد سياسة تسويقية جديدة لضمان استمرار تصدير الخام وبيعه بأفضل الأسعار \n\nالمتحدث باسم وزارة النفط العراقية، سليم الركابي:\n\n📌\"سومو\" تنتهج سياسة تسويقية تقوم على أساس بيع النفط الخام وفق مبدأ التسليم في الموانئ مع تحمل الشركات المشترية مسؤولية إخراج الشحنات عبر ممرات آمنة خارج مضيق هرمز\n\n📌هذه العملية تكلف الشركات المشترية مبالغ كبيرة تتمثل في تكاليف النقل والشحن والتأمين إذ تجري الشركات حساباتها لتغطية هذه التكاليف من سعر الشراء\n\n🔴 تابعوا الشرق بلومبرغ للمزيد",
+        "ar": "وزارة النفط العراقية تعتمد سياسة تسويقية جديدة لضمان استمرار تصدير الخام وبيعه بأفضل الأسعار \n\nالمتحدث باسم وزارة النفط العراقية، سليم الركابي:\n\n📌\"سومو\" تنتهج سياسة تسويقية تقوم على أساس بيع النفط الخام وفق مبدأ التسليم في الموانئ مع تحمل الشركات المشترية مسؤولية إخراج الشحنات عبر ممرات آمنة خارج مضيق هرمز\n\n📌هذه العملية تكلف الشركات المشترية مبالغ كبيرة تتمثل في تكاليف النقل والشحن والتأمين إذ تجري الشركات حساباتها لتغطية هذه التكاليف من سعر الشراء\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2137168277755326629"
+      },
+      "publishedAt": "2026-12-27T12:46:38.000Z",
+      "author": "@AsharqBusiness",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 343,
+      "paragraphs": [
+        {
+          "en": "وزارة النفط العراقية تعتمد سياسة تسويقية جديدة لضمان استمرار تصدير الخام وبيعه بأفضل الأسعار \n\nالمتحدث باسم وزارة النفط العراقية، سليم الركابي:\n\n📌\"سومو\" تنتهج سياسة تسويقية تقوم على أساس بيع النفط الخام وفق مبدأ التسليم في الموانئ مع تحمل الشركات المشترية مسؤولية إخراج الشحنات عبر ممرات آمنة خارج مضيق هرمز\n\n📌هذه العملية تكلف الشركات المشترية مبالغ كبيرة تتمثل في تكاليف النقل والشحن والتأمين إذ تجري الشركات حساباتها لتغطية هذه التكاليف من سعر الشراء\n\n🔴 تابعوا الشرق بلومبرغ للمزيد",
+          "ar": "وزارة النفط العراقية تعتمد سياسة تسويقية جديدة لضمان استمرار تصدير الخام وبيعه بأفضل الأسعار \n\nالمتحدث باسم وزارة النفط العراقية، سليم الركابي:\n\n📌\"سومو\" تنتهج سياسة تسويقية تقوم على أساس بيع النفط الخام وفق مبدأ التسليم في الموانئ مع تحمل الشركات المشترية مسؤولية إخراج الشحنات عبر ممرات آمنة خارج مضيق هرمز\n\n📌هذه العملية تكلف الشركات المشترية مبالغ كبيرة تتمثل في تكاليف النقل والشحن والتأمين إذ تجري الشركات حساباتها لتغطية هذه التكاليف من سعر الشراء\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hai_OOMWUAABpb8.jpg"
+    },
+    {
+      "id": "s-2137165368909045918",
+      "category": "politics",
+      "title": {
+        "en": "Iraq appoints new navy and air defence commanders amid heightened security alert https://t.co/M9mOUw1cbg",
+        "ar": "Iraq appoints new navy and air defence commanders amid heightened security alert https://t.co/M9mOUw1cbg"
+      },
+      "summary": {
+        "en": "Iraq appoints new navy and air defence commanders amid heightened security alert https://t.co/M9mOUw1cbg",
+        "ar": "Iraq appoints new navy and air defence commanders amid heightened security alert https://t.co/M9mOUw1cbg"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2137165368909045918"
+      },
+      "publishedAt": "2026-12-27T12:35:05.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 8,
+      "commentsCount": 5,
+      "views": 24256,
+      "paragraphs": [
+        {
+          "en": "Iraq appoints new navy and air defence commanders amid heightened security alert https://t.co/M9mOUw1cbg",
+          "ar": "Iraq appoints new navy and air defence commanders amid heightened security alert https://t.co/M9mOUw1cbg"
+        }
+      ]
+    },
+    {
+      "id": "s-2137163888240083295",
+      "category": "politics",
+      "title": {
+        "en": "الجيش الإسرائيلي: استهدفنا موقعا لإنتاج الأسلحة ومستودعا لحزب الله في البقاع اللبناني #العربية_عاجل",
+        "ar": "الجيش الإسرائيلي: استهدفنا موقعا لإنتاج الأسلحة ومستودعا لحزب الله في البقاع اللبناني #العربية_عاجل"
+      },
+      "summary": {
+        "en": "الجيش الإسرائيلي: استهدفنا موقعا لإنتاج الأسلحة ومستودعا لحزب الله في البقاع اللبناني #العربية_عاجل",
+        "ar": "الجيش الإسرائيلي: استهدفنا موقعا لإنتاج الأسلحة ومستودعا لحزب الله في البقاع اللبناني #العربية_عاجل"
+      },
+      "source": {
+        "name": "@AlArabiya_Brk",
+        "url": "https://x.com/AlArabiya_Brk/status/2137163888240083295"
+      },
+      "publishedAt": "2026-12-27T12:29:12.000Z",
+      "author": "@AlArabiya_Brk",
+      "isPopular": false,
+      "trending": false,
+      "likes": 32,
+      "commentsCount": 0,
+      "views": 11376,
+      "paragraphs": [
+        {
+          "en": "الجيش الإسرائيلي: استهدفنا موقعا لإنتاج الأسلحة ومستودعا لحزب الله في البقاع اللبناني #العربية_عاجل",
+          "ar": "الجيش الإسرائيلي: استهدفنا موقعا لإنتاج الأسلحة ومستودعا لحزب الله في البقاع اللبناني #العربية_عاجل"
+        }
+      ]
+    },
+    {
+      "id": "s-2137162993603395917",
+      "category": "politics",
+      "title": {
+        "en": "القضاء على القيادي الحوثي المنتحل رتبة عميد، عبدالله حسين جرة، المكنى بـ\"أبو حرب الحجوري\"، و7 من مرافقيه في جبهة تعز.",
+        "ar": "القضاء على القيادي الحوثي المنتحل رتبة عميد، عبدالله حسين جرة، المكنى بـ\"أبو حرب الحجوري\"، و7 من مرافقيه في جبهة تعز."
+      },
+      "summary": {
+        "en": "القضاء على القيادي الحوثي المنتحل رتبة عميد، عبدالله حسين جرة، المكنى بـ\"أبو حرب الحجوري\"، و7 من مرافقيه في جبهة تعز.",
+        "ar": "القضاء على القيادي الحوثي المنتحل رتبة عميد، عبدالله حسين جرة، المكنى بـ\"أبو حرب الحجوري\"، و7 من مرافقيه في جبهة تعز."
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2137162993603395917"
+      },
+      "publishedAt": "2026-12-27T12:25:38.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 437,
+      "commentsCount": 60,
+      "views": 45153,
+      "paragraphs": [
+        {
+          "en": "القضاء على القيادي الحوثي المنتحل رتبة عميد، عبدالله حسين جرة، المكنى بـ\"أبو حرب الحجوري\"، و7 من مرافقيه في جبهة تعز.",
+          "ar": "القضاء على القيادي الحوثي المنتحل رتبة عميد، عبدالله حسين جرة، المكنى بـ\"أبو حرب الحجوري\"، و7 من مرافقيه في جبهة تعز."
+        }
+      ]
+    },
+    {
+      "id": "s-2137162697577787893",
+      "category": "sports",
+      "title": {
+        "en": "النصر.. كومان يقود البدلاء أمام الوصل\n\n#النصر_الوصل \n#دوري_أبطال_آسيا_للنخبة 🏆\n#ACLElite\nhttps://t.co/9L12runaMr",
+        "ar": "النصر.. كومان يقود البدلاء أمام الوصل\n\n#النصر_الوصل \n#دوري_أبطال_آسيا_للنخبة 🏆\n#ACLElite\nhttps://t.co/9L12runaMr"
+      },
+      "summary": {
+        "en": "النصر.. كومان يقود البدلاء أمام الوصل\n\n#النصر_الوصل \n#دوري_أبطال_آسيا_للنخبة 🏆\n#ACLElite\nhttps://t.co/9L12runaMr",
+        "ar": "النصر.. كومان يقود البدلاء أمام الوصل\n\n#النصر_الوصل \n#دوري_أبطال_آسيا_للنخبة 🏆\n#ACLElite\nhttps://t.co/9L12runaMr"
+      },
+      "source": {
+        "name": "@ariyadhiah",
+        "url": "https://x.com/ariyadhiah/status/2137162697577787893"
+      },
+      "publishedAt": "2026-12-27T12:24:28.000Z",
+      "author": "@ariyadhiah",
+      "isPopular": false,
+      "trending": false,
+      "likes": 30,
+      "commentsCount": 0,
+      "views": 10988,
+      "paragraphs": [
+        {
+          "en": "النصر.. كومان يقود البدلاء أمام الوصل\n\n#النصر_الوصل \n#دوري_أبطال_آسيا_للنخبة 🏆\n#ACLElite\nhttps://t.co/9L12runaMr",
+          "ar": "النصر.. كومان يقود البدلاء أمام الوصل\n\n#النصر_الوصل \n#دوري_أبطال_آسيا_للنخبة 🏆\n#ACLElite\nhttps://t.co/9L12runaMr"
+        }
+      ],
+      "image": "https://arriyadiyah.com/media/thumb/0b/36/800_52f3ee5bad.png"
+    },
+    {
+      "id": "s-2137160027337036060",
+      "category": "saudi",
+      "title": {
+        "en": "#عاجل | \nأمطار جدة: 8 نصائح من الأمانة لأهالي العروس\nhttps://t.co/3jiq0jPKpL https://t.co/pgHuYGWyul",
+        "ar": "#عاجل | \nأمطار جدة: 8 نصائح من الأمانة لأهالي العروس\nhttps://t.co/3jiq0jPKpL https://t.co/pgHuYGWyul"
+      },
+      "summary": {
+        "en": "#عاجل | \nأمطار جدة: 8 نصائح من الأمانة لأهالي العروس\nhttps://t.co/3jiq0jPKpL https://t.co/pgHuYGWyul",
+        "ar": "#عاجل | \nأمطار جدة: 8 نصائح من الأمانة لأهالي العروس\nhttps://t.co/3jiq0jPKpL https://t.co/pgHuYGWyul"
+      },
+      "source": {
+        "name": "@OKAZ_online",
+        "url": "https://x.com/OKAZ_online/status/2137160027337036060"
+      },
+      "publishedAt": "2026-12-27T12:13:51.000Z",
+      "author": "@OKAZ_online",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 1666,
+      "paragraphs": [
+        {
+          "en": "#عاجل | \nأمطار جدة: 8 نصائح من الأمانة لأهالي العروس\nhttps://t.co/3jiq0jPKpL https://t.co/pgHuYGWyul",
+          "ar": "#عاجل | \nأمطار جدة: 8 نصائح من الأمانة لأهالي العروس\nhttps://t.co/3jiq0jPKpL https://t.co/pgHuYGWyul"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hai3rv6XkAAfGON.jpg"
+    },
+    {
+      "id": "s-2137159070930919889",
+      "category": "tech",
+      "title": {
+        "en": "Car Wars author Michael Dunne explains how China didn’t just catch up in EVs — it lapped the West. https://t.co/pQVKl5fnWz",
+        "ar": "Car Wars author Michael Dunne explains how China didn’t just catch up in EVs — it lapped the West. https://t.co/pQVKl5fnWz"
+      },
+      "summary": {
+        "en": "Car Wars author Michael Dunne explains how China didn’t just catch up in EVs — it lapped the West. https://t.co/pQVKl5fnWz",
+        "ar": "Car Wars author Michael Dunne explains how China didn’t just catch up in EVs — it lapped the West. https://t.co/pQVKl5fnWz"
+      },
+      "source": {
+        "name": "@verge",
+        "url": "https://x.com/verge/status/2137159070930919889"
+      },
+      "publishedAt": "2026-12-27T12:10:03.000Z",
+      "author": "@verge",
+      "isPopular": false,
+      "trending": false,
+      "likes": 9,
+      "commentsCount": 5,
+      "views": 7406,
+      "paragraphs": [
+        {
+          "en": "Car Wars author Michael Dunne explains how China didn’t just catch up in EVs — it lapped the West. https://t.co/pQVKl5fnWz",
+          "ar": "Car Wars author Michael Dunne explains how China didn’t just catch up in EVs — it lapped the West. https://t.co/pQVKl5fnWz"
+        }
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
+    },
+    {
+      "id": "s-2137158797663617411",
+      "category": "saudi",
+      "title": {
+        "en": "مراسل \"العربية\" عبد الرحمن العصيمي: نحو 24 مصابا جراء الاعتداء الحوثي على الرياض يتلقون العلاج في مستشفى الدرعية ومستشفى الملك خالد الجامعي.. وغالبية الحالات خرجت من العناية المركزة وبعضها قد يغادر خلال يومين\n#العربية https://t.co/4NdiR7sH3z",
+        "ar": "مراسل \"العربية\" عبد الرحمن العصيمي: نحو 24 مصابا جراء الاعتداء الحوثي على الرياض يتلقون العلاج في مستشفى الدرعية ومستشفى الملك خالد الجامعي.. وغالبية الحالات خرجت من العناية المركزة وبعضها قد يغادر خلال يومين\n#العربية https://t.co/4NdiR7sH3z"
+      },
+      "summary": {
+        "en": "مراسل \"العربية\" عبد الرحمن العصيمي: نحو 24 مصابا جراء الاعتداء الحوثي على الرياض يتلقون العلاج في مستشفى الدرعية ومستشفى الملك خالد الجامعي.. وغالبية الحالات خرجت من العناية المركزة وبعضها قد يغادر خلال يومين\n#العربية https://t.co/4NdiR7sH3z",
+        "ar": "مراسل \"العربية\" عبد الرحمن العصيمي: نحو 24 مصابا جراء الاعتداء الحوثي على الرياض يتلقون العلاج في مستشفى الدرعية ومستشفى الملك خالد الجامعي.. وغالبية الحالات خرجت من العناية المركزة وبعضها قد يغادر خلال يومين\n#العربية https://t.co/4NdiR7sH3z"
+      },
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2137158797663617411"
+      },
+      "publishedAt": "2026-12-27T12:08:58.000Z",
+      "author": "@AlArabiya",
+      "isPopular": false,
+      "trending": false,
+      "likes": 20,
+      "commentsCount": 0,
+      "views": 16055,
+      "paragraphs": [
+        {
+          "en": "مراسل \"العربية\" عبد الرحمن العصيمي: نحو 24 مصابا جراء الاعتداء الحوثي على الرياض يتلقون العلاج في مستشفى الدرعية ومستشفى الملك خالد الجامعي.. وغالبية الحالات خرجت من العناية المركزة وبعضها قد يغادر خلال يومين\n#العربية https://t.co/4NdiR7sH3z",
+          "ar": "مراسل \"العربية\" عبد الرحمن العصيمي: نحو 24 مصابا جراء الاعتداء الحوثي على الرياض يتلقون العلاج في مستشفى الدرعية ومستشفى الملك خالد الجامعي.. وغالبية الحالات خرجت من العناية المركزة وبعضها قد يغادر خلال يومين\n#العربية https://t.co/4NdiR7sH3z"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hai2mbQWUAAJPEi.png"
+    },
+    {
+      "id": "s-2137157002333720697",
+      "category": "ai",
+      "title": {
+        "en": "Zhaoxiang Zhang's group at the Chinese Academy of Sciences, with Tengfei Wang and colleagues at @TencentHunyuan, just released WorldVerse, a video world model that turns a single image or a few sparse views into a 3D world you can move through! 🌍\n\n\"WorldVerse: Any Views To Compose, One World To Traverse\"\n\nThis paper fixes a split in world models: view-based models skip smooth camera paths, while trajectory-based video models waste compute on transition frames and lose consistency when you revisit a spot.\n\nIt covers discrete views, continuous trajectories and mixed layouts generated in one pass, RankRoPE, which orders frames by camera pose instead of time, point-cloud or 3D Gaussian Splatting guidance, a 4-step streaming variant for long explorations, and much more!\n\nRead this paper by Yuxue Yang, Chenjie Cao, Tengfei Wang, Zhaoxiang Zhang and collaborators: https://t.co/eH2PG8hkKa",
+        "ar": "Zhaoxiang Zhang's group at the Chinese Academy of Sciences, with Tengfei Wang and colleagues at @TencentHunyuan, just released WorldVerse, a video world model that turns a single image or a few sparse views into a 3D world you can move through! 🌍\n\n\"WorldVerse: Any Views To Compose, One World To Traverse\"\n\nThis paper fixes a split in world models: view-based models skip smooth camera paths, while trajectory-based video models waste compute on transition frames and lose consistency when you revisit a spot.\n\nIt covers discrete views, continuous trajectories and mixed layouts generated in one pass, RankRoPE, which orders frames by camera pose instead of time, point-cloud or 3D Gaussian Splatting guidance, a 4-step streaming variant for long explorations, and much more!\n\nRead this paper by Yuxue Yang, Chenjie Cao, Tengfei Wang, Zhaoxiang Zhang and collaborators: https://t.co/eH2PG8hkKa"
+      },
+      "summary": {
+        "en": "Zhaoxiang Zhang's group at the Chinese Academy of Sciences, with Tengfei Wang and colleagues at @TencentHunyuan, just released WorldVerse, a video world model that turns a single image or a few sparse views into a 3D world you can move through! 🌍\n\n\"WorldVerse: Any Views To Compose, One World To Traverse\"\n\nThis paper fixes a split in world models: view-based models skip smooth camera paths, while trajectory-based video models waste compute on transition frames and lose consistency when you revisit a spot.\n\nIt covers discrete views, continuous trajectories and mixed layouts generated in one pass, RankRoPE, which orders frames by camera pose instead of time, point-cloud or 3D Gaussian Splatting guidance, a 4-step streaming variant for long explorations, and much more!\n\nRead this paper by Yuxue Yang, Chenjie Cao, Tengfei Wang, Zhaoxiang Zhang and collaborators: https://t.co/eH2PG8hkKa",
+        "ar": "Zhaoxiang Zhang's group at the Chinese Academy of Sciences, with Tengfei Wang and colleagues at @TencentHunyuan, just released WorldVerse, a video world model that turns a single image or a few sparse views into a 3D world you can move through! 🌍\n\n\"WorldVerse: Any Views To Compose, One World To Traverse\"\n\nThis paper fixes a split in world models: view-based models skip smooth camera paths, while trajectory-based video models waste compute on transition frames and lose consistency when you revisit a spot.\n\nIt covers discrete views, continuous trajectories and mixed layouts generated in one pass, RankRoPE, which orders frames by camera pose instead of time, point-cloud or 3D Gaussian Splatting guidance, a 4-step streaming variant for long explorations, and much more!\n\nRead this paper by Yuxue Yang, Chenjie Cao, Tengfei Wang, Zhaoxiang Zhang and collaborators: https://t.co/eH2PG8hkKa"
+      },
+      "source": {
+        "name": "@paperswithcodee",
+        "url": "https://x.com/paperswithcodee/status/2137157002333720697"
+      },
+      "publishedAt": "2026-12-27T12:01:50.000Z",
+      "author": "@paperswithcodee",
+      "isPopular": false,
+      "trending": false,
+      "likes": 6,
+      "commentsCount": 1,
+      "views": 179,
+      "paragraphs": [
+        {
+          "en": "Zhaoxiang Zhang's group at the Chinese Academy of Sciences, with Tengfei Wang and colleagues at @TencentHunyuan, just released WorldVerse, a video world model that turns a single image or a few sparse views into a 3D world you can move through! 🌍\n\n\"WorldVerse: Any Views To Compose, One World To Traverse\"\n\nThis paper fixes a split in world models: view-based models skip smooth camera paths, while trajectory-based video models waste compute on transition frames and lose consistency when you revisit a spot.\n\nIt covers discrete views, continuous trajectories and mixed layouts generated in one pass, RankRoPE, which orders frames by camera pose instead of time, point-cloud or 3D Gaussian Splatting guidance, a 4-step streaming variant for long explorations, and much more!\n\nRead this paper by Yuxue Yang, Chenjie Cao, Tengfei Wang, Zhaoxiang Zhang and collaborators: https://t.co/eH2PG8hkKa",
+          "ar": "Zhaoxiang Zhang's group at the Chinese Academy of Sciences, with Tengfei Wang and colleagues at @TencentHunyuan, just released WorldVerse, a video world model that turns a single image or a few sparse views into a 3D world you can move through! 🌍\n\n\"WorldVerse: Any Views To Compose, One World To Traverse\"\n\nThis paper fixes a split in world models: view-based models skip smooth camera paths, while trajectory-based video models waste compute on transition frames and lose consistency when you revisit a spot.\n\nIt covers discrete views, continuous trajectories and mixed layouts generated in one pass, RankRoPE, which orders frames by camera pose instead of time, point-cloud or 3D Gaussian Splatting guidance, a 4-step streaming variant for long explorations, and much more!\n\nRead this paper by Yuxue Yang, Chenjie Cao, Tengfei Wang, Zhaoxiang Zhang and collaborators: https://t.co/eH2PG8hkKa"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hai091iWcAArfaJ.jpg"
+    },
+    {
+      "id": "s-2137154323750801820",
+      "category": "sports",
+      "title": {
+        "en": "باريس سان جيرمان يفرض هيمنة تامة في عام 2026\n\nhttps://t.co/7vJl9fNqtQ",
+        "ar": "باريس سان جيرمان يفرض هيمنة تامة في عام 2026\n\nhttps://t.co/7vJl9fNqtQ"
+      },
+      "summary": {
+        "en": "باريس سان جيرمان يفرض هيمنة تامة في عام 2026\n\nhttps://t.co/7vJl9fNqtQ",
+        "ar": "باريس سان جيرمان يفرض هيمنة تامة في عام 2026\n\nhttps://t.co/7vJl9fNqtQ"
+      },
+      "source": {
+        "name": "@beINSPORTS",
+        "url": "https://x.com/beINSPORTS/status/2137154323750801820"
+      },
+      "publishedAt": "2026-12-27T11:51:11.000Z",
+      "author": "@beINSPORTS",
+      "isPopular": false,
+      "trending": false,
+      "likes": 10,
+      "commentsCount": 0,
+      "views": 19697,
+      "paragraphs": [
+        {
+          "en": "باريس سان جيرمان يفرض هيمنة تامة في عام 2026\n\nhttps://t.co/7vJl9fNqtQ",
+          "ar": "باريس سان جيرمان يفرض هيمنة تامة في عام 2026\n\nhttps://t.co/7vJl9fNqtQ"
+        }
+      ],
+      "image": "https://s2.dmcdn.net/v/i86kk1hCFaYqDd_nM/x1080"
+    },
+    {
+      "id": "s-2137152766439240124",
+      "category": "ai",
+      "title": {
+        "en": "Terence Tao: we may be getting cognitively obese, and AI's instant answers are what we're bingeing on.\n\n\"AI is a revolution for cognition. Historically, we have always lived in an era of cognitive scarcity, where everything was hard.\"\n\n\"If you wanted to build some device, or program your VCR, or do your taxes, or do anything, you had to think and you had to follow some instructions. You had books and things that would help you, but you had to use your brain.\"\n\n\"But now we are entering this era of cognitive abundance, where many problems can now be solved just by asking an AI to do it, and you would get these instant solutions.\"\n\n\"And now we have too many solutions, and we may now have cognitive obesity. We may not be exercising our brains enough, and we may not be understanding. We're having all these junk answers, which are kind of solving all our problems, but without making us any smarter.\"\n\n\"And so I think we need a similar cultural shift. We adapted to food abundance, and it's better now than it was before food abundance, so we will end up in a good place. But in the meantime, there's going to be a transition period where we have to change our practices, and it will be a little bit chaotic for a while.\"\n\n---\nFull video on \"EBSCulture (EBS 교양)\" YouTube channel, (link in comment)",
+        "ar": "Terence Tao: we may be getting cognitively obese, and AI's instant answers are what we're bingeing on.\n\n\"AI is a revolution for cognition. Historically, we have always lived in an era of cognitive scarcity, where everything was hard.\"\n\n\"If you wanted to build some device, or program your VCR, or do your taxes, or do anything, you had to think and you had to follow some instructions. You had books and things that would help you, but you had to use your brain.\"\n\n\"But now we are entering this era of cognitive abundance, where many problems can now be solved just by asking an AI to do it, and you would get these instant solutions.\"\n\n\"And now we have too many solutions, and we may now have cognitive obesity. We may not be exercising our brains enough, and we may not be understanding. We're having all these junk answers, which are kind of solving all our problems, but without making us any smarter.\"\n\n\"And so I think we need a similar cultural shift. We adapted to food abundance, and it's better now than it was before food abundance, so we will end up in a good place. But in the meantime, there's going to be a transition period where we have to change our practices, and it will be a little bit chaotic for a while.\"\n\n---\nFull video on \"EBSCulture (EBS 교양)\" YouTube channel, (link in comment)"
+      },
+      "summary": {
+        "en": "Terence Tao: we may be getting cognitively obese, and AI's instant answers are what we're bingeing on.\n\n\"AI is a revolution for cognition. Historically, we have always lived in an era of cognitive scarcity, where everything was hard.\"\n\n\"If you wanted to build some device, or program your VCR, or do your taxes, or do anything, you had to think and you had to follow some instructions. You had books and things that would help you, but you had to use your brain.\"\n\n\"But now we are entering this era of cognitive abundance, where many problems can now be solved just by asking an AI to do it, and you would get these instant solutions.\"\n\n\"And now we have too many solutions, and we may now have cognitive obesity. We may not be exercising our brains enough, and we may not be understanding. We're having all these junk answers, which are kind of solving all our problems, but without making us any smarter.\"\n\n\"And so I think we need a similar cultural shift. We adapted to food abundance, and it's better now than it was before food abundance, so we will end up in a good place. But in the meantime, there's going to be a transition period where we have to change our practices, and it will be a little bit chaotic for a while.\"\n\n---\nFull video on \"EBSCulture (EBS 교양)\" YouTube channel, (link in comment)",
+        "ar": "Terence Tao: we may be getting cognitively obese, and AI's instant answers are what we're bingeing on.\n\n\"AI is a revolution for cognition. Historically, we have always lived in an era of cognitive scarcity, where everything was hard.\"\n\n\"If you wanted to build some device, or program your VCR, or do your taxes, or do anything, you had to think and you had to follow some instructions. You had books and things that would help you, but you had to use your brain.\"\n\n\"But now we are entering this era of cognitive abundance, where many problems can now be solved just by asking an AI to do it, and you would get these instant solutions.\"\n\n\"And now we have too many solutions, and we may now have cognitive obesity. We may not be exercising our brains enough, and we may not be understanding. We're having all these junk answers, which are kind of solving all our problems, but without making us any smarter.\"\n\n\"And so I think we need a similar cultural shift. We adapted to food abundance, and it's better now than it was before food abundance, so we will end up in a good place. But in the meantime, there's going to be a transition period where we have to change our practices, and it will be a little bit chaotic for a while.\"\n\n---\nFull video on \"EBSCulture (EBS 교양)\" YouTube channel, (link in comment)"
+      },
+      "source": {
+        "name": "@rohanpaul_ai",
+        "url": "https://x.com/rohanpaul_ai/status/2137152766439240124"
+      },
+      "publishedAt": "2026-12-27T11:45:00.000Z",
+      "author": "@rohanpaul_ai",
+      "isPopular": false,
+      "trending": false,
+      "likes": 37,
+      "commentsCount": 14,
+      "views": 3498,
+      "paragraphs": [
+        {
+          "en": "Terence Tao: we may be getting cognitively obese, and AI's instant answers are what we're bingeing on.\n\n\"AI is a revolution for cognition. Historically, we have always lived in an era of cognitive scarcity, where everything was hard.\"\n\n\"If you wanted to build some device, or program your VCR, or do your taxes, or do anything, you had to think and you had to follow some instructions. You had books and things that would help you, but you had to use your brain.\"\n\n\"But now we are entering this era of cognitive abundance, where many problems can now be solved just by asking an AI to do it, and you would get these instant solutions.\"\n\n\"And now we have too many solutions, and we may now have cognitive obesity. We may not be exercising our brains enough, and we may not be understanding. We're having all these junk answers, which are kind of solving all our problems, but without making us any smarter.\"\n\n\"And so I think we need a similar cultural shift. We adapted to food abundance, and it's better now than it was before food abundance, so we will end up in a good place. But in the meantime, there's going to be a transition period where we have to change our practices, and it will be a little bit chaotic for a while.\"\n\n---\nFull video on \"EBSCulture (EBS 교양)\" YouTube channel, (link in comment)",
+          "ar": "Terence Tao: we may be getting cognitively obese, and AI's instant answers are what we're bingeing on.\n\n\"AI is a revolution for cognition. Historically, we have always lived in an era of cognitive scarcity, where everything was hard.\"\n\n\"If you wanted to build some device, or program your VCR, or do your taxes, or do anything, you had to think and you had to follow some instructions. You had books and things that would help you, but you had to use your brain.\"\n\n\"But now we are entering this era of cognitive abundance, where many problems can now be solved just by asking an AI to do it, and you would get these instant solutions.\"\n\n\"And now we have too many solutions, and we may now have cognitive obesity. We may not be exercising our brains enough, and we may not be understanding. We're having all these junk answers, which are kind of solving all our problems, but without making us any smarter.\"\n\n\"And so I think we need a similar cultural shift. We adapted to food abundance, and it's better now than it was before food abundance, so we will end up in a good place. But in the meantime, there's going to be a transition period where we have to change our practices, and it will be a little bit chaotic for a while.\"\n\n---\nFull video on \"EBSCulture (EBS 교양)\" YouTube channel, (link in comment)"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137086784643416064/img/pWu5uBY0j22tixM1.jpg",
+      "video": "https://video.twimg.com/amplify_video/2137086784643416064/vid/avc1/1280x720/hbq2LFQf54jjOXI7.mp4"
+    },
+    {
+      "id": "s-2137152603125690740",
+      "category": "saudi",
+      "title": {
+        "en": "#عاجل |\nعودة تدريجية لخدمات الدفع عبر أجهزة نقاط البيع المتأثرة بخلل تقني\n\nhttps://t.co/vy1NsXoHrE https://t.co/i6G33rIcDQ",
+        "ar": "#عاجل |\nعودة تدريجية لخدمات الدفع عبر أجهزة نقاط البيع المتأثرة بخلل تقني\n\nhttps://t.co/vy1NsXoHrE https://t.co/i6G33rIcDQ"
+      },
+      "summary": {
+        "en": "#عاجل |\nعودة تدريجية لخدمات الدفع عبر أجهزة نقاط البيع المتأثرة بخلل تقني\n\nhttps://t.co/vy1NsXoHrE https://t.co/i6G33rIcDQ",
+        "ar": "#عاجل |\nعودة تدريجية لخدمات الدفع عبر أجهزة نقاط البيع المتأثرة بخلل تقني\n\nhttps://t.co/vy1NsXoHrE https://t.co/i6G33rIcDQ"
+      },
+      "source": {
+        "name": "@OKAZ_online",
+        "url": "https://x.com/OKAZ_online/status/2137152603125690740"
+      },
+      "publishedAt": "2026-12-27T11:44:21.000Z",
+      "author": "@OKAZ_online",
+      "isPopular": false,
+      "trending": false,
+      "likes": 4,
+      "commentsCount": 0,
+      "views": 2760,
+      "paragraphs": [
+        {
+          "en": "#عاجل |\nعودة تدريجية لخدمات الدفع عبر أجهزة نقاط البيع المتأثرة بخلل تقني\n\nhttps://t.co/vy1NsXoHrE https://t.co/i6G33rIcDQ",
+          "ar": "#عاجل |\nعودة تدريجية لخدمات الدفع عبر أجهزة نقاط البيع المتأثرة بخلل تقني\n\nhttps://t.co/vy1NsXoHrE https://t.co/i6G33rIcDQ"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Haiw8bUWsAA0rc9.jpg"
+    },
+    {
+      "id": "s-2137148990294811086",
+      "category": "ai",
+      "title": {
+        "en": "New Princeton paper finds that the best AI coding agent gets about 60% of senior-level tasks working, and much less counts as good code. It tests AI on short, vague requests like the ones engineers send each other, and no model passes 61%.\n\nPopular coding tests give agents long, exact instructions and check only whether the code runs. Real requests are short and vague, and the code also has to fit the project.\n\nThe researchers built 100 tasks from real pull requests and wrote them the way a teammate would on Slack. An AI tester writes checks for each solution, and AI judges score code quality against the original project.\n\nAcross 18 models, the top score was 60.7% for working code and 34.6% once quality counted. Setting a model to think harder raised working code by 11.6 points on average, but quality did not improve.",
+        "ar": "New Princeton paper finds that the best AI coding agent gets about 60% of senior-level tasks working, and much less counts as good code. It tests AI on short, vague requests like the ones engineers send each other, and no model passes 61%.\n\nPopular coding tests give agents long, exact instructions and check only whether the code runs. Real requests are short and vague, and the code also has to fit the project.\n\nThe researchers built 100 tasks from real pull requests and wrote them the way a teammate would on Slack. An AI tester writes checks for each solution, and AI judges score code quality against the original project.\n\nAcross 18 models, the top score was 60.7% for working code and 34.6% once quality counted. Setting a model to think harder raised working code by 11.6 points on average, but quality did not improve."
+      },
+      "summary": {
+        "en": "New Princeton paper finds that the best AI coding agent gets about 60% of senior-level tasks working, and much less counts as good code. It tests AI on short, vague requests like the ones engineers send each other, and no model passes 61%.\n\nPopular coding tests give agents long, exact instructions and check only whether the code runs. Real requests are short and vague, and the code also has to fit the project.\n\nThe researchers built 100 tasks from real pull requests and wrote them the way a teammate would on Slack. An AI tester writes checks for each solution, and AI judges score code quality against the original project.\n\nAcross 18 models, the top score was 60.7% for working code and 34.6% once quality counted. Setting a model to think harder raised working code by 11.6 points on average, but quality did not improve.",
+        "ar": "New Princeton paper finds that the best AI coding agent gets about 60% of senior-level tasks working, and much less counts as good code. It tests AI on short, vague requests like the ones engineers send each other, and no model passes 61%.\n\nPopular coding tests give agents long, exact instructions and check only whether the code runs. Real requests are short and vague, and the code also has to fit the project.\n\nThe researchers built 100 tasks from real pull requests and wrote them the way a teammate would on Slack. An AI tester writes checks for each solution, and AI judges score code quality against the original project.\n\nAcross 18 models, the top score was 60.7% for working code and 34.6% once quality counted. Setting a model to think harder raised working code by 11.6 points on average, but quality did not improve."
+      },
+      "source": {
+        "name": "@rohanpaul_ai",
+        "url": "https://x.com/rohanpaul_ai/status/2137148990294811086"
+      },
+      "publishedAt": "2026-12-27T11:30:00.000Z",
+      "author": "@rohanpaul_ai",
+      "isPopular": false,
+      "trending": false,
+      "likes": 20,
+      "commentsCount": 14,
+      "views": 2058,
+      "paragraphs": [
+        {
+          "en": "New Princeton paper finds that the best AI coding agent gets about 60% of senior-level tasks working, and much less counts as good code. It tests AI on short, vague requests like the ones engineers send each other, and no model passes 61%.\n\nPopular coding tests give agents long, exact instructions and check only whether the code runs. Real requests are short and vague, and the code also has to fit the project.\n\nThe researchers built 100 tasks from real pull requests and wrote them the way a teammate would on Slack. An AI tester writes checks for each solution, and AI judges score code quality against the original project.\n\nAcross 18 models, the top score was 60.7% for working code and 34.6% once quality counted. Setting a model to think harder raised working code by 11.6 points on average, but quality did not improve.",
+          "ar": "New Princeton paper finds that the best AI coding agent gets about 60% of senior-level tasks working, and much less counts as good code. It tests AI on short, vague requests like the ones engineers send each other, and no model passes 61%.\n\nPopular coding tests give agents long, exact instructions and check only whether the code runs. Real requests are short and vague, and the code also has to fit the project.\n\nThe researchers built 100 tasks from real pull requests and wrote them the way a teammate would on Slack. An AI tester writes checks for each solution, and AI judges score code quality against the original project.\n\nAcross 18 models, the top score was 60.7% for working code and 34.6% once quality counted. Setting a model to think harder raised working code by 11.6 points on average, but quality did not improve."
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hah35-yaoAAzo56.jpg"
+    },
+    {
+      "id": "s-2137146760816418850",
+      "category": "politics",
+      "title": {
+        "en": "\"الأمم المتحدة\" تحذر من خطورة التصعيد في القضارف على سلامة السكان: توسيع نطاق النزاع في السودان يؤدي إلى تفاقم المعاناة الإنسانية\n\n=======\n\"الأمم المتحدة\": \n\n🔴 التصعيد في القضارف بالسودان تهديد مباشر لسلامة السكان. \n\n🔴 توسيع نطاق النزاع في السودان يعني اتساع المعاناة الإنسانية. \n\n🔴 نحو 200 ألف لاجئ ونازح يواجهون الخطر بسبب القتال في القضارف.\n\n#العربية",
+        "ar": "\"الأمم المتحدة\" تحذر من خطورة التصعيد في القضارف على سلامة السكان: توسيع نطاق النزاع في السودان يؤدي إلى تفاقم المعاناة الإنسانية\n\n=======\n\"الأمم المتحدة\": \n\n🔴 التصعيد في القضارف بالسودان تهديد مباشر لسلامة السكان. \n\n🔴 توسيع نطاق النزاع في السودان يعني اتساع المعاناة الإنسانية. \n\n🔴 نحو 200 ألف لاجئ ونازح يواجهون الخطر بسبب القتال في القضارف.\n\n#العربية"
+      },
+      "summary": {
+        "en": "\"الأمم المتحدة\" تحذر من خطورة التصعيد في القضارف على سلامة السكان: توسيع نطاق النزاع في السودان يؤدي إلى تفاقم المعاناة الإنسانية\n\n=======\n\"الأمم المتحدة\": \n\n🔴 التصعيد في القضارف بالسودان تهديد مباشر لسلامة السكان. \n\n🔴 توسيع نطاق النزاع في السودان يعني اتساع المعاناة الإنسانية. \n\n🔴 نحو 200 ألف لاجئ ونازح يواجهون الخطر بسبب القتال في القضارف.\n\n#العربية",
+        "ar": "\"الأمم المتحدة\" تحذر من خطورة التصعيد في القضارف على سلامة السكان: توسيع نطاق النزاع في السودان يؤدي إلى تفاقم المعاناة الإنسانية\n\n=======\n\"الأمم المتحدة\": \n\n🔴 التصعيد في القضارف بالسودان تهديد مباشر لسلامة السكان. \n\n🔴 توسيع نطاق النزاع في السودان يعني اتساع المعاناة الإنسانية. \n\n🔴 نحو 200 ألف لاجئ ونازح يواجهون الخطر بسبب القتال في القضارف.\n\n#العربية"
+      },
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2137146760816418850"
+      },
+      "publishedAt": "2026-12-27T11:21:08.000Z",
+      "author": "@AlArabiya",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 6756,
+      "paragraphs": [
+        {
+          "en": "\"الأمم المتحدة\" تحذر من خطورة التصعيد في القضارف على سلامة السكان: توسيع نطاق النزاع في السودان يؤدي إلى تفاقم المعاناة الإنسانية\n\n=======\n\"الأمم المتحدة\": \n\n🔴 التصعيد في القضارف بالسودان تهديد مباشر لسلامة السكان. \n\n🔴 توسيع نطاق النزاع في السودان يعني اتساع المعاناة الإنسانية. \n\n🔴 نحو 200 ألف لاجئ ونازح يواجهون الخطر بسبب القتال في القضارف.\n\n#العربية",
+          "ar": "\"الأمم المتحدة\" تحذر من خطورة التصعيد في القضارف على سلامة السكان: توسيع نطاق النزاع في السودان يؤدي إلى تفاقم المعاناة الإنسانية\n\n=======\n\"الأمم المتحدة\": \n\n🔴 التصعيد في القضارف بالسودان تهديد مباشر لسلامة السكان. \n\n🔴 توسيع نطاق النزاع في السودان يعني اتساع المعاناة الإنسانية. \n\n🔴 نحو 200 ألف لاجئ ونازح يواجهون الخطر بسبب القتال في القضارف.\n\n#العربية"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HairpzSX0AA7tOP.jpg"
+    },
+    {
+      "id": "s-2137146296607584592",
+      "category": "politics",
+      "title": {
+        "en": "بوتين: روسيا جاهزة لاستعادة العلاقات مع أوروبا.. وعلاقتنا بترمب مميزة\n\n🔴 الرئيس الروسي فلاديمير بوتين:\n\n⭕ جاهزون لاستعادة علاقاتنا مع أوروبا\n \n⭕ أثق بترمب وعلاقتنا مميزة\n\n#الحدث https://t.co/CaeS1hGIcZ",
+        "ar": "بوتين: روسيا جاهزة لاستعادة العلاقات مع أوروبا.. وعلاقتنا بترمب مميزة\n\n🔴 الرئيس الروسي فلاديمير بوتين:\n\n⭕ جاهزون لاستعادة علاقاتنا مع أوروبا\n \n⭕ أثق بترمب وعلاقتنا مميزة\n\n#الحدث https://t.co/CaeS1hGIcZ"
+      },
+      "summary": {
+        "en": "بوتين: روسيا جاهزة لاستعادة العلاقات مع أوروبا.. وعلاقتنا بترمب مميزة\n\n🔴 الرئيس الروسي فلاديمير بوتين:\n\n⭕ جاهزون لاستعادة علاقاتنا مع أوروبا\n \n⭕ أثق بترمب وعلاقتنا مميزة\n\n#الحدث https://t.co/CaeS1hGIcZ",
+        "ar": "بوتين: روسيا جاهزة لاستعادة العلاقات مع أوروبا.. وعلاقتنا بترمب مميزة\n\n🔴 الرئيس الروسي فلاديمير بوتين:\n\n⭕ جاهزون لاستعادة علاقاتنا مع أوروبا\n \n⭕ أثق بترمب وعلاقتنا مميزة\n\n#الحدث https://t.co/CaeS1hGIcZ"
+      },
+      "source": {
+        "name": "@AlHadath",
+        "url": "https://x.com/AlHadath/status/2137146296607584592"
+      },
+      "publishedAt": "2026-12-27T11:19:18.000Z",
+      "author": "@AlHadath",
+      "isPopular": false,
+      "trending": false,
+      "likes": 6,
+      "commentsCount": 0,
+      "views": 8043,
+      "paragraphs": [
+        {
+          "en": "بوتين: روسيا جاهزة لاستعادة العلاقات مع أوروبا.. وعلاقتنا بترمب مميزة\n\n🔴 الرئيس الروسي فلاديمير بوتين:\n\n⭕ جاهزون لاستعادة علاقاتنا مع أوروبا\n \n⭕ أثق بترمب وعلاقتنا مميزة\n\n#الحدث https://t.co/CaeS1hGIcZ",
+          "ar": "بوتين: روسيا جاهزة لاستعادة العلاقات مع أوروبا.. وعلاقتنا بترمب مميزة\n\n🔴 الرئيس الروسي فلاديمير بوتين:\n\n⭕ جاهزون لاستعادة علاقاتنا مع أوروبا\n \n⭕ أثق بترمب وعلاقتنا مميزة\n\n#الحدث https://t.co/CaeS1hGIcZ"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HairOz2XYAAXnfK.jpg"
+    },
+    {
+      "id": "s-2137143013096784013",
+      "category": "tech",
+      "title": {
+        "en": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home. https://t.co/TCp9L5T6hv",
+        "ar": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home. https://t.co/TCp9L5T6hv"
+      },
+      "summary": {
+        "en": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home. https://t.co/TCp9L5T6hv",
+        "ar": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home. https://t.co/TCp9L5T6hv"
+      },
+      "source": {
+        "name": "@WIRED",
+        "url": "https://x.com/WIRED/status/2137143013096784013"
+      },
+      "publishedAt": "2026-12-27T11:06:15.000Z",
+      "author": "@WIRED",
+      "isPopular": false,
+      "trending": false,
+      "likes": 6,
+      "commentsCount": 5,
+      "views": 8478,
+      "paragraphs": [
+        {
+          "en": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home. https://t.co/TCp9L5T6hv",
+          "ar": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home. https://t.co/TCp9L5T6hv"
+        }
+      ],
+      "image": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/191:100/w_1280,c_limit/Home%20Factory%20final.jpg"
+    },
+    {
+      "id": "s-2137141441948434709",
+      "category": "gold",
+      "title": {
+        "en": "الدولار يكسر موجة صعود استمرت 3 أسابيع مستقرا قرب أعلى مستوياته في 2026. والذهب يسجل خسارة للأسبوع الثالث على التوالي.\n\nالمزيد مع صلاح الدين مقراني https://t.co/HVeqc4WA5I",
+        "ar": "الدولار يكسر موجة صعود استمرت 3 أسابيع مستقرا قرب أعلى مستوياته في 2026. والذهب يسجل خسارة للأسبوع الثالث على التوالي.\n\nالمزيد مع صلاح الدين مقراني https://t.co/HVeqc4WA5I"
+      },
+      "summary": {
+        "en": "الدولار يكسر موجة صعود استمرت 3 أسابيع مستقرا قرب أعلى مستوياته في 2026. والذهب يسجل خسارة للأسبوع الثالث على التوالي.\n\nالمزيد مع صلاح الدين مقراني https://t.co/HVeqc4WA5I",
+        "ar": "الدولار يكسر موجة صعود استمرت 3 أسابيع مستقرا قرب أعلى مستوياته في 2026. والذهب يسجل خسارة للأسبوع الثالث على التوالي.\n\nالمزيد مع صلاح الدين مقراني https://t.co/HVeqc4WA5I"
+      },
+      "source": {
+        "name": "@CNBCArabia",
+        "url": "https://x.com/CNBCArabia/status/2137141441948434709"
+      },
+      "publishedAt": "2026-12-27T11:00:00.000Z",
+      "author": "@CNBCArabia",
+      "isPopular": false,
+      "trending": false,
+      "likes": 2,
+      "commentsCount": 0,
+      "views": 3051,
+      "paragraphs": [
+        {
+          "en": "الدولار يكسر موجة صعود استمرت 3 أسابيع مستقرا قرب أعلى مستوياته في 2026. والذهب يسجل خسارة للأسبوع الثالث على التوالي.\n\nالمزيد مع صلاح الدين مقراني https://t.co/HVeqc4WA5I",
+          "ar": "الدولار يكسر موجة صعود استمرت 3 أسابيع مستقرا قرب أعلى مستوياته في 2026. والذهب يسجل خسارة للأسبوع الثالث على التوالي.\n\nالمزيد مع صلاح الدين مقراني https://t.co/HVeqc4WA5I"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hai3Sk3XcAA1LYE.jpg"
+    },
+    {
+      "id": "s-2137139962600620471",
+      "category": "economy",
+      "title": {
+        "en": "نزلت 108,122 أسرة في #السعودية مسكنها الأول في مختلف المناطق منذ بداية 2026 حتى نهاية نوفمبر، ضمن جهود ودعم الاستقرار السكني للأسر السعودية\n\nوصل إجمالي العقود الموقّعة للمستفيدين منذ إطلاق برنامج #سكني عام 2017 حتى نهاية نوفمبر 2026 إلى 1,080,962 عقدا في مختلف المناطق https://t.co/zG8o8nZJgO",
+        "ar": "نزلت 108,122 أسرة في #السعودية مسكنها الأول في مختلف المناطق منذ بداية 2026 حتى نهاية نوفمبر، ضمن جهود ودعم الاستقرار السكني للأسر السعودية\n\nوصل إجمالي العقود الموقّعة للمستفيدين منذ إطلاق برنامج #سكني عام 2017 حتى نهاية نوفمبر 2026 إلى 1,080,962 عقدا في مختلف المناطق https://t.co/zG8o8nZJgO"
+      },
+      "summary": {
+        "en": "نزلت 108,122 أسرة في #السعودية مسكنها الأول في مختلف المناطق منذ بداية 2026 حتى نهاية نوفمبر، ضمن جهود ودعم الاستقرار السكني للأسر السعودية\n\nوصل إجمالي العقود الموقّعة للمستفيدين منذ إطلاق برنامج #سكني عام 2017 حتى نهاية نوفمبر 2026 إلى 1,080,962 عقدا في مختلف المناطق https://t.co/zG8o8nZJgO",
+        "ar": "نزلت 108,122 أسرة في #السعودية مسكنها الأول في مختلف المناطق منذ بداية 2026 حتى نهاية نوفمبر، ضمن جهود ودعم الاستقرار السكني للأسر السعودية\n\nوصل إجمالي العقود الموقّعة للمستفيدين منذ إطلاق برنامج #سكني عام 2017 حتى نهاية نوفمبر 2026 إلى 1,080,962 عقدا في مختلف المناطق https://t.co/zG8o8nZJgO"
+      },
+      "source": {
+        "name": "@aleqtisadiah",
+        "url": "https://x.com/aleqtisadiah/status/2137139962600620471"
+      },
+      "publishedAt": "2026-12-27T10:54:07.000Z",
+      "author": "@aleqtisadiah",
+      "isPopular": false,
+      "trending": false,
+      "likes": 4,
+      "commentsCount": 2,
+      "views": 2816,
+      "paragraphs": [
+        {
+          "en": "نزلت 108,122 أسرة في #السعودية مسكنها الأول في مختلف المناطق منذ بداية 2026 حتى نهاية نوفمبر، ضمن جهود ودعم الاستقرار السكني للأسر السعودية\n\nوصل إجمالي العقود الموقّعة للمستفيدين منذ إطلاق برنامج #سكني عام 2017 حتى نهاية نوفمبر 2026 إلى 1,080,962 عقدا في مختلف المناطق https://t.co/zG8o8nZJgO",
+          "ar": "نزلت 108,122 أسرة في #السعودية مسكنها الأول في مختلف المناطق منذ بداية 2026 حتى نهاية نوفمبر، ضمن جهود ودعم الاستقرار السكني للأسر السعودية\n\nوصل إجمالي العقود الموقّعة للمستفيدين منذ إطلاق برنامج #سكني عام 2017 حتى نهاية نوفمبر 2026 إلى 1,080,962 عقدا في مختلف المناطق https://t.co/zG8o8nZJgO"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaildpvWMAAJpiz.jpg"
+    },
+    {
+      "id": "s-2137136470724890823",
+      "category": "economy",
+      "title": {
+        "en": "قدرت أرقام إنتلجنس فجوة التمويل لدى البنوك السعودية بنحو 107 مليارات ريال خلال عام 2027، وفق السيناريو الأساسي الذي يفترض نمو الإقراض بنسبة 8% مقابل نمو الودائع بنسبة 5.2%.\n\nوأوضحت في تقرير حديث أن تغطية هذه الفجوة بالكامل من خلال إصدار الصكوك والسندات قد تكلف البنوك نحو 7 مليارات ريال سنويا، بافتراض متوسط عائد يبلغ 6.75% وبقاء كامل الإصدارات قائمة لمدة عام.\n\nلمزيد من التفاصيل: https://t.co/67AuLxlfq0",
+        "ar": "قدرت أرقام إنتلجنس فجوة التمويل لدى البنوك السعودية بنحو 107 مليارات ريال خلال عام 2027، وفق السيناريو الأساسي الذي يفترض نمو الإقراض بنسبة 8% مقابل نمو الودائع بنسبة 5.2%.\n\nوأوضحت في تقرير حديث أن تغطية هذه الفجوة بالكامل من خلال إصدار الصكوك والسندات قد تكلف البنوك نحو 7 مليارات ريال سنويا، بافتراض متوسط عائد يبلغ 6.75% وبقاء كامل الإصدارات قائمة لمدة عام.\n\nلمزيد من التفاصيل: https://t.co/67AuLxlfq0"
+      },
+      "summary": {
+        "en": "قدرت أرقام إنتلجنس فجوة التمويل لدى البنوك السعودية بنحو 107 مليارات ريال خلال عام 2027، وفق السيناريو الأساسي الذي يفترض نمو الإقراض بنسبة 8% مقابل نمو الودائع بنسبة 5.2%.\n\nوأوضحت في تقرير حديث أن تغطية هذه الفجوة بالكامل من خلال إصدار الصكوك والسندات قد تكلف البنوك نحو 7 مليارات ريال سنويا، بافتراض متوسط عائد يبلغ 6.75% وبقاء كامل الإصدارات قائمة لمدة عام.\n\nلمزيد من التفاصيل: https://t.co/67AuLxlfq0",
+        "ar": "قدرت أرقام إنتلجنس فجوة التمويل لدى البنوك السعودية بنحو 107 مليارات ريال خلال عام 2027، وفق السيناريو الأساسي الذي يفترض نمو الإقراض بنسبة 8% مقابل نمو الودائع بنسبة 5.2%.\n\nوأوضحت في تقرير حديث أن تغطية هذه الفجوة بالكامل من خلال إصدار الصكوك والسندات قد تكلف البنوك نحو 7 مليارات ريال سنويا، بافتراض متوسط عائد يبلغ 6.75% وبقاء كامل الإصدارات قائمة لمدة عام.\n\nلمزيد من التفاصيل: https://t.co/67AuLxlfq0"
+      },
+      "source": {
+        "name": "@Argaam",
+        "url": "https://x.com/Argaam/status/2137136470724890823"
+      },
+      "publishedAt": "2026-12-27T10:40:15.000Z",
+      "author": "@Argaam",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 0,
+      "views": 9019,
+      "paragraphs": [
+        {
+          "en": "قدرت أرقام إنتلجنس فجوة التمويل لدى البنوك السعودية بنحو 107 مليارات ريال خلال عام 2027، وفق السيناريو الأساسي الذي يفترض نمو الإقراض بنسبة 8% مقابل نمو الودائع بنسبة 5.2%.\n\nوأوضحت في تقرير حديث أن تغطية هذه الفجوة بالكامل من خلال إصدار الصكوك والسندات قد تكلف البنوك نحو 7 مليارات ريال سنويا، بافتراض متوسط عائد يبلغ 6.75% وبقاء كامل الإصدارات قائمة لمدة عام.\n\nلمزيد من التفاصيل: https://t.co/67AuLxlfq0",
+          "ar": "قدرت أرقام إنتلجنس فجوة التمويل لدى البنوك السعودية بنحو 107 مليارات ريال خلال عام 2027، وفق السيناريو الأساسي الذي يفترض نمو الإقراض بنسبة 8% مقابل نمو الودائع بنسبة 5.2%.\n\nوأوضحت في تقرير حديث أن تغطية هذه الفجوة بالكامل من خلال إصدار الصكوك والسندات قد تكلف البنوك نحو 7 مليارات ريال سنويا، بافتراض متوسط عائد يبلغ 6.75% وبقاء كامل الإصدارات قائمة لمدة عام.\n\nلمزيد من التفاصيل: https://t.co/67AuLxlfq0"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaiiS3CW0AAmGJA.png"
+    },
+    {
+      "id": "s-2137136008869089485",
+      "category": "saudi",
+      "title": {
+        "en": "تقديم موعد صرف الضمان الاجتماعي إلى يوم الخميس القادم، لموافقة الموعد الرسمي يوم الجمعة.\n\n- https://t.co/4XdZI5fw9h",
+        "ar": "تقديم موعد صرف الضمان الاجتماعي إلى يوم الخميس القادم، لموافقة الموعد الرسمي يوم الجمعة.\n\n- https://t.co/4XdZI5fw9h"
+      },
+      "summary": {
+        "en": "تقديم موعد صرف الضمان الاجتماعي إلى يوم الخميس القادم، لموافقة الموعد الرسمي يوم الجمعة.\n\n- https://t.co/4XdZI5fw9h",
+        "ar": "تقديم موعد صرف الضمان الاجتماعي إلى يوم الخميس القادم، لموافقة الموعد الرسمي يوم الجمعة.\n\n- https://t.co/4XdZI5fw9h"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2137136008869089485"
+      },
+      "publishedAt": "2026-12-27T10:38:25.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 240,
+      "commentsCount": 36,
+      "views": 119061,
+      "paragraphs": [
+        {
+          "en": "تقديم موعد صرف الضمان الاجتماعي إلى يوم الخميس القادم، لموافقة الموعد الرسمي يوم الجمعة.\n\n- https://t.co/4XdZI5fw9h",
+          "ar": "تقديم موعد صرف الضمان الاجتماعي إلى يوم الخميس القادم، لموافقة الموعد الرسمي يوم الجمعة.\n\n- https://t.co/4XdZI5fw9h"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Haih3fyW8AAdygE.jpg"
+    },
+    {
+      "id": "s-2137135492172742903",
+      "category": "tech",
+      "title": {
+        "en": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space. https://t.co/jsgGwH8B9U",
+        "ar": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space. https://t.co/jsgGwH8B9U"
+      },
+      "summary": {
+        "en": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space. https://t.co/jsgGwH8B9U",
+        "ar": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space. https://t.co/jsgGwH8B9U"
+      },
+      "source": {
+        "name": "@WIRED",
+        "url": "https://x.com/WIRED/status/2137135492172742903"
+      },
+      "publishedAt": "2026-12-27T10:36:22.000Z",
+      "author": "@WIRED",
+      "isPopular": false,
+      "trending": false,
+      "likes": 28,
+      "commentsCount": 2,
+      "views": 13118,
+      "paragraphs": [
+        {
+          "en": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space. https://t.co/jsgGwH8B9U",
+          "ar": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space. https://t.co/jsgGwH8B9U"
+        }
+      ],
+      "image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/191:100/w_1280,c_limit/GettyImages-2306943809.jpg"
+    },
+    {
+      "id": "s-2137135168817185168",
+      "category": "economy",
+      "title": {
+        "en": "China completes US trade barrier probes, holds back findings https://t.co/Ubkq39YRWH",
+        "ar": "China completes US trade barrier probes, holds back findings https://t.co/Ubkq39YRWH"
+      },
+      "summary": {
+        "en": "China completes US trade barrier probes, holds back findings https://t.co/Ubkq39YRWH",
+        "ar": "China completes US trade barrier probes, holds back findings https://t.co/Ubkq39YRWH"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2137135168817185168"
+      },
+      "publishedAt": "2026-12-27T10:35:04.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 107,
+      "commentsCount": 15,
+      "views": 59373,
+      "paragraphs": [
+        {
+          "en": "China completes US trade barrier probes, holds back findings https://t.co/Ubkq39YRWH",
+          "ar": "China completes US trade barrier probes, holds back findings https://t.co/Ubkq39YRWH"
+        }
+      ]
+    },
+    {
+      "id": "s-2137133896974352521",
+      "category": "ai",
+      "title": {
+        "en": "New Ohio State paper finds that chatbots make users feel understood, yet predict their moral values no better than a model knowing nothing about them.\n\n that the average answer of other people in your country predicts your moral views better than your own chatbot does.\n\nAI companies promise chatbots that learn each user, and many people now ask them for personal and moral advice. It is unclear whether a chatbot that feels personal actually knows what its user values.\n\nThey surveyed 586 chatbot users across 6 countries, and 55% rated how well their chatbot understood them above the scale midpoint. Each user then had their own chatbot predict their answers to 32 questions on values and moral dilemmas.\n\nTheir chatbots missed by 26.2% of the answer range, versus 25.5% for a model given no personal info. Just using the average answer of other people in their country did better, at 23.2%.",
+        "ar": "New Ohio State paper finds that chatbots make users feel understood, yet predict their moral values no better than a model knowing nothing about them.\n\n that the average answer of other people in your country predicts your moral views better than your own chatbot does.\n\nAI companies promise chatbots that learn each user, and many people now ask them for personal and moral advice. It is unclear whether a chatbot that feels personal actually knows what its user values.\n\nThey surveyed 586 chatbot users across 6 countries, and 55% rated how well their chatbot understood them above the scale midpoint. Each user then had their own chatbot predict their answers to 32 questions on values and moral dilemmas.\n\nTheir chatbots missed by 26.2% of the answer range, versus 25.5% for a model given no personal info. Just using the average answer of other people in their country did better, at 23.2%."
+      },
+      "summary": {
+        "en": "New Ohio State paper finds that chatbots make users feel understood, yet predict their moral values no better than a model knowing nothing about them.\n\n that the average answer of other people in your country predicts your moral views better than your own chatbot does.\n\nAI companies promise chatbots that learn each user, and many people now ask them for personal and moral advice. It is unclear whether a chatbot that feels personal actually knows what its user values.\n\nThey surveyed 586 chatbot users across 6 countries, and 55% rated how well their chatbot understood them above the scale midpoint. Each user then had their own chatbot predict their answers to 32 questions on values and moral dilemmas.\n\nTheir chatbots missed by 26.2% of the answer range, versus 25.5% for a model given no personal info. Just using the average answer of other people in their country did better, at 23.2%.",
+        "ar": "New Ohio State paper finds that chatbots make users feel understood, yet predict their moral values no better than a model knowing nothing about them.\n\n that the average answer of other people in your country predicts your moral views better than your own chatbot does.\n\nAI companies promise chatbots that learn each user, and many people now ask them for personal and moral advice. It is unclear whether a chatbot that feels personal actually knows what its user values.\n\nThey surveyed 586 chatbot users across 6 countries, and 55% rated how well their chatbot understood them above the scale midpoint. Each user then had their own chatbot predict their answers to 32 questions on values and moral dilemmas.\n\nTheir chatbots missed by 26.2% of the answer range, versus 25.5% for a model given no personal info. Just using the average answer of other people in their country did better, at 23.2%."
+      },
+      "source": {
+        "name": "@rohanpaul_ai",
+        "url": "https://x.com/rohanpaul_ai/status/2137133896974352521"
+      },
+      "publishedAt": "2026-12-27T10:30:01.000Z",
+      "author": "@rohanpaul_ai",
+      "isPopular": false,
+      "trending": false,
+      "likes": 5,
+      "commentsCount": 3,
+      "views": 1971,
+      "paragraphs": [
+        {
+          "en": "New Ohio State paper finds that chatbots make users feel understood, yet predict their moral values no better than a model knowing nothing about them.\n\n that the average answer of other people in your country predicts your moral views better than your own chatbot does.\n\nAI companies promise chatbots that learn each user, and many people now ask them for personal and moral advice. It is unclear whether a chatbot that feels personal actually knows what its user values.\n\nThey surveyed 586 chatbot users across 6 countries, and 55% rated how well their chatbot understood them above the scale midpoint. Each user then had their own chatbot predict their answers to 32 questions on values and moral dilemmas.\n\nTheir chatbots missed by 26.2% of the answer range, versus 25.5% for a model given no personal info. Just using the average answer of other people in their country did better, at 23.2%.",
+          "ar": "New Ohio State paper finds that chatbots make users feel understood, yet predict their moral values no better than a model knowing nothing about them.\n\n that the average answer of other people in your country predicts your moral views better than your own chatbot does.\n\nAI companies promise chatbots that learn each user, and many people now ask them for personal and moral advice. It is unclear whether a chatbot that feels personal actually knows what its user values.\n\nThey surveyed 586 chatbot users across 6 countries, and 55% rated how well their chatbot understood them above the scale midpoint. Each user then had their own chatbot predict their answers to 32 questions on values and moral dilemmas.\n\nTheir chatbots missed by 26.2% of the answer range, versus 25.5% for a model given no personal info. Just using the average answer of other people in their country did better, at 23.2%."
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hah3YdDaUAAdJwh.png"
+    },
+    {
+      "id": "s-2137133461374689433",
+      "category": "forwife",
+      "title": {
+        "en": "🐼以武治布 https://t.co/L3pqSIACh8",
+        "ar": "🐼以武治布 https://t.co/L3pqSIACh8"
+      },
+      "summary": {
+        "en": "🐼以武治布 https://t.co/L3pqSIACh8",
+        "ar": "🐼以武治布 https://t.co/L3pqSIACh8"
+      },
+      "source": {
+        "name": "@zzpsr",
+        "url": "https://x.com/zzpsr/status/2137133461374689433"
+      },
+      "publishedAt": "2026-12-27T10:28:17.000Z",
+      "author": "@zzpsr",
+      "isPopular": false,
+      "trending": false,
+      "likes": 25,
+      "commentsCount": 1,
+      "views": 288,
+      "paragraphs": [
+        {
+          "en": "🐼以武治布 https://t.co/L3pqSIACh8",
+          "ar": "🐼以武治布 https://t.co/L3pqSIACh8"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137133423315529728/img/maRWfN3lCAwK-Jq8.jpg",
+      "video": "https://video.twimg.com/amplify_video/2137133423315529728/vid/avc1/720x720/w01UxMjZLW1g6L5H.mp4"
+    },
+    {
+      "id": "s-2137131122484302145",
+      "category": "ai",
+      "title": {
+        "en": "Qwen4 reused 93.75% of a 16K prompt with ZERO local cache hits \n\nAcross 6 disk-assisted tests on 2 Huawei Ascend 950DTs, vLLM recovered 15,360/16,384 tokens per request from an external cache\n\nOnly 1,023 tokens needed fresh prefill \n\nlink to the PR: https://t.co/OZqxLLakft https://t.co/TaplY4g4H1",
+        "ar": "Qwen4 reused 93.75% of a 16K prompt with ZERO local cache hits \n\nAcross 6 disk-assisted tests on 2 Huawei Ascend 950DTs, vLLM recovered 15,360/16,384 tokens per request from an external cache\n\nOnly 1,023 tokens needed fresh prefill \n\nlink to the PR: https://t.co/OZqxLLakft https://t.co/TaplY4g4H1"
+      },
+      "summary": {
+        "en": "Qwen4 reused 93.75% of a 16K prompt with ZERO local cache hits \n\nAcross 6 disk-assisted tests on 2 Huawei Ascend 950DTs, vLLM recovered 15,360/16,384 tokens per request from an external cache\n\nOnly 1,023 tokens needed fresh prefill \n\nlink to the PR: https://t.co/OZqxLLakft https://t.co/TaplY4g4H1",
+        "ar": "Qwen4 reused 93.75% of a 16K prompt with ZERO local cache hits \n\nAcross 6 disk-assisted tests on 2 Huawei Ascend 950DTs, vLLM recovered 15,360/16,384 tokens per request from an external cache\n\nOnly 1,023 tokens needed fresh prefill \n\nlink to the PR: https://t.co/OZqxLLakft https://t.co/TaplY4g4H1"
+      },
+      "source": {
+        "name": "@KurodaTech",
+        "url": "https://x.com/KurodaTech/status/2137131122484302145"
+      },
+      "publishedAt": "2026-12-27T10:19:00.000Z",
+      "author": "@KurodaTech",
+      "isPopular": false,
+      "trending": false,
+      "likes": 4,
+      "commentsCount": 0,
+      "views": 190,
+      "paragraphs": [
+        {
+          "en": "Qwen4 reused 93.75% of a 16K prompt with ZERO local cache hits \n\nAcross 6 disk-assisted tests on 2 Huawei Ascend 950DTs, vLLM recovered 15,360/16,384 tokens per request from an external cache\n\nOnly 1,023 tokens needed fresh prefill \n\nlink to the PR: https://t.co/OZqxLLakft https://t.co/TaplY4g4H1",
+          "ar": "Qwen4 reused 93.75% of a 16K prompt with ZERO local cache hits \n\nAcross 6 disk-assisted tests on 2 Huawei Ascend 950DTs, vLLM recovered 15,360/16,384 tokens per request from an external cache\n\nOnly 1,023 tokens needed fresh prefill \n\nlink to the PR: https://t.co/OZqxLLakft https://t.co/TaplY4g4H1"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaeFQPMaIAA5mz_.jpg"
+    },
+    {
+      "id": "s-2137126853777522939",
+      "category": "tech",
+      "title": {
+        "en": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (@tabby_kinder / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (@tabby_kinder / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (@tabby_kinder / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (@tabby_kinder / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2137126853777522939"
+      },
+      "publishedAt": "2026-12-27T10:02:02.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 9,
+      "commentsCount": 2,
+      "views": 3050,
+      "paragraphs": [
+        {
+          "en": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (@tabby_kinder / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (@tabby_kinder / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2137126779978440756",
+      "category": "ai",
+      "title": {
+        "en": "Researchers at Princeton just released two upgrades to Deep Delta Learning, which treats each layer's write to the residual stream like an update to a fast-weight memory! 🧠\n\n\"Gated and Higher-Rank Delta Learning\"\n\nDeep Delta Learning lets each layer correct one key-value prediction, but leaves everything orthogonal to its key untouched, even predictions that have become obsolete.\n\nIt covers Gated Delta Learning, where a gate lets each layer fade the whole incoming state, DDL-2, which jointly corrects the r most recent predictions with a rank-r update, GDL-2, which combines both and gets the lowest LAMBADA perplexity at a fixed pretraining budget, and much more!\n\nRead this paper by Steve Ta, @yifanzhang_ and collaborators: https://t.co/d9tl5AiaUs",
+        "ar": "Researchers at Princeton just released two upgrades to Deep Delta Learning, which treats each layer's write to the residual stream like an update to a fast-weight memory! 🧠\n\n\"Gated and Higher-Rank Delta Learning\"\n\nDeep Delta Learning lets each layer correct one key-value prediction, but leaves everything orthogonal to its key untouched, even predictions that have become obsolete.\n\nIt covers Gated Delta Learning, where a gate lets each layer fade the whole incoming state, DDL-2, which jointly corrects the r most recent predictions with a rank-r update, GDL-2, which combines both and gets the lowest LAMBADA perplexity at a fixed pretraining budget, and much more!\n\nRead this paper by Steve Ta, @yifanzhang_ and collaborators: https://t.co/d9tl5AiaUs"
+      },
+      "summary": {
+        "en": "Researchers at Princeton just released two upgrades to Deep Delta Learning, which treats each layer's write to the residual stream like an update to a fast-weight memory! 🧠\n\n\"Gated and Higher-Rank Delta Learning\"\n\nDeep Delta Learning lets each layer correct one key-value prediction, but leaves everything orthogonal to its key untouched, even predictions that have become obsolete.\n\nIt covers Gated Delta Learning, where a gate lets each layer fade the whole incoming state, DDL-2, which jointly corrects the r most recent predictions with a rank-r update, GDL-2, which combines both and gets the lowest LAMBADA perplexity at a fixed pretraining budget, and much more!\n\nRead this paper by Steve Ta, @yifanzhang_ and collaborators: https://t.co/d9tl5AiaUs",
+        "ar": "Researchers at Princeton just released two upgrades to Deep Delta Learning, which treats each layer's write to the residual stream like an update to a fast-weight memory! 🧠\n\n\"Gated and Higher-Rank Delta Learning\"\n\nDeep Delta Learning lets each layer correct one key-value prediction, but leaves everything orthogonal to its key untouched, even predictions that have become obsolete.\n\nIt covers Gated Delta Learning, where a gate lets each layer fade the whole incoming state, DDL-2, which jointly corrects the r most recent predictions with a rank-r update, GDL-2, which combines both and gets the lowest LAMBADA perplexity at a fixed pretraining budget, and much more!\n\nRead this paper by Steve Ta, @yifanzhang_ and collaborators: https://t.co/d9tl5AiaUs"
+      },
+      "source": {
+        "name": "@paperswithcodee",
+        "url": "https://x.com/paperswithcodee/status/2137126779978440756"
+      },
+      "publishedAt": "2026-12-27T10:01:44.000Z",
+      "author": "@paperswithcodee",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 1,
+      "views": 94,
+      "paragraphs": [
+        {
+          "en": "Researchers at Princeton just released two upgrades to Deep Delta Learning, which treats each layer's write to the residual stream like an update to a fast-weight memory! 🧠\n\n\"Gated and Higher-Rank Delta Learning\"\n\nDeep Delta Learning lets each layer correct one key-value prediction, but leaves everything orthogonal to its key untouched, even predictions that have become obsolete.\n\nIt covers Gated Delta Learning, where a gate lets each layer fade the whole incoming state, DDL-2, which jointly corrects the r most recent predictions with a rank-r update, GDL-2, which combines both and gets the lowest LAMBADA perplexity at a fixed pretraining budget, and much more!\n\nRead this paper by Steve Ta, @yifanzhang_ and collaborators: https://t.co/d9tl5AiaUs",
+          "ar": "Researchers at Princeton just released two upgrades to Deep Delta Learning, which treats each layer's write to the residual stream like an update to a fast-weight memory! 🧠\n\n\"Gated and Higher-Rank Delta Learning\"\n\nDeep Delta Learning lets each layer correct one key-value prediction, but leaves everything orthogonal to its key untouched, even predictions that have become obsolete.\n\nIt covers Gated Delta Learning, where a gate lets each layer fade the whole incoming state, DDL-2, which jointly corrects the r most recent predictions with a rank-r update, GDL-2, which combines both and gets the lowest LAMBADA perplexity at a fixed pretraining budget, and much more!\n\nRead this paper by Steve Ta, @yifanzhang_ and collaborators: https://t.co/d9tl5AiaUs"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaiZeu-WgAAFGIv.jpg"
+    },
+    {
+      "id": "s-2137124729756454953",
+      "category": "saudi",
+      "title": {
+        "en": "#بيان | تعرب وزارة الخارجية عن إدانة المملكة العربية السعودية واستنكارها بأشد العبارات للهجوم الإرهابي الذي استهدف دورية عسكرية في منطقة بحيرة تشاد الحدودية، وأدى إلى وفاة وإصابة العشرات من القوات المسلحة. https://t.co/4qpRLiVfcg",
+        "ar": "#بيان | تعرب وزارة الخارجية عن إدانة المملكة العربية السعودية واستنكارها بأشد العبارات للهجوم الإرهابي الذي استهدف دورية عسكرية في منطقة بحيرة تشاد الحدودية، وأدى إلى وفاة وإصابة العشرات من القوات المسلحة. https://t.co/4qpRLiVfcg"
+      },
+      "summary": {
+        "en": "#بيان | تعرب وزارة الخارجية عن إدانة المملكة العربية السعودية واستنكارها بأشد العبارات للهجوم الإرهابي الذي استهدف دورية عسكرية في منطقة بحيرة تشاد الحدودية، وأدى إلى وفاة وإصابة العشرات من القوات المسلحة. https://t.co/4qpRLiVfcg",
+        "ar": "#بيان | تعرب وزارة الخارجية عن إدانة المملكة العربية السعودية واستنكارها بأشد العبارات للهجوم الإرهابي الذي استهدف دورية عسكرية في منطقة بحيرة تشاد الحدودية، وأدى إلى وفاة وإصابة العشرات من القوات المسلحة. https://t.co/4qpRLiVfcg"
+      },
+      "source": {
+        "name": "@KSAMOFA",
+        "url": "https://x.com/KSAMOFA/status/2137124729756454953"
+      },
+      "publishedAt": "2026-12-27T09:53:36.000Z",
+      "author": "@KSAMOFA",
+      "isPopular": false,
+      "trending": false,
+      "likes": 438,
+      "commentsCount": 5,
+      "views": 37492,
+      "paragraphs": [
+        {
+          "en": "#بيان | تعرب وزارة الخارجية عن إدانة المملكة العربية السعودية واستنكارها بأشد العبارات للهجوم الإرهابي الذي استهدف دورية عسكرية في منطقة بحيرة تشاد الحدودية، وأدى إلى وفاة وإصابة العشرات من القوات المسلحة. https://t.co/4qpRLiVfcg",
+          "ar": "#بيان | تعرب وزارة الخارجية عن إدانة المملكة العربية السعودية واستنكارها بأشد العبارات للهجوم الإرهابي الذي استهدف دورية عسكرية في منطقة بحيرة تشاد الحدودية، وأدى إلى وفاة وإصابة العشرات من القوات المسلحة. https://t.co/4qpRLiVfcg"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaiXnDXXsAAc099.jpg"
+    },
     {
       "id": "s-2137123356574965971",
       "category": "politics",
@@ -4073,36 +4962,6 @@
           "ar": "Alibaba released HappyShrimp 2.0 on Friday, an upgraded AI music generation model capable of producing songs up to 10 minutes long and replicating distinctive vocal characteristics, including singing styles, pronunciation and regional accents."
         }
       ]
-    },
-    {
-      "id": "s-20261226-1600-minicpm-o-5-5",
-      "category": "ai",
-      "title": {
-        "en": "ModelBest Unveils MiniCPM-o 5.5, a Native Full-Duplex Omnimodal Agent With Mid-Conversation Tool Use",
-        "ar": "ModelBest Unveils MiniCPM-o 5.5, a Native Full-Duplex Omnimodal Agent With Mid-Conversation Tool Use"
-      },
-      "summary": {
-        "en": "ModelBest unveiled MiniCPM-o 5.5, a 35B-A3B native full-duplex omnimodal agent that can call tools during live conversation. Its API and online demo are open, with weights to be released later.",
-        "ar": "ModelBest unveiled MiniCPM-o 5.5, a 35B-A3B native full-duplex omnimodal agent that can call tools during live conversation. Its API and online demo are open, with weights to be released later."
-      },
-      "source": {
-        "name": "Pandaily",
-        "url": "https://pandaily.com/modelbest-minicpm-o-5-5-native-full-duplex-omnimodal-agent"
-      },
-      "publishedAt": "2026-12-24T06:50:00.000Z",
-      "author": "Pandaily",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "ModelBest unveiled MiniCPM-o 5.5, a 35B-A3B native full-duplex omnimodal agent that can call tools during live conversation. Its API and online demo are open, with weights to be released later.",
-          "ar": "ModelBest unveiled MiniCPM-o 5.5, a 35B-A3B native full-duplex omnimodal agent that can call tools during live conversation. Its API and online demo are open, with weights to be released later."
-        }
-      ],
-      "image": "https://cms-image.pandaily.com/1/hero3_minicpm_o_55_full_duplex_agent_1824c12881.png"
     },
     {
       "id": "s-2136761342929375401",
@@ -11610,923 +12469,6 @@
       ],
       "image": "https://pbs.twimg.com/amplify_video_thumb/2136053949073674240/img/c8BPCADtPxTKMhTd.jpg",
       "video": "https://video.twimg.com/amplify_video/2136053949073674240/vid/avc1/1280x720/-BOrR-BAWQ7iXm0T.mp4"
-    },
-    {
-      "id": "s-20261224-1300-kitco-gold",
-      "category": "gold",
-      "title": {
-        "en": "Gold (Kitco live, Dec 24, 2026 — 12:48 PM Riyadh / 4:48 AM NY): $3,652.50/oz (+$27.60 / +0.76%), 13,696.88 SAR/oz (converted at 3.75 peg)",
-        "ar": "Gold (Kitco live, Dec 24, 2026 — 12:48 PM Riyadh / 4:48 AM NY): $3,652.50/oz (+$27.60 / +0.76%), 13,696.88 SAR/oz (converted at 3.75 peg)"
-      },
-      "summary": {
-        "en": "Kitco live spot gold bid: $3,652.50/oz (+$27.60 / +0.76%), day range $3,605.80–$3,663.30; $117.43/g (+$0.89). Converted at 3.75 SAR/USD peg: 13,696.88 SAR/oz, 440.36 SAR/g. Up $7.60/oz from 9:00 AM Riyadh ($3,644.90/oz).",
-        "ar": "Kitco live spot gold bid: $3,652.50/oz (+$27.60 / +0.76%), day range $3,605.80–$3,663.30; $117.43/g (+$0.89). Converted at 3.75 SAR/USD peg: 13,696.88 SAR/oz, 440.36 SAR/g. Up $7.60/oz from 9:00 AM Riyadh ($3,644.90/oz)."
-      },
-      "source": {
-        "name": "Kitco",
-        "url": "https://www.kitco.com/charts/gold"
-      },
-      "publishedAt": "2026-12-24T09:48:00.000Z",
-      "author": "Kitco",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "Kitco live spot gold bid: $3,652.50/oz (+$27.60 / +0.76%), day range $3,605.80–$3,663.30; $117.43/g (+$0.89). Converted at 3.75 SAR/USD peg: 13,696.88 SAR/oz, 440.36 SAR/g. Up $7.60/oz from 9:00 AM Riyadh ($3,644.90/oz)."
-        ],
-        "ar": [
-          "Kitco live spot gold bid: $3,652.50/oz (+$27.60 / +0.76%), day range $3,605.80–$3,663.30; $117.43/g (+$0.89). Converted at 3.75 SAR/USD peg: 13,696.88 SAR/oz, 440.36 SAR/g. Up $7.60/oz from 9:00 AM Riyadh ($3,644.90/oz)."
-        ]
-      }
-    },
-    {
-      "id": "s-2136035997137932664",
-      "category": "politics",
-      "title": {
-        "en": "التلفزيون العراقي الرسمي: تعرض ناقلة نفط لهجوم بمسيّرة قرب البصرة \n#العربية https://t.co/hXKuXWiAoT",
-        "ar": "التلفزيون العراقي الرسمي: تعرض ناقلة نفط لهجوم بمسيّرة قرب البصرة \n#العربية https://t.co/hXKuXWiAoT"
-      },
-      "summary": {
-        "en": "التلفزيون العراقي الرسمي: تعرض ناقلة نفط لهجوم بمسيّرة قرب البصرة \n#العربية https://t.co/hXKuXWiAoT",
-        "ar": "التلفزيون العراقي الرسمي: تعرض ناقلة نفط لهجوم بمسيّرة قرب البصرة \n#العربية https://t.co/hXKuXWiAoT"
-      },
-      "source": {
-        "name": "@AlArabiya",
-        "url": "https://x.com/AlArabiya/status/2136035997137932664"
-      },
-      "publishedAt": "2026-12-24T09:47:22.000Z",
-      "author": "@AlArabiya",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "التلفزيون العراقي الرسمي: تعرض ناقلة نفط لهجوم بمسيّرة قرب البصرة \n#العربية https://t.co/hXKuXWiAoT"
-        ],
-        "ar": [
-          "التلفزيون العراقي الرسمي: تعرض ناقلة نفط لهجوم بمسيّرة قرب البصرة \n#العربية https://t.co/hXKuXWiAoT"
-        ]
-      },
-      "image": "https://pbs.twimg.com/media/HaS5Zx4WIAAsilD.png"
-    },
-    {
-      "id": "s-2136035441174323571",
-      "category": "economy",
-      "title": {
-        "en": "Bank of Japan highlights AI as key factor affecting rate-hike schedule https://t.co/rUrx9opPUi",
-        "ar": "Bank of Japan highlights AI as key factor affecting rate-hike schedule https://t.co/rUrx9opPUi"
-      },
-      "summary": {
-        "en": "Bank of Japan highlights AI as key factor affecting rate-hike schedule https://t.co/rUrx9opPUi",
-        "ar": "Bank of Japan highlights AI as key factor affecting rate-hike schedule https://t.co/rUrx9opPUi"
-      },
-      "source": {
-        "name": "@Reuters",
-        "url": "https://x.com/Reuters/status/2136035441174323571"
-      },
-      "publishedAt": "2026-12-24T09:45:09.000Z",
-      "author": "@Reuters",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "Bank of Japan highlights AI as key factor affecting rate-hike schedule https://t.co/rUrx9opPUi"
-        ],
-        "ar": [
-          "Bank of Japan highlights AI as key factor affecting rate-hike schedule https://t.co/rUrx9opPUi"
-        ]
-      }
-    },
-    {
-      "id": "s-2136035263264485604",
-      "category": "politics",
-      "title": {
-        "en": "روسيا تتهم أوكرانيا بانتهاك الهدنة وكييف تعلن عن آلية أميركية لمراقبة وقف إطلاق النار  https://t.co/QQ8D3OJ5kI",
-        "ar": "روسيا تتهم أوكرانيا بانتهاك الهدنة وكييف تعلن عن آلية أميركية لمراقبة وقف إطلاق النار  https://t.co/QQ8D3OJ5kI"
-      },
-      "summary": {
-        "en": "روسيا تتهم أوكرانيا بانتهاك الهدنة وكييف تعلن عن آلية أميركية لمراقبة وقف إطلاق النار  https://t.co/QQ8D3OJ5kI",
-        "ar": "روسيا تتهم أوكرانيا بانتهاك الهدنة وكييف تعلن عن آلية أميركية لمراقبة وقف إطلاق النار  https://t.co/QQ8D3OJ5kI"
-      },
-      "source": {
-        "name": "@AlArabiya",
-        "url": "https://x.com/AlArabiya/status/2136035263264485604"
-      },
-      "publishedAt": "2026-12-24T09:44:27.000Z",
-      "author": "@AlArabiya",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "روسيا تتهم أوكرانيا بانتهاك الهدنة وكييف تعلن عن آلية أميركية لمراقبة وقف إطلاق النار  https://t.co/QQ8D3OJ5kI"
-        ],
-        "ar": [
-          "روسيا تتهم أوكرانيا بانتهاك الهدنة وكييف تعلن عن آلية أميركية لمراقبة وقف إطلاق النار  https://t.co/QQ8D3OJ5kI"
-        ]
-      }
-    },
-    {
-      "id": "s-2136034956665086389",
-      "category": "politics",
-      "title": {
-        "en": "الرئاسة اللبنانية: عون وسلام رحبا بقرار مجلس الأمن بشأن عمل القوات الدولية في الجنوب #العربية_عاجل",
-        "ar": "الرئاسة اللبنانية: عون وسلام رحبا بقرار مجلس الأمن بشأن عمل القوات الدولية في الجنوب #العربية_عاجل"
-      },
-      "summary": {
-        "en": "الرئاسة اللبنانية: عون وسلام رحبا بقرار مجلس الأمن بشأن عمل القوات الدولية في الجنوب #العربية_عاجل",
-        "ar": "الرئاسة اللبنانية: عون وسلام رحبا بقرار مجلس الأمن بشأن عمل القوات الدولية في الجنوب #العربية_عاجل"
-      },
-      "source": {
-        "name": "@AlArabiya_Brk",
-        "url": "https://x.com/AlArabiya_Brk/status/2136034956665086389"
-      },
-      "publishedAt": "2026-12-24T09:43:13.000Z",
-      "author": "@AlArabiya_Brk",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "الرئاسة اللبنانية: عون وسلام رحبا بقرار مجلس الأمن بشأن عمل القوات الدولية في الجنوب #العربية_عاجل"
-        ],
-        "ar": [
-          "الرئاسة اللبنانية: عون وسلام رحبا بقرار مجلس الأمن بشأن عمل القوات الدولية في الجنوب #العربية_عاجل"
-        ]
-      }
-    },
-    {
-      "id": "s-2136034740872392827",
-      "category": "economy",
-      "title": {
-        "en": "اتفاق على التفاؤل وتباين في التوقعات لنمو #الاقتصاد_السعودي في 2027 :\n\nرغم الاتفاق بين مؤسسات دولية ومحلية على التفاؤل لنمو الاقتصاد السعودي في 2027، فإنها جاءت متباينة بصورة واضحة.. فما أسباب هذا التباين ؟ وحدة التحليل المالي في #الاقتصادية توضح\n\n@ekramy20 https://t.co/QxFl3kHUtP",
-        "ar": "اتفاق على التفاؤل وتباين في التوقعات لنمو #الاقتصاد_السعودي في 2027 :\n\nرغم الاتفاق بين مؤسسات دولية ومحلية على التفاؤل لنمو الاقتصاد السعودي في 2027، فإنها جاءت متباينة بصورة واضحة.. فما أسباب هذا التباين ؟ وحدة التحليل المالي في #الاقتصادية توضح\n\n@ekramy20 https://t.co/QxFl3kHUtP"
-      },
-      "summary": {
-        "en": "اتفاق على التفاؤل وتباين في التوقعات لنمو #الاقتصاد_السعودي في 2027 :\n\nرغم الاتفاق بين مؤسسات دولية ومحلية على التفاؤل لنمو الاقتصاد السعودي في 2027، فإنها جاءت متباينة بصورة واضحة.. فما أسباب هذا التباين ؟ وحدة التحليل المالي في #الاقتصادية توضح\n\n@ekramy20 https://t.co/QxFl3kHUtP",
-        "ar": "اتفاق على التفاؤل وتباين في التوقعات لنمو #الاقتصاد_السعودي في 2027 :\n\nرغم الاتفاق بين مؤسسات دولية ومحلية على التفاؤل لنمو الاقتصاد السعودي في 2027، فإنها جاءت متباينة بصورة واضحة.. فما أسباب هذا التباين ؟ وحدة التحليل المالي في #الاقتصادية توضح\n\n@ekramy20 https://t.co/QxFl3kHUtP"
-      },
-      "source": {
-        "name": "@aleqtisadiah",
-        "url": "https://x.com/aleqtisadiah/status/2136034740872392827"
-      },
-      "publishedAt": "2026-12-24T09:42:22.000Z",
-      "author": "@aleqtisadiah",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "اتفاق على التفاؤل وتباين في التوقعات لنمو #الاقتصاد_السعودي في 2027 :\n\nرغم الاتفاق بين مؤسسات دولية ومحلية على التفاؤل لنمو الاقتصاد السعودي في 2027، فإنها جاءت متباينة بصورة واضحة.. فما أسباب هذا التباين ؟ وحدة التحليل المالي في #الاقتصادية توضح\n\n@ekramy20 https://t.co/QxFl3kHUtP"
-        ],
-        "ar": [
-          "اتفاق على التفاؤل وتباين في التوقعات لنمو #الاقتصاد_السعودي في 2027 :\n\nرغم الاتفاق بين مؤسسات دولية ومحلية على التفاؤل لنمو الاقتصاد السعودي في 2027، فإنها جاءت متباينة بصورة واضحة.. فما أسباب هذا التباين ؟ وحدة التحليل المالي في #الاقتصادية توضح\n\n@ekramy20 https://t.co/QxFl3kHUtP"
-        ]
-      },
-      "image": "https://pbs.twimg.com/media/HaS4Q7mbkAArog0.jpg"
-    },
-    {
-      "id": "s-2136034504586211408",
-      "category": "saudi",
-      "title": {
-        "en": "البرد يواصل حضوره في مدن المملكة..\n\n16 مدينة سعودية تسجل اليوم درجات حرارة بين 3 و6 مئوية..\n\n• القيصومة: 3\n\n• رفحاء: 4\n\n• القريات: 4\n\n• الرياض: 5\n\n• بريدة: 5\n\n• طريف: 5\n\n• عرعر: 5\n\n• سكاكا: 5\n\n• الدوادمي: 5\n\n• حائل: 5\n\n• الأحساء: 6\n\n• وادي الدواسر: 6\n\n• شرورة: 6\n\n• الدمام: 6\n\n• أبها: 6\n\n• خميس مشيط: 6\n\n-",
-        "ar": "البرد يواصل حضوره في مدن المملكة..\n\n16 مدينة سعودية تسجل اليوم درجات حرارة بين 3 و6 مئوية..\n\n• القيصومة: 3\n\n• رفحاء: 4\n\n• القريات: 4\n\n• الرياض: 5\n\n• بريدة: 5\n\n• طريف: 5\n\n• عرعر: 5\n\n• سكاكا: 5\n\n• الدوادمي: 5\n\n• حائل: 5\n\n• الأحساء: 6\n\n• وادي الدواسر: 6\n\n• شرورة: 6\n\n• الدمام: 6\n\n• أبها: 6\n\n• خميس مشيط: 6\n\n-"
-      },
-      "summary": {
-        "en": "البرد يواصل حضوره في مدن المملكة..\n\n16 مدينة سعودية تسجل اليوم درجات حرارة بين 3 و6 مئوية..\n\n• القيصومة: 3\n\n• رفحاء: 4\n\n• القريات: 4\n\n• الرياض: 5\n\n• بريدة: 5\n\n• طريف: 5\n\n• عرعر: 5\n\n• سكاكا: 5\n\n• الدوادمي: 5\n\n• حائل: 5\n\n• الأحساء: 6\n\n• وادي الدواسر: 6\n\n• شرورة: 6\n\n• الدمام: 6\n\n• أبها: 6\n\n• خميس مشيط: 6\n\n-",
-        "ar": "البرد يواصل حضوره في مدن المملكة..\n\n16 مدينة سعودية تسجل اليوم درجات حرارة بين 3 و6 مئوية..\n\n• القيصومة: 3\n\n• رفحاء: 4\n\n• القريات: 4\n\n• الرياض: 5\n\n• بريدة: 5\n\n• طريف: 5\n\n• عرعر: 5\n\n• سكاكا: 5\n\n• الدوادمي: 5\n\n• حائل: 5\n\n• الأحساء: 6\n\n• وادي الدواسر: 6\n\n• شرورة: 6\n\n• الدمام: 6\n\n• أبها: 6\n\n• خميس مشيط: 6\n\n-"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2136034504586211408"
-      },
-      "publishedAt": "2026-12-24T09:41:26.000Z",
-      "author": "@SaudiNews50",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "البرد يواصل حضوره في مدن المملكة..\n\n16 مدينة سعودية تسجل اليوم درجات حرارة بين 3 و6 مئوية..\n\n• القيصومة: 3\n\n• رفحاء: 4\n\n• القريات: 4\n\n• الرياض: 5\n\n• بريدة: 5\n\n• طريف: 5\n\n• عرعر: 5\n\n• سكاكا: 5\n\n• الدوادمي: 5\n\n• حائل: 5\n\n• الأحساء: 6\n\n• وادي الدواسر: 6\n\n• شرورة: 6\n\n• الدمام: 6\n\n• أبها: 6\n\n• خميس مشيط: 6\n\n-"
-        ],
-        "ar": [
-          "البرد يواصل حضوره في مدن المملكة..\n\n16 مدينة سعودية تسجل اليوم درجات حرارة بين 3 و6 مئوية..\n\n• القيصومة: 3\n\n• رفحاء: 4\n\n• القريات: 4\n\n• الرياض: 5\n\n• بريدة: 5\n\n• طريف: 5\n\n• عرعر: 5\n\n• سكاكا: 5\n\n• الدوادمي: 5\n\n• حائل: 5\n\n• الأحساء: 6\n\n• وادي الدواسر: 6\n\n• شرورة: 6\n\n• الدمام: 6\n\n• أبها: 6\n\n• خميس مشيط: 6\n\n-"
-        ]
-      },
-      "image": "https://pbs.twimg.com/media/HaS0cRzWoAAw81l.jpg"
-    },
-    {
-      "id": "s-2136034469647966554",
-      "category": "ai",
-      "title": {
-        "en": "سامسونج تضيف التحكم بالمنزل الذكي عبر ChatGPT\n\nسامسونج تطلق إضافة SmartThings رسميًا في ChatGPT، للتحكم بالأجهزة المنزلية الذكية وتشغيل الروتينات وتغيير أوضاع المنزل باستخدام الأوامر النصية.\n\nمن قسم الإضافات في ChatGPT أربط حساب SmartThings وابدأ في تجربة الأوامر. https://t.co/6CtmG127ZG",
-        "ar": "سامسونج تضيف التحكم بالمنزل الذكي عبر ChatGPT\n\nسامسونج تطلق إضافة SmartThings رسميًا في ChatGPT، للتحكم بالأجهزة المنزلية الذكية وتشغيل الروتينات وتغيير أوضاع المنزل باستخدام الأوامر النصية.\n\nمن قسم الإضافات في ChatGPT أربط حساب SmartThings وابدأ في تجربة الأوامر. https://t.co/6CtmG127ZG"
-      },
-      "summary": {
-        "en": "سامسونج تضيف التحكم بالمنزل الذكي عبر ChatGPT\n\nسامسونج تطلق إضافة SmartThings رسميًا في ChatGPT، للتحكم بالأجهزة المنزلية الذكية وتشغيل الروتينات وتغيير أوضاع المنزل باستخدام الأوامر النصية.\n\nمن قسم الإضافات في ChatGPT أربط حساب SmartThings وابدأ في تجربة الأوامر. https://t.co/6CtmG127ZG",
-        "ar": "سامسونج تضيف التحكم بالمنزل الذكي عبر ChatGPT\n\nسامسونج تطلق إضافة SmartThings رسميًا في ChatGPT، للتحكم بالأجهزة المنزلية الذكية وتشغيل الروتينات وتغيير أوضاع المنزل باستخدام الأوامر النصية.\n\nمن قسم الإضافات في ChatGPT أربط حساب SmartThings وابدأ في تجربة الأوامر. https://t.co/6CtmG127ZG"
-      },
-      "source": {
-        "name": "@SaudiAndroid",
-        "url": "https://x.com/SaudiAndroid/status/2136034469647966554"
-      },
-      "publishedAt": "2026-12-24T09:41:17.000Z",
-      "author": "@SaudiAndroid",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "سامسونج تضيف التحكم بالمنزل الذكي عبر ChatGPT\n\nسامسونج تطلق إضافة SmartThings رسميًا في ChatGPT، للتحكم بالأجهزة المنزلية الذكية وتشغيل الروتينات وتغيير أوضاع المنزل باستخدام الأوامر النصية.\n\nمن قسم الإضافات في ChatGPT أربط حساب SmartThings وابدأ في تجربة الأوامر. https://t.co/6CtmG127ZG"
-        ],
-        "ar": [
-          "سامسونج تضيف التحكم بالمنزل الذكي عبر ChatGPT\n\nسامسونج تطلق إضافة SmartThings رسميًا في ChatGPT، للتحكم بالأجهزة المنزلية الذكية وتشغيل الروتينات وتغيير أوضاع المنزل باستخدام الأوامر النصية.\n\nمن قسم الإضافات في ChatGPT أربط حساب SmartThings وابدأ في تجربة الأوامر. https://t.co/6CtmG127ZG"
-        ]
-      },
-      "image": "https://pbs.twimg.com/media/HaS3va_WEAEFhHx.jpg"
-    },
-    {
-      "id": "s-2136034185273848231",
-      "category": "economy",
-      "title": {
-        "en": "Honda has approached Nissan on ties, including capital tie-up, NHK reports https://t.co/oLBwtCU3Lx",
-        "ar": "Honda has approached Nissan on ties, including capital tie-up, NHK reports https://t.co/oLBwtCU3Lx"
-      },
-      "summary": {
-        "en": "Honda has approached Nissan on ties, including capital tie-up, NHK reports https://t.co/oLBwtCU3Lx",
-        "ar": "Honda has approached Nissan on ties, including capital tie-up, NHK reports https://t.co/oLBwtCU3Lx"
-      },
-      "source": {
-        "name": "@Reuters",
-        "url": "https://x.com/Reuters/status/2136034185273848231"
-      },
-      "publishedAt": "2026-12-24T09:40:10.000Z",
-      "author": "@Reuters",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "Honda has approached Nissan on ties, including capital tie-up, NHK reports https://t.co/oLBwtCU3Lx"
-        ],
-        "ar": [
-          "Honda has approached Nissan on ties, including capital tie-up, NHK reports https://t.co/oLBwtCU3Lx"
-        ]
-      }
-    },
-    {
-      "id": "s-2136034066604372087",
-      "category": "economy",
-      "title": {
-        "en": "منح البنك المركزي السعودي \"ساما\" البنوك العاملة في المملكة مرونة أكبر في طرح منتجاتها وخدماتها الجديدة، بإلغاء مهل الإشعار المسبق، وحصر الحالات التي تستوجب الحصول على عدم ممانعته الكتابية في 3 حالات.\n\nوبحسب إطار حوكمة المنتجات والخدمات البنكية المحدث، الذي اطلعت عليه أرقام، شدد البنك المركزي في المقابل متطلبات الرقابة الداخلية على المنتجات، وألزم البنوك بربط مكافآت المسؤولين عنها بمدى الالتزام بمتطلبات حوكمتها.\n\nلمزيد من التفاصيل: https://t.co/co5dioSxRj",
-        "ar": "منح البنك المركزي السعودي \"ساما\" البنوك العاملة في المملكة مرونة أكبر في طرح منتجاتها وخدماتها الجديدة، بإلغاء مهل الإشعار المسبق، وحصر الحالات التي تستوجب الحصول على عدم ممانعته الكتابية في 3 حالات.\n\nوبحسب إطار حوكمة المنتجات والخدمات البنكية المحدث، الذي اطلعت عليه أرقام، شدد البنك المركزي في المقابل متطلبات الرقابة الداخلية على المنتجات، وألزم البنوك بربط مكافآت المسؤولين عنها بمدى الالتزام بمتطلبات حوكمتها.\n\nلمزيد من التفاصيل: https://t.co/co5dioSxRj"
-      },
-      "summary": {
-        "en": "منح البنك المركزي السعودي \"ساما\" البنوك العاملة في المملكة مرونة أكبر في طرح منتجاتها وخدماتها الجديدة، بإلغاء مهل الإشعار المسبق، وحصر الحالات التي تستوجب الحصول على عدم ممانعته الكتابية في 3 حالات.\n\nوبحسب إطار حوكمة المنتجات والخدمات البنكية المحدث، الذي اطلعت عليه أرقام، شدد البنك المركزي في المقابل متطلبات الرقابة الداخلية على المنتجات، وألزم البنوك بربط مكافآت المسؤولين عنها بمدى الالتزام بمتطلبات حوكمتها.\n\nلمزيد من التفاصيل: https://t.co/co5dioSxRj",
-        "ar": "منح البنك المركزي السعودي \"ساما\" البنوك العاملة في المملكة مرونة أكبر في طرح منتجاتها وخدماتها الجديدة، بإلغاء مهل الإشعار المسبق، وحصر الحالات التي تستوجب الحصول على عدم ممانعته الكتابية في 3 حالات.\n\nوبحسب إطار حوكمة المنتجات والخدمات البنكية المحدث، الذي اطلعت عليه أرقام، شدد البنك المركزي في المقابل متطلبات الرقابة الداخلية على المنتجات، وألزم البنوك بربط مكافآت المسؤولين عنها بمدى الالتزام بمتطلبات حوكمتها.\n\nلمزيد من التفاصيل: https://t.co/co5dioSxRj"
-      },
-      "source": {
-        "name": "@Argaam",
-        "url": "https://x.com/Argaam/status/2136034066604372087"
-      },
-      "publishedAt": "2026-12-24T09:39:41.000Z",
-      "author": "@Argaam",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "منح البنك المركزي السعودي \"ساما\" البنوك العاملة في المملكة مرونة أكبر في طرح منتجاتها وخدماتها الجديدة، بإلغاء مهل الإشعار المسبق، وحصر الحالات التي تستوجب الحصول على عدم ممانعته الكتابية في 3 حالات.\n\nوبحسب إطار حوكمة المنتجات والخدمات البنكية المحدث، الذي اطلعت عليه أرقام، شدد البنك المركزي في المقابل متطلبات الرقابة الداخلية على المنتجات، وألزم البنوك بربط مكافآت المسؤولين عنها بمدى الالتزام بمتطلبات حوكمتها.\n\nلمزيد من التفاصيل: https://t.co/co5dioSxRj"
-        ],
-        "ar": [
-          "منح البنك المركزي السعودي \"ساما\" البنوك العاملة في المملكة مرونة أكبر في طرح منتجاتها وخدماتها الجديدة، بإلغاء مهل الإشعار المسبق، وحصر الحالات التي تستوجب الحصول على عدم ممانعته الكتابية في 3 حالات.\n\nوبحسب إطار حوكمة المنتجات والخدمات البنكية المحدث، الذي اطلعت عليه أرقام، شدد البنك المركزي في المقابل متطلبات الرقابة الداخلية على المنتجات، وألزم البنوك بربط مكافآت المسؤولين عنها بمدى الالتزام بمتطلبات حوكمتها.\n\nلمزيد من التفاصيل: https://t.co/co5dioSxRj"
-        ]
-      },
-      "image": "https://pbs.twimg.com/media/HaS3qf-XUAADPm_.jpg"
-    },
-    {
-      "id": "s-2136033354474463429",
-      "category": "saudi",
-      "title": {
-        "en": "3 حالات يحق فيها للمؤجر إلغاء التجديد التلقائي لعقد الإيجار في مدينة الرياض:\n\n• تخلف أو تأخر المستأجر عن السداد.\n\n• وجود مشاكل هيكلية تهدد سلامة العقار أو السكان.\n\n• رغبة المؤجر في استخدام العقار شخصيًا أو لأحد أقاربه من الدرجة الأولى.\n\nعلى أن يتم الإلغاء قبل 60 يومًا من انتهاء العقد.\n\n(إيجار)",
-        "ar": "3 حالات يحق فيها للمؤجر إلغاء التجديد التلقائي لعقد الإيجار في مدينة الرياض:\n\n• تخلف أو تأخر المستأجر عن السداد.\n\n• وجود مشاكل هيكلية تهدد سلامة العقار أو السكان.\n\n• رغبة المؤجر في استخدام العقار شخصيًا أو لأحد أقاربه من الدرجة الأولى.\n\nعلى أن يتم الإلغاء قبل 60 يومًا من انتهاء العقد.\n\n(إيجار)"
-      },
-      "summary": {
-        "en": "3 حالات يحق فيها للمؤجر إلغاء التجديد التلقائي لعقد الإيجار في مدينة الرياض:\n\n• تخلف أو تأخر المستأجر عن السداد.\n\n• وجود مشاكل هيكلية تهدد سلامة العقار أو السكان.\n\n• رغبة المؤجر في استخدام العقار شخصيًا أو لأحد أقاربه من الدرجة الأولى.\n\nعلى أن يتم الإلغاء قبل 60 يومًا من انتهاء العقد.\n\n(إيجار)",
-        "ar": "3 حالات يحق فيها للمؤجر إلغاء التجديد التلقائي لعقد الإيجار في مدينة الرياض:\n\n• تخلف أو تأخر المستأجر عن السداد.\n\n• وجود مشاكل هيكلية تهدد سلامة العقار أو السكان.\n\n• رغبة المؤجر في استخدام العقار شخصيًا أو لأحد أقاربه من الدرجة الأولى.\n\nعلى أن يتم الإلغاء قبل 60 يومًا من انتهاء العقد.\n\n(إيجار)"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2136033354474463429"
-      },
-      "publishedAt": "2026-12-24T09:36:51.000Z",
-      "author": "@SaudiNews50",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "3 حالات يحق فيها للمؤجر إلغاء التجديد التلقائي لعقد الإيجار في مدينة الرياض:\n\n• تخلف أو تأخر المستأجر عن السداد.\n\n• وجود مشاكل هيكلية تهدد سلامة العقار أو السكان.\n\n• رغبة المؤجر في استخدام العقار شخصيًا أو لأحد أقاربه من الدرجة الأولى.\n\nعلى أن يتم الإلغاء قبل 60 يومًا من انتهاء العقد.\n\n(إيجار)"
-        ],
-        "ar": [
-          "3 حالات يحق فيها للمؤجر إلغاء التجديد التلقائي لعقد الإيجار في مدينة الرياض:\n\n• تخلف أو تأخر المستأجر عن السداد.\n\n• وجود مشاكل هيكلية تهدد سلامة العقار أو السكان.\n\n• رغبة المؤجر في استخدام العقار شخصيًا أو لأحد أقاربه من الدرجة الأولى.\n\nعلى أن يتم الإلغاء قبل 60 يومًا من انتهاء العقد.\n\n(إيجار)"
-        ]
-      }
-    },
-    {
-      "id": "s-2136033153366085654",
-      "category": "tech",
-      "title": {
-        "en": "France’s interior ministry said its mobile phone management system was targeted by a cyberattack https://t.co/RBXcfmHFh3",
-        "ar": "France’s interior ministry said its mobile phone management system was targeted by a cyberattack https://t.co/RBXcfmHFh3"
-      },
-      "summary": {
-        "en": "France’s interior ministry said its mobile phone management system was targeted by a cyberattack https://t.co/RBXcfmHFh3",
-        "ar": "France’s interior ministry said its mobile phone management system was targeted by a cyberattack https://t.co/RBXcfmHFh3"
-      },
-      "source": {
-        "name": "@business",
-        "url": "https://x.com/business/status/2136033153366085654"
-      },
-      "publishedAt": "2026-12-24T09:36:03.000Z",
-      "author": "@business",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "France’s interior ministry said its mobile phone management system was targeted by a cyberattack https://t.co/RBXcfmHFh3"
-        ],
-        "ar": [
-          "France’s interior ministry said its mobile phone management system was targeted by a cyberattack https://t.co/RBXcfmHFh3"
-        ]
-      }
-    },
-    {
-      "id": "s-2136031629520826626",
-      "category": "gold",
-      "title": {
-        "en": "هل يتعافى الذهب رغم أنه يتجه نحو تحقيق أضعف آداء له منذ 2013؟ https://t.co/zKZL1NkNs5",
-        "ar": "هل يتعافى الذهب رغم أنه يتجه نحو تحقيق أضعف آداء له منذ 2013؟ https://t.co/zKZL1NkNs5"
-      },
-      "summary": {
-        "en": "هل يتعافى الذهب رغم أنه يتجه نحو تحقيق أضعف آداء له منذ 2013؟ https://t.co/zKZL1NkNs5",
-        "ar": "هل يتعافى الذهب رغم أنه يتجه نحو تحقيق أضعف آداء له منذ 2013؟ https://t.co/zKZL1NkNs5"
-      },
-      "source": {
-        "name": "@CNBCArabia",
-        "url": "https://x.com/CNBCArabia/status/2136031629520826626"
-      },
-      "publishedAt": "2026-12-24T09:30:00.000Z",
-      "author": "@CNBCArabia",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "هل يتعافى الذهب رغم أنه يتجه نحو تحقيق أضعف آداء له منذ 2013؟ https://t.co/zKZL1NkNs5"
-        ],
-        "ar": [
-          "هل يتعافى الذهب رغم أنه يتجه نحو تحقيق أضعف آداء له منذ 2013؟ https://t.co/zKZL1NkNs5"
-        ]
-      },
-      "image": "https://pbs.twimg.com/media/HaS45UcXMAAjytF.jpg"
-    },
-    {
-      "id": "s-2136031429117239541",
-      "category": "saudi",
-      "title": {
-        "en": "المراكز الصحية في تجمع الأحساء الصحي وحفر الباطن الصحي تبدأ اعتبارا  من الأول من يناير العمل في يوم السبت من كل أسبوع ومن المتوقع أن يشمل القرار جميع التجمعات الصحية. https://t.co/gAZXiKw5JK",
-        "ar": "المراكز الصحية في تجمع الأحساء الصحي وحفر الباطن الصحي تبدأ اعتبارا  من الأول من يناير العمل في يوم السبت من كل أسبوع ومن المتوقع أن يشمل القرار جميع التجمعات الصحية. https://t.co/gAZXiKw5JK"
-      },
-      "summary": {
-        "en": "المراكز الصحية في تجمع الأحساء الصحي وحفر الباطن الصحي تبدأ اعتبارا  من الأول من يناير العمل في يوم السبت من كل أسبوع ومن المتوقع أن يشمل القرار جميع التجمعات الصحية. https://t.co/gAZXiKw5JK",
-        "ar": "المراكز الصحية في تجمع الأحساء الصحي وحفر الباطن الصحي تبدأ اعتبارا  من الأول من يناير العمل في يوم السبت من كل أسبوع ومن المتوقع أن يشمل القرار جميع التجمعات الصحية. https://t.co/gAZXiKw5JK"
-      },
-      "source": {
-        "name": "@AbtTrend",
-        "url": "https://x.com/AbtTrend/status/2136031429117239541"
-      },
-      "publishedAt": "2026-12-24T09:29:12.000Z",
-      "author": "@AbtTrend",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "المراكز الصحية في تجمع الأحساء الصحي وحفر الباطن الصحي تبدأ اعتبارا  من الأول من يناير العمل في يوم السبت من كل أسبوع ومن المتوقع أن يشمل القرار جميع التجمعات الصحية. https://t.co/gAZXiKw5JK"
-        ],
-        "ar": [
-          "المراكز الصحية في تجمع الأحساء الصحي وحفر الباطن الصحي تبدأ اعتبارا  من الأول من يناير العمل في يوم السبت من كل أسبوع ومن المتوقع أن يشمل القرار جميع التجمعات الصحية. https://t.co/gAZXiKw5JK"
-        ]
-      },
-      "image": "https://pbs.twimg.com/media/HaS1QmKWwAArFzd.jpg"
-    },
-    {
-      "id": "s-2136030976178282550",
-      "category": "politics",
-      "title": {
-        "en": "الجيش السوداني يتوعد بالرد على استهداف أراضيه من إثيوبيا:\n\n• إطلاق مسيرتين و7 صواريخ من الأراضي الإثيوبية باتجاه السودان.\n\n• استهداف أراضينا يمثل عدوانًا على سيادتنا.\n\n• نحتفظ بحق اتخاذ كافة الوسائل لحماية أمننا وسيادتنا.",
-        "ar": "الجيش السوداني يتوعد بالرد على استهداف أراضيه من إثيوبيا:\n\n• إطلاق مسيرتين و7 صواريخ من الأراضي الإثيوبية باتجاه السودان.\n\n• استهداف أراضينا يمثل عدوانًا على سيادتنا.\n\n• نحتفظ بحق اتخاذ كافة الوسائل لحماية أمننا وسيادتنا."
-      },
-      "summary": {
-        "en": "الجيش السوداني يتوعد بالرد على استهداف أراضيه من إثيوبيا:\n\n• إطلاق مسيرتين و7 صواريخ من الأراضي الإثيوبية باتجاه السودان.\n\n• استهداف أراضينا يمثل عدوانًا على سيادتنا.\n\n• نحتفظ بحق اتخاذ كافة الوسائل لحماية أمننا وسيادتنا.",
-        "ar": "الجيش السوداني يتوعد بالرد على استهداف أراضيه من إثيوبيا:\n\n• إطلاق مسيرتين و7 صواريخ من الأراضي الإثيوبية باتجاه السودان.\n\n• استهداف أراضينا يمثل عدوانًا على سيادتنا.\n\n• نحتفظ بحق اتخاذ كافة الوسائل لحماية أمننا وسيادتنا."
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2136030976178282550"
-      },
-      "publishedAt": "2026-12-24T09:27:24.000Z",
-      "author": "@SaudiNews50",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "الجيش السوداني يتوعد بالرد على استهداف أراضيه من إثيوبيا:\n\n• إطلاق مسيرتين و7 صواريخ من الأراضي الإثيوبية باتجاه السودان.\n\n• استهداف أراضينا يمثل عدوانًا على سيادتنا.\n\n• نحتفظ بحق اتخاذ كافة الوسائل لحماية أمننا وسيادتنا."
-        ],
-        "ar": [
-          "الجيش السوداني يتوعد بالرد على استهداف أراضيه من إثيوبيا:\n\n• إطلاق مسيرتين و7 صواريخ من الأراضي الإثيوبية باتجاه السودان.\n\n• استهداف أراضينا يمثل عدوانًا على سيادتنا.\n\n• نحتفظ بحق اتخاذ كافة الوسائل لحماية أمننا وسيادتنا."
-        ]
-      }
-    },
-    {
-      "id": "s-2136029666368774416",
-      "category": "saudi",
-      "title": {
-        "en": "أرقام تعكس جهود تنمية الحياة الفطرية.. \n\n69 ولادة جديدة وإطلاق 90 غزال ريم في محمية الإمام تركي بن عبدالله الملكية.\n\n- https://t.co/APfwtsAbST",
-        "ar": "أرقام تعكس جهود تنمية الحياة الفطرية.. \n\n69 ولادة جديدة وإطلاق 90 غزال ريم في محمية الإمام تركي بن عبدالله الملكية.\n\n- https://t.co/APfwtsAbST"
-      },
-      "summary": {
-        "en": "أرقام تعكس جهود تنمية الحياة الفطرية.. \n\n69 ولادة جديدة وإطلاق 90 غزال ريم في محمية الإمام تركي بن عبدالله الملكية.\n\n- https://t.co/APfwtsAbST",
-        "ar": "أرقام تعكس جهود تنمية الحياة الفطرية.. \n\n69 ولادة جديدة وإطلاق 90 غزال ريم في محمية الإمام تركي بن عبدالله الملكية.\n\n- https://t.co/APfwtsAbST"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2136029666368774416"
-      },
-      "publishedAt": "2026-12-24T09:22:12.000Z",
-      "author": "@SaudiNews50",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "أرقام تعكس جهود تنمية الحياة الفطرية.. \n\n69 ولادة جديدة وإطلاق 90 غزال ريم في محمية الإمام تركي بن عبدالله الملكية.\n\n- https://t.co/APfwtsAbST"
-        ],
-        "ar": [
-          "أرقام تعكس جهود تنمية الحياة الفطرية.. \n\n69 ولادة جديدة وإطلاق 90 غزال ريم في محمية الإمام تركي بن عبدالله الملكية.\n\n- https://t.co/APfwtsAbST"
-        ]
-      },
-      "image": "https://pbs.twimg.com/media/HaSzpvTXYAAv5gU.jpg"
-    },
-    {
-      "id": "s-2136029175706525740",
-      "category": "tech",
-      "title": {
-        "en": "هواوي مسكت خط مع الشاشات العريضة \n\nستكشف الشركة عن هاتف HAUWEI nova 17 View يوم 5 يناير القادم. https://t.co/GonMwDJBnZ",
-        "ar": "هواوي مسكت خط مع الشاشات العريضة \n\nستكشف الشركة عن هاتف HAUWEI nova 17 View يوم 5 يناير القادم. https://t.co/GonMwDJBnZ"
-      },
-      "summary": {
-        "en": "هواوي مسكت خط مع الشاشات العريضة \n\nستكشف الشركة عن هاتف HAUWEI nova 17 View يوم 5 يناير القادم. https://t.co/GonMwDJBnZ",
-        "ar": "هواوي مسكت خط مع الشاشات العريضة \n\nستكشف الشركة عن هاتف HAUWEI nova 17 View يوم 5 يناير القادم. https://t.co/GonMwDJBnZ"
-      },
-      "source": {
-        "name": "@SaudiAndroid",
-        "url": "https://x.com/SaudiAndroid/status/2136029175706525740"
-      },
-      "publishedAt": "2026-12-24T09:20:15.000Z",
-      "author": "@SaudiAndroid",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "هواوي مسكت خط مع الشاشات العريضة \n\nستكشف الشركة عن هاتف HAUWEI nova 17 View يوم 5 يناير القادم. https://t.co/GonMwDJBnZ"
-        ],
-        "ar": [
-          "هواوي مسكت خط مع الشاشات العريضة \n\nستكشف الشركة عن هاتف HAUWEI nova 17 View يوم 5 يناير القادم. https://t.co/GonMwDJBnZ"
-        ]
-      },
-      "image": "https://pbs.twimg.com/media/HaSzKcPXgAAUHjK.jpg"
-    },
-    {
-      "id": "s-2136029153048838355",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\nعااااااااااااااااااااااااااااااااااااااااااجل — فلوريان بلاتينبيرغ :\n\nأوليسي سينتهي به المطاف لاعباً في ريال مدريد\n\nهذا الأمر مؤكد ولكن متى 2027 او 2028 فقط؟\n\n🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯\n🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 https://t.co/qgq4NeE9X6",
-        "ar": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\nعااااااااااااااااااااااااااااااااااااااااااجل — فلوريان بلاتينبيرغ :\n\nأوليسي سينتهي به المطاف لاعباً في ريال مدريد\n\nهذا الأمر مؤكد ولكن متى 2027 او 2028 فقط؟\n\n🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯\n🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 https://t.co/qgq4NeE9X6"
-      },
-      "summary": {
-        "en": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\nعااااااااااااااااااااااااااااااااااااااااااجل — فلوريان بلاتينبيرغ :\n\nأوليسي سينتهي به المطاف لاعباً في ريال مدريد\n\nهذا الأمر مؤكد ولكن متى 2027 او 2028 فقط؟\n\n🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯\n🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 https://t.co/qgq4NeE9X6",
-        "ar": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\nعااااااااااااااااااااااااااااااااااااااااااجل — فلوريان بلاتينبيرغ :\n\nأوليسي سينتهي به المطاف لاعباً في ريال مدريد\n\nهذا الأمر مؤكد ولكن متى 2027 او 2028 فقط؟\n\n🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯\n🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 https://t.co/qgq4NeE9X6"
-      },
-      "source": {
-        "name": "@1SMi_",
-        "url": "https://x.com/1SMi_/status/2136029153048838355"
-      },
-      "publishedAt": "2026-12-24T09:20:10.000Z",
-      "author": "@1SMi_",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\nعااااااااااااااااااااااااااااااااااااااااااجل — فلوريان بلاتينبيرغ :\n\nأوليسي سينتهي به المطاف لاعباً في ريال مدريد\n\nهذا الأمر مؤكد ولكن متى 2027 او 2028 فقط؟\n\n🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯\n🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 https://t.co/qgq4NeE9X6"
-        ],
-        "ar": [
-          "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\nعااااااااااااااااااااااااااااااااااااااااااجل — فلوريان بلاتينبيرغ :\n\nأوليسي سينتهي به المطاف لاعباً في ريال مدريد\n\nهذا الأمر مؤكد ولكن متى 2027 او 2028 فقط؟\n\n🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯🤯\n🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 https://t.co/qgq4NeE9X6"
-        ]
-      },
-      "image": "https://pbs.twimg.com/media/HaSzMKKbkAACQtF.jpg"
-    },
-    {
-      "id": "s-2136028750672261540",
-      "category": "ai",
-      "title": {
-        "en": "في تصريح لافت.. وجّه الرئيس التنفيذي لـOpenAI، سام ألتمان، دعوة عاجلة للحكومة الأميركية لإنشاء وكالة متخصصة تنظم أنظمة الذكاء الاصطناعي المتقدمة\n\nأبرز ما قاله 👇\n\n⚠️ نماذج الذكاء الاصطناعي باتت أذكى من البشر في جوانب مهمة، وهو تحول نوعي يستوجب انتباهاً حكومياً فورياً\n\n🛑 شركة OpenAI أبطأت وتيرة تحسين قدرات نماذجها بمبادرة ذاتية للتركيز على السلامة والأمن قبل المضي قدماً\n\n🏛️ يجب حماية البشر من الأضرار الكارثية المحتملة، وفي المقابل ضمان وصول التكنولوجيا وفوائدها للجميع\n\n🎯 يجب أن تركز حصرياً على عدد محدود من الشركات التي تطوّر الأنظمة الأكثر تقدماً والقوية\n\n🔍 يجب وضع حدود مشتركة لذكاء النماذج، مع صلاحية التفتيش المباشر على الشركات وتأمين مراكز البيانات\n\n🤝 تفضيل تشريع فيدرالي موحد على قوانين الولايات المتفرقة، على أن تقود الوكالة مستقبلاً وضع معايير عالمية للسلامة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد",
-        "ar": "في تصريح لافت.. وجّه الرئيس التنفيذي لـOpenAI، سام ألتمان، دعوة عاجلة للحكومة الأميركية لإنشاء وكالة متخصصة تنظم أنظمة الذكاء الاصطناعي المتقدمة\n\nأبرز ما قاله 👇\n\n⚠️ نماذج الذكاء الاصطناعي باتت أذكى من البشر في جوانب مهمة، وهو تحول نوعي يستوجب انتباهاً حكومياً فورياً\n\n🛑 شركة OpenAI أبطأت وتيرة تحسين قدرات نماذجها بمبادرة ذاتية للتركيز على السلامة والأمن قبل المضي قدماً\n\n🏛️ يجب حماية البشر من الأضرار الكارثية المحتملة، وفي المقابل ضمان وصول التكنولوجيا وفوائدها للجميع\n\n🎯 يجب أن تركز حصرياً على عدد محدود من الشركات التي تطوّر الأنظمة الأكثر تقدماً والقوية\n\n🔍 يجب وضع حدود مشتركة لذكاء النماذج، مع صلاحية التفتيش المباشر على الشركات وتأمين مراكز البيانات\n\n🤝 تفضيل تشريع فيدرالي موحد على قوانين الولايات المتفرقة، على أن تقود الوكالة مستقبلاً وضع معايير عالمية للسلامة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
-      },
-      "summary": {
-        "en": "في تصريح لافت.. وجّه الرئيس التنفيذي لـOpenAI، سام ألتمان، دعوة عاجلة للحكومة الأميركية لإنشاء وكالة متخصصة تنظم أنظمة الذكاء الاصطناعي المتقدمة\n\nأبرز ما قاله 👇\n\n⚠️ نماذج الذكاء الاصطناعي باتت أذكى من البشر في جوانب مهمة، وهو تحول نوعي يستوجب انتباهاً حكومياً فورياً\n\n🛑 شركة OpenAI أبطأت وتيرة تحسين قدرات نماذجها بمبادرة ذاتية للتركيز على السلامة والأمن قبل المضي قدماً\n\n🏛️ يجب حماية البشر من الأضرار الكارثية المحتملة، وفي المقابل ضمان وصول التكنولوجيا وفوائدها للجميع\n\n🎯 يجب أن تركز حصرياً على عدد محدود من الشركات التي تطوّر الأنظمة الأكثر تقدماً والقوية\n\n🔍 يجب وضع حدود مشتركة لذكاء النماذج، مع صلاحية التفتيش المباشر على الشركات وتأمين مراكز البيانات\n\n🤝 تفضيل تشريع فيدرالي موحد على قوانين الولايات المتفرقة، على أن تقود الوكالة مستقبلاً وضع معايير عالمية للسلامة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد",
-        "ar": "في تصريح لافت.. وجّه الرئيس التنفيذي لـOpenAI، سام ألتمان، دعوة عاجلة للحكومة الأميركية لإنشاء وكالة متخصصة تنظم أنظمة الذكاء الاصطناعي المتقدمة\n\nأبرز ما قاله 👇\n\n⚠️ نماذج الذكاء الاصطناعي باتت أذكى من البشر في جوانب مهمة، وهو تحول نوعي يستوجب انتباهاً حكومياً فورياً\n\n🛑 شركة OpenAI أبطأت وتيرة تحسين قدرات نماذجها بمبادرة ذاتية للتركيز على السلامة والأمن قبل المضي قدماً\n\n🏛️ يجب حماية البشر من الأضرار الكارثية المحتملة، وفي المقابل ضمان وصول التكنولوجيا وفوائدها للجميع\n\n🎯 يجب أن تركز حصرياً على عدد محدود من الشركات التي تطوّر الأنظمة الأكثر تقدماً والقوية\n\n🔍 يجب وضع حدود مشتركة لذكاء النماذج، مع صلاحية التفتيش المباشر على الشركات وتأمين مراكز البيانات\n\n🤝 تفضيل تشريع فيدرالي موحد على قوانين الولايات المتفرقة، على أن تقود الوكالة مستقبلاً وضع معايير عالمية للسلامة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
-      },
-      "source": {
-        "name": "@AsharqBusiness",
-        "url": "https://x.com/AsharqBusiness/status/2136028750672261540"
-      },
-      "publishedAt": "2026-12-24T09:18:34.000Z",
-      "author": "@AsharqBusiness",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "في تصريح لافت.. وجّه الرئيس التنفيذي لـOpenAI، سام ألتمان، دعوة عاجلة للحكومة الأميركية لإنشاء وكالة متخصصة تنظم أنظمة الذكاء الاصطناعي المتقدمة\n\nأبرز ما قاله 👇\n\n⚠️ نماذج الذكاء الاصطناعي باتت أذكى من البشر في جوانب مهمة، وهو تحول نوعي يستوجب انتباهاً حكومياً فورياً\n\n🛑 شركة OpenAI أبطأت وتيرة تحسين قدرات نماذجها بمبادرة ذاتية للتركيز على السلامة والأمن قبل المضي قدماً\n\n🏛️ يجب حماية البشر من الأضرار الكارثية المحتملة، وفي المقابل ضمان وصول التكنولوجيا وفوائدها للجميع\n\n🎯 يجب أن تركز حصرياً على عدد محدود من الشركات التي تطوّر الأنظمة الأكثر تقدماً والقوية\n\n🔍 يجب وضع حدود مشتركة لذكاء النماذج، مع صلاحية التفتيش المباشر على الشركات وتأمين مراكز البيانات\n\n🤝 تفضيل تشريع فيدرالي موحد على قوانين الولايات المتفرقة، على أن تقود الوكالة مستقبلاً وضع معايير عالمية للسلامة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
-        ],
-        "ar": [
-          "في تصريح لافت.. وجّه الرئيس التنفيذي لـOpenAI، سام ألتمان، دعوة عاجلة للحكومة الأميركية لإنشاء وكالة متخصصة تنظم أنظمة الذكاء الاصطناعي المتقدمة\n\nأبرز ما قاله 👇\n\n⚠️ نماذج الذكاء الاصطناعي باتت أذكى من البشر في جوانب مهمة، وهو تحول نوعي يستوجب انتباهاً حكومياً فورياً\n\n🛑 شركة OpenAI أبطأت وتيرة تحسين قدرات نماذجها بمبادرة ذاتية للتركيز على السلامة والأمن قبل المضي قدماً\n\n🏛️ يجب حماية البشر من الأضرار الكارثية المحتملة، وفي المقابل ضمان وصول التكنولوجيا وفوائدها للجميع\n\n🎯 يجب أن تركز حصرياً على عدد محدود من الشركات التي تطوّر الأنظمة الأكثر تقدماً والقوية\n\n🔍 يجب وضع حدود مشتركة لذكاء النماذج، مع صلاحية التفتيش المباشر على الشركات وتأمين مراكز البيانات\n\n🤝 تفضيل تشريع فيدرالي موحد على قوانين الولايات المتفرقة، على أن تقود الوكالة مستقبلاً وضع معايير عالمية للسلامة\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
-        ]
-      },
-      "image": "https://pbs.twimg.com/media/HaSy1BUXgAEDFPh.jpg"
-    },
-    {
-      "id": "s-2136025966669349026",
-      "category": "economy",
-      "title": {
-        "en": "أعلى مستوى له في 7 أشهر..\n\nفائض الميزان التجاري السعودي يسجل خلال أكتوبر الماضي 55.5 مليار ريال.\n\n- https://t.co/P8o3aoVofd",
-        "ar": "أعلى مستوى له في 7 أشهر..\n\nفائض الميزان التجاري السعودي يسجل خلال أكتوبر الماضي 55.5 مليار ريال.\n\n- https://t.co/P8o3aoVofd"
-      },
-      "summary": {
-        "en": "أعلى مستوى له في 7 أشهر..\n\nفائض الميزان التجاري السعودي يسجل خلال أكتوبر الماضي 55.5 مليار ريال.\n\n- https://t.co/P8o3aoVofd",
-        "ar": "أعلى مستوى له في 7 أشهر..\n\nفائض الميزان التجاري السعودي يسجل خلال أكتوبر الماضي 55.5 مليار ريال.\n\n- https://t.co/P8o3aoVofd"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2136025966669349026"
-      },
-      "publishedAt": "2026-12-24T09:07:30.000Z",
-      "author": "@SaudiNews50",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "أعلى مستوى له في 7 أشهر..\n\nفائض الميزان التجاري السعودي يسجل خلال أكتوبر الماضي 55.5 مليار ريال.\n\n- https://t.co/P8o3aoVofd"
-        ],
-        "ar": [
-          "أعلى مستوى له في 7 أشهر..\n\nفائض الميزان التجاري السعودي يسجل خلال أكتوبر الماضي 55.5 مليار ريال.\n\n- https://t.co/P8o3aoVofd"
-        ]
-      },
-      "image": "https://pbs.twimg.com/media/HaSwSjsXQAAcqWJ.jpg"
-    },
-    {
-      "id": "s-2136017511262961830",
-      "category": "politics",
-      "title": {
-        "en": "إصابة ناقلة نفط بمقذوف مجهول أثناء رسوها بمحيط شناص في عُمان.",
-        "ar": "إصابة ناقلة نفط بمقذوف مجهول أثناء رسوها بمحيط شناص في عُمان."
-      },
-      "summary": {
-        "en": "إصابة ناقلة نفط بمقذوف مجهول أثناء رسوها بمحيط شناص في عُمان.",
-        "ar": "إصابة ناقلة نفط بمقذوف مجهول أثناء رسوها بمحيط شناص في عُمان."
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2136017511262961830"
-      },
-      "publishedAt": "2026-12-24T08:33:54.000Z",
-      "author": "@SaudiNews50",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "إصابة ناقلة نفط بمقذوف مجهول أثناء رسوها بمحيط شناص في عُمان."
-        ],
-        "ar": [
-          "إصابة ناقلة نفط بمقذوف مجهول أثناء رسوها بمحيط شناص في عُمان."
-        ]
-      }
-    },
-    {
-      "id": "s-2136009482329055600",
-      "category": "sports",
-      "title": {
-        "en": "🚨🇨🇴 Sporting have rejected a proposal from Everton for Colombian striker Luis Suarez.\n\n€45m bid turned down as Sporting do not plan an exit in January, as Record reported. https://t.co/di1tAn5B07",
-        "ar": "🚨🇨🇴 Sporting have rejected a proposal from Everton for Colombian striker Luis Suarez.\n\n€45m bid turned down as Sporting do not plan an exit in January, as Record reported. https://t.co/di1tAn5B07"
-      },
-      "summary": {
-        "en": "🚨🇨🇴 Sporting have rejected a proposal from Everton for Colombian striker Luis Suarez.\n\n€45m bid turned down as Sporting do not plan an exit in January, as Record reported. https://t.co/di1tAn5B07",
-        "ar": "🚨🇨🇴 Sporting have rejected a proposal from Everton for Colombian striker Luis Suarez.\n\n€45m bid turned down as Sporting do not plan an exit in January, as Record reported. https://t.co/di1tAn5B07"
-      },
-      "source": {
-        "name": "@FabrizioRomano",
-        "url": "https://x.com/FabrizioRomano/status/2136009482329055600"
-      },
-      "publishedAt": "2026-12-24T08:02:00.000Z",
-      "author": "@FabrizioRomano",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "🚨🇨🇴 Sporting have rejected a proposal from Everton for Colombian striker Luis Suarez.\n\n€45m bid turned down as Sporting do not plan an exit in January, as Record reported. https://t.co/di1tAn5B07"
-        ],
-        "ar": [
-          "🚨🇨🇴 Sporting have rejected a proposal from Everton for Colombian striker Luis Suarez.\n\n€45m bid turned down as Sporting do not plan an exit in January, as Record reported. https://t.co/di1tAn5B07"
-        ]
-      },
-      "image": "https://pbs.twimg.com/media/HaQmxeHXsAARxsG.jpg"
-    },
-    {
-      "id": "s-2136007965496987766",
-      "category": "tech",
-      "title": {
-        "en": "Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level (Abigail Tobias / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level (Abigail Tobias / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "summary": {
-        "en": "Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level (Abigail Tobias / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level (Abigail Tobias / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "source": {
-        "name": "@Techmeme",
-        "url": "https://x.com/Techmeme/status/2136007965496987766"
-      },
-      "publishedAt": "2026-12-24T07:55:58.000Z",
-      "author": "@Techmeme",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level (Abigail Tobias / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ],
-        "ar": [
-          "Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level (Abigail Tobias / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ]
-      }
-    },
-    {
-      "id": "s-2136000444556317119",
-      "category": "ai",
-      "title": {
-        "en": "Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks (Microsoft Security Blog)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks (Microsoft Security Blog)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "summary": {
-        "en": "Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks (Microsoft Security Blog)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks (Microsoft Security Blog)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "source": {
-        "name": "@Techmeme",
-        "url": "https://x.com/Techmeme/status/2136000444556317119"
-      },
-      "publishedAt": "2026-12-24T07:26:05.000Z",
-      "author": "@Techmeme",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks (Microsoft Security Blog)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ],
-        "ar": [
-          "Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks (Microsoft Security Blog)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ]
-      }
-    },
-    {
-      "id": "s-2135999146654146610",
-      "category": "ai",
-      "title": {
-        "en": "A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues \"proved in Lean\" labels mask major gaps (Symbolic Software)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues \"proved in Lean\" labels mask major gaps (Symbolic Software)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "summary": {
-        "en": "A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues \"proved in Lean\" labels mask major gaps (Symbolic Software)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues \"proved in Lean\" labels mask major gaps (Symbolic Software)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "source": {
-        "name": "@Techmeme",
-        "url": "https://x.com/Techmeme/status/2135999146654146610"
-      },
-      "publishedAt": "2026-12-24T07:20:56.000Z",
-      "author": "@Techmeme",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues \"proved in Lean\" labels mask major gaps (Symbolic Software)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ],
-        "ar": [
-          "A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues \"proved in Lean\" labels mask major gaps (Symbolic Software)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ]
-      }
-    },
-    {
-      "id": "s-2135995365111496851",
-      "category": "tech",
-      "title": {
-        "en": "New US export controls further dim Nvidia's China outlook; China and HK sales fell to 8% of revenue in the first three quarters of FY2026, from 19.2% in FY2025 (@cheng_leng_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "New US export controls further dim Nvidia's China outlook; China and HK sales fell to 8% of revenue in the first three quarters of FY2026, from 19.2% in FY2025 (@cheng_leng_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "summary": {
-        "en": "New US export controls further dim Nvidia's China outlook; China and HK sales fell to 8% of revenue in the first three quarters of FY2026, from 19.2% in FY2025 (@cheng_leng_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "New US export controls further dim Nvidia's China outlook; China and HK sales fell to 8% of revenue in the first three quarters of FY2026, from 19.2% in FY2025 (@cheng_leng_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "source": {
-        "name": "@Techmeme",
-        "url": "https://x.com/Techmeme/status/2135995365111496851"
-      },
-      "publishedAt": "2026-12-24T07:05:54.000Z",
-      "author": "@Techmeme",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "New US export controls further dim Nvidia's China outlook; China and HK sales fell to 8% of revenue in the first three quarters of FY2026, from 19.2% in FY2025 (@cheng_leng_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ],
-        "ar": [
-          "New US export controls further dim Nvidia's China outlook; China and HK sales fell to 8% of revenue in the first three quarters of FY2026, from 19.2% in FY2025 (@cheng_leng_ / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ]
-      }
-    },
-    {
-      "id": "s-2135982787505299738",
-      "category": "ai",
-      "title": {
-        "en": "OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards (@rachelmetz / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards (@rachelmetz / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "summary": {
-        "en": "OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards (@rachelmetz / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards (@rachelmetz / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "source": {
-        "name": "@Techmeme",
-        "url": "https://x.com/Techmeme/status/2135982787505299738"
-      },
-      "publishedAt": "2026-12-24T06:15:55.000Z",
-      "author": "@Techmeme",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards (@rachelmetz / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ],
-        "ar": [
-          "OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards (@rachelmetz / Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
-        ]
-      }
-    },
-    {
-      "id": "s-2135981044973109579",
-      "category": "sports",
-      "title": {
-        "en": "🚨 Real Madrid are not planning for Éder Militão exit in January — amid links with Man United. https://t.co/0nb8BAtDJ4",
-        "ar": "🚨 Real Madrid are not planning for Éder Militão exit in January — amid links with Man United. https://t.co/0nb8BAtDJ4"
-      },
-      "summary": {
-        "en": "🚨 Real Madrid are not planning for Éder Militão exit in January — amid links with Man United. https://t.co/0nb8BAtDJ4",
-        "ar": "🚨 Real Madrid are not planning for Éder Militão exit in January — amid links with Man United. https://t.co/0nb8BAtDJ4"
-      },
-      "source": {
-        "name": "@FabrizioRomano",
-        "url": "https://x.com/FabrizioRomano/status/2135981044973109579"
-      },
-      "publishedAt": "2026-12-24T06:09:00.000Z",
-      "author": "@FabrizioRomano",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "🚨 Real Madrid are not planning for Éder Militão exit in January — amid links with Man United. https://t.co/0nb8BAtDJ4"
-        ],
-        "ar": [
-          "🚨 Real Madrid are not planning for Éder Militão exit in January — amid links with Man United. https://t.co/0nb8BAtDJ4"
-        ]
-      },
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2135875538564628480/img/WHLPOhl5hgHucK2M.jpg",
-      "video": "https://video.twimg.com/amplify_video/2135875538564628480/vid/avc1/720x1280/QfR20yY1B4gd1DNC.mp4"
-    },
-    {
-      "id": "s-2135977570654924912",
-      "category": "economy",
-      "title": {
-        "en": "عاجل\n📌 صادرات النفط السعودية تقفز 49% في أكتوبر إلى أعلى مستوى في أكثر من 4 سنوات\n\n📍قفزت قيمة الصادرات البترولية السعودية بنسبة 48.9% على أساس سنوي في أكتوبر 2026، لتبلغ 104.4 مليار ريال، مسجلة أعلى مستوى منذ أغسطس 2022، بحسب بيانات أولية للهيئة العامة للإحصاء.\n\n📍دفعت القفزة في الصادرات النفطية إجمالي الصادرات السلعية للمملكة إلى الارتفاع بنسبة 28.9% على أساس سنوي، لتصل إلى 134.3 مليار ريال، وهو أعلى مستوى منذ يوليو 2022.\n\n🔴 تابعوا الشرق بلومبرغ للمزيد",
-        "ar": "عاجل\n📌 صادرات النفط السعودية تقفز 49% في أكتوبر إلى أعلى مستوى في أكثر من 4 سنوات\n\n📍قفزت قيمة الصادرات البترولية السعودية بنسبة 48.9% على أساس سنوي في أكتوبر 2026، لتبلغ 104.4 مليار ريال، مسجلة أعلى مستوى منذ أغسطس 2022، بحسب بيانات أولية للهيئة العامة للإحصاء.\n\n📍دفعت القفزة في الصادرات النفطية إجمالي الصادرات السلعية للمملكة إلى الارتفاع بنسبة 28.9% على أساس سنوي، لتصل إلى 134.3 مليار ريال، وهو أعلى مستوى منذ يوليو 2022.\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
-      },
-      "summary": {
-        "en": "عاجل\n📌 صادرات النفط السعودية تقفز 49% في أكتوبر إلى أعلى مستوى في أكثر من 4 سنوات\n\n📍قفزت قيمة الصادرات البترولية السعودية بنسبة 48.9% على أساس سنوي في أكتوبر 2026، لتبلغ 104.4 مليار ريال، مسجلة أعلى مستوى منذ أغسطس 2022، بحسب بيانات أولية للهيئة العامة للإحصاء.\n\n📍دفعت القفزة في الصادرات النفطية إجمالي الصادرات السلعية للمملكة إلى الارتفاع بنسبة 28.9% على أساس سنوي، لتصل إلى 134.3 مليار ريال، وهو أعلى مستوى منذ يوليو 2022.\n\n🔴 تابعوا الشرق بلومبرغ للمزيد",
-        "ar": "عاجل\n📌 صادرات النفط السعودية تقفز 49% في أكتوبر إلى أعلى مستوى في أكثر من 4 سنوات\n\n📍قفزت قيمة الصادرات البترولية السعودية بنسبة 48.9% على أساس سنوي في أكتوبر 2026، لتبلغ 104.4 مليار ريال، مسجلة أعلى مستوى منذ أغسطس 2022، بحسب بيانات أولية للهيئة العامة للإحصاء.\n\n📍دفعت القفزة في الصادرات النفطية إجمالي الصادرات السلعية للمملكة إلى الارتفاع بنسبة 28.9% على أساس سنوي، لتصل إلى 134.3 مليار ريال، وهو أعلى مستوى منذ يوليو 2022.\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
-      },
-      "source": {
-        "name": "@AsharqBusiness",
-        "url": "https://x.com/AsharqBusiness/status/2135977570654924912"
-      },
-      "publishedAt": "2026-12-24T05:55:12.000Z",
-      "author": "@AsharqBusiness",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": {
-        "en": [
-          "عاجل\n📌 صادرات النفط السعودية تقفز 49% في أكتوبر إلى أعلى مستوى في أكثر من 4 سنوات\n\n📍قفزت قيمة الصادرات البترولية السعودية بنسبة 48.9% على أساس سنوي في أكتوبر 2026، لتبلغ 104.4 مليار ريال، مسجلة أعلى مستوى منذ أغسطس 2022، بحسب بيانات أولية للهيئة العامة للإحصاء.\n\n📍دفعت القفزة في الصادرات النفطية إجمالي الصادرات السلعية للمملكة إلى الارتفاع بنسبة 28.9% على أساس سنوي، لتصل إلى 134.3 مليار ريال، وهو أعلى مستوى منذ يوليو 2022.\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
-        ],
-        "ar": [
-          "عاجل\n📌 صادرات النفط السعودية تقفز 49% في أكتوبر إلى أعلى مستوى في أكثر من 4 سنوات\n\n📍قفزت قيمة الصادرات البترولية السعودية بنسبة 48.9% على أساس سنوي في أكتوبر 2026، لتبلغ 104.4 مليار ريال، مسجلة أعلى مستوى منذ أغسطس 2022، بحسب بيانات أولية للهيئة العامة للإحصاء.\n\n📍دفعت القفزة في الصادرات النفطية إجمالي الصادرات السلعية للمملكة إلى الارتفاع بنسبة 28.9% على أساس سنوي، لتصل إلى 134.3 مليار ريال، وهو أعلى مستوى منذ يوليو 2022.\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
-        ]
-      },
-      "comments": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2135977504355561472/img/YuKo0NekuH4VfhcY.jpg",
-      "video": "https://video.twimg.com/amplify_video/2135977504355561472/vid/avc1/1280x720/pXbdG2X8cjFnB9te.mp4?tag=16"
     }
   ]
 }
