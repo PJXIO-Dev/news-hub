@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T16:00:00+03:00",
+  "lastUpdated": "2026-12-28T20:00:00+03:00",
   "alerts": [
     {
       "id": "alert-2137529219269689821",
@@ -192,25 +192,935 @@
         "ar": "عاجل | هيئة التجارة البحرية البريطانية: ناقلة استهدفت بمقذوف مجهول قبالة الجبيل بالسعودية أدى إلى اندلاع حريق"
       },
       "publishedAt": "2026-12-25T15:02:44.000Z"
-    },
-    {
-      "id": "alert-2136440592607391849",
-      "title": {
-        "en": "Vessel struck at Yemen's Ras Isa port, military sources say https://t.co/8o62peBH7k",
-        "ar": "Vessel struck at Yemen's Ras Isa port, military sources say https://t.co/8o62peBH7k"
-      },
-      "publishedAt": "2026-12-25T12:35:05.000Z"
-    },
-    {
-      "id": "alert-2136441167751397378",
-      "title": {
-        "en": "#عاجل..\n\nالقوات اليمنية:\n\n- الحوثيون أطلقوا 14 صاروخا باليستيا على المدنيين في تعز\n\n- تنفيذ 1257 عملية استهداف ضد الحوثيين ومقدراتهم\n\n- تحييد 987 قياديا وعنصرا حوثيا",
-        "ar": "#عاجل..\n\nالقوات اليمنية:\n\n- الحوثيون أطلقوا 14 صاروخا باليستيا على المدنيين في تعز\n\n- تنفيذ 1257 عملية استهداف ضد الحوثيين ومقدراتهم\n\n- تحييد 987 قياديا وعنصرا حوثيا"
-      },
-      "publishedAt": "2026-12-25T12:37:22.000Z"
     }
   ],
   "stories": [
+    {
+      "id": "s-2137591267173314645",
+      "category": "sports",
+      "title": {
+        "en": "🚨🇵🇹 OFFICIAL: Vitinha wins Best Midfielder at Globe Soccer Awards 2026. https://t.co/NCOsFLl1Os",
+        "ar": "🚨🇵🇹 OFFICIAL: Vitinha wins Best Midfielder at Globe Soccer Awards 2026. https://t.co/NCOsFLl1Os"
+      },
+      "summary": {
+        "en": "🚨🇵🇹 OFFICIAL: Vitinha wins Best Midfielder at Globe Soccer Awards 2026. https://t.co/NCOsFLl1Os",
+        "ar": "🚨🇵🇹 OFFICIAL: Vitinha wins Best Midfielder at Globe Soccer Awards 2026. https://t.co/NCOsFLl1Os"
+      },
+      "source": {
+        "name": "@FabrizioRomano",
+        "url": "https://x.com/FabrizioRomano/status/2137591267173314645"
+      },
+      "publishedAt": "2026-12-28T16:47:27.000Z",
+      "author": "@FabrizioRomano",
+      "isPopular": false,
+      "trending": false,
+      "likes": 132,
+      "commentsCount": 5,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "🚨🇵🇹 OFFICIAL: Vitinha wins Best Midfielder at Globe Soccer Awards 2026. https://t.co/NCOsFLl1Os",
+          "ar": "🚨🇵🇹 OFFICIAL: Vitinha wins Best Midfielder at Globe Soccer Awards 2026. https://t.co/NCOsFLl1Os"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hao_7GpWAAAruwd.jpg"
+    },
+    {
+      "id": "s-20261228-2000-kitco-live",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,585.90 an ounce, down $49.90 (-1.37%)",
+        "ar": "Gold at $3,585.90 an ounce, down $49.90 (-1.37%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 28 2026 11:47 NY time (11:47 a.m. EST = 7:47 PM Riyadh): $3,585.90/oz, -49.90 (-1.37%); $115.29/g. Day's range 3,581.10–3,643.90. Converted at the 3.75 SAR peg: SAR 13,447.13/oz (-187.13) and SAR 432.34/g.",
+        "ar": "Kitco spot bid, Dec 28 2026 11:47 NY time (11:47 a.m. EST = 7:47 PM Riyadh): $3,585.90/oz, -49.90 (-1.37%); $115.29/g. Day's range 3,581.10–3,643.90. Converted at the 3.75 SAR peg: SAR 13,447.13/oz (-187.13) and SAR 432.34/g."
+      },
+      "source": {
+        "name": "Kitco",
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-28T16:47:00.000Z",
+      "author": "Kitco",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "Kitco spot bid, Dec 28 2026 11:47 NY time (11:47 a.m. EST = 7:47 PM Riyadh): $3,585.90/oz, -49.90 (-1.37%); $115.29/g. Day's range 3,581.10–3,643.90. Converted at the 3.75 SAR peg: SAR 13,447.13/oz (-187.13) and SAR 432.34/g.",
+          "ar": "Kitco spot bid, Dec 28 2026 11:47 NY time (11:47 a.m. EST = 7:47 PM Riyadh): $3,585.90/oz, -49.90 (-1.37%); $115.29/g. Day's range 3,581.10–3,643.90. Converted at the 3.75 SAR peg: SAR 13,447.13/oz (-187.13) and SAR 432.34/g."
+        }
+      ]
+    },
+    {
+      "id": "s-2137590339699421643",
+      "category": "politics",
+      "title": {
+        "en": "باكستان تشدد القيود على إيران تحت ضغط أميركي https://t.co/bjEFwona8Y",
+        "ar": "باكستان تشدد القيود على إيران تحت ضغط أميركي https://t.co/bjEFwona8Y"
+      },
+      "summary": {
+        "en": "باكستان تشدد القيود على إيران تحت ضغط أميركي https://t.co/bjEFwona8Y",
+        "ar": "باكستان تشدد القيود على إيران تحت ضغط أميركي https://t.co/bjEFwona8Y"
+      },
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2137590339699421643"
+      },
+      "publishedAt": "2026-12-28T16:43:46.000Z",
+      "author": "@AlArabiya",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 1393,
+      "paragraphs": [
+        {
+          "en": "باكستان تشدد القيود على إيران تحت ضغط أميركي https://t.co/bjEFwona8Y",
+          "ar": "باكستان تشدد القيود على إيران تحت ضغط أميركي https://t.co/bjEFwona8Y"
+        }
+      ],
+      "image": "https://pbs.twimg.com/news_img/2137590342232707072/poRymcCo?format=jpg&name=orig"
+    },
+    {
+      "id": "s-2137590200075182421",
+      "category": "sports",
+      "title": {
+        "en": "🚨🇲🇦 OFFICIAL: Achraf Hakimi wins Best Defender at Globe Soccer Awards 2026. ✨ https://t.co/FxycwPxWpD",
+        "ar": "🚨🇲🇦 OFFICIAL: Achraf Hakimi wins Best Defender at Globe Soccer Awards 2026. ✨ https://t.co/FxycwPxWpD"
+      },
+      "summary": {
+        "en": "🚨🇲🇦 OFFICIAL: Achraf Hakimi wins Best Defender at Globe Soccer Awards 2026. ✨ https://t.co/FxycwPxWpD",
+        "ar": "🚨🇲🇦 OFFICIAL: Achraf Hakimi wins Best Defender at Globe Soccer Awards 2026. ✨ https://t.co/FxycwPxWpD"
+      },
+      "source": {
+        "name": "@FabrizioRomano",
+        "url": "https://x.com/FabrizioRomano/status/2137590200075182421"
+      },
+      "publishedAt": "2026-12-28T16:43:12.000Z",
+      "author": "@FabrizioRomano",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1371,
+      "commentsCount": 65,
+      "views": 275534,
+      "paragraphs": [
+        {
+          "en": "🚨🇲🇦 OFFICIAL: Achraf Hakimi wins Best Defender at Globe Soccer Awards 2026. ✨ https://t.co/FxycwPxWpD",
+          "ar": "🚨🇲🇦 OFFICIAL: Achraf Hakimi wins Best Defender at Globe Soccer Awards 2026. ✨ https://t.co/FxycwPxWpD"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hao-853WcAA5onQ.jpg"
+    },
+    {
+      "id": "s-2137589638801887238",
+      "category": "politics",
+      "title": {
+        "en": "عاجل | مسؤولة السياسة الخارجية بالاتحاد الأوروبي: استخدام القوة العسكرية ضد كوبا يثير تساؤلات حيال أساسه القانوني",
+        "ar": "عاجل | مسؤولة السياسة الخارجية بالاتحاد الأوروبي: استخدام القوة العسكرية ضد كوبا يثير تساؤلات حيال أساسه القانوني"
+      },
+      "summary": {
+        "en": "عاجل | مسؤولة السياسة الخارجية بالاتحاد الأوروبي: استخدام القوة العسكرية ضد كوبا يثير تساؤلات حيال أساسه القانوني",
+        "ar": "عاجل | مسؤولة السياسة الخارجية بالاتحاد الأوروبي: استخدام القوة العسكرية ضد كوبا يثير تساؤلات حيال أساسه القانوني"
+      },
+      "source": {
+        "name": "@AJABreaking",
+        "url": "https://x.com/AJABreaking/status/2137589638801887238"
+      },
+      "publishedAt": "2026-12-28T16:40:59.000Z",
+      "author": "@AJABreaking",
+      "isPopular": false,
+      "trending": false,
+      "likes": 3,
+      "commentsCount": 0,
+      "views": 7395,
+      "paragraphs": [
+        {
+          "en": "عاجل | مسؤولة السياسة الخارجية بالاتحاد الأوروبي: استخدام القوة العسكرية ضد كوبا يثير تساؤلات حيال أساسه القانوني",
+          "ar": "عاجل | مسؤولة السياسة الخارجية بالاتحاد الأوروبي: استخدام القوة العسكرية ضد كوبا يثير تساؤلات حيال أساسه القانوني"
+        }
+      ]
+    },
+    {
+      "id": "s-2137589366247522639",
+      "category": "politics",
+      "title": {
+        "en": "بوتين: أبلغت رئيس فنلندا بأن حادث الصاروخ غير مقصود وأنه انحرف عن مساره بسبب عطل فني https://t.co/lXY6PwH8Iz",
+        "ar": "بوتين: أبلغت رئيس فنلندا بأن حادث الصاروخ غير مقصود وأنه انحرف عن مساره بسبب عطل فني https://t.co/lXY6PwH8Iz"
+      },
+      "summary": {
+        "en": "بوتين: أبلغت رئيس فنلندا بأن حادث الصاروخ غير مقصود وأنه انحرف عن مساره بسبب عطل فني https://t.co/lXY6PwH8Iz",
+        "ar": "بوتين: أبلغت رئيس فنلندا بأن حادث الصاروخ غير مقصود وأنه انحرف عن مساره بسبب عطل فني https://t.co/lXY6PwH8Iz"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2137589366247522639"
+      },
+      "publishedAt": "2026-12-28T16:39:54.000Z",
+      "author": "@AsharqBusiness",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 228,
+      "paragraphs": [
+        {
+          "en": "بوتين: أبلغت رئيس فنلندا بأن حادث الصاروخ غير مقصود وأنه انحرف عن مساره بسبب عطل فني https://t.co/lXY6PwH8Iz",
+          "ar": "بوتين: أبلغت رئيس فنلندا بأن حادث الصاروخ غير مقصود وأنه انحرف عن مساره بسبب عطل فني https://t.co/lXY6PwH8Iz"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hao-M3NWoAAxuKA.jpg"
+    },
+    {
+      "id": "s-2137588937182859306",
+      "category": "politics",
+      "title": {
+        "en": "كوبا تطالب بعقد اجتماعين طارئين لمجلس الأمن والأمم المتحدة عقب الضربات الأميركية\n\n=======\n🔴 المندوب الدائم لكوبا لدى الأمم المتحدة دعا إلى اجتماعين طارئين لمجلس الأمن والجمعية العامة.\n\n🔴 الدعوة جاءت بعد توجيه الولايات المتحدة ضربات عسكرية لكوبا في وقت مبكر من الصباح.\n\n#العربية https://t.co/utNGiZiHuE",
+        "ar": "كوبا تطالب بعقد اجتماعين طارئين لمجلس الأمن والأمم المتحدة عقب الضربات الأميركية\n\n=======\n🔴 المندوب الدائم لكوبا لدى الأمم المتحدة دعا إلى اجتماعين طارئين لمجلس الأمن والجمعية العامة.\n\n🔴 الدعوة جاءت بعد توجيه الولايات المتحدة ضربات عسكرية لكوبا في وقت مبكر من الصباح.\n\n#العربية https://t.co/utNGiZiHuE"
+      },
+      "summary": {
+        "en": "كوبا تطالب بعقد اجتماعين طارئين لمجلس الأمن والأمم المتحدة عقب الضربات الأميركية\n\n=======\n🔴 المندوب الدائم لكوبا لدى الأمم المتحدة دعا إلى اجتماعين طارئين لمجلس الأمن والجمعية العامة.\n\n🔴 الدعوة جاءت بعد توجيه الولايات المتحدة ضربات عسكرية لكوبا في وقت مبكر من الصباح.\n\n#العربية https://t.co/utNGiZiHuE",
+        "ar": "كوبا تطالب بعقد اجتماعين طارئين لمجلس الأمن والأمم المتحدة عقب الضربات الأميركية\n\n=======\n🔴 المندوب الدائم لكوبا لدى الأمم المتحدة دعا إلى اجتماعين طارئين لمجلس الأمن والجمعية العامة.\n\n🔴 الدعوة جاءت بعد توجيه الولايات المتحدة ضربات عسكرية لكوبا في وقت مبكر من الصباح.\n\n#العربية https://t.co/utNGiZiHuE"
+      },
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2137588937182859306"
+      },
+      "publishedAt": "2026-12-28T16:38:11.000Z",
+      "author": "@AlArabiya",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 2619,
+      "paragraphs": [
+        {
+          "en": "كوبا تطالب بعقد اجتماعين طارئين لمجلس الأمن والأمم المتحدة عقب الضربات الأميركية\n\n=======\n🔴 المندوب الدائم لكوبا لدى الأمم المتحدة دعا إلى اجتماعين طارئين لمجلس الأمن والجمعية العامة.\n\n🔴 الدعوة جاءت بعد توجيه الولايات المتحدة ضربات عسكرية لكوبا في وقت مبكر من الصباح.\n\n#العربية https://t.co/utNGiZiHuE",
+          "ar": "كوبا تطالب بعقد اجتماعين طارئين لمجلس الأمن والأمم المتحدة عقب الضربات الأميركية\n\n=======\n🔴 المندوب الدائم لكوبا لدى الأمم المتحدة دعا إلى اجتماعين طارئين لمجلس الأمن والجمعية العامة.\n\n🔴 الدعوة جاءت بعد توجيه الولايات المتحدة ضربات عسكرية لكوبا في وقت مبكر من الصباح.\n\n#العربية https://t.co/utNGiZiHuE"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hao9yAoWIAAGSc2.jpg"
+    },
+    {
+      "id": "s-2137588923102581141",
+      "category": "economy",
+      "title": {
+        "en": "تقدمت شركة تكوين المتطورة للصناعات هذا اليوم .. بملف طلب الموافقة على زيادة رأس مالها عن طريق طرح أسهم حقوق أولوية بقيمة 300 مليون ريال إلى هيئة السوق المالية.\n\nلمزيد من التفاصيل: https://t.co/TbGR5FgK9J https://t.co/Wd0h7Mq9uA",
+        "ar": "تقدمت شركة تكوين المتطورة للصناعات هذا اليوم .. بملف طلب الموافقة على زيادة رأس مالها عن طريق طرح أسهم حقوق أولوية بقيمة 300 مليون ريال إلى هيئة السوق المالية.\n\nلمزيد من التفاصيل: https://t.co/TbGR5FgK9J https://t.co/Wd0h7Mq9uA"
+      },
+      "summary": {
+        "en": "تقدمت شركة تكوين المتطورة للصناعات هذا اليوم .. بملف طلب الموافقة على زيادة رأس مالها عن طريق طرح أسهم حقوق أولوية بقيمة 300 مليون ريال إلى هيئة السوق المالية.\n\nلمزيد من التفاصيل: https://t.co/TbGR5FgK9J https://t.co/Wd0h7Mq9uA",
+        "ar": "تقدمت شركة تكوين المتطورة للصناعات هذا اليوم .. بملف طلب الموافقة على زيادة رأس مالها عن طريق طرح أسهم حقوق أولوية بقيمة 300 مليون ريال إلى هيئة السوق المالية.\n\nلمزيد من التفاصيل: https://t.co/TbGR5FgK9J https://t.co/Wd0h7Mq9uA"
+      },
+      "source": {
+        "name": "@Argaam",
+        "url": "https://x.com/Argaam/status/2137588923102581141"
+      },
+      "publishedAt": "2026-12-28T16:38:08.000Z",
+      "author": "@Argaam",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 3443,
+      "paragraphs": [
+        {
+          "en": "تقدمت شركة تكوين المتطورة للصناعات هذا اليوم .. بملف طلب الموافقة على زيادة رأس مالها عن طريق طرح أسهم حقوق أولوية بقيمة 300 مليون ريال إلى هيئة السوق المالية.\n\nلمزيد من التفاصيل: https://t.co/TbGR5FgK9J https://t.co/Wd0h7Mq9uA",
+          "ar": "تقدمت شركة تكوين المتطورة للصناعات هذا اليوم .. بملف طلب الموافقة على زيادة رأس مالها عن طريق طرح أسهم حقوق أولوية بقيمة 300 مليون ريال إلى هيئة السوق المالية.\n\nلمزيد من التفاصيل: https://t.co/TbGR5FgK9J https://t.co/Wd0h7Mq9uA"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hao9zF0WsAADZmq.png"
+    },
+    {
+      "id": "s-2137587140041023829",
+      "category": "tech",
+      "title": {
+        "en": "هجوم سيبراني كبير يستهدف حكومة المنطقة الناطقة بالفرنسية في بلجيكا ويعطّل خدمات حكومية \n\n#الحدث https://t.co/6yK6afDmDc",
+        "ar": "هجوم سيبراني كبير يستهدف حكومة المنطقة الناطقة بالفرنسية في بلجيكا ويعطّل خدمات حكومية \n\n#الحدث https://t.co/6yK6afDmDc"
+      },
+      "summary": {
+        "en": "هجوم سيبراني كبير يستهدف حكومة المنطقة الناطقة بالفرنسية في بلجيكا ويعطّل خدمات حكومية \n\n#الحدث https://t.co/6yK6afDmDc",
+        "ar": "هجوم سيبراني كبير يستهدف حكومة المنطقة الناطقة بالفرنسية في بلجيكا ويعطّل خدمات حكومية \n\n#الحدث https://t.co/6yK6afDmDc"
+      },
+      "source": {
+        "name": "@AlHadath",
+        "url": "https://x.com/AlHadath/status/2137587140041023829"
+      },
+      "publishedAt": "2026-12-28T16:31:03.000Z",
+      "author": "@AlHadath",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 4437,
+      "paragraphs": [
+        {
+          "en": "هجوم سيبراني كبير يستهدف حكومة المنطقة الناطقة بالفرنسية في بلجيكا ويعطّل خدمات حكومية \n\n#الحدث https://t.co/6yK6afDmDc",
+          "ar": "هجوم سيبراني كبير يستهدف حكومة المنطقة الناطقة بالفرنسية في بلجيكا ويعطّل خدمات حكومية \n\n#الحدث https://t.co/6yK6afDmDc"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137587075146711040/img/uMpW4inySRl1Dq-8.jpg",
+      "video": "https://video.twimg.com/amplify_video/2137587075146711040/vid/avc1/720x1280/brKifkeroZ0-5sd9.mp4?tag=16"
+    },
+    {
+      "id": "s-2137586169743282434",
+      "category": "politics",
+      "title": {
+        "en": "رئيس كوبا: لن نتخلى عن حقنا السيادي في الدفاع عن البلاد.. والضربة الأميركية كانت محدودة وأسفرت عن إصابة شخص\n#العربية https://t.co/mefXFklGpZ",
+        "ar": "رئيس كوبا: لن نتخلى عن حقنا السيادي في الدفاع عن البلاد.. والضربة الأميركية كانت محدودة وأسفرت عن إصابة شخص\n#العربية https://t.co/mefXFklGpZ"
+      },
+      "summary": {
+        "en": "رئيس كوبا: لن نتخلى عن حقنا السيادي في الدفاع عن البلاد.. والضربة الأميركية كانت محدودة وأسفرت عن إصابة شخص\n#العربية https://t.co/mefXFklGpZ",
+        "ar": "رئيس كوبا: لن نتخلى عن حقنا السيادي في الدفاع عن البلاد.. والضربة الأميركية كانت محدودة وأسفرت عن إصابة شخص\n#العربية https://t.co/mefXFklGpZ"
+      },
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2137586169743282434"
+      },
+      "publishedAt": "2026-12-28T16:27:11.000Z",
+      "author": "@AlArabiya",
+      "isPopular": false,
+      "trending": false,
+      "likes": 2,
+      "commentsCount": 0,
+      "views": 3532,
+      "paragraphs": [
+        {
+          "en": "رئيس كوبا: لن نتخلى عن حقنا السيادي في الدفاع عن البلاد.. والضربة الأميركية كانت محدودة وأسفرت عن إصابة شخص\n#العربية https://t.co/mefXFklGpZ",
+          "ar": "رئيس كوبا: لن نتخلى عن حقنا السيادي في الدفاع عن البلاد.. والضربة الأميركية كانت محدودة وأسفرت عن إصابة شخص\n#العربية https://t.co/mefXFklGpZ"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hao7SqsX0AAqkh_.jpg"
+    },
+    {
+      "id": "s-2137584561550745915",
+      "category": "tech",
+      "title": {
+        "en": "واجهة One UI 10 قد تضيف ميزة للتحقق من أصل الصور في عصر الذكاء الاصطناعي بهذه الطريقة⬇️\nhttps://t.co/xzhnfJiqti https://t.co/bGpC0vm9eT",
+        "ar": "واجهة One UI 10 قد تضيف ميزة للتحقق من أصل الصور في عصر الذكاء الاصطناعي بهذه الطريقة⬇️\nhttps://t.co/xzhnfJiqti https://t.co/bGpC0vm9eT"
+      },
+      "summary": {
+        "en": "واجهة One UI 10 قد تضيف ميزة للتحقق من أصل الصور في عصر الذكاء الاصطناعي بهذه الطريقة⬇️\nhttps://t.co/xzhnfJiqti https://t.co/bGpC0vm9eT",
+        "ar": "واجهة One UI 10 قد تضيف ميزة للتحقق من أصل الصور في عصر الذكاء الاصطناعي بهذه الطريقة⬇️\nhttps://t.co/xzhnfJiqti https://t.co/bGpC0vm9eT"
+      },
+      "source": {
+        "name": "@SaudiAndroid",
+        "url": "https://x.com/SaudiAndroid/status/2137584561550745915"
+      },
+      "publishedAt": "2026-12-28T16:20:48.000Z",
+      "author": "@SaudiAndroid",
+      "isPopular": false,
+      "trending": false,
+      "likes": 18,
+      "commentsCount": 0,
+      "views": 2998,
+      "paragraphs": [
+        {
+          "en": "واجهة One UI 10 قد تضيف ميزة للتحقق من أصل الصور في عصر الذكاء الاصطناعي بهذه الطريقة⬇️\nhttps://t.co/xzhnfJiqti https://t.co/bGpC0vm9eT",
+          "ar": "واجهة One UI 10 قد تضيف ميزة للتحقق من أصل الصور في عصر الذكاء الاصطناعي بهذه الطريقة⬇️\nhttps://t.co/xzhnfJiqti https://t.co/bGpC0vm9eT"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hao50akWMAACRQl.jpg"
+    },
+    {
+      "id": "s-2137583101320511941",
+      "category": "ai",
+      "title": {
+        "en": "Claude + Codex = Llama (23% Faster)? \n\nOpenAI Codex wrote the GPU kernel prototype, while Claude Opus 5.5 refined it and ran the benchmarks \n\nGeneration speed on Intel Arc Pro B60 at 128K context:\n- Llama 3.1 8B → +23.2%\n- Muse Glimmer 1.5 30B → +20.7%\nand it's already merged into llama.cpp!\n\nlink to the PR: https://t.co/4PviBBgmeQ",
+        "ar": "Claude + Codex = Llama (23% Faster)? \n\nOpenAI Codex wrote the GPU kernel prototype, while Claude Opus 5.5 refined it and ran the benchmarks \n\nGeneration speed on Intel Arc Pro B60 at 128K context:\n- Llama 3.1 8B → +23.2%\n- Muse Glimmer 1.5 30B → +20.7%\nand it's already merged into llama.cpp!\n\nlink to the PR: https://t.co/4PviBBgmeQ"
+      },
+      "summary": {
+        "en": "Claude + Codex = Llama (23% Faster)? \n\nOpenAI Codex wrote the GPU kernel prototype, while Claude Opus 5.5 refined it and ran the benchmarks \n\nGeneration speed on Intel Arc Pro B60 at 128K context:\n- Llama 3.1 8B → +23.2%\n- Muse Glimmer 1.5 30B → +20.7%\nand it's already merged into llama.cpp!\n\nlink to the PR: https://t.co/4PviBBgmeQ",
+        "ar": "Claude + Codex = Llama (23% Faster)? \n\nOpenAI Codex wrote the GPU kernel prototype, while Claude Opus 5.5 refined it and ran the benchmarks \n\nGeneration speed on Intel Arc Pro B60 at 128K context:\n- Llama 3.1 8B → +23.2%\n- Muse Glimmer 1.5 30B → +20.7%\nand it's already merged into llama.cpp!\n\nlink to the PR: https://t.co/4PviBBgmeQ"
+      },
+      "source": {
+        "name": "@KurodaTech",
+        "url": "https://x.com/KurodaTech/status/2137583101320511941"
+      },
+      "publishedAt": "2026-12-28T16:15:00.000Z",
+      "author": "@KurodaTech",
+      "isPopular": false,
+      "trending": false,
+      "likes": 2,
+      "commentsCount": 1,
+      "views": 65,
+      "paragraphs": [
+        {
+          "en": "Claude + Codex = Llama (23% Faster)? \n\nOpenAI Codex wrote the GPU kernel prototype, while Claude Opus 5.5 refined it and ran the benchmarks \n\nGeneration speed on Intel Arc Pro B60 at 128K context:\n- Llama 3.1 8B → +23.2%\n- Muse Glimmer 1.5 30B → +20.7%\nand it's already merged into llama.cpp!\n\nlink to the PR: https://t.co/4PviBBgmeQ",
+          "ar": "Claude + Codex = Llama (23% Faster)? \n\nOpenAI Codex wrote the GPU kernel prototype, while Claude Opus 5.5 refined it and ran the benchmarks \n\nGeneration speed on Intel Arc Pro B60 at 128K context:\n- Llama 3.1 8B → +23.2%\n- Muse Glimmer 1.5 30B → +20.7%\nand it's already merged into llama.cpp!\n\nlink to the PR: https://t.co/4PviBBgmeQ"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HahDoNla0AIMaDE.jpg"
+    },
+    {
+      "id": "s-2137580877861261587",
+      "category": "economy",
+      "title": {
+        "en": "الأسهم الأميركية تتراجع بضغط التوترات الجيوسياسية بعد ضربة كوبا https://t.co/wqci7QEXP6",
+        "ar": "الأسهم الأميركية تتراجع بضغط التوترات الجيوسياسية بعد ضربة كوبا https://t.co/wqci7QEXP6"
+      },
+      "summary": {
+        "en": "الأسهم الأميركية تتراجع بضغط التوترات الجيوسياسية بعد ضربة كوبا https://t.co/wqci7QEXP6",
+        "ar": "الأسهم الأميركية تتراجع بضغط التوترات الجيوسياسية بعد ضربة كوبا https://t.co/wqci7QEXP6"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2137580877861261587"
+      },
+      "publishedAt": "2026-12-28T16:06:10.000Z",
+      "author": "@AsharqBusiness",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 559,
+      "paragraphs": [
+        {
+          "en": "الأسهم الأميركية تتراجع بضغط التوترات الجيوسياسية بعد ضربة كوبا https://t.co/wqci7QEXP6",
+          "ar": "الأسهم الأميركية تتراجع بضغط التوترات الجيوسياسية بعد ضربة كوبا https://t.co/wqci7QEXP6"
+        }
+      ],
+      "image": "https://pbs.twimg.com/news_img/2137580879153176576/VaGWY6oS?format=jpg&name=orig"
+    },
+    {
+      "id": "s-2137579667007688890",
+      "category": "ai",
+      "title": {
+        "en": "Jonas Geiping's group at the ELLIS Institute Tübingen and Max Planck Institute for Intelligent Systems, with CMU, just released Decision Assistants, language models trained to predict what happens if you take an action! 🔮\n\n\"Decision Assistants\"\n\nAs AI agents execute faster, the bottleneck becomes deciding what to do. This paper trains models to describe the consequences of any action in free-form text, so you can choose based on your own preferences.\n\nIt covers personal, public and scientific decisions curated from the web, Reader Outcome Rewards, where a reader model uses the prediction to answer verifiable forecasting questions, post-training models up to 594B parameters, and much more!\n\nRead this paper by Shashwat Goel, Shashwat Chandra, Advay Pal, Jonas Geiping and collaborators: https://t.co/uN4aO0eQsl",
+        "ar": "Jonas Geiping's group at the ELLIS Institute Tübingen and Max Planck Institute for Intelligent Systems, with CMU, just released Decision Assistants, language models trained to predict what happens if you take an action! 🔮\n\n\"Decision Assistants\"\n\nAs AI agents execute faster, the bottleneck becomes deciding what to do. This paper trains models to describe the consequences of any action in free-form text, so you can choose based on your own preferences.\n\nIt covers personal, public and scientific decisions curated from the web, Reader Outcome Rewards, where a reader model uses the prediction to answer verifiable forecasting questions, post-training models up to 594B parameters, and much more!\n\nRead this paper by Shashwat Goel, Shashwat Chandra, Advay Pal, Jonas Geiping and collaborators: https://t.co/uN4aO0eQsl"
+      },
+      "summary": {
+        "en": "Jonas Geiping's group at the ELLIS Institute Tübingen and Max Planck Institute for Intelligent Systems, with CMU, just released Decision Assistants, language models trained to predict what happens if you take an action! 🔮\n\n\"Decision Assistants\"\n\nAs AI agents execute faster, the bottleneck becomes deciding what to do. This paper trains models to describe the consequences of any action in free-form text, so you can choose based on your own preferences.\n\nIt covers personal, public and scientific decisions curated from the web, Reader Outcome Rewards, where a reader model uses the prediction to answer verifiable forecasting questions, post-training models up to 594B parameters, and much more!\n\nRead this paper by Shashwat Goel, Shashwat Chandra, Advay Pal, Jonas Geiping and collaborators: https://t.co/uN4aO0eQsl",
+        "ar": "Jonas Geiping's group at the ELLIS Institute Tübingen and Max Planck Institute for Intelligent Systems, with CMU, just released Decision Assistants, language models trained to predict what happens if you take an action! 🔮\n\n\"Decision Assistants\"\n\nAs AI agents execute faster, the bottleneck becomes deciding what to do. This paper trains models to describe the consequences of any action in free-form text, so you can choose based on your own preferences.\n\nIt covers personal, public and scientific decisions curated from the web, Reader Outcome Rewards, where a reader model uses the prediction to answer verifiable forecasting questions, post-training models up to 594B parameters, and much more!\n\nRead this paper by Shashwat Goel, Shashwat Chandra, Advay Pal, Jonas Geiping and collaborators: https://t.co/uN4aO0eQsl"
+      },
+      "source": {
+        "name": "@paperswithcodee",
+        "url": "https://x.com/paperswithcodee/status/2137579667007688890"
+      },
+      "publishedAt": "2026-12-28T16:01:21.000Z",
+      "author": "@paperswithcodee",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 1,
+      "views": 115,
+      "paragraphs": [
+        {
+          "en": "Jonas Geiping's group at the ELLIS Institute Tübingen and Max Planck Institute for Intelligent Systems, with CMU, just released Decision Assistants, language models trained to predict what happens if you take an action! 🔮\n\n\"Decision Assistants\"\n\nAs AI agents execute faster, the bottleneck becomes deciding what to do. This paper trains models to describe the consequences of any action in free-form text, so you can choose based on your own preferences.\n\nIt covers personal, public and scientific decisions curated from the web, Reader Outcome Rewards, where a reader model uses the prediction to answer verifiable forecasting questions, post-training models up to 594B parameters, and much more!\n\nRead this paper by Shashwat Goel, Shashwat Chandra, Advay Pal, Jonas Geiping and collaborators: https://t.co/uN4aO0eQsl",
+          "ar": "Jonas Geiping's group at the ELLIS Institute Tübingen and Max Planck Institute for Intelligent Systems, with CMU, just released Decision Assistants, language models trained to predict what happens if you take an action! 🔮\n\n\"Decision Assistants\"\n\nAs AI agents execute faster, the bottleneck becomes deciding what to do. This paper trains models to describe the consequences of any action in free-form text, so you can choose based on your own preferences.\n\nIt covers personal, public and scientific decisions curated from the web, Reader Outcome Rewards, where a reader model uses the prediction to answer verifiable forecasting questions, post-training models up to 594B parameters, and much more!\n\nRead this paper by Shashwat Goel, Shashwat Chandra, Advay Pal, Jonas Geiping and collaborators: https://t.co/uN4aO0eQsl"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hao1YNjXIAES2Bg.jpg"
+    },
+    {
+      "id": "s-2137579626797191679",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nجوائز غلوب سوكر بالدوري الاسباني /\n\n أفضل لاعب: لامين يامال \n\n الهداف: كيليان مبابي\n\n أفضل مدرب: هانزي فليك\n\n أفضل لاعب تحت 23 عام: كارلوس إسبّي\n\n أفضل تصدي: خوان غارسيا\n\n أجمل هدف: أردا غولي",
+        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nجوائز غلوب سوكر بالدوري الاسباني /\n\n أفضل لاعب: لامين يامال \n\n الهداف: كيليان مبابي\n\n أفضل مدرب: هانزي فليك\n\n أفضل لاعب تحت 23 عام: كارلوس إسبّي\n\n أفضل تصدي: خوان غارسيا\n\n أجمل هدف: أردا غولي"
+      },
+      "summary": {
+        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nجوائز غلوب سوكر بالدوري الاسباني /\n\n أفضل لاعب: لامين يامال \n\n الهداف: كيليان مبابي\n\n أفضل مدرب: هانزي فليك\n\n أفضل لاعب تحت 23 عام: كارلوس إسبّي\n\n أفضل تصدي: خوان غارسيا\n\n أجمل هدف: أردا غولي",
+        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nجوائز غلوب سوكر بالدوري الاسباني /\n\n أفضل لاعب: لامين يامال \n\n الهداف: كيليان مبابي\n\n أفضل مدرب: هانزي فليك\n\n أفضل لاعب تحت 23 عام: كارلوس إسبّي\n\n أفضل تصدي: خوان غارسيا\n\n أجمل هدف: أردا غولي"
+      },
+      "source": {
+        "name": "@1SMi_",
+        "url": "https://x.com/1SMi_/status/2137579626797191679"
+      },
+      "publishedAt": "2026-12-28T16:01:11.000Z",
+      "author": "@1SMi_",
+      "isPopular": false,
+      "trending": false,
+      "likes": 86,
+      "commentsCount": 5,
+      "views": 24330,
+      "paragraphs": [
+        {
+          "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nجوائز غلوب سوكر بالدوري الاسباني /\n\n أفضل لاعب: لامين يامال \n\n الهداف: كيليان مبابي\n\n أفضل مدرب: هانزي فليك\n\n أفضل لاعب تحت 23 عام: كارلوس إسبّي\n\n أفضل تصدي: خوان غارسيا\n\n أجمل هدف: أردا غولي",
+          "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nجوائز غلوب سوكر بالدوري الاسباني /\n\n أفضل لاعب: لامين يامال \n\n الهداف: كيليان مبابي\n\n أفضل مدرب: هانزي فليك\n\n أفضل لاعب تحت 23 عام: كارلوس إسبّي\n\n أفضل تصدي: خوان غارسيا\n\n أجمل هدف: أردا غولي"
+        }
+      ]
+    },
+    {
+      "id": "s-2137574505258389547",
+      "category": "tech",
+      "title": {
+        "en": "The US removes CXMT from the Pentagon's \"Chinese military companies\" list, citing an August appeals court ruling, after CXMT sued earlier this year (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "The US removes CXMT from the Pentagon's \"Chinese military companies\" list, citing an August appeals court ruling, after CXMT sued earlier this year (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "The US removes CXMT from the Pentagon's \"Chinese military companies\" list, citing an August appeals court ruling, after CXMT sued earlier this year (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "The US removes CXMT from the Pentagon's \"Chinese military companies\" list, citing an August appeals court ruling, after CXMT sued earlier this year (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2137574505258389547"
+      },
+      "publishedAt": "2026-12-28T15:40:50.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1,
+      "commentsCount": 1,
+      "views": 1777,
+      "paragraphs": [
+        {
+          "en": "The US removes CXMT from the Pentagon's \"Chinese military companies\" list, citing an August appeals court ruling, after CXMT sued earlier this year (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "The US removes CXMT from the Pentagon's \"Chinese military companies\" list, citing an August appeals court ruling, after CXMT sued earlier this year (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2137573790888468573",
+      "category": "saudi",
+      "title": {
+        "en": "Explore, compare, and choose the Hajj package that best suits your preferences through Nusuk Hajj. Review prices, accommodation options, camp locations, and included services to make an informed decision ahead of booking.\n\nStart exploring your options: https://t.co/hFEUwD2n4G https://t.co/CRIY3gEqJ4",
+        "ar": "Explore, compare, and choose the Hajj package that best suits your preferences through Nusuk Hajj. Review prices, accommodation options, camp locations, and included services to make an informed decision ahead of booking.\n\nStart exploring your options: https://t.co/hFEUwD2n4G https://t.co/CRIY3gEqJ4"
+      },
+      "summary": {
+        "en": "Explore, compare, and choose the Hajj package that best suits your preferences through Nusuk Hajj. Review prices, accommodation options, camp locations, and included services to make an informed decision ahead of booking.\n\nStart exploring your options: https://t.co/hFEUwD2n4G https://t.co/CRIY3gEqJ4",
+        "ar": "Explore, compare, and choose the Hajj package that best suits your preferences through Nusuk Hajj. Review prices, accommodation options, camp locations, and included services to make an informed decision ahead of booking.\n\nStart exploring your options: https://t.co/hFEUwD2n4G https://t.co/CRIY3gEqJ4"
+      },
+      "source": {
+        "name": "@MoHU_En",
+        "url": "https://x.com/MoHU_En/status/2137573790888468573"
+      },
+      "publishedAt": "2026-12-28T15:38:00.000Z",
+      "author": "@MoHU_En",
+      "isPopular": false,
+      "trending": false,
+      "likes": 14,
+      "commentsCount": 0,
+      "views": 2724,
+      "paragraphs": [
+        {
+          "en": "Explore, compare, and choose the Hajj package that best suits your preferences through Nusuk Hajj. Review prices, accommodation options, camp locations, and included services to make an informed decision ahead of booking.\n\nStart exploring your options: https://t.co/hFEUwD2n4G https://t.co/CRIY3gEqJ4",
+          "ar": "Explore, compare, and choose the Hajj package that best suits your preferences through Nusuk Hajj. Review prices, accommodation options, camp locations, and included services to make an informed decision ahead of booking.\n\nStart exploring your options: https://t.co/hFEUwD2n4G https://t.co/CRIY3gEqJ4"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaowBaRXsAAmX7V.jpg"
+    },
+    {
+      "id": "s-2137573145309573598",
+      "category": "gold",
+      "title": {
+        "en": "Spot gold drops below $3,590 and silver sheds over 2% as the U.S. dollar rallies on Cuba strikes.\n\nSpot gold slid 1.36% to $3,586.40/oz and silver fell 2.27% to $41.53/oz in early Monday trading, with the DXY climbing near two-year highs around 106.37 and markets pricing in an https://t.co/ltKFMeIEwI",
+        "ar": "Spot gold drops below $3,590 and silver sheds over 2% as the U.S. dollar rallies on Cuba strikes.\n\nSpot gold slid 1.36% to $3,586.40/oz and silver fell 2.27% to $41.53/oz in early Monday trading, with the DXY climbing near two-year highs around 106.37 and markets pricing in an https://t.co/ltKFMeIEwI"
+      },
+      "summary": {
+        "en": "Spot gold drops below $3,590 and silver sheds over 2% as the U.S. dollar rallies on Cuba strikes.\n\nSpot gold slid 1.36% to $3,586.40/oz and silver fell 2.27% to $41.53/oz in early Monday trading, with the DXY climbing near two-year highs around 106.37 and markets pricing in an https://t.co/ltKFMeIEwI",
+        "ar": "Spot gold drops below $3,590 and silver sheds over 2% as the U.S. dollar rallies on Cuba strikes.\n\nSpot gold slid 1.36% to $3,586.40/oz and silver fell 2.27% to $41.53/oz in early Monday trading, with the DXY climbing near two-year highs around 106.37 and markets pricing in an https://t.co/ltKFMeIEwI"
+      },
+      "source": {
+        "name": "@KitcoNewsNOW",
+        "url": "https://x.com/KitcoNewsNOW/status/2137573145309573598"
+      },
+      "publishedAt": "2026-12-28T15:35:26.000Z",
+      "author": "@KitcoNewsNOW",
+      "isPopular": false,
+      "trending": false,
+      "likes": 7,
+      "commentsCount": 7,
+      "views": 1739,
+      "paragraphs": [
+        {
+          "en": "Spot gold drops below $3,590 and silver sheds over 2% as the U.S. dollar rallies on Cuba strikes.\n\nSpot gold slid 1.36% to $3,586.40/oz and silver fell 2.27% to $41.53/oz in early Monday trading, with the DXY climbing near two-year highs around 106.37 and markets pricing in an https://t.co/ltKFMeIEwI",
+          "ar": "Spot gold drops below $3,590 and silver sheds over 2% as the U.S. dollar rallies on Cuba strikes.\n\nSpot gold slid 1.36% to $3,586.40/oz and silver fell 2.27% to $41.53/oz in early Monday trading, with the DXY climbing near two-year highs around 106.37 and markets pricing in an https://t.co/ltKFMeIEwI"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaovcKqWwAA94Ja.jpg"
+    },
+    {
+      "id": "s-2137571697616191563",
+      "category": "saudi",
+      "title": {
+        "en": "وزير الخارجية يتلقى اتصالًا من الأمين العام لجامعة الدول العربية، أدان خلاله استمرار الاعتداءات الحوثية على المدنيين والأعيان المدنية في المملكة.\n\n- https://t.co/3QIU3odfLt",
+        "ar": "وزير الخارجية يتلقى اتصالًا من الأمين العام لجامعة الدول العربية، أدان خلاله استمرار الاعتداءات الحوثية على المدنيين والأعيان المدنية في المملكة.\n\n- https://t.co/3QIU3odfLt"
+      },
+      "summary": {
+        "en": "وزير الخارجية يتلقى اتصالًا من الأمين العام لجامعة الدول العربية، أدان خلاله استمرار الاعتداءات الحوثية على المدنيين والأعيان المدنية في المملكة.\n\n- https://t.co/3QIU3odfLt",
+        "ar": "وزير الخارجية يتلقى اتصالًا من الأمين العام لجامعة الدول العربية، أدان خلاله استمرار الاعتداءات الحوثية على المدنيين والأعيان المدنية في المملكة.\n\n- https://t.co/3QIU3odfLt"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2137571697616191563"
+      },
+      "publishedAt": "2026-12-28T15:29:41.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 153,
+      "commentsCount": 34,
+      "views": 56335,
+      "paragraphs": [
+        {
+          "en": "وزير الخارجية يتلقى اتصالًا من الأمين العام لجامعة الدول العربية، أدان خلاله استمرار الاعتداءات الحوثية على المدنيين والأعيان المدنية في المملكة.\n\n- https://t.co/3QIU3odfLt",
+          "ar": "وزير الخارجية يتلقى اتصالًا من الأمين العام لجامعة الدول العربية، أدان خلاله استمرار الاعتداءات الحوثية على المدنيين والأعيان المدنية في المملكة.\n\n- https://t.co/3QIU3odfLt"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaouIB_WkAEVbHp.jpg"
+    },
+    {
+      "id": "s-2137570477128175708",
+      "category": "economy",
+      "title": {
+        "en": "صناديق تعويضات #الأسهم #السعودية.. 1.7 مليار ريال لـ60 ألف متضرر بمعدل 5 أضعاف أمريكا:\n \n🟠 بلغت تعويضات المستثمرين عبر 5 صناديق لهيئة السوق المالية نحو 1.7 مليار ريال، استفاد منها نحو 60 ألف متضرر\n\n🟠 يعادل الأثر النسبي لهذه الصناديق 5 أضعاف نظيره في السوق الأمريكية، كمعدل مقارنة بالقيمة السوقية للسوقين\n\n🟠 استفاد مستثمر سعودي واحد لكل 127 مستثمرا فرديا، مقابل مستفيد واحد لكل نحو 1.23 مليون مستثمر في الولايات المتحدة\n\n🟠 أحدث هذه الصناديق، الخامس، يعوض نحو 16 ألف مستثمر بمبلغ 96.2 مليون ريال، نتيجة مخالفات 10 مدانين في سهم دار الأركان\n\n@ekramy20 \n\nمزيد من التفاصيل في التعليقات 👇",
+        "ar": "صناديق تعويضات #الأسهم #السعودية.. 1.7 مليار ريال لـ60 ألف متضرر بمعدل 5 أضعاف أمريكا:\n \n🟠 بلغت تعويضات المستثمرين عبر 5 صناديق لهيئة السوق المالية نحو 1.7 مليار ريال، استفاد منها نحو 60 ألف متضرر\n\n🟠 يعادل الأثر النسبي لهذه الصناديق 5 أضعاف نظيره في السوق الأمريكية، كمعدل مقارنة بالقيمة السوقية للسوقين\n\n🟠 استفاد مستثمر سعودي واحد لكل 127 مستثمرا فرديا، مقابل مستفيد واحد لكل نحو 1.23 مليون مستثمر في الولايات المتحدة\n\n🟠 أحدث هذه الصناديق، الخامس، يعوض نحو 16 ألف مستثمر بمبلغ 96.2 مليون ريال، نتيجة مخالفات 10 مدانين في سهم دار الأركان\n\n@ekramy20 \n\nمزيد من التفاصيل في التعليقات 👇"
+      },
+      "summary": {
+        "en": "صناديق تعويضات #الأسهم #السعودية.. 1.7 مليار ريال لـ60 ألف متضرر بمعدل 5 أضعاف أمريكا:\n \n🟠 بلغت تعويضات المستثمرين عبر 5 صناديق لهيئة السوق المالية نحو 1.7 مليار ريال، استفاد منها نحو 60 ألف متضرر\n\n🟠 يعادل الأثر النسبي لهذه الصناديق 5 أضعاف نظيره في السوق الأمريكية، كمعدل مقارنة بالقيمة السوقية للسوقين\n\n🟠 استفاد مستثمر سعودي واحد لكل 127 مستثمرا فرديا، مقابل مستفيد واحد لكل نحو 1.23 مليون مستثمر في الولايات المتحدة\n\n🟠 أحدث هذه الصناديق، الخامس، يعوض نحو 16 ألف مستثمر بمبلغ 96.2 مليون ريال، نتيجة مخالفات 10 مدانين في سهم دار الأركان\n\n@ekramy20 \n\nمزيد من التفاصيل في التعليقات 👇",
+        "ar": "صناديق تعويضات #الأسهم #السعودية.. 1.7 مليار ريال لـ60 ألف متضرر بمعدل 5 أضعاف أمريكا:\n \n🟠 بلغت تعويضات المستثمرين عبر 5 صناديق لهيئة السوق المالية نحو 1.7 مليار ريال، استفاد منها نحو 60 ألف متضرر\n\n🟠 يعادل الأثر النسبي لهذه الصناديق 5 أضعاف نظيره في السوق الأمريكية، كمعدل مقارنة بالقيمة السوقية للسوقين\n\n🟠 استفاد مستثمر سعودي واحد لكل 127 مستثمرا فرديا، مقابل مستفيد واحد لكل نحو 1.23 مليون مستثمر في الولايات المتحدة\n\n🟠 أحدث هذه الصناديق، الخامس، يعوض نحو 16 ألف مستثمر بمبلغ 96.2 مليون ريال، نتيجة مخالفات 10 مدانين في سهم دار الأركان\n\n@ekramy20 \n\nمزيد من التفاصيل في التعليقات 👇"
+      },
+      "source": {
+        "name": "@aleqtisadiah",
+        "url": "https://x.com/aleqtisadiah/status/2137570477128175708"
+      },
+      "publishedAt": "2026-12-28T15:24:50.000Z",
+      "author": "@aleqtisadiah",
+      "isPopular": false,
+      "trending": false,
+      "likes": 6,
+      "commentsCount": 2,
+      "views": 2495,
+      "paragraphs": [
+        {
+          "en": "صناديق تعويضات #الأسهم #السعودية.. 1.7 مليار ريال لـ60 ألف متضرر بمعدل 5 أضعاف أمريكا:\n \n🟠 بلغت تعويضات المستثمرين عبر 5 صناديق لهيئة السوق المالية نحو 1.7 مليار ريال، استفاد منها نحو 60 ألف متضرر\n\n🟠 يعادل الأثر النسبي لهذه الصناديق 5 أضعاف نظيره في السوق الأمريكية، كمعدل مقارنة بالقيمة السوقية للسوقين\n\n🟠 استفاد مستثمر سعودي واحد لكل 127 مستثمرا فرديا، مقابل مستفيد واحد لكل نحو 1.23 مليون مستثمر في الولايات المتحدة\n\n🟠 أحدث هذه الصناديق، الخامس، يعوض نحو 16 ألف مستثمر بمبلغ 96.2 مليون ريال، نتيجة مخالفات 10 مدانين في سهم دار الأركان\n\n@ekramy20 \n\nمزيد من التفاصيل في التعليقات 👇",
+          "ar": "صناديق تعويضات #الأسهم #السعودية.. 1.7 مليار ريال لـ60 ألف متضرر بمعدل 5 أضعاف أمريكا:\n \n🟠 بلغت تعويضات المستثمرين عبر 5 صناديق لهيئة السوق المالية نحو 1.7 مليار ريال، استفاد منها نحو 60 ألف متضرر\n\n🟠 يعادل الأثر النسبي لهذه الصناديق 5 أضعاف نظيره في السوق الأمريكية، كمعدل مقارنة بالقيمة السوقية للسوقين\n\n🟠 استفاد مستثمر سعودي واحد لكل 127 مستثمرا فرديا، مقابل مستفيد واحد لكل نحو 1.23 مليون مستثمر في الولايات المتحدة\n\n🟠 أحدث هذه الصناديق، الخامس، يعوض نحو 16 ألف مستثمر بمبلغ 96.2 مليون ريال، نتيجة مخالفات 10 مدانين في سهم دار الأركان\n\n@ekramy20 \n\nمزيد من التفاصيل في التعليقات 👇"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaotA9CXcAEFBgM.jpg"
+    },
+    {
+      "id": "s-2137566681568272602",
+      "category": "saudi",
+      "title": {
+        "en": "مع حلول العام الجديد.. \n\nنظام التعليم العام الجديد يدخل حيز التنفيذ، وأبرز ملامحه:\n\n• إنشاء مجلس شؤون التعليم العام برئاسة وزير التعليم.\n\n• توحيد المرجعية التشريعية للتعليم العام.\n\n• الإشراف على إقرار اللوائح التنفيذية والتقويم الدراسي.\n\n• ضمان مجانية التعليم في المدارس الحكومية.\n\n• إلزامية التعليم من سن 6 إلى 15 عامًا.\n\n• إلزام المدارس بتسليم شهادات النجاح فور إتمام السنة الدراسية دون قيد أو شرط.\n\n• منع حجز شهادات الطلاب بسبب المستحقات المالية.\n\n• ضمان الرعاية الصحية الأولية للطلاب.\n\n-",
+        "ar": "مع حلول العام الجديد.. \n\nنظام التعليم العام الجديد يدخل حيز التنفيذ، وأبرز ملامحه:\n\n• إنشاء مجلس شؤون التعليم العام برئاسة وزير التعليم.\n\n• توحيد المرجعية التشريعية للتعليم العام.\n\n• الإشراف على إقرار اللوائح التنفيذية والتقويم الدراسي.\n\n• ضمان مجانية التعليم في المدارس الحكومية.\n\n• إلزامية التعليم من سن 6 إلى 15 عامًا.\n\n• إلزام المدارس بتسليم شهادات النجاح فور إتمام السنة الدراسية دون قيد أو شرط.\n\n• منع حجز شهادات الطلاب بسبب المستحقات المالية.\n\n• ضمان الرعاية الصحية الأولية للطلاب.\n\n-"
+      },
+      "summary": {
+        "en": "مع حلول العام الجديد.. \n\nنظام التعليم العام الجديد يدخل حيز التنفيذ، وأبرز ملامحه:\n\n• إنشاء مجلس شؤون التعليم العام برئاسة وزير التعليم.\n\n• توحيد المرجعية التشريعية للتعليم العام.\n\n• الإشراف على إقرار اللوائح التنفيذية والتقويم الدراسي.\n\n• ضمان مجانية التعليم في المدارس الحكومية.\n\n• إلزامية التعليم من سن 6 إلى 15 عامًا.\n\n• إلزام المدارس بتسليم شهادات النجاح فور إتمام السنة الدراسية دون قيد أو شرط.\n\n• منع حجز شهادات الطلاب بسبب المستحقات المالية.\n\n• ضمان الرعاية الصحية الأولية للطلاب.\n\n-",
+        "ar": "مع حلول العام الجديد.. \n\nنظام التعليم العام الجديد يدخل حيز التنفيذ، وأبرز ملامحه:\n\n• إنشاء مجلس شؤون التعليم العام برئاسة وزير التعليم.\n\n• توحيد المرجعية التشريعية للتعليم العام.\n\n• الإشراف على إقرار اللوائح التنفيذية والتقويم الدراسي.\n\n• ضمان مجانية التعليم في المدارس الحكومية.\n\n• إلزامية التعليم من سن 6 إلى 15 عامًا.\n\n• إلزام المدارس بتسليم شهادات النجاح فور إتمام السنة الدراسية دون قيد أو شرط.\n\n• منع حجز شهادات الطلاب بسبب المستحقات المالية.\n\n• ضمان الرعاية الصحية الأولية للطلاب.\n\n-"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2137566681568272602"
+      },
+      "publishedAt": "2026-12-28T15:09:45.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 139,
+      "commentsCount": 58,
+      "views": 130600,
+      "paragraphs": [
+        {
+          "en": "مع حلول العام الجديد.. \n\nنظام التعليم العام الجديد يدخل حيز التنفيذ، وأبرز ملامحه:\n\n• إنشاء مجلس شؤون التعليم العام برئاسة وزير التعليم.\n\n• توحيد المرجعية التشريعية للتعليم العام.\n\n• الإشراف على إقرار اللوائح التنفيذية والتقويم الدراسي.\n\n• ضمان مجانية التعليم في المدارس الحكومية.\n\n• إلزامية التعليم من سن 6 إلى 15 عامًا.\n\n• إلزام المدارس بتسليم شهادات النجاح فور إتمام السنة الدراسية دون قيد أو شرط.\n\n• منع حجز شهادات الطلاب بسبب المستحقات المالية.\n\n• ضمان الرعاية الصحية الأولية للطلاب.\n\n-",
+          "ar": "مع حلول العام الجديد.. \n\nنظام التعليم العام الجديد يدخل حيز التنفيذ، وأبرز ملامحه:\n\n• إنشاء مجلس شؤون التعليم العام برئاسة وزير التعليم.\n\n• توحيد المرجعية التشريعية للتعليم العام.\n\n• الإشراف على إقرار اللوائح التنفيذية والتقويم الدراسي.\n\n• ضمان مجانية التعليم في المدارس الحكومية.\n\n• إلزامية التعليم من سن 6 إلى 15 عامًا.\n\n• إلزام المدارس بتسليم شهادات النجاح فور إتمام السنة الدراسية دون قيد أو شرط.\n\n• منع حجز شهادات الطلاب بسبب المستحقات المالية.\n\n• ضمان الرعاية الصحية الأولية للطلاب.\n\n-"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaohNRDWgAEPp9-.jpg"
+    },
+    {
+      "id": "s-2137559754511720908",
+      "category": "tech",
+      "title": {
+        "en": "Microsoft to disable Exchange Online basic auth by default in January\nhttps://t.co/e3GEj6TFRr\n\nhttps://t.co/e3GEj6TFRr",
+        "ar": "Microsoft to disable Exchange Online basic auth by default in January\nhttps://t.co/e3GEj6TFRr\n\nhttps://t.co/e3GEj6TFRr"
+      },
+      "summary": {
+        "en": "Microsoft to disable Exchange Online basic auth by default in January\nhttps://t.co/e3GEj6TFRr\n\nhttps://t.co/e3GEj6TFRr",
+        "ar": "Microsoft to disable Exchange Online basic auth by default in January\nhttps://t.co/e3GEj6TFRr\n\nhttps://t.co/e3GEj6TFRr"
+      },
+      "source": {
+        "name": "@BleepinComputer",
+        "url": "https://x.com/BleepinComputer/status/2137559754511720908"
+      },
+      "publishedAt": "2026-12-28T14:42:14.000Z",
+      "author": "@BleepinComputer",
+      "isPopular": false,
+      "trending": false,
+      "likes": 44,
+      "commentsCount": 14,
+      "views": 6814,
+      "paragraphs": [
+        {
+          "en": "Microsoft to disable Exchange Online basic auth by default in January\nhttps://t.co/e3GEj6TFRr\n\nhttps://t.co/e3GEj6TFRr",
+          "ar": "Microsoft to disable Exchange Online basic auth by default in January\nhttps://t.co/e3GEj6TFRr\n\nhttps://t.co/e3GEj6TFRr"
+        }
+      ]
+    },
+    {
+      "id": "s-2137559376541913232",
+      "category": "politics",
+      "title": {
+        "en": "كوبا تعلن قطع العلاقات الدبلوماسية مع أميركا.\n\n- https://t.co/eBi6ZClrJt",
+        "ar": "كوبا تعلن قطع العلاقات الدبلوماسية مع أميركا.\n\n- https://t.co/eBi6ZClrJt"
+      },
+      "summary": {
+        "en": "كوبا تعلن قطع العلاقات الدبلوماسية مع أميركا.\n\n- https://t.co/eBi6ZClrJt",
+        "ar": "كوبا تعلن قطع العلاقات الدبلوماسية مع أميركا.\n\n- https://t.co/eBi6ZClrJt"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2137559376541913232"
+      },
+      "publishedAt": "2026-12-28T14:40:43.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 736,
+      "commentsCount": 39,
+      "views": 125508,
+      "paragraphs": [
+        {
+          "en": "كوبا تعلن قطع العلاقات الدبلوماسية مع أميركا.\n\n- https://t.co/eBi6ZClrJt",
+          "ar": "كوبا تعلن قطع العلاقات الدبلوماسية مع أميركا.\n\n- https://t.co/eBi6ZClrJt"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Haoi61-XMAAnhjo.jpg"
+    },
+    {
+      "id": "s-2137549416093377015",
+      "category": "forwife",
+      "title": {
+        "en": "没有布布吃的快🍉 https://t.co/z2m86NrPPe",
+        "ar": "没有布布吃的快🍉 https://t.co/z2m86NrPPe"
+      },
+      "summary": {
+        "en": "没有布布吃的快🍉 https://t.co/z2m86NrPPe",
+        "ar": "没有布布吃的快🍉 https://t.co/z2m86NrPPe"
+      },
+      "source": {
+        "name": "@zzpsr",
+        "url": "https://x.com/zzpsr/status/2137549416093377015"
+      },
+      "publishedAt": "2026-12-28T14:01:09.000Z",
+      "author": "@zzpsr",
+      "isPopular": false,
+      "trending": false,
+      "likes": 37,
+      "commentsCount": 1,
+      "views": 664,
+      "paragraphs": [
+        {
+          "en": "没有布布吃的快🍉 https://t.co/z2m86NrPPe",
+          "ar": "没有布布吃的快🍉 https://t.co/z2m86NrPPe"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137549359747149825/img/8u1o9cYgyEUTC0C0.jpg",
+      "video": "https://video.twimg.com/amplify_video/2137549359747149825/vid/avc1/720x720/pqD0BKfkZi9V0qKX.mp4"
+    },
+    {
+      "id": "s-2137548117247771080",
+      "category": "ai",
+      "title": {
+        "en": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (@thezvi / Don't Worry About the Vase)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (@thezvi / Don't Worry About the Vase)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (@thezvi / Don't Worry About the Vase)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (@thezvi / Don't Worry About the Vase)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2137548117247771080"
+      },
+      "publishedAt": "2026-12-28T13:55:59.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 2,
+      "commentsCount": 0,
+      "views": 3111,
+      "paragraphs": [
+        {
+          "en": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (@thezvi / Don't Worry About the Vase)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (@thezvi / Don't Worry About the Vase)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2137540581526298886",
+      "category": "ai",
+      "title": {
+        "en": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2137540581526298886"
+      },
+      "publishedAt": "2026-12-28T13:26:02.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 11,
+      "commentsCount": 1,
+      "views": 3929,
+      "paragraphs": [
+        {
+          "en": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2137539766857953297",
+      "category": "saudi",
+      "title": {
+        "en": "جدة ✈️ الرياض \n\nأزحم مسار جوي في الشرق الأوسط لعام 2026 🇸🇦\n\nحافظ مسار الرياض - جدة على مركزه كأزحم مسار جوي في الشرق الأوسط هذا العام، وذلك بعدد الرحلات وبعدد المقاعد المجدولة.\n\nبحسب OAG، كان متوسط عدد الرحلات بين الرياض وجدة يوميًا 130 رحلة، وكان ثالث أزحم مسار على مستوى العالم بعدد الرحلات.\n\nالسعة المقعدية المجدولة بلغت 9.6 مليون مقعد، وحل المسار في المركز الخامس بعدد المقاعد على مستوى العالم بين المسارات الداخلية لعام 2026.\n\nذروة المسار كانت خلال الإجازة الصيفية، وبلغ إجمالي المقاعد المجدولة بين يونيو وأغسطس 2.7 مليون مقعد، بنمو 9% مقارنة بنفس الفترة من عام 2025.\n\nيتنافس على هذا المسار الخطوط السعودية وطيران ناس وطيران أديل، وانضم لهم طيران الرياض في يونيو. https://t.co/bUvrWlwFa4",
+        "ar": "جدة ✈️ الرياض \n\nأزحم مسار جوي في الشرق الأوسط لعام 2026 🇸🇦\n\nحافظ مسار الرياض - جدة على مركزه كأزحم مسار جوي في الشرق الأوسط هذا العام، وذلك بعدد الرحلات وبعدد المقاعد المجدولة.\n\nبحسب OAG، كان متوسط عدد الرحلات بين الرياض وجدة يوميًا 130 رحلة، وكان ثالث أزحم مسار على مستوى العالم بعدد الرحلات.\n\nالسعة المقعدية المجدولة بلغت 9.6 مليون مقعد، وحل المسار في المركز الخامس بعدد المقاعد على مستوى العالم بين المسارات الداخلية لعام 2026.\n\nذروة المسار كانت خلال الإجازة الصيفية، وبلغ إجمالي المقاعد المجدولة بين يونيو وأغسطس 2.7 مليون مقعد، بنمو 9% مقارنة بنفس الفترة من عام 2025.\n\nيتنافس على هذا المسار الخطوط السعودية وطيران ناس وطيران أديل، وانضم لهم طيران الرياض في يونيو. https://t.co/bUvrWlwFa4"
+      },
+      "summary": {
+        "en": "جدة ✈️ الرياض \n\nأزحم مسار جوي في الشرق الأوسط لعام 2026 🇸🇦\n\nحافظ مسار الرياض - جدة على مركزه كأزحم مسار جوي في الشرق الأوسط هذا العام، وذلك بعدد الرحلات وبعدد المقاعد المجدولة.\n\nبحسب OAG، كان متوسط عدد الرحلات بين الرياض وجدة يوميًا 130 رحلة، وكان ثالث أزحم مسار على مستوى العالم بعدد الرحلات.\n\nالسعة المقعدية المجدولة بلغت 9.6 مليون مقعد، وحل المسار في المركز الخامس بعدد المقاعد على مستوى العالم بين المسارات الداخلية لعام 2026.\n\nذروة المسار كانت خلال الإجازة الصيفية، وبلغ إجمالي المقاعد المجدولة بين يونيو وأغسطس 2.7 مليون مقعد، بنمو 9% مقارنة بنفس الفترة من عام 2025.\n\nيتنافس على هذا المسار الخطوط السعودية وطيران ناس وطيران أديل، وانضم لهم طيران الرياض في يونيو. https://t.co/bUvrWlwFa4",
+        "ar": "جدة ✈️ الرياض \n\nأزحم مسار جوي في الشرق الأوسط لعام 2026 🇸🇦\n\nحافظ مسار الرياض - جدة على مركزه كأزحم مسار جوي في الشرق الأوسط هذا العام، وذلك بعدد الرحلات وبعدد المقاعد المجدولة.\n\nبحسب OAG، كان متوسط عدد الرحلات بين الرياض وجدة يوميًا 130 رحلة، وكان ثالث أزحم مسار على مستوى العالم بعدد الرحلات.\n\nالسعة المقعدية المجدولة بلغت 9.6 مليون مقعد، وحل المسار في المركز الخامس بعدد المقاعد على مستوى العالم بين المسارات الداخلية لعام 2026.\n\nذروة المسار كانت خلال الإجازة الصيفية، وبلغ إجمالي المقاعد المجدولة بين يونيو وأغسطس 2.7 مليون مقعد، بنمو 9% مقارنة بنفس الفترة من عام 2025.\n\nيتنافس على هذا المسار الخطوط السعودية وطيران ناس وطيران أديل، وانضم لهم طيران الرياض في يونيو. https://t.co/bUvrWlwFa4"
+      },
+      "source": {
+        "name": "@jeddahnews_",
+        "url": "https://x.com/jeddahnews_/status/2137539766857953297"
+      },
+      "publishedAt": "2026-12-28T13:22:48.000Z",
+      "author": "@jeddahnews_",
+      "isPopular": false,
+      "trending": false,
+      "likes": 10,
+      "commentsCount": 0,
+      "views": 4081,
+      "paragraphs": [
+        {
+          "en": "جدة ✈️ الرياض \n\nأزحم مسار جوي في الشرق الأوسط لعام 2026 🇸🇦\n\nحافظ مسار الرياض - جدة على مركزه كأزحم مسار جوي في الشرق الأوسط هذا العام، وذلك بعدد الرحلات وبعدد المقاعد المجدولة.\n\nبحسب OAG، كان متوسط عدد الرحلات بين الرياض وجدة يوميًا 130 رحلة، وكان ثالث أزحم مسار على مستوى العالم بعدد الرحلات.\n\nالسعة المقعدية المجدولة بلغت 9.6 مليون مقعد، وحل المسار في المركز الخامس بعدد المقاعد على مستوى العالم بين المسارات الداخلية لعام 2026.\n\nذروة المسار كانت خلال الإجازة الصيفية، وبلغ إجمالي المقاعد المجدولة بين يونيو وأغسطس 2.7 مليون مقعد، بنمو 9% مقارنة بنفس الفترة من عام 2025.\n\nيتنافس على هذا المسار الخطوط السعودية وطيران ناس وطيران أديل، وانضم لهم طيران الرياض في يونيو. https://t.co/bUvrWlwFa4",
+          "ar": "جدة ✈️ الرياض \n\nأزحم مسار جوي في الشرق الأوسط لعام 2026 🇸🇦\n\nحافظ مسار الرياض - جدة على مركزه كأزحم مسار جوي في الشرق الأوسط هذا العام، وذلك بعدد الرحلات وبعدد المقاعد المجدولة.\n\nبحسب OAG، كان متوسط عدد الرحلات بين الرياض وجدة يوميًا 130 رحلة، وكان ثالث أزحم مسار على مستوى العالم بعدد الرحلات.\n\nالسعة المقعدية المجدولة بلغت 9.6 مليون مقعد، وحل المسار في المركز الخامس بعدد المقاعد على مستوى العالم بين المسارات الداخلية لعام 2026.\n\nذروة المسار كانت خلال الإجازة الصيفية، وبلغ إجمالي المقاعد المجدولة بين يونيو وأغسطس 2.7 مليون مقعد، بنمو 9% مقارنة بنفس الفترة من عام 2025.\n\nيتنافس على هذا المسار الخطوط السعودية وطيران ناس وطيران أديل، وانضم لهم طيران الرياض في يونيو. https://t.co/bUvrWlwFa4"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137249778324951040/img/blrbYU_QYSUYTIHv.jpg",
+      "video": "https://video.twimg.com/amplify_video/2137249778324951040/vid/avc1/720x1280/QGPXhJ8tIgPpcb8o.mp4"
+    },
+    {
+      "id": "s-2137536855361171593",
+      "category": "saudi",
+      "title": {
+        "en": "الموارد البشرية تلاحق التوطين الوهمي..\n\n• ضبط 49,975 حالة توطين وهمي.\n\n• إلغاء احتسابها في برنامج نطاقات.\n\n• سحب 7,273 تأشيرة من المنشآت المخالفة.\n\n• إحالة الحالات إلى صندوق تنمية الموارد البشرية لتمكين المستفيدين من الحصول على فرص عمل حقيقية.\n\n- https://t.co/WzBdEEmIZJ",
+        "ar": "الموارد البشرية تلاحق التوطين الوهمي..\n\n• ضبط 49,975 حالة توطين وهمي.\n\n• إلغاء احتسابها في برنامج نطاقات.\n\n• سحب 7,273 تأشيرة من المنشآت المخالفة.\n\n• إحالة الحالات إلى صندوق تنمية الموارد البشرية لتمكين المستفيدين من الحصول على فرص عمل حقيقية.\n\n- https://t.co/WzBdEEmIZJ"
+      },
+      "summary": {
+        "en": "الموارد البشرية تلاحق التوطين الوهمي..\n\n• ضبط 49,975 حالة توطين وهمي.\n\n• إلغاء احتسابها في برنامج نطاقات.\n\n• سحب 7,273 تأشيرة من المنشآت المخالفة.\n\n• إحالة الحالات إلى صندوق تنمية الموارد البشرية لتمكين المستفيدين من الحصول على فرص عمل حقيقية.\n\n- https://t.co/WzBdEEmIZJ",
+        "ar": "الموارد البشرية تلاحق التوطين الوهمي..\n\n• ضبط 49,975 حالة توطين وهمي.\n\n• إلغاء احتسابها في برنامج نطاقات.\n\n• سحب 7,273 تأشيرة من المنشآت المخالفة.\n\n• إحالة الحالات إلى صندوق تنمية الموارد البشرية لتمكين المستفيدين من الحصول على فرص عمل حقيقية.\n\n- https://t.co/WzBdEEmIZJ"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2137536855361171593"
+      },
+      "publishedAt": "2026-12-28T13:11:14.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 1491,
+      "commentsCount": 226,
+      "views": 302470,
+      "paragraphs": [
+        {
+          "en": "الموارد البشرية تلاحق التوطين الوهمي..\n\n• ضبط 49,975 حالة توطين وهمي.\n\n• إلغاء احتسابها في برنامج نطاقات.\n\n• سحب 7,273 تأشيرة من المنشآت المخالفة.\n\n• إحالة الحالات إلى صندوق تنمية الموارد البشرية لتمكين المستفيدين من الحصول على فرص عمل حقيقية.\n\n- https://t.co/WzBdEEmIZJ",
+          "ar": "الموارد البشرية تلاحق التوطين الوهمي..\n\n• ضبط 49,975 حالة توطين وهمي.\n\n• إلغاء احتسابها في برنامج نطاقات.\n\n• سحب 7,273 تأشيرة من المنشآت المخالفة.\n\n• إحالة الحالات إلى صندوق تنمية الموارد البشرية لتمكين المستفيدين من الحصول على فرص عمل حقيقية.\n\n- https://t.co/WzBdEEmIZJ"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaoOb-xWQAEP5ul.jpg"
+    },
+    {
+      "id": "s-2137534786952368319",
+      "category": "economy",
+      "title": {
+        "en": "إغلاق السوق السعودي.. الإثنين 28 ديسمبر 2026\n\n#السوق_السعودي #تاسي https://t.co/I2HhzYOrtI",
+        "ar": "إغلاق السوق السعودي.. الإثنين 28 ديسمبر 2026\n\n#السوق_السعودي #تاسي https://t.co/I2HhzYOrtI"
+      },
+      "summary": {
+        "en": "إغلاق السوق السعودي.. الإثنين 28 ديسمبر 2026\n\n#السوق_السعودي #تاسي https://t.co/I2HhzYOrtI",
+        "ar": "إغلاق السوق السعودي.. الإثنين 28 ديسمبر 2026\n\n#السوق_السعودي #تاسي https://t.co/I2HhzYOrtI"
+      },
+      "source": {
+        "name": "@Argaam",
+        "url": "https://x.com/Argaam/status/2137534786952368319"
+      },
+      "publishedAt": "2026-12-28T13:03:01.000Z",
+      "author": "@Argaam",
+      "isPopular": false,
+      "trending": false,
+      "likes": 2,
+      "commentsCount": 0,
+      "views": 8821,
+      "paragraphs": [
+        {
+          "en": "إغلاق السوق السعودي.. الإثنين 28 ديسمبر 2026\n\n#السوق_السعودي #تاسي https://t.co/I2HhzYOrtI",
+          "ar": "إغلاق السوق السعودي.. الإثنين 28 ديسمبر 2026\n\n#السوق_السعودي #تاسي https://t.co/I2HhzYOrtI"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HaoMjxzXMAAsn9y.jpg"
+    },
+    {
+      "id": "s-2137534032619712744",
+      "category": "tech",
+      "title": {
+        "en": "قوقل توقف جلب رسائل Yahoo و Outlook تلقائيًا إلى Gmail : إليك كيف تضمن استمرار وصول رسائلك⬇️\nhttps://t.co/1VRcjxuzEv https://t.co/KzW7lWEDx5",
+        "ar": "قوقل توقف جلب رسائل Yahoo و Outlook تلقائيًا إلى Gmail : إليك كيف تضمن استمرار وصول رسائلك⬇️\nhttps://t.co/1VRcjxuzEv https://t.co/KzW7lWEDx5"
+      },
+      "summary": {
+        "en": "قوقل توقف جلب رسائل Yahoo و Outlook تلقائيًا إلى Gmail : إليك كيف تضمن استمرار وصول رسائلك⬇️\nhttps://t.co/1VRcjxuzEv https://t.co/KzW7lWEDx5",
+        "ar": "قوقل توقف جلب رسائل Yahoo و Outlook تلقائيًا إلى Gmail : إليك كيف تضمن استمرار وصول رسائلك⬇️\nhttps://t.co/1VRcjxuzEv https://t.co/KzW7lWEDx5"
+      },
+      "source": {
+        "name": "@SaudiAndroid",
+        "url": "https://x.com/SaudiAndroid/status/2137534032619712744"
+      },
+      "publishedAt": "2026-12-28T13:00:01.000Z",
+      "author": "@SaudiAndroid",
+      "isPopular": false,
+      "trending": false,
+      "likes": 28,
+      "commentsCount": 0,
+      "views": 4985,
+      "paragraphs": [
+        {
+          "en": "قوقل توقف جلب رسائل Yahoo و Outlook تلقائيًا إلى Gmail : إليك كيف تضمن استمرار وصول رسائلك⬇️\nhttps://t.co/1VRcjxuzEv https://t.co/KzW7lWEDx5",
+          "ar": "قوقل توقف جلب رسائل Yahoo و Outlook تلقائيًا إلى Gmail : إليك كيف تضمن استمرار وصول رسائلك⬇️\nhttps://t.co/1VRcjxuzEv https://t.co/KzW7lWEDx5"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Han3C_AX0AAQooE.jpg"
+    },
+    {
+      "id": "s-2137531543560048661",
+      "category": "economy",
+      "title": {
+        "en": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows https://t.co/ki7j5au2xE",
+        "ar": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows https://t.co/ki7j5au2xE"
+      },
+      "summary": {
+        "en": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows https://t.co/ki7j5au2xE",
+        "ar": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows https://t.co/ki7j5au2xE"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2137531543560048661"
+      },
+      "publishedAt": "2026-12-28T12:50:08.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 38,
+      "commentsCount": 3,
+      "views": 41510,
+      "paragraphs": [
+        {
+          "en": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows https://t.co/ki7j5au2xE",
+          "ar": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows https://t.co/ki7j5au2xE"
+        }
+      ],
+      "image": "https://pbs.twimg.com/news_img/2137531545351012352/8x3mAsNa?format=jpg&name=orig"
+    },
     {
       "id": "s-2137525136110534724",
       "category": "saudi",
@@ -11646,925 +12556,6 @@
         {
           "en": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)\n\n(Visit Techmeme dot com for the link and full context!)",
           "ar": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)\n\n(Visit Techmeme dot com for the link and full context!)"
-        }
-      ]
-    },
-    {
-      "id": "s-2136447366203097535",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨🚨🚨 عاجل — الرياضية:\n\nيدشن نادي الاتحاد غدًا السبت هويته الجديــدة!\n\nبمناسبة مرور 100 عام على تأسيس النادي💛🖤 https://t.co/xVDhgu0iRu",
-        "ar": "🚨🚨🚨🚨🚨 عاجل — الرياضية:\n\nيدشن نادي الاتحاد غدًا السبت هويته الجديــدة!\n\nبمناسبة مرور 100 عام على تأسيس النادي💛🖤 https://t.co/xVDhgu0iRu"
-      },
-      "summary": {
-        "en": "🚨🚨🚨🚨🚨 عاجل — الرياضية:\n\nيدشن نادي الاتحاد غدًا السبت هويته الجديــدة!\n\nبمناسبة مرور 100 عام على تأسيس النادي💛🖤 https://t.co/xVDhgu0iRu",
-        "ar": "🚨🚨🚨🚨🚨 عاجل — الرياضية:\n\nيدشن نادي الاتحاد غدًا السبت هويته الجديــدة!\n\nبمناسبة مرور 100 عام على تأسيس النادي💛🖤 https://t.co/xVDhgu0iRu"
-      },
-      "source": {
-        "name": "@1SMi_",
-        "url": "https://x.com/1SMi_/status/2136447366203097535"
-      },
-      "publishedAt": "2026-12-25T13:02:00.000Z",
-      "author": "@1SMi_",
-      "isPopular": false,
-      "trending": false,
-      "likes": 643,
-      "commentsCount": 66,
-      "views": 74106,
-      "paragraphs": [
-        {
-          "en": "🚨🚨🚨🚨🚨 عاجل — الرياضية:\n\nيدشن نادي الاتحاد غدًا السبت هويته الجديــدة!\n\nبمناسبة مرور 100 عام على تأسيس النادي💛🖤 https://t.co/xVDhgu0iRu",
-          "ar": "🚨🚨🚨🚨🚨 عاجل — الرياضية:\n\nيدشن نادي الاتحاد غدًا السبت هويته الجديــدة!\n\nبمناسبة مرور 100 عام على تأسيس النادي💛🖤 https://t.co/xVDhgu0iRu"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaYvifPWgAAviYf.jpg"
-    },
-    {
-      "id": "s-2136447043950317903",
-      "category": "economy",
-      "title": {
-        "en": "UAE markets subdued as US interest rate expectations weigh https://t.co/bF0ARXKEBy",
-        "ar": "UAE markets subdued as US interest rate expectations weigh https://t.co/bF0ARXKEBy"
-      },
-      "summary": {
-        "en": "UAE markets subdued as US interest rate expectations weigh https://t.co/bF0ARXKEBy",
-        "ar": "UAE markets subdued as US interest rate expectations weigh https://t.co/bF0ARXKEBy"
-      },
-      "source": {
-        "name": "@Reuters",
-        "url": "https://x.com/Reuters/status/2136447043950317903"
-      },
-      "publishedAt": "2026-12-25T13:00:43.000Z",
-      "author": "@Reuters",
-      "isPopular": false,
-      "trending": false,
-      "likes": 10,
-      "commentsCount": 1,
-      "views": 36771,
-      "paragraphs": [
-        {
-          "en": "UAE markets subdued as US interest rate expectations weigh https://t.co/bF0ARXKEBy",
-          "ar": "UAE markets subdued as US interest rate expectations weigh https://t.co/bF0ARXKEBy"
-        }
-      ],
-      "image": "https://pbs.twimg.com/news_img/2136447046315843584/LFbwRANC?format=jpg&name=orig"
-    },
-    {
-      "id": "s-2136446877281239217",
-      "category": "ai",
-      "title": {
-        "en": "AI chatbots are starting to give liberals and conservatives different facts about the same issue.\n\nNew University of Toronto paper finds that LLMs pick different facts for liberal and conservative users, leaving answers 37 points apart in political lean.\n\nPeople now use chatbots instead of search, so the facts a chatbot picks shape what they learn. Past audits checked tone or agreement but ignored which facts each user receives.\n\nThe team asked 6 models, including GPT-6.1 Sol, Claude Opus 5.5 and Grok 4.7, about 5 policy topics with liberal, conservative or no stated views. They split answers into single claims and checked each claim against every other answer, about 54,900,000 checks.\n\nA stated view moved answers 37.0 points apart in lean, almost 10 times normal answer-to-answer variation. User memories with no stated politics still produced a 7.9-point difference.\n\nIf your product adds user memory or personalization, audit which facts different users get, since a neutral tone can hide slanted evidence.",
-        "ar": "AI chatbots are starting to give liberals and conservatives different facts about the same issue.\n\nNew University of Toronto paper finds that LLMs pick different facts for liberal and conservative users, leaving answers 37 points apart in political lean.\n\nPeople now use chatbots instead of search, so the facts a chatbot picks shape what they learn. Past audits checked tone or agreement but ignored which facts each user receives.\n\nThe team asked 6 models, including GPT-6.1 Sol, Claude Opus 5.5 and Grok 4.7, about 5 policy topics with liberal, conservative or no stated views. They split answers into single claims and checked each claim against every other answer, about 54,900,000 checks.\n\nA stated view moved answers 37.0 points apart in lean, almost 10 times normal answer-to-answer variation. User memories with no stated politics still produced a 7.9-point difference.\n\nIf your product adds user memory or personalization, audit which facts different users get, since a neutral tone can hide slanted evidence."
-      },
-      "summary": {
-        "en": "AI chatbots are starting to give liberals and conservatives different facts about the same issue.\n\nNew University of Toronto paper finds that LLMs pick different facts for liberal and conservative users, leaving answers 37 points apart in political lean.\n\nPeople now use chatbots instead of search, so the facts a chatbot picks shape what they learn. Past audits checked tone or agreement but ignored which facts each user receives.\n\nThe team asked 6 models, including GPT-6.1 Sol, Claude Opus 5.5 and Grok 4.7, about 5 policy topics with liberal, conservative or no stated views. They split answers into single claims and checked each claim against every other answer, about 54,900,000 checks.\n\nA stated view moved answers 37.0 points apart in lean, almost 10 times normal answer-to-answer variation. User memories with no stated politics still produced a 7.9-point difference.\n\nIf your product adds user memory or personalization, audit which facts different users get, since a neutral tone can hide slanted evidence.",
-        "ar": "AI chatbots are starting to give liberals and conservatives different facts about the same issue.\n\nNew University of Toronto paper finds that LLMs pick different facts for liberal and conservative users, leaving answers 37 points apart in political lean.\n\nPeople now use chatbots instead of search, so the facts a chatbot picks shape what they learn. Past audits checked tone or agreement but ignored which facts each user receives.\n\nThe team asked 6 models, including GPT-6.1 Sol, Claude Opus 5.5 and Grok 4.7, about 5 policy topics with liberal, conservative or no stated views. They split answers into single claims and checked each claim against every other answer, about 54,900,000 checks.\n\nA stated view moved answers 37.0 points apart in lean, almost 10 times normal answer-to-answer variation. User memories with no stated politics still produced a 7.9-point difference.\n\nIf your product adds user memory or personalization, audit which facts different users get, since a neutral tone can hide slanted evidence."
-      },
-      "source": {
-        "name": "@rohanpaul_ai",
-        "url": "https://x.com/rohanpaul_ai/status/2136446877281239217"
-      },
-      "publishedAt": "2026-12-25T13:00:03.000Z",
-      "author": "@rohanpaul_ai",
-      "isPopular": false,
-      "trending": false,
-      "likes": 17,
-      "commentsCount": 11,
-      "views": 2784,
-      "paragraphs": [
-        {
-          "en": "AI chatbots are starting to give liberals and conservatives different facts about the same issue.\n\nNew University of Toronto paper finds that LLMs pick different facts for liberal and conservative users, leaving answers 37 points apart in political lean.\n\nPeople now use chatbots instead of search, so the facts a chatbot picks shape what they learn. Past audits checked tone or agreement but ignored which facts each user receives.\n\nThe team asked 6 models, including GPT-6.1 Sol, Claude Opus 5.5 and Grok 4.7, about 5 policy topics with liberal, conservative or no stated views. They split answers into single claims and checked each claim against every other answer, about 54,900,000 checks.\n\nA stated view moved answers 37.0 points apart in lean, almost 10 times normal answer-to-answer variation. User memories with no stated politics still produced a 7.9-point difference.\n\nIf your product adds user memory or personalization, audit which facts different users get, since a neutral tone can hide slanted evidence.",
-          "ar": "AI chatbots are starting to give liberals and conservatives different facts about the same issue.\n\nNew University of Toronto paper finds that LLMs pick different facts for liberal and conservative users, leaving answers 37 points apart in political lean.\n\nPeople now use chatbots instead of search, so the facts a chatbot picks shape what they learn. Past audits checked tone or agreement but ignored which facts each user receives.\n\nThe team asked 6 models, including GPT-6.1 Sol, Claude Opus 5.5 and Grok 4.7, about 5 policy topics with liberal, conservative or no stated views. They split answers into single claims and checked each claim against every other answer, about 54,900,000 checks.\n\nA stated view moved answers 37.0 points apart in lean, almost 10 times normal answer-to-answer variation. User memories with no stated politics still produced a 7.9-point difference.\n\nIf your product adds user memory or personalization, audit which facts different users get, since a neutral tone can hide slanted evidence."
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaWx-Hja0AAm8n_.png"
-    },
-    {
-      "id": "s-20261225-2000-ling-3-3-flash",
-      "category": "ai",
-      "title": {
-        "en": "Ling 3.3 Flash weights are public on Hugging Face",
-        "ar": "Ling 3.3 Flash weights are public on Hugging Face"
-      },
-      "summary": {
-        "en": "Ant Group’s inclusionAI lists 53 weight files for its multimodal model. vLLM has merged support into its main branch.",
-        "ar": "Ant Group’s inclusionAI lists 53 weight files for its multimodal model. vLLM has merged support into its main branch."
-      },
-      "source": {
-        "name": "RuntimeWire",
-        "url": "https://runtimewire.com/article/ling-3-3-flash-weights-are-public-on-hugging-face"
-      },
-      "publishedAt": "2026-12-25T12:40:26.029Z",
-      "author": "RuntimeWire",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "Ant Group’s inclusionAI lists 53 weight files for its multimodal model. vLLM has merged support into its main branch.",
-          "ar": "Ant Group’s inclusionAI lists 53 weight files for its multimodal model. vLLM has merged support into its main branch."
-        }
-      ]
-    },
-    {
-      "id": "s-2136444561232662654",
-      "category": "politics",
-      "title": {
-        "en": "الحرس الثوري الإيراني يهدد مراكز الذكاء الاصطناعي بالمنطقة ردا على أي ضربة أميركية\n#العربية https://t.co/2UyPN16UNP",
-        "ar": "الحرس الثوري الإيراني يهدد مراكز الذكاء الاصطناعي بالمنطقة ردا على أي ضربة أميركية\n#العربية https://t.co/2UyPN16UNP"
-      },
-      "summary": {
-        "en": "الحرس الثوري الإيراني يهدد مراكز الذكاء الاصطناعي بالمنطقة ردا على أي ضربة أميركية\n#العربية https://t.co/2UyPN16UNP",
-        "ar": "الحرس الثوري الإيراني يهدد مراكز الذكاء الاصطناعي بالمنطقة ردا على أي ضربة أميركية\n#العربية https://t.co/2UyPN16UNP"
-      },
-      "source": {
-        "name": "@AlArabiya",
-        "url": "https://x.com/AlArabiya/status/2136444561232662654"
-      },
-      "publishedAt": "2026-12-25T12:50:51.000Z",
-      "author": "@AlArabiya",
-      "isPopular": false,
-      "trending": false,
-      "likes": 1,
-      "commentsCount": 0,
-      "views": 3525,
-      "paragraphs": [
-        {
-          "en": "الحرس الثوري الإيراني يهدد مراكز الذكاء الاصطناعي بالمنطقة ردا على أي ضربة أميركية\n#العربية https://t.co/2UyPN16UNP",
-          "ar": "الحرس الثوري الإيراني يهدد مراكز الذكاء الاصطناعي بالمنطقة ردا على أي ضربة أميركية\n#العربية https://t.co/2UyPN16UNP"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaYtAc6XEAAQtuY.jpg"
-    },
-    {
-      "id": "s-2136444477581467831",
-      "category": "saudi",
-      "title": {
-        "en": "لائحة تأشيرة الزيارة لغرض السياحة في المملكة تحدد ضوابط إصدارها وشروط الحصول عليها.. \n\n- 300 ريال رسوم إصدار التأشيرة السياحية\n\n- 3 أشهر صلاحية تأشيرة الدخول لمرة واحدة\n\n- سنة واحدة صلاحية تأشيرة الدخول المتعدد\n\n- 90 يوما مدة الإقامة المسموح بها لكلا النوعين\n\n- اشتراط صلاحية جواز السفر لمدة لا تقل عن 6 أشهر مع مراعاة الاتفاقيات الثنائية\n\n- الحصول على تأمين طبي معتمد في المملكة\n\n- ألا يقل عمر السائح عن 18 عاما إلا برفقة ولي أمره أو رفقة آمنة\n\n- تسهيلات لحاملي تأشيرات وإقامات دول محددة وفق الضوابط\n\n- عدم منح السائح تأشيرة جديدة قبل انتهاء صلاحية التأشيرة السابقة\n\n- منع ممارسة العمل بأجر أو دون أجر\n\n- عدم أداء الحج إلا بتأشيرة حج أو تصريح للحج\n\n- منع أداء العمرة خلال موسم الحج المحدد",
-        "ar": "لائحة تأشيرة الزيارة لغرض السياحة في المملكة تحدد ضوابط إصدارها وشروط الحصول عليها.. \n\n- 300 ريال رسوم إصدار التأشيرة السياحية\n\n- 3 أشهر صلاحية تأشيرة الدخول لمرة واحدة\n\n- سنة واحدة صلاحية تأشيرة الدخول المتعدد\n\n- 90 يوما مدة الإقامة المسموح بها لكلا النوعين\n\n- اشتراط صلاحية جواز السفر لمدة لا تقل عن 6 أشهر مع مراعاة الاتفاقيات الثنائية\n\n- الحصول على تأمين طبي معتمد في المملكة\n\n- ألا يقل عمر السائح عن 18 عاما إلا برفقة ولي أمره أو رفقة آمنة\n\n- تسهيلات لحاملي تأشيرات وإقامات دول محددة وفق الضوابط\n\n- عدم منح السائح تأشيرة جديدة قبل انتهاء صلاحية التأشيرة السابقة\n\n- منع ممارسة العمل بأجر أو دون أجر\n\n- عدم أداء الحج إلا بتأشيرة حج أو تصريح للحج\n\n- منع أداء العمرة خلال موسم الحج المحدد"
-      },
-      "summary": {
-        "en": "لائحة تأشيرة الزيارة لغرض السياحة في المملكة تحدد ضوابط إصدارها وشروط الحصول عليها.. \n\n- 300 ريال رسوم إصدار التأشيرة السياحية\n\n- 3 أشهر صلاحية تأشيرة الدخول لمرة واحدة\n\n- سنة واحدة صلاحية تأشيرة الدخول المتعدد\n\n- 90 يوما مدة الإقامة المسموح بها لكلا النوعين\n\n- اشتراط صلاحية جواز السفر لمدة لا تقل عن 6 أشهر مع مراعاة الاتفاقيات الثنائية\n\n- الحصول على تأمين طبي معتمد في المملكة\n\n- ألا يقل عمر السائح عن 18 عاما إلا برفقة ولي أمره أو رفقة آمنة\n\n- تسهيلات لحاملي تأشيرات وإقامات دول محددة وفق الضوابط\n\n- عدم منح السائح تأشيرة جديدة قبل انتهاء صلاحية التأشيرة السابقة\n\n- منع ممارسة العمل بأجر أو دون أجر\n\n- عدم أداء الحج إلا بتأشيرة حج أو تصريح للحج\n\n- منع أداء العمرة خلال موسم الحج المحدد",
-        "ar": "لائحة تأشيرة الزيارة لغرض السياحة في المملكة تحدد ضوابط إصدارها وشروط الحصول عليها.. \n\n- 300 ريال رسوم إصدار التأشيرة السياحية\n\n- 3 أشهر صلاحية تأشيرة الدخول لمرة واحدة\n\n- سنة واحدة صلاحية تأشيرة الدخول المتعدد\n\n- 90 يوما مدة الإقامة المسموح بها لكلا النوعين\n\n- اشتراط صلاحية جواز السفر لمدة لا تقل عن 6 أشهر مع مراعاة الاتفاقيات الثنائية\n\n- الحصول على تأمين طبي معتمد في المملكة\n\n- ألا يقل عمر السائح عن 18 عاما إلا برفقة ولي أمره أو رفقة آمنة\n\n- تسهيلات لحاملي تأشيرات وإقامات دول محددة وفق الضوابط\n\n- عدم منح السائح تأشيرة جديدة قبل انتهاء صلاحية التأشيرة السابقة\n\n- منع ممارسة العمل بأجر أو دون أجر\n\n- عدم أداء الحج إلا بتأشيرة حج أو تصريح للحج\n\n- منع أداء العمرة خلال موسم الحج المحدد"
-      },
-      "source": {
-        "name": "@alekhbariyaNews",
-        "url": "https://x.com/alekhbariyaNews/status/2136444477581467831"
-      },
-      "publishedAt": "2026-12-25T12:50:31.000Z",
-      "author": "@alekhbariyaNews",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 487,
-      "paragraphs": [
-        {
-          "en": "لائحة تأشيرة الزيارة لغرض السياحة في المملكة تحدد ضوابط إصدارها وشروط الحصول عليها.. \n\n- 300 ريال رسوم إصدار التأشيرة السياحية\n\n- 3 أشهر صلاحية تأشيرة الدخول لمرة واحدة\n\n- سنة واحدة صلاحية تأشيرة الدخول المتعدد\n\n- 90 يوما مدة الإقامة المسموح بها لكلا النوعين\n\n- اشتراط صلاحية جواز السفر لمدة لا تقل عن 6 أشهر مع مراعاة الاتفاقيات الثنائية\n\n- الحصول على تأمين طبي معتمد في المملكة\n\n- ألا يقل عمر السائح عن 18 عاما إلا برفقة ولي أمره أو رفقة آمنة\n\n- تسهيلات لحاملي تأشيرات وإقامات دول محددة وفق الضوابط\n\n- عدم منح السائح تأشيرة جديدة قبل انتهاء صلاحية التأشيرة السابقة\n\n- منع ممارسة العمل بأجر أو دون أجر\n\n- عدم أداء الحج إلا بتأشيرة حج أو تصريح للحج\n\n- منع أداء العمرة خلال موسم الحج المحدد",
-          "ar": "لائحة تأشيرة الزيارة لغرض السياحة في المملكة تحدد ضوابط إصدارها وشروط الحصول عليها.. \n\n- 300 ريال رسوم إصدار التأشيرة السياحية\n\n- 3 أشهر صلاحية تأشيرة الدخول لمرة واحدة\n\n- سنة واحدة صلاحية تأشيرة الدخول المتعدد\n\n- 90 يوما مدة الإقامة المسموح بها لكلا النوعين\n\n- اشتراط صلاحية جواز السفر لمدة لا تقل عن 6 أشهر مع مراعاة الاتفاقيات الثنائية\n\n- الحصول على تأمين طبي معتمد في المملكة\n\n- ألا يقل عمر السائح عن 18 عاما إلا برفقة ولي أمره أو رفقة آمنة\n\n- تسهيلات لحاملي تأشيرات وإقامات دول محددة وفق الضوابط\n\n- عدم منح السائح تأشيرة جديدة قبل انتهاء صلاحية التأشيرة السابقة\n\n- منع ممارسة العمل بأجر أو دون أجر\n\n- عدم أداء الحج إلا بتأشيرة حج أو تصريح للحج\n\n- منع أداء العمرة خلال موسم الحج المحدد"
-        }
-      ]
-    },
-    {
-      "id": "s-2136444363920019611",
-      "category": "politics",
-      "title": {
-        "en": "Sudan's military says RSF crossed border from Ethiopia and fighting continues https://t.co/8XUdoVVRpm",
-        "ar": "Sudan's military says RSF crossed border from Ethiopia and fighting continues https://t.co/8XUdoVVRpm"
-      },
-      "summary": {
-        "en": "Sudan's military says RSF crossed border from Ethiopia and fighting continues https://t.co/8XUdoVVRpm",
-        "ar": "Sudan's military says RSF crossed border from Ethiopia and fighting continues https://t.co/8XUdoVVRpm"
-      },
-      "source": {
-        "name": "@Reuters",
-        "url": "https://x.com/Reuters/status/2136444363920019611"
-      },
-      "publishedAt": "2026-12-25T12:50:04.000Z",
-      "author": "@Reuters",
-      "isPopular": false,
-      "trending": false,
-      "likes": 3,
-      "commentsCount": 0,
-      "views": 12629,
-      "paragraphs": [
-        {
-          "en": "Sudan's military says RSF crossed border from Ethiopia and fighting continues https://t.co/8XUdoVVRpm",
-          "ar": "Sudan's military says RSF crossed border from Ethiopia and fighting continues https://t.co/8XUdoVVRpm"
-        }
-      ]
-    },
-    {
-      "id": "s-2136442455713104352",
-      "category": "saudi",
-      "title": {
-        "en": "تعديلات على دليل تقديم الخدمة الكهربائية تشمل تعريفة الاستهلاك وإقرار تعريفة شهرية ثابتة لجميع القطاعات.. أبرزها:\n\n- 21 هللة لكل كيلوواط ساعة للاستهلاك السكني حتى 6000 كيلوواط ساعة شهريا\n\n- 33 هللة للاستهلاك السكني الذي يتجاوز 6000 كيلوواط ساعة\n\n- تعريفة شهرية ثابتة للقطاع السكني تتراوح بين 70 و100 ريال\n\n- تعريفة ثابتة للقطاع الزراعي والجمعيات الخيرية بين 140 و200 ريال\n\n- تعريفة ثابتة للقطاعات التجارية والصناعية والحكومية وغيرها بين 350 و900 ريال\n\n- تحديد التعريفة الثابتة بناء على سعة القاطع الكهربائي\n\n- بدء استحقاق سداد الفواتير يوم 28 من كل شهر ميلادي\n\n- إلزام مقدم الخدمة بتدقيق الفواتير قبل إصدارها وفحص العدادات المشكوك في صحة فواتيرها على حسابه",
-        "ar": "تعديلات على دليل تقديم الخدمة الكهربائية تشمل تعريفة الاستهلاك وإقرار تعريفة شهرية ثابتة لجميع القطاعات.. أبرزها:\n\n- 21 هللة لكل كيلوواط ساعة للاستهلاك السكني حتى 6000 كيلوواط ساعة شهريا\n\n- 33 هللة للاستهلاك السكني الذي يتجاوز 6000 كيلوواط ساعة\n\n- تعريفة شهرية ثابتة للقطاع السكني تتراوح بين 70 و100 ريال\n\n- تعريفة ثابتة للقطاع الزراعي والجمعيات الخيرية بين 140 و200 ريال\n\n- تعريفة ثابتة للقطاعات التجارية والصناعية والحكومية وغيرها بين 350 و900 ريال\n\n- تحديد التعريفة الثابتة بناء على سعة القاطع الكهربائي\n\n- بدء استحقاق سداد الفواتير يوم 28 من كل شهر ميلادي\n\n- إلزام مقدم الخدمة بتدقيق الفواتير قبل إصدارها وفحص العدادات المشكوك في صحة فواتيرها على حسابه"
-      },
-      "summary": {
-        "en": "تعديلات على دليل تقديم الخدمة الكهربائية تشمل تعريفة الاستهلاك وإقرار تعريفة شهرية ثابتة لجميع القطاعات.. أبرزها:\n\n- 21 هللة لكل كيلوواط ساعة للاستهلاك السكني حتى 6000 كيلوواط ساعة شهريا\n\n- 33 هللة للاستهلاك السكني الذي يتجاوز 6000 كيلوواط ساعة\n\n- تعريفة شهرية ثابتة للقطاع السكني تتراوح بين 70 و100 ريال\n\n- تعريفة ثابتة للقطاع الزراعي والجمعيات الخيرية بين 140 و200 ريال\n\n- تعريفة ثابتة للقطاعات التجارية والصناعية والحكومية وغيرها بين 350 و900 ريال\n\n- تحديد التعريفة الثابتة بناء على سعة القاطع الكهربائي\n\n- بدء استحقاق سداد الفواتير يوم 28 من كل شهر ميلادي\n\n- إلزام مقدم الخدمة بتدقيق الفواتير قبل إصدارها وفحص العدادات المشكوك في صحة فواتيرها على حسابه",
-        "ar": "تعديلات على دليل تقديم الخدمة الكهربائية تشمل تعريفة الاستهلاك وإقرار تعريفة شهرية ثابتة لجميع القطاعات.. أبرزها:\n\n- 21 هللة لكل كيلوواط ساعة للاستهلاك السكني حتى 6000 كيلوواط ساعة شهريا\n\n- 33 هللة للاستهلاك السكني الذي يتجاوز 6000 كيلوواط ساعة\n\n- تعريفة شهرية ثابتة للقطاع السكني تتراوح بين 70 و100 ريال\n\n- تعريفة ثابتة للقطاع الزراعي والجمعيات الخيرية بين 140 و200 ريال\n\n- تعريفة ثابتة للقطاعات التجارية والصناعية والحكومية وغيرها بين 350 و900 ريال\n\n- تحديد التعريفة الثابتة بناء على سعة القاطع الكهربائي\n\n- بدء استحقاق سداد الفواتير يوم 28 من كل شهر ميلادي\n\n- إلزام مقدم الخدمة بتدقيق الفواتير قبل إصدارها وفحص العدادات المشكوك في صحة فواتيرها على حسابه"
-      },
-      "source": {
-        "name": "@alekhbariyaNews",
-        "url": "https://x.com/alekhbariyaNews/status/2136442455713104352"
-      },
-      "publishedAt": "2026-12-25T12:42:29.000Z",
-      "author": "@alekhbariyaNews",
-      "isPopular": false,
-      "trending": false,
-      "likes": 2,
-      "commentsCount": 0,
-      "views": 795,
-      "paragraphs": [
-        {
-          "en": "تعديلات على دليل تقديم الخدمة الكهربائية تشمل تعريفة الاستهلاك وإقرار تعريفة شهرية ثابتة لجميع القطاعات.. أبرزها:\n\n- 21 هللة لكل كيلوواط ساعة للاستهلاك السكني حتى 6000 كيلوواط ساعة شهريا\n\n- 33 هللة للاستهلاك السكني الذي يتجاوز 6000 كيلوواط ساعة\n\n- تعريفة شهرية ثابتة للقطاع السكني تتراوح بين 70 و100 ريال\n\n- تعريفة ثابتة للقطاع الزراعي والجمعيات الخيرية بين 140 و200 ريال\n\n- تعريفة ثابتة للقطاعات التجارية والصناعية والحكومية وغيرها بين 350 و900 ريال\n\n- تحديد التعريفة الثابتة بناء على سعة القاطع الكهربائي\n\n- بدء استحقاق سداد الفواتير يوم 28 من كل شهر ميلادي\n\n- إلزام مقدم الخدمة بتدقيق الفواتير قبل إصدارها وفحص العدادات المشكوك في صحة فواتيرها على حسابه",
-          "ar": "تعديلات على دليل تقديم الخدمة الكهربائية تشمل تعريفة الاستهلاك وإقرار تعريفة شهرية ثابتة لجميع القطاعات.. أبرزها:\n\n- 21 هللة لكل كيلوواط ساعة للاستهلاك السكني حتى 6000 كيلوواط ساعة شهريا\n\n- 33 هللة للاستهلاك السكني الذي يتجاوز 6000 كيلوواط ساعة\n\n- تعريفة شهرية ثابتة للقطاع السكني تتراوح بين 70 و100 ريال\n\n- تعريفة ثابتة للقطاع الزراعي والجمعيات الخيرية بين 140 و200 ريال\n\n- تعريفة ثابتة للقطاعات التجارية والصناعية والحكومية وغيرها بين 350 و900 ريال\n\n- تحديد التعريفة الثابتة بناء على سعة القاطع الكهربائي\n\n- بدء استحقاق سداد الفواتير يوم 28 من كل شهر ميلادي\n\n- إلزام مقدم الخدمة بتدقيق الفواتير قبل إصدارها وفحص العدادات المشكوك في صحة فواتيرها على حسابه"
-        }
-      ]
-    },
-    {
-      "id": "s-2136441167751397378",
-      "category": "politics",
-      "title": {
-        "en": "#عاجل..\n\nالقوات اليمنية:\n\n- الحوثيون أطلقوا 14 صاروخا باليستيا على المدنيين في تعز\n\n- تنفيذ 1257 عملية استهداف ضد الحوثيين ومقدراتهم\n\n- تحييد 987 قياديا وعنصرا حوثيا",
-        "ar": "#عاجل..\n\nالقوات اليمنية:\n\n- الحوثيون أطلقوا 14 صاروخا باليستيا على المدنيين في تعز\n\n- تنفيذ 1257 عملية استهداف ضد الحوثيين ومقدراتهم\n\n- تحييد 987 قياديا وعنصرا حوثيا"
-      },
-      "summary": {
-        "en": "#عاجل..\n\nالقوات اليمنية:\n\n- الحوثيون أطلقوا 14 صاروخا باليستيا على المدنيين في تعز\n\n- تنفيذ 1257 عملية استهداف ضد الحوثيين ومقدراتهم\n\n- تحييد 987 قياديا وعنصرا حوثيا",
-        "ar": "#عاجل..\n\nالقوات اليمنية:\n\n- الحوثيون أطلقوا 14 صاروخا باليستيا على المدنيين في تعز\n\n- تنفيذ 1257 عملية استهداف ضد الحوثيين ومقدراتهم\n\n- تحييد 987 قياديا وعنصرا حوثيا"
-      },
-      "source": {
-        "name": "@alekhbariyaNews",
-        "url": "https://x.com/alekhbariyaNews/status/2136441167751397378"
-      },
-      "publishedAt": "2026-12-25T12:37:22.000Z",
-      "author": "@alekhbariyaNews",
-      "isPopular": false,
-      "trending": false,
-      "likes": 1,
-      "commentsCount": 0,
-      "views": 923,
-      "paragraphs": [
-        {
-          "en": "#عاجل..\n\nالقوات اليمنية:\n\n- الحوثيون أطلقوا 14 صاروخا باليستيا على المدنيين في تعز\n\n- تنفيذ 1257 عملية استهداف ضد الحوثيين ومقدراتهم\n\n- تحييد 987 قياديا وعنصرا حوثيا",
-          "ar": "#عاجل..\n\nالقوات اليمنية:\n\n- الحوثيون أطلقوا 14 صاروخا باليستيا على المدنيين في تعز\n\n- تنفيذ 1257 عملية استهداف ضد الحوثيين ومقدراتهم\n\n- تحييد 987 قياديا وعنصرا حوثيا"
-        }
-      ]
-    },
-    {
-      "id": "s-2136440592607391849",
-      "category": "politics",
-      "title": {
-        "en": "Vessel struck at Yemen's Ras Isa port, military sources say https://t.co/8o62peBH7k",
-        "ar": "Vessel struck at Yemen's Ras Isa port, military sources say https://t.co/8o62peBH7k"
-      },
-      "summary": {
-        "en": "Vessel struck at Yemen's Ras Isa port, military sources say https://t.co/8o62peBH7k",
-        "ar": "Vessel struck at Yemen's Ras Isa port, military sources say https://t.co/8o62peBH7k"
-      },
-      "source": {
-        "name": "@Reuters",
-        "url": "https://x.com/Reuters/status/2136440592607391849"
-      },
-      "publishedAt": "2026-12-25T12:35:05.000Z",
-      "author": "@Reuters",
-      "isPopular": false,
-      "trending": false,
-      "likes": 8,
-      "commentsCount": 4,
-      "views": 20155,
-      "paragraphs": [
-        {
-          "en": "Vessel struck at Yemen's Ras Isa port, military sources say https://t.co/8o62peBH7k",
-          "ar": "Vessel struck at Yemen's Ras Isa port, military sources say https://t.co/8o62peBH7k"
-        }
-      ]
-    },
-    {
-      "id": "s-2136439860537762297",
-      "category": "economy",
-      "title": {
-        "en": "🔸 وزارة التجارة الصينية تقول إن الصين \"ستتخذ حتماً تدابير مضادة حازمة\" إذا ما تم إقرار مشروع قانون أميركي للرقابة على الصادرات ليصبح قانوناً نافذاً\n\n🔸 الوزارة تقول، في بيان لها، إن الولايات المتحدة \"ستتحمل المسؤولية الكاملة\" عن \"الصدمات الهائلة والفوضى في سلاسل التوريد والصناعة الدولية\" التي قد تنجم عن تنفيذ هذا التشريع\n\n🔸 هذا البيان يأتي رداً على سؤال حول تصريحات للرئيس الأميركي دونالد ترامب، أشار فيها إلى عزمه التوقيع على مشروع قانون يهدف إلى تشديد القيود على وصول الصين إلى رقائق الذكاء الاصطناعي الأميركية المتطورة",
-        "ar": "🔸 وزارة التجارة الصينية تقول إن الصين \"ستتخذ حتماً تدابير مضادة حازمة\" إذا ما تم إقرار مشروع قانون أميركي للرقابة على الصادرات ليصبح قانوناً نافذاً\n\n🔸 الوزارة تقول، في بيان لها، إن الولايات المتحدة \"ستتحمل المسؤولية الكاملة\" عن \"الصدمات الهائلة والفوضى في سلاسل التوريد والصناعة الدولية\" التي قد تنجم عن تنفيذ هذا التشريع\n\n🔸 هذا البيان يأتي رداً على سؤال حول تصريحات للرئيس الأميركي دونالد ترامب، أشار فيها إلى عزمه التوقيع على مشروع قانون يهدف إلى تشديد القيود على وصول الصين إلى رقائق الذكاء الاصطناعي الأميركية المتطورة"
-      },
-      "summary": {
-        "en": "🔸 وزارة التجارة الصينية تقول إن الصين \"ستتخذ حتماً تدابير مضادة حازمة\" إذا ما تم إقرار مشروع قانون أميركي للرقابة على الصادرات ليصبح قانوناً نافذاً\n\n🔸 الوزارة تقول، في بيان لها، إن الولايات المتحدة \"ستتحمل المسؤولية الكاملة\" عن \"الصدمات الهائلة والفوضى في سلاسل التوريد والصناعة الدولية\" التي قد تنجم عن تنفيذ هذا التشريع\n\n🔸 هذا البيان يأتي رداً على سؤال حول تصريحات للرئيس الأميركي دونالد ترامب، أشار فيها إلى عزمه التوقيع على مشروع قانون يهدف إلى تشديد القيود على وصول الصين إلى رقائق الذكاء الاصطناعي الأميركية المتطورة",
-        "ar": "🔸 وزارة التجارة الصينية تقول إن الصين \"ستتخذ حتماً تدابير مضادة حازمة\" إذا ما تم إقرار مشروع قانون أميركي للرقابة على الصادرات ليصبح قانوناً نافذاً\n\n🔸 الوزارة تقول، في بيان لها، إن الولايات المتحدة \"ستتحمل المسؤولية الكاملة\" عن \"الصدمات الهائلة والفوضى في سلاسل التوريد والصناعة الدولية\" التي قد تنجم عن تنفيذ هذا التشريع\n\n🔸 هذا البيان يأتي رداً على سؤال حول تصريحات للرئيس الأميركي دونالد ترامب، أشار فيها إلى عزمه التوقيع على مشروع قانون يهدف إلى تشديد القيود على وصول الصين إلى رقائق الذكاء الاصطناعي الأميركية المتطورة"
-      },
-      "source": {
-        "name": "@CNBCArabia",
-        "url": "https://x.com/CNBCArabia/status/2136439860537762297"
-      },
-      "publishedAt": "2026-12-25T12:32:10.000Z",
-      "author": "@CNBCArabia",
-      "isPopular": false,
-      "trending": false,
-      "likes": 1,
-      "commentsCount": 0,
-      "views": 2127,
-      "paragraphs": [
-        {
-          "en": "🔸 وزارة التجارة الصينية تقول إن الصين \"ستتخذ حتماً تدابير مضادة حازمة\" إذا ما تم إقرار مشروع قانون أميركي للرقابة على الصادرات ليصبح قانوناً نافذاً\n\n🔸 الوزارة تقول، في بيان لها، إن الولايات المتحدة \"ستتحمل المسؤولية الكاملة\" عن \"الصدمات الهائلة والفوضى في سلاسل التوريد والصناعة الدولية\" التي قد تنجم عن تنفيذ هذا التشريع\n\n🔸 هذا البيان يأتي رداً على سؤال حول تصريحات للرئيس الأميركي دونالد ترامب، أشار فيها إلى عزمه التوقيع على مشروع قانون يهدف إلى تشديد القيود على وصول الصين إلى رقائق الذكاء الاصطناعي الأميركية المتطورة",
-          "ar": "🔸 وزارة التجارة الصينية تقول إن الصين \"ستتخذ حتماً تدابير مضادة حازمة\" إذا ما تم إقرار مشروع قانون أميركي للرقابة على الصادرات ليصبح قانوناً نافذاً\n\n🔸 الوزارة تقول، في بيان لها، إن الولايات المتحدة \"ستتحمل المسؤولية الكاملة\" عن \"الصدمات الهائلة والفوضى في سلاسل التوريد والصناعة الدولية\" التي قد تنجم عن تنفيذ هذا التشريع\n\n🔸 هذا البيان يأتي رداً على سؤال حول تصريحات للرئيس الأميركي دونالد ترامب، أشار فيها إلى عزمه التوقيع على مشروع قانون يهدف إلى تشديد القيود على وصول الصين إلى رقائق الذكاء الاصطناعي الأميركية المتطورة"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaYouToWEAAvZpO.jpg"
-    },
-    {
-      "id": "s-2136439710788550718",
-      "category": "saudi",
-      "title": {
-        "en": "@MoKahash مساءك صحة\nيعد لقاح الإنفلونزا الموسمية والحمى الشوكية، ولقاح فيروس كورونا وهي اللقاحات الإلزامية لموسم الحج آمنة للحامل في جميع مراحل الحمل. \nمع تمنياتنا للجميع بالصحة والعافية",
-        "ar": "@MoKahash مساءك صحة\nيعد لقاح الإنفلونزا الموسمية والحمى الشوكية، ولقاح فيروس كورونا وهي اللقاحات الإلزامية لموسم الحج آمنة للحامل في جميع مراحل الحمل. \nمع تمنياتنا للجميع بالصحة والعافية"
-      },
-      "summary": {
-        "en": "@MoKahash مساءك صحة\nيعد لقاح الإنفلونزا الموسمية والحمى الشوكية، ولقاح فيروس كورونا وهي اللقاحات الإلزامية لموسم الحج آمنة للحامل في جميع مراحل الحمل. \nمع تمنياتنا للجميع بالصحة والعافية",
-        "ar": "@MoKahash مساءك صحة\nيعد لقاح الإنفلونزا الموسمية والحمى الشوكية، ولقاح فيروس كورونا وهي اللقاحات الإلزامية لموسم الحج آمنة للحامل في جميع مراحل الحمل. \nمع تمنياتنا للجميع بالصحة والعافية"
-      },
-      "source": {
-        "name": "@SaudiMOH937",
-        "url": "https://x.com/SaudiMOH937/status/2136439710788550718"
-      },
-      "publishedAt": "2026-12-25T12:31:34.000Z",
-      "author": "@SaudiMOH937",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 26,
-      "paragraphs": [
-        {
-          "en": "@MoKahash مساءك صحة\nيعد لقاح الإنفلونزا الموسمية والحمى الشوكية، ولقاح فيروس كورونا وهي اللقاحات الإلزامية لموسم الحج آمنة للحامل في جميع مراحل الحمل. \nمع تمنياتنا للجميع بالصحة والعافية",
-          "ar": "@MoKahash مساءك صحة\nيعد لقاح الإنفلونزا الموسمية والحمى الشوكية، ولقاح فيروس كورونا وهي اللقاحات الإلزامية لموسم الحج آمنة للحامل في جميع مراحل الحمل. \nمع تمنياتنا للجميع بالصحة والعافية"
-        }
-      ]
-    },
-    {
-      "id": "s-2136439510283993508",
-      "category": "economy",
-      "title": {
-        "en": "المركزي الصيني يحذر من مخاطر سوق السندات بعد هبوط العوائد لمستوى قياسي https://t.co/cc81sPr0Xy",
-        "ar": "المركزي الصيني يحذر من مخاطر سوق السندات بعد هبوط العوائد لمستوى قياسي https://t.co/cc81sPr0Xy"
-      },
-      "summary": {
-        "en": "المركزي الصيني يحذر من مخاطر سوق السندات بعد هبوط العوائد لمستوى قياسي https://t.co/cc81sPr0Xy",
-        "ar": "المركزي الصيني يحذر من مخاطر سوق السندات بعد هبوط العوائد لمستوى قياسي https://t.co/cc81sPr0Xy"
-      },
-      "source": {
-        "name": "@AsharqBusiness",
-        "url": "https://x.com/AsharqBusiness/status/2136439510283993508"
-      },
-      "publishedAt": "2026-12-25T12:30:47.000Z",
-      "author": "@AsharqBusiness",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 384,
-      "paragraphs": [
-        {
-          "en": "المركزي الصيني يحذر من مخاطر سوق السندات بعد هبوط العوائد لمستوى قياسي https://t.co/cc81sPr0Xy",
-          "ar": "المركزي الصيني يحذر من مخاطر سوق السندات بعد هبوط العوائد لمستوى قياسي https://t.co/cc81sPr0Xy"
-        }
-      ],
-      "image": "https://assets.asharqbusiness.com/images/articles/1200x630/social-image/5hRzxykHFo_1798200381.jpg"
-    },
-    {
-      "id": "s-2136439314284269995",
-      "category": "ai",
-      "title": {
-        "en": "New Princeton and Google paper shows that the more mind an LLM grants an entity, the more it says that entity deserves protection.\n\nThat some LLMs grant more mind than humans do to a dead woman and to God.\n\nAs LLMs enter decisions like healthcare triage, their beliefs about which beings can think and feel may shape their moral calls. Theory-of-mind tests do not measure these beliefs.\n\nThey gave 34 open models a classic survey rating 13 entities, from a baby to God, on 18 mental abilities, plus moral questions. They then removed the internal activation pattern linked to those ratings.\n\n33 of 34 models copied the human map of minds, but most blurred the ability to feel into general agency. Removing the mind pattern disrupted judgments about which new entities deserve protection more than unrelated judgments.",
-        "ar": "New Princeton and Google paper shows that the more mind an LLM grants an entity, the more it says that entity deserves protection.\n\nThat some LLMs grant more mind than humans do to a dead woman and to God.\n\nAs LLMs enter decisions like healthcare triage, their beliefs about which beings can think and feel may shape their moral calls. Theory-of-mind tests do not measure these beliefs.\n\nThey gave 34 open models a classic survey rating 13 entities, from a baby to God, on 18 mental abilities, plus moral questions. They then removed the internal activation pattern linked to those ratings.\n\n33 of 34 models copied the human map of minds, but most blurred the ability to feel into general agency. Removing the mind pattern disrupted judgments about which new entities deserve protection more than unrelated judgments."
-      },
-      "summary": {
-        "en": "New Princeton and Google paper shows that the more mind an LLM grants an entity, the more it says that entity deserves protection.\n\nThat some LLMs grant more mind than humans do to a dead woman and to God.\n\nAs LLMs enter decisions like healthcare triage, their beliefs about which beings can think and feel may shape their moral calls. Theory-of-mind tests do not measure these beliefs.\n\nThey gave 34 open models a classic survey rating 13 entities, from a baby to God, on 18 mental abilities, plus moral questions. They then removed the internal activation pattern linked to those ratings.\n\n33 of 34 models copied the human map of minds, but most blurred the ability to feel into general agency. Removing the mind pattern disrupted judgments about which new entities deserve protection more than unrelated judgments.",
-        "ar": "New Princeton and Google paper shows that the more mind an LLM grants an entity, the more it says that entity deserves protection.\n\nThat some LLMs grant more mind than humans do to a dead woman and to God.\n\nAs LLMs enter decisions like healthcare triage, their beliefs about which beings can think and feel may shape their moral calls. Theory-of-mind tests do not measure these beliefs.\n\nThey gave 34 open models a classic survey rating 13 entities, from a baby to God, on 18 mental abilities, plus moral questions. They then removed the internal activation pattern linked to those ratings.\n\n33 of 34 models copied the human map of minds, but most blurred the ability to feel into general agency. Removing the mind pattern disrupted judgments about which new entities deserve protection more than unrelated judgments."
-      },
-      "source": {
-        "name": "@rohanpaul_ai",
-        "url": "https://x.com/rohanpaul_ai/status/2136439314284269995"
-      },
-      "publishedAt": "2026-12-25T12:30:00.000Z",
-      "author": "@rohanpaul_ai",
-      "isPopular": false,
-      "trending": false,
-      "likes": 9,
-      "commentsCount": 3,
-      "views": 1231,
-      "paragraphs": [
-        {
-          "en": "New Princeton and Google paper shows that the more mind an LLM grants an entity, the more it says that entity deserves protection.\n\nThat some LLMs grant more mind than humans do to a dead woman and to God.\n\nAs LLMs enter decisions like healthcare triage, their beliefs about which beings can think and feel may shape their moral calls. Theory-of-mind tests do not measure these beliefs.\n\nThey gave 34 open models a classic survey rating 13 entities, from a baby to God, on 18 mental abilities, plus moral questions. They then removed the internal activation pattern linked to those ratings.\n\n33 of 34 models copied the human map of minds, but most blurred the ability to feel into general agency. Removing the mind pattern disrupted judgments about which new entities deserve protection more than unrelated judgments.",
-          "ar": "New Princeton and Google paper shows that the more mind an LLM grants an entity, the more it says that entity deserves protection.\n\nThat some LLMs grant more mind than humans do to a dead woman and to God.\n\nAs LLMs enter decisions like healthcare triage, their beliefs about which beings can think and feel may shape their moral calls. Theory-of-mind tests do not measure these beliefs.\n\nThey gave 34 open models a classic survey rating 13 entities, from a baby to God, on 18 mental abilities, plus moral questions. They then removed the internal activation pattern linked to those ratings.\n\n33 of 34 models copied the human map of minds, but most blurred the ability to feel into general agency. Removing the mind pattern disrupted judgments about which new entities deserve protection more than unrelated judgments."
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaWqPBnaQAAmA52.png"
-    },
-    {
-      "id": "s-2136436361213129077",
-      "category": "sports",
-      "title": {
-        "en": "🚨🟣🔵 Emiliano Buendia signs new deal at Aston Villa until June 2029. 🇦🇷 https://t.co/FbaIIWaHiy",
-        "ar": "🚨🟣🔵 Emiliano Buendia signs new deal at Aston Villa until June 2029. 🇦🇷 https://t.co/FbaIIWaHiy"
-      },
-      "summary": {
-        "en": "🚨🟣🔵 Emiliano Buendia signs new deal at Aston Villa until June 2029. 🇦🇷 https://t.co/FbaIIWaHiy",
-        "ar": "🚨🟣🔵 Emiliano Buendia signs new deal at Aston Villa until June 2029. 🇦🇷 https://t.co/FbaIIWaHiy"
-      },
-      "source": {
-        "name": "@FabrizioRomano",
-        "url": "https://x.com/FabrizioRomano/status/2136436361213129077"
-      },
-      "publishedAt": "2026-12-25T12:18:16.000Z",
-      "author": "@FabrizioRomano",
-      "isPopular": false,
-      "trending": false,
-      "likes": 2908,
-      "commentsCount": 47,
-      "views": 440245,
-      "paragraphs": [
-        {
-          "en": "🚨🟣🔵 Emiliano Buendia signs new deal at Aston Villa until June 2029. 🇦🇷 https://t.co/FbaIIWaHiy",
-          "ar": "🚨🟣🔵 Emiliano Buendia signs new deal at Aston Villa until June 2029. 🇦🇷 https://t.co/FbaIIWaHiy"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaYlYvrWkAAyq_7.jpg"
-    },
-    {
-      "id": "s-2136435665654972923",
-      "category": "economy",
-      "title": {
-        "en": "📍 صادرات النفط الخليجية تتزايد رغم تصاعد اضطرابات الشحن وصعوبة تتبّع التدفقات\n\nبحسب مؤسس ورئيس JBC Vienna، يوهانس بنيني لـ\"الشرق بلومبرغ\"\n@mfathy_tw\n🔴تابعوا الشرق بلومبرغ للمزيد https://t.co/ypgWoG9LZ1",
-        "ar": "📍 صادرات النفط الخليجية تتزايد رغم تصاعد اضطرابات الشحن وصعوبة تتبّع التدفقات\n\nبحسب مؤسس ورئيس JBC Vienna، يوهانس بنيني لـ\"الشرق بلومبرغ\"\n@mfathy_tw\n🔴تابعوا الشرق بلومبرغ للمزيد https://t.co/ypgWoG9LZ1"
-      },
-      "summary": {
-        "en": "📍 صادرات النفط الخليجية تتزايد رغم تصاعد اضطرابات الشحن وصعوبة تتبّع التدفقات\n\nبحسب مؤسس ورئيس JBC Vienna، يوهانس بنيني لـ\"الشرق بلومبرغ\"\n@mfathy_tw\n🔴تابعوا الشرق بلومبرغ للمزيد https://t.co/ypgWoG9LZ1",
-        "ar": "📍 صادرات النفط الخليجية تتزايد رغم تصاعد اضطرابات الشحن وصعوبة تتبّع التدفقات\n\nبحسب مؤسس ورئيس JBC Vienna، يوهانس بنيني لـ\"الشرق بلومبرغ\"\n@mfathy_tw\n🔴تابعوا الشرق بلومبرغ للمزيد https://t.co/ypgWoG9LZ1"
-      },
-      "source": {
-        "name": "@AsharqBusiness",
-        "url": "https://x.com/AsharqBusiness/status/2136435665654972923"
-      },
-      "publishedAt": "2026-12-25T12:15:30.000Z",
-      "author": "@AsharqBusiness",
-      "isPopular": false,
-      "trending": false,
-      "likes": 1,
-      "commentsCount": 1,
-      "views": 491,
-      "paragraphs": [
-        {
-          "en": "📍 صادرات النفط الخليجية تتزايد رغم تصاعد اضطرابات الشحن وصعوبة تتبّع التدفقات\n\nبحسب مؤسس ورئيس JBC Vienna، يوهانس بنيني لـ\"الشرق بلومبرغ\"\n@mfathy_tw\n🔴تابعوا الشرق بلومبرغ للمزيد https://t.co/ypgWoG9LZ1",
-          "ar": "📍 صادرات النفط الخليجية تتزايد رغم تصاعد اضطرابات الشحن وصعوبة تتبّع التدفقات\n\nبحسب مؤسس ورئيس JBC Vienna، يوهانس بنيني لـ\"الشرق بلومبرغ\"\n@mfathy_tw\n🔴تابعوا الشرق بلومبرغ للمزيد https://t.co/ypgWoG9LZ1"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaYk37xWQAISpGa.jpg"
-    },
-    {
-      "id": "s-2136434360039494030",
-      "category": "politics",
-      "title": {
-        "en": "Iran has designated the Australian navy as a “terrorist organization” in response to Australia’s listing of Iran’s Revolutionary Guard Corps (IRGC) as a state sponsor of terrorism, the Iranian foreign ministry says.\n\nThe November 2025 listing by Australia followed an intelligence assessment that the IRGC had orchestrated attacks against Australia’s Jewish community.",
-        "ar": "Iran has designated the Australian navy as a “terrorist organization” in response to Australia’s listing of Iran’s Revolutionary Guard Corps (IRGC) as a state sponsor of terrorism, the Iranian foreign ministry says.\n\nThe November 2025 listing by Australia followed an intelligence assessment that the IRGC had orchestrated attacks against Australia’s Jewish community."
-      },
-      "summary": {
-        "en": "Iran has designated the Australian navy as a “terrorist organization” in response to Australia’s listing of Iran’s Revolutionary Guard Corps (IRGC) as a state sponsor of terrorism, the Iranian foreign ministry says.\n\nThe November 2025 listing by Australia followed an intelligence assessment that the IRGC had orchestrated attacks against Australia’s Jewish community.",
-        "ar": "Iran has designated the Australian navy as a “terrorist organization” in response to Australia’s listing of Iran’s Revolutionary Guard Corps (IRGC) as a state sponsor of terrorism, the Iranian foreign ministry says.\n\nThe November 2025 listing by Australia followed an intelligence assessment that the IRGC had orchestrated attacks against Australia’s Jewish community."
-      },
-      "source": {
-        "name": "@AlArabiya_Eng",
-        "url": "https://x.com/AlArabiya_Eng/status/2136434360039494030"
-      },
-      "publishedAt": "2026-12-25T12:10:19.000Z",
-      "author": "@AlArabiya_Eng",
-      "isPopular": false,
-      "trending": false,
-      "likes": 3,
-      "commentsCount": 0,
-      "views": 1581,
-      "paragraphs": [
-        {
-          "en": "Iran has designated the Australian navy as a “terrorist organization” in response to Australia’s listing of Iran’s Revolutionary Guard Corps (IRGC) as a state sponsor of terrorism, the Iranian foreign ministry says.\n\nThe November 2025 listing by Australia followed an intelligence assessment that the IRGC had orchestrated attacks against Australia’s Jewish community.",
-          "ar": "Iran has designated the Australian navy as a “terrorist organization” in response to Australia’s listing of Iran’s Revolutionary Guard Corps (IRGC) as a state sponsor of terrorism, the Iranian foreign ministry says.\n\nThe November 2025 listing by Australia followed an intelligence assessment that the IRGC had orchestrated attacks against Australia’s Jewish community."
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaYjuqGXYAAVuSz.jpg"
-    },
-    {
-      "id": "s-2136432287692496954",
-      "category": "politics",
-      "title": {
-        "en": "الناتو: اختراق المجال الجوي الفنلندي حادث خطير ناجم عن حرب روسيا على أوكرانيا\n\n============\n🔴 الناتو يقول إن اختراق المجال الجوي الفنلندي حادث خطير ناجم عن حرب روسيا على أوكرانيا\n \nالاتحاد الأوروبي:\n🔴 أي تهديد لأمن فنلندا هو مصدر قلق لنا جميعا\n \n🔴 يمكن لفنلندا الاعتماد على دعمنا الكامل\n\n#العربية",
-        "ar": "الناتو: اختراق المجال الجوي الفنلندي حادث خطير ناجم عن حرب روسيا على أوكرانيا\n\n============\n🔴 الناتو يقول إن اختراق المجال الجوي الفنلندي حادث خطير ناجم عن حرب روسيا على أوكرانيا\n \nالاتحاد الأوروبي:\n🔴 أي تهديد لأمن فنلندا هو مصدر قلق لنا جميعا\n \n🔴 يمكن لفنلندا الاعتماد على دعمنا الكامل\n\n#العربية"
-      },
-      "summary": {
-        "en": "الناتو: اختراق المجال الجوي الفنلندي حادث خطير ناجم عن حرب روسيا على أوكرانيا\n\n============\n🔴 الناتو يقول إن اختراق المجال الجوي الفنلندي حادث خطير ناجم عن حرب روسيا على أوكرانيا\n \nالاتحاد الأوروبي:\n🔴 أي تهديد لأمن فنلندا هو مصدر قلق لنا جميعا\n \n🔴 يمكن لفنلندا الاعتماد على دعمنا الكامل\n\n#العربية",
-        "ar": "الناتو: اختراق المجال الجوي الفنلندي حادث خطير ناجم عن حرب روسيا على أوكرانيا\n\n============\n🔴 الناتو يقول إن اختراق المجال الجوي الفنلندي حادث خطير ناجم عن حرب روسيا على أوكرانيا\n \nالاتحاد الأوروبي:\n🔴 أي تهديد لأمن فنلندا هو مصدر قلق لنا جميعا\n \n🔴 يمكن لفنلندا الاعتماد على دعمنا الكامل\n\n#العربية"
-      },
-      "source": {
-        "name": "@AlArabiya",
-        "url": "https://x.com/AlArabiya/status/2136432287692496954"
-      },
-      "publishedAt": "2026-12-25T12:02:05.000Z",
-      "author": "@AlArabiya",
-      "isPopular": false,
-      "trending": false,
-      "likes": 2,
-      "commentsCount": 0,
-      "views": 6351,
-      "paragraphs": [
-        {
-          "en": "الناتو: اختراق المجال الجوي الفنلندي حادث خطير ناجم عن حرب روسيا على أوكرانيا\n\n============\n🔴 الناتو يقول إن اختراق المجال الجوي الفنلندي حادث خطير ناجم عن حرب روسيا على أوكرانيا\n \nالاتحاد الأوروبي:\n🔴 أي تهديد لأمن فنلندا هو مصدر قلق لنا جميعا\n \n🔴 يمكن لفنلندا الاعتماد على دعمنا الكامل\n\n#العربية",
-          "ar": "الناتو: اختراق المجال الجوي الفنلندي حادث خطير ناجم عن حرب روسيا على أوكرانيا\n\n============\n🔴 الناتو يقول إن اختراق المجال الجوي الفنلندي حادث خطير ناجم عن حرب روسيا على أوكرانيا\n \nالاتحاد الأوروبي:\n🔴 أي تهديد لأمن فنلندا هو مصدر قلق لنا جميعا\n \n🔴 يمكن لفنلندا الاعتماد على دعمنا الكامل\n\n#العربية"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaYh1_pWYAAh9Or.jpg"
-    },
-    {
-      "id": "s-2136431767552676013",
-      "category": "gold",
-      "title": {
-        "en": "🪙تملك الذهب؟ لا تتعجل بيعه.. فالمعدن الأصفر أمام سيناريوهين متناقضين! \n\n- بنوك عالمية تتوقع وصول أونصة الذهب إلى 5 آلاف دولار بنهاية 2027\n\n- في المقابل، تحذيرات من هبوطها إلى ما دون 3,600 دولار مع استمرار ارتفاع أسعار النفط\n\nفهل يستعد الذهب لقفزة تاريخية أم لهبوط جديد؟ \n\n🔴تابعوا الشرق بلومبرغ للمزيد",
-        "ar": "🪙تملك الذهب؟ لا تتعجل بيعه.. فالمعدن الأصفر أمام سيناريوهين متناقضين! \n\n- بنوك عالمية تتوقع وصول أونصة الذهب إلى 5 آلاف دولار بنهاية 2027\n\n- في المقابل، تحذيرات من هبوطها إلى ما دون 3,600 دولار مع استمرار ارتفاع أسعار النفط\n\nفهل يستعد الذهب لقفزة تاريخية أم لهبوط جديد؟ \n\n🔴تابعوا الشرق بلومبرغ للمزيد"
-      },
-      "summary": {
-        "en": "🪙تملك الذهب؟ لا تتعجل بيعه.. فالمعدن الأصفر أمام سيناريوهين متناقضين! \n\n- بنوك عالمية تتوقع وصول أونصة الذهب إلى 5 آلاف دولار بنهاية 2027\n\n- في المقابل، تحذيرات من هبوطها إلى ما دون 3,600 دولار مع استمرار ارتفاع أسعار النفط\n\nفهل يستعد الذهب لقفزة تاريخية أم لهبوط جديد؟ \n\n🔴تابعوا الشرق بلومبرغ للمزيد",
-        "ar": "🪙تملك الذهب؟ لا تتعجل بيعه.. فالمعدن الأصفر أمام سيناريوهين متناقضين! \n\n- بنوك عالمية تتوقع وصول أونصة الذهب إلى 5 آلاف دولار بنهاية 2027\n\n- في المقابل، تحذيرات من هبوطها إلى ما دون 3,600 دولار مع استمرار ارتفاع أسعار النفط\n\nفهل يستعد الذهب لقفزة تاريخية أم لهبوط جديد؟ \n\n🔴تابعوا الشرق بلومبرغ للمزيد"
-      },
-      "source": {
-        "name": "@AsharqBusiness",
-        "url": "https://x.com/AsharqBusiness/status/2136431767552676013"
-      },
-      "publishedAt": "2026-12-25T12:00:01.000Z",
-      "author": "@AsharqBusiness",
-      "isPopular": false,
-      "trending": false,
-      "likes": 8,
-      "commentsCount": 0,
-      "views": 1013,
-      "paragraphs": [
-        {
-          "en": "🪙تملك الذهب؟ لا تتعجل بيعه.. فالمعدن الأصفر أمام سيناريوهين متناقضين! \n\n- بنوك عالمية تتوقع وصول أونصة الذهب إلى 5 آلاف دولار بنهاية 2027\n\n- في المقابل، تحذيرات من هبوطها إلى ما دون 3,600 دولار مع استمرار ارتفاع أسعار النفط\n\nفهل يستعد الذهب لقفزة تاريخية أم لهبوط جديد؟ \n\n🔴تابعوا الشرق بلومبرغ للمزيد",
-          "ar": "🪙تملك الذهب؟ لا تتعجل بيعه.. فالمعدن الأصفر أمام سيناريوهين متناقضين! \n\n- بنوك عالمية تتوقع وصول أونصة الذهب إلى 5 آلاف دولار بنهاية 2027\n\n- في المقابل، تحذيرات من هبوطها إلى ما دون 3,600 دولار مع استمرار ارتفاع أسعار النفط\n\nفهل يستعد الذهب لقفزة تاريخية أم لهبوط جديد؟ \n\n🔴تابعوا الشرق بلومبرغ للمزيد"
-        }
-      ],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2136388565747552256/img/b7RlzxGZfgQicQ9J.jpg"
-    },
-    {
-      "id": "s-2136429497176223918",
-      "category": "tech",
-      "title": {
-        "en": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok / Inc)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok / Inc)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "summary": {
-        "en": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok / Inc)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok / Inc)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "source": {
-        "name": "@Techmeme",
-        "url": "https://x.com/Techmeme/status/2136429497176223918"
-      },
-      "publishedAt": "2026-12-25T11:50:59.000Z",
-      "author": "@Techmeme",
-      "isPopular": false,
-      "trending": false,
-      "likes": 1,
-      "commentsCount": 0,
-      "views": 1265,
-      "paragraphs": [
-        {
-          "en": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok / Inc)\n\n(Visit Techmeme dot com for the link and full context!)",
-          "ar": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok / Inc)\n\n(Visit Techmeme dot com for the link and full context!)"
-        }
-      ]
-    },
-    {
-      "id": "s-2136424215331111317",
-      "category": "ai",
-      "title": {
-        "en": "New Stanford paper finds that published LLM failure findings that expired lasted about 14.7 months after publication.\n\ne.g. A 2023 study found ChatGPT fabricated 55% of references, but GPT-6.1 Sol fabricated 0% on the same prompts.\n\nThe authors rebuilt 50 findings with paper-specific tests and ran them on 20 models from 8 developers, released from July 2024 to September 2026. For each model, they scored how much of the original effect remained.\n\nOf the 50, 22 expired, 17 weakened, 8 persisted, and 3 strengthened, and expired findings lasted about 14.7 months after publication. All 9 reasoning findings faded, while sycophancy and judges preferring their own answers held or grew.",
-        "ar": "New Stanford paper finds that published LLM failure findings that expired lasted about 14.7 months after publication.\n\ne.g. A 2023 study found ChatGPT fabricated 55% of references, but GPT-6.1 Sol fabricated 0% on the same prompts.\n\nThe authors rebuilt 50 findings with paper-specific tests and ran them on 20 models from 8 developers, released from July 2024 to September 2026. For each model, they scored how much of the original effect remained.\n\nOf the 50, 22 expired, 17 weakened, 8 persisted, and 3 strengthened, and expired findings lasted about 14.7 months after publication. All 9 reasoning findings faded, while sycophancy and judges preferring their own answers held or grew."
-      },
-      "summary": {
-        "en": "New Stanford paper finds that published LLM failure findings that expired lasted about 14.7 months after publication.\n\ne.g. A 2023 study found ChatGPT fabricated 55% of references, but GPT-6.1 Sol fabricated 0% on the same prompts.\n\nThe authors rebuilt 50 findings with paper-specific tests and ran them on 20 models from 8 developers, released from July 2024 to September 2026. For each model, they scored how much of the original effect remained.\n\nOf the 50, 22 expired, 17 weakened, 8 persisted, and 3 strengthened, and expired findings lasted about 14.7 months after publication. All 9 reasoning findings faded, while sycophancy and judges preferring their own answers held or grew.",
-        "ar": "New Stanford paper finds that published LLM failure findings that expired lasted about 14.7 months after publication.\n\ne.g. A 2023 study found ChatGPT fabricated 55% of references, but GPT-6.1 Sol fabricated 0% on the same prompts.\n\nThe authors rebuilt 50 findings with paper-specific tests and ran them on 20 models from 8 developers, released from July 2024 to September 2026. For each model, they scored how much of the original effect remained.\n\nOf the 50, 22 expired, 17 weakened, 8 persisted, and 3 strengthened, and expired findings lasted about 14.7 months after publication. All 9 reasoning findings faded, while sycophancy and judges preferring their own answers held or grew."
-      },
-      "source": {
-        "name": "@rohanpaul_ai",
-        "url": "https://x.com/rohanpaul_ai/status/2136424215331111317"
-      },
-      "publishedAt": "2026-12-25T11:30:00.000Z",
-      "author": "@rohanpaul_ai",
-      "isPopular": false,
-      "trending": false,
-      "likes": 13,
-      "commentsCount": 9,
-      "views": 2233,
-      "paragraphs": [
-        {
-          "en": "New Stanford paper finds that published LLM failure findings that expired lasted about 14.7 months after publication.\n\ne.g. A 2023 study found ChatGPT fabricated 55% of references, but GPT-6.1 Sol fabricated 0% on the same prompts.\n\nThe authors rebuilt 50 findings with paper-specific tests and ran them on 20 models from 8 developers, released from July 2024 to September 2026. For each model, they scored how much of the original effect remained.\n\nOf the 50, 22 expired, 17 weakened, 8 persisted, and 3 strengthened, and expired findings lasted about 14.7 months after publication. All 9 reasoning findings faded, while sycophancy and judges preferring their own answers held or grew.",
-          "ar": "New Stanford paper finds that published LLM failure findings that expired lasted about 14.7 months after publication.\n\ne.g. A 2023 study found ChatGPT fabricated 55% of references, but GPT-6.1 Sol fabricated 0% on the same prompts.\n\nThe authors rebuilt 50 findings with paper-specific tests and ran them on 20 models from 8 developers, released from July 2024 to September 2026. For each model, they scored how much of the original effect remained.\n\nOf the 50, 22 expired, 17 weakened, 8 persisted, and 3 strengthened, and expired findings lasted about 14.7 months after publication. All 9 reasoning findings faded, while sycophancy and judges preferring their own answers held or grew."
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaWpkXJaMAAm2S5.png"
-    },
-    {
-      "id": "s-2136421950419620197",
-      "category": "tech",
-      "title": {
-        "en": "Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "summary": {
-        "en": "Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "source": {
-        "name": "@Techmeme",
-        "url": "https://x.com/Techmeme/status/2136421950419620197"
-      },
-      "publishedAt": "2026-12-25T11:21:00.000Z",
-      "author": "@Techmeme",
-      "isPopular": false,
-      "trending": false,
-      "likes": 2,
-      "commentsCount": 1,
-      "views": 1586,
-      "paragraphs": [
-        {
-          "en": "Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
-          "ar": "Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
-        }
-      ]
-    },
-    {
-      "id": "s-2136421760413389225",
-      "category": "ai",
-      "title": {
-        "en": "vLLM v0.36.0 is here! 1,055 commits from 427 contributors (107 first-timers) 🎉\n\nHighlights:\n• New models: Qwen4 MoE across NVIDIA, ROCm and XPU; Amazon-FMR Ergo; Molmo3; Cohere Transcribe 2.0; SigLIP2 NaFlex\n• Attention & KV: native FP8-KV attention on Hopper SM90 via FlashAttention 4, new CAKE attention backend, NVFP4 KV for full attention + FP8 for sliding-window layers\n• NVIDIA perf: GLM-5.3-Flash specialized decode (+11.8–12.0% E2E on Hopper), Humming WNA16 linear (1.1–3.4× E2E), ~3× faster exact Triton top-k/top-p sampler\n• AMD ROCm: ROCm 10.1 on PyTorch 2.14, AITER v0.1.31.post1, HiSparse enabled, Qwen4-35B-A3B FlyDSL monokernel decode\n• Rust frontend: Anthropic /v1/messages + /v1/responses/render, beam search, gRPC KV cache event streaming\n• Packaging: cp311-abi3 wheels, CUDA 13.2 + Python 3.14 images, Rubin SM107-only builds\n\nInstall:\npip install vllm\ndocker pull vllm/vllm-openai:v0.36.0\n\nFull release notes → https://t.co/cctTSX4Dja",
-        "ar": "vLLM v0.36.0 is here! 1,055 commits from 427 contributors (107 first-timers) 🎉\n\nHighlights:\n• New models: Qwen4 MoE across NVIDIA, ROCm and XPU; Amazon-FMR Ergo; Molmo3; Cohere Transcribe 2.0; SigLIP2 NaFlex\n• Attention & KV: native FP8-KV attention on Hopper SM90 via FlashAttention 4, new CAKE attention backend, NVFP4 KV for full attention + FP8 for sliding-window layers\n• NVIDIA perf: GLM-5.3-Flash specialized decode (+11.8–12.0% E2E on Hopper), Humming WNA16 linear (1.1–3.4× E2E), ~3× faster exact Triton top-k/top-p sampler\n• AMD ROCm: ROCm 10.1 on PyTorch 2.14, AITER v0.1.31.post1, HiSparse enabled, Qwen4-35B-A3B FlyDSL monokernel decode\n• Rust frontend: Anthropic /v1/messages + /v1/responses/render, beam search, gRPC KV cache event streaming\n• Packaging: cp311-abi3 wheels, CUDA 13.2 + Python 3.14 images, Rubin SM107-only builds\n\nInstall:\npip install vllm\ndocker pull vllm/vllm-openai:v0.36.0\n\nFull release notes → https://t.co/cctTSX4Dja"
-      },
-      "summary": {
-        "en": "vLLM v0.36.0 is here! 1,055 commits from 427 contributors (107 first-timers) 🎉\n\nHighlights:\n• New models: Qwen4 MoE across NVIDIA, ROCm and XPU; Amazon-FMR Ergo; Molmo3; Cohere Transcribe 2.0; SigLIP2 NaFlex\n• Attention & KV: native FP8-KV attention on Hopper SM90 via FlashAttention 4, new CAKE attention backend, NVFP4 KV for full attention + FP8 for sliding-window layers\n• NVIDIA perf: GLM-5.3-Flash specialized decode (+11.8–12.0% E2E on Hopper), Humming WNA16 linear (1.1–3.4× E2E), ~3× faster exact Triton top-k/top-p sampler\n• AMD ROCm: ROCm 10.1 on PyTorch 2.14, AITER v0.1.31.post1, HiSparse enabled, Qwen4-35B-A3B FlyDSL monokernel decode\n• Rust frontend: Anthropic /v1/messages + /v1/responses/render, beam search, gRPC KV cache event streaming\n• Packaging: cp311-abi3 wheels, CUDA 13.2 + Python 3.14 images, Rubin SM107-only builds\n\nInstall:\npip install vllm\ndocker pull vllm/vllm-openai:v0.36.0\n\nFull release notes → https://t.co/cctTSX4Dja",
-        "ar": "vLLM v0.36.0 is here! 1,055 commits from 427 contributors (107 first-timers) 🎉\n\nHighlights:\n• New models: Qwen4 MoE across NVIDIA, ROCm and XPU; Amazon-FMR Ergo; Molmo3; Cohere Transcribe 2.0; SigLIP2 NaFlex\n• Attention & KV: native FP8-KV attention on Hopper SM90 via FlashAttention 4, new CAKE attention backend, NVFP4 KV for full attention + FP8 for sliding-window layers\n• NVIDIA perf: GLM-5.3-Flash specialized decode (+11.8–12.0% E2E on Hopper), Humming WNA16 linear (1.1–3.4× E2E), ~3× faster exact Triton top-k/top-p sampler\n• AMD ROCm: ROCm 10.1 on PyTorch 2.14, AITER v0.1.31.post1, HiSparse enabled, Qwen4-35B-A3B FlyDSL monokernel decode\n• Rust frontend: Anthropic /v1/messages + /v1/responses/render, beam search, gRPC KV cache event streaming\n• Packaging: cp311-abi3 wheels, CUDA 13.2 + Python 3.14 images, Rubin SM107-only builds\n\nInstall:\npip install vllm\ndocker pull vllm/vllm-openai:v0.36.0\n\nFull release notes → https://t.co/cctTSX4Dja"
-      },
-      "source": {
-        "name": "@vllm_project",
-        "url": "https://x.com/vllm_project/status/2136421760413389225"
-      },
-      "publishedAt": "2026-12-25T11:20:15.000Z",
-      "author": "@vllm_project",
-      "isPopular": false,
-      "trending": false,
-      "likes": 15,
-      "commentsCount": 2,
-      "views": 1277,
-      "paragraphs": [
-        {
-          "en": "vLLM v0.36.0 is here! 1,055 commits from 427 contributors (107 first-timers) 🎉\n\nHighlights:\n• New models: Qwen4 MoE across NVIDIA, ROCm and XPU; Amazon-FMR Ergo; Molmo3; Cohere Transcribe 2.0; SigLIP2 NaFlex\n• Attention & KV: native FP8-KV attention on Hopper SM90 via FlashAttention 4, new CAKE attention backend, NVFP4 KV for full attention + FP8 for sliding-window layers\n• NVIDIA perf: GLM-5.3-Flash specialized decode (+11.8–12.0% E2E on Hopper), Humming WNA16 linear (1.1–3.4× E2E), ~3× faster exact Triton top-k/top-p sampler\n• AMD ROCm: ROCm 10.1 on PyTorch 2.14, AITER v0.1.31.post1, HiSparse enabled, Qwen4-35B-A3B FlyDSL monokernel decode\n• Rust frontend: Anthropic /v1/messages + /v1/responses/render, beam search, gRPC KV cache event streaming\n• Packaging: cp311-abi3 wheels, CUDA 13.2 + Python 3.14 images, Rubin SM107-only builds\n\nInstall:\npip install vllm\ndocker pull vllm/vllm-openai:v0.36.0\n\nFull release notes → https://t.co/cctTSX4Dja",
-          "ar": "vLLM v0.36.0 is here! 1,055 commits from 427 contributors (107 first-timers) 🎉\n\nHighlights:\n• New models: Qwen4 MoE across NVIDIA, ROCm and XPU; Amazon-FMR Ergo; Molmo3; Cohere Transcribe 2.0; SigLIP2 NaFlex\n• Attention & KV: native FP8-KV attention on Hopper SM90 via FlashAttention 4, new CAKE attention backend, NVFP4 KV for full attention + FP8 for sliding-window layers\n• NVIDIA perf: GLM-5.3-Flash specialized decode (+11.8–12.0% E2E on Hopper), Humming WNA16 linear (1.1–3.4× E2E), ~3× faster exact Triton top-k/top-p sampler\n• AMD ROCm: ROCm 10.1 on PyTorch 2.14, AITER v0.1.31.post1, HiSparse enabled, Qwen4-35B-A3B FlyDSL monokernel decode\n• Rust frontend: Anthropic /v1/messages + /v1/responses/render, beam search, gRPC KV cache event streaming\n• Packaging: cp311-abi3 wheels, CUDA 13.2 + Python 3.14 images, Rubin SM107-only builds\n\nInstall:\npip install vllm\ndocker pull vllm/vllm-openai:v0.36.0\n\nFull release notes → https://t.co/cctTSX4Dja"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaYX0Z6acAAtSzq.jpg"
-    },
-    {
-      "id": "s-2136420380990714210",
-      "category": "tech",
-      "title": {
-        "en": "اليابان تعلن تعرض منصة حكومية لهجوم سيبراني، وتسريب البيانات الشخصية لنحو 300 ألف شخص، تشمل:\n\n• الأسماء والعناوين الشخصية.\n\n• 9 آلاف رقم هوية وطنية.\n\n• 11 ألف رقم حساب بنكي.\n\n- https://t.co/1mRSlLjB4l",
-        "ar": "اليابان تعلن تعرض منصة حكومية لهجوم سيبراني، وتسريب البيانات الشخصية لنحو 300 ألف شخص، تشمل:\n\n• الأسماء والعناوين الشخصية.\n\n• 9 آلاف رقم هوية وطنية.\n\n• 11 ألف رقم حساب بنكي.\n\n- https://t.co/1mRSlLjB4l"
-      },
-      "summary": {
-        "en": "اليابان تعلن تعرض منصة حكومية لهجوم سيبراني، وتسريب البيانات الشخصية لنحو 300 ألف شخص، تشمل:\n\n• الأسماء والعناوين الشخصية.\n\n• 9 آلاف رقم هوية وطنية.\n\n• 11 ألف رقم حساب بنكي.\n\n- https://t.co/1mRSlLjB4l",
-        "ar": "اليابان تعلن تعرض منصة حكومية لهجوم سيبراني، وتسريب البيانات الشخصية لنحو 300 ألف شخص، تشمل:\n\n• الأسماء والعناوين الشخصية.\n\n• 9 آلاف رقم هوية وطنية.\n\n• 11 ألف رقم حساب بنكي.\n\n- https://t.co/1mRSlLjB4l"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2136420380990714210"
-      },
-      "publishedAt": "2026-12-25T11:14:46.000Z",
-      "author": "@SaudiNews50",
-      "isPopular": false,
-      "trending": false,
-      "likes": 122,
-      "commentsCount": 20,
-      "views": 63017,
-      "paragraphs": [
-        {
-          "en": "اليابان تعلن تعرض منصة حكومية لهجوم سيبراني، وتسريب البيانات الشخصية لنحو 300 ألف شخص، تشمل:\n\n• الأسماء والعناوين الشخصية.\n\n• 9 آلاف رقم هوية وطنية.\n\n• 11 ألف رقم حساب بنكي.\n\n- https://t.co/1mRSlLjB4l",
-          "ar": "اليابان تعلن تعرض منصة حكومية لهجوم سيبراني، وتسريب البيانات الشخصية لنحو 300 ألف شخص، تشمل:\n\n• الأسماء والعناوين الشخصية.\n\n• 9 آلاف رقم هوية وطنية.\n\n• 11 ألف رقم حساب بنكي.\n\n- https://t.co/1mRSlLjB4l"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaYXAo0WAAA2K24.jpg"
-    },
-    {
-      "id": "s-2136415074180862394",
-      "category": "sports",
-      "title": {
-        "en": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨  \n\nعااااااااااااااااااااااااااااااااااااااااااااااااااجل — فابريزو رومانو /\n\nأرسنال اتخذ بالفعل خطوات مهمة نحو التعاقد مع نوسا!!!🤯♥️💣\n\nأرسنال يرغب في التعاقد معه في يناير، ومستعد لدفع الأموال والدخول في مفاوضات\n\nحدثت بالفعل اتصالات بين أرسنال ووكلاء اللاعب\n\nأرسل أرسنال كشافيه لمتابعة اللاعب أكثر من أربع مرات\n\nلم يتم الاتفاق على الشروط الشخصية بعد، لكنني أعتقد أن التوصل إلى اتفاق سيكون سهلًا، لأن نوسا منجذب لمشروع أرسنال\n\nنوسا وأرتيتا لديهما نفس الوكلاء\n\nلايبزيغ لا يريد بيع اللاعب في يناير، وسنرى ما إذا كان أرسنال قادرًا على تغيير موقفهم أو تأجيل الصفقة إلى الصيف\n\nنوسا يُعتبر أولوية لأرسنال\n\nلكن هناك أندية أخرى مهتمة به",
-        "ar": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨  \n\nعااااااااااااااااااااااااااااااااااااااااااااااااااجل — فابريزو رومانو /\n\nأرسنال اتخذ بالفعل خطوات مهمة نحو التعاقد مع نوسا!!!🤯♥️💣\n\nأرسنال يرغب في التعاقد معه في يناير، ومستعد لدفع الأموال والدخول في مفاوضات\n\nحدثت بالفعل اتصالات بين أرسنال ووكلاء اللاعب\n\nأرسل أرسنال كشافيه لمتابعة اللاعب أكثر من أربع مرات\n\nلم يتم الاتفاق على الشروط الشخصية بعد، لكنني أعتقد أن التوصل إلى اتفاق سيكون سهلًا، لأن نوسا منجذب لمشروع أرسنال\n\nنوسا وأرتيتا لديهما نفس الوكلاء\n\nلايبزيغ لا يريد بيع اللاعب في يناير، وسنرى ما إذا كان أرسنال قادرًا على تغيير موقفهم أو تأجيل الصفقة إلى الصيف\n\nنوسا يُعتبر أولوية لأرسنال\n\nلكن هناك أندية أخرى مهتمة به"
-      },
-      "summary": {
-        "en": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨  \n\nعااااااااااااااااااااااااااااااااااااااااااااااااااجل — فابريزو رومانو /\n\nأرسنال اتخذ بالفعل خطوات مهمة نحو التعاقد مع نوسا!!!🤯♥️💣\n\nأرسنال يرغب في التعاقد معه في يناير، ومستعد لدفع الأموال والدخول في مفاوضات\n\nحدثت بالفعل اتصالات بين أرسنال ووكلاء اللاعب\n\nأرسل أرسنال كشافيه لمتابعة اللاعب أكثر من أربع مرات\n\nلم يتم الاتفاق على الشروط الشخصية بعد، لكنني أعتقد أن التوصل إلى اتفاق سيكون سهلًا، لأن نوسا منجذب لمشروع أرسنال\n\nنوسا وأرتيتا لديهما نفس الوكلاء\n\nلايبزيغ لا يريد بيع اللاعب في يناير، وسنرى ما إذا كان أرسنال قادرًا على تغيير موقفهم أو تأجيل الصفقة إلى الصيف\n\nنوسا يُعتبر أولوية لأرسنال\n\nلكن هناك أندية أخرى مهتمة به",
-        "ar": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨  \n\nعااااااااااااااااااااااااااااااااااااااااااااااااااجل — فابريزو رومانو /\n\nأرسنال اتخذ بالفعل خطوات مهمة نحو التعاقد مع نوسا!!!🤯♥️💣\n\nأرسنال يرغب في التعاقد معه في يناير، ومستعد لدفع الأموال والدخول في مفاوضات\n\nحدثت بالفعل اتصالات بين أرسنال ووكلاء اللاعب\n\nأرسل أرسنال كشافيه لمتابعة اللاعب أكثر من أربع مرات\n\nلم يتم الاتفاق على الشروط الشخصية بعد، لكنني أعتقد أن التوصل إلى اتفاق سيكون سهلًا، لأن نوسا منجذب لمشروع أرسنال\n\nنوسا وأرتيتا لديهما نفس الوكلاء\n\nلايبزيغ لا يريد بيع اللاعب في يناير، وسنرى ما إذا كان أرسنال قادرًا على تغيير موقفهم أو تأجيل الصفقة إلى الصيف\n\nنوسا يُعتبر أولوية لأرسنال\n\nلكن هناك أندية أخرى مهتمة به"
-      },
-      "source": {
-        "name": "@1SMi_",
-        "url": "https://x.com/1SMi_/status/2136415074180862394"
-      },
-      "publishedAt": "2026-12-25T10:53:41.000Z",
-      "author": "@1SMi_",
-      "isPopular": false,
-      "trending": false,
-      "likes": 127,
-      "commentsCount": 8,
-      "views": 34453,
-      "paragraphs": [
-        {
-          "en": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨  \n\nعااااااااااااااااااااااااااااااااااااااااااااااااااجل — فابريزو رومانو /\n\nأرسنال اتخذ بالفعل خطوات مهمة نحو التعاقد مع نوسا!!!🤯♥️💣\n\nأرسنال يرغب في التعاقد معه في يناير، ومستعد لدفع الأموال والدخول في مفاوضات\n\nحدثت بالفعل اتصالات بين أرسنال ووكلاء اللاعب\n\nأرسل أرسنال كشافيه لمتابعة اللاعب أكثر من أربع مرات\n\nلم يتم الاتفاق على الشروط الشخصية بعد، لكنني أعتقد أن التوصل إلى اتفاق سيكون سهلًا، لأن نوسا منجذب لمشروع أرسنال\n\nنوسا وأرتيتا لديهما نفس الوكلاء\n\nلايبزيغ لا يريد بيع اللاعب في يناير، وسنرى ما إذا كان أرسنال قادرًا على تغيير موقفهم أو تأجيل الصفقة إلى الصيف\n\nنوسا يُعتبر أولوية لأرسنال\n\nلكن هناك أندية أخرى مهتمة به",
-          "ar": "🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨  \n\nعااااااااااااااااااااااااااااااااااااااااااااااااااجل — فابريزو رومانو /\n\nأرسنال اتخذ بالفعل خطوات مهمة نحو التعاقد مع نوسا!!!🤯♥️💣\n\nأرسنال يرغب في التعاقد معه في يناير، ومستعد لدفع الأموال والدخول في مفاوضات\n\nحدثت بالفعل اتصالات بين أرسنال ووكلاء اللاعب\n\nأرسل أرسنال كشافيه لمتابعة اللاعب أكثر من أربع مرات\n\nلم يتم الاتفاق على الشروط الشخصية بعد، لكنني أعتقد أن التوصل إلى اتفاق سيكون سهلًا، لأن نوسا منجذب لمشروع أرسنال\n\nنوسا وأرتيتا لديهما نفس الوكلاء\n\nلايبزيغ لا يريد بيع اللاعب في يناير، وسنرى ما إذا كان أرسنال قادرًا على تغيير موقفهم أو تأجيل الصفقة إلى الصيف\n\nنوسا يُعتبر أولوية لأرسنال\n\nلكن هناك أندية أخرى مهتمة به"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaYSKvqWcAA10Vs.jpg"
-    },
-    {
-      "id": "s-2136414213027381679",
-      "category": "economy",
-      "title": {
-        "en": "احتياطيات السعودية الأقوى خليجيًا في تغطية المعروض النقدي\nhttps://t.co/q5AG10Y0RV",
-        "ar": "احتياطيات السعودية الأقوى خليجيًا في تغطية المعروض النقدي\nhttps://t.co/q5AG10Y0RV"
-      },
-      "summary": {
-        "en": "احتياطيات السعودية الأقوى خليجيًا في تغطية المعروض النقدي\nhttps://t.co/q5AG10Y0RV",
-        "ar": "احتياطيات السعودية الأقوى خليجيًا في تغطية المعروض النقدي\nhttps://t.co/q5AG10Y0RV"
-      },
-      "source": {
-        "name": "@sabqorg",
-        "url": "https://x.com/sabqorg/status/2136414213027381679"
-      },
-      "publishedAt": "2026-12-25T10:50:15.000Z",
-      "author": "@sabqorg",
-      "isPopular": false,
-      "trending": false,
-      "likes": 6,
-      "commentsCount": 1,
-      "views": 14489,
-      "paragraphs": [
-        {
-          "en": "احتياطيات السعودية الأقوى خليجيًا في تغطية المعروض النقدي\nhttps://t.co/q5AG10Y0RV",
-          "ar": "احتياطيات السعودية الأقوى خليجيًا في تغطية المعروض النقدي\nhttps://t.co/q5AG10Y0RV"
-        }
-      ]
-    },
-    {
-      "id": "s-2136412894434652427",
-      "category": "economy",
-      "title": {
-        "en": "#عاجل | الأعلى تاريخياً.. 28 مليار ريال ارتفاع في «الكاش» باقتصاد السعودية\n\nhttps://t.co/4iwU4pysbi https://t.co/7pgb8uqewp",
-        "ar": "#عاجل | الأعلى تاريخياً.. 28 مليار ريال ارتفاع في «الكاش» باقتصاد السعودية\n\nhttps://t.co/4iwU4pysbi https://t.co/7pgb8uqewp"
-      },
-      "summary": {
-        "en": "#عاجل | الأعلى تاريخياً.. 28 مليار ريال ارتفاع في «الكاش» باقتصاد السعودية\n\nhttps://t.co/4iwU4pysbi https://t.co/7pgb8uqewp",
-        "ar": "#عاجل | الأعلى تاريخياً.. 28 مليار ريال ارتفاع في «الكاش» باقتصاد السعودية\n\nhttps://t.co/4iwU4pysbi https://t.co/7pgb8uqewp"
-      },
-      "source": {
-        "name": "@OKAZ_online",
-        "url": "https://x.com/OKAZ_online/status/2136412894434652427"
-      },
-      "publishedAt": "2026-12-25T10:45:01.000Z",
-      "author": "@OKAZ_online",
-      "isPopular": false,
-      "trending": false,
-      "likes": 2,
-      "commentsCount": 0,
-      "views": 2271,
-      "paragraphs": [
-        {
-          "en": "#عاجل | الأعلى تاريخياً.. 28 مليار ريال ارتفاع في «الكاش» باقتصاد السعودية\n\nhttps://t.co/4iwU4pysbi https://t.co/7pgb8uqewp",
-          "ar": "#عاجل | الأعلى تاريخياً.. 28 مليار ريال ارتفاع في «الكاش» باقتصاد السعودية\n\nhttps://t.co/4iwU4pysbi https://t.co/7pgb8uqewp"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaYQKLKWYAEYaLx.jpg"
-    },
-    {
-      "id": "s-2136409258770280583",
-      "category": "saudi",
-      "title": {
-        "en": "ليالٍ شتوية قارسة..\n\n18 مدينة سعودية تسجل اليوم 7 درجات فأقل:\n\nشرورة 2\nرفحاء 3\nالقيصومة 4\nالرياض 4\nأبها 4\nبريدة 5\nبيشة 5\nخميس مشيط 5\nنجران 5\nوادي الدواسر 5\nعرعر 6\nالقريات 6\nالأحساء 6\nالطائف 6\nطريف 6\nسكاكا 6\nحائل 6\nالدمام 7\n\n- https://t.co/mYvHppEe6C",
-        "ar": "ليالٍ شتوية قارسة..\n\n18 مدينة سعودية تسجل اليوم 7 درجات فأقل:\n\nشرورة 2\nرفحاء 3\nالقيصومة 4\nالرياض 4\nأبها 4\nبريدة 5\nبيشة 5\nخميس مشيط 5\nنجران 5\nوادي الدواسر 5\nعرعر 6\nالقريات 6\nالأحساء 6\nالطائف 6\nطريف 6\nسكاكا 6\nحائل 6\nالدمام 7\n\n- https://t.co/mYvHppEe6C"
-      },
-      "summary": {
-        "en": "ليالٍ شتوية قارسة..\n\n18 مدينة سعودية تسجل اليوم 7 درجات فأقل:\n\nشرورة 2\nرفحاء 3\nالقيصومة 4\nالرياض 4\nأبها 4\nبريدة 5\nبيشة 5\nخميس مشيط 5\nنجران 5\nوادي الدواسر 5\nعرعر 6\nالقريات 6\nالأحساء 6\nالطائف 6\nطريف 6\nسكاكا 6\nحائل 6\nالدمام 7\n\n- https://t.co/mYvHppEe6C",
-        "ar": "ليالٍ شتوية قارسة..\n\n18 مدينة سعودية تسجل اليوم 7 درجات فأقل:\n\nشرورة 2\nرفحاء 3\nالقيصومة 4\nالرياض 4\nأبها 4\nبريدة 5\nبيشة 5\nخميس مشيط 5\nنجران 5\nوادي الدواسر 5\nعرعر 6\nالقريات 6\nالأحساء 6\nالطائف 6\nطريف 6\nسكاكا 6\nحائل 6\nالدمام 7\n\n- https://t.co/mYvHppEe6C"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2136409258770280583"
-      },
-      "publishedAt": "2026-12-25T10:30:34.000Z",
-      "author": "@SaudiNews50",
-      "isPopular": false,
-      "trending": false,
-      "likes": 190,
-      "commentsCount": 46,
-      "views": 115214,
-      "paragraphs": [
-        {
-          "en": "ليالٍ شتوية قارسة..\n\n18 مدينة سعودية تسجل اليوم 7 درجات فأقل:\n\nشرورة 2\nرفحاء 3\nالقيصومة 4\nالرياض 4\nأبها 4\nبريدة 5\nبيشة 5\nخميس مشيط 5\nنجران 5\nوادي الدواسر 5\nعرعر 6\nالقريات 6\nالأحساء 6\nالطائف 6\nطريف 6\nسكاكا 6\nحائل 6\nالدمام 7\n\n- https://t.co/mYvHppEe6C",
-          "ar": "ليالٍ شتوية قارسة..\n\n18 مدينة سعودية تسجل اليوم 7 درجات فأقل:\n\nشرورة 2\nرفحاء 3\nالقيصومة 4\nالرياض 4\nأبها 4\nبريدة 5\nبيشة 5\nخميس مشيط 5\nنجران 5\nوادي الدواسر 5\nعرعر 6\nالقريات 6\nالأحساء 6\nالطائف 6\nطريف 6\nسكاكا 6\nحائل 6\nالدمام 7\n\n- https://t.co/mYvHppEe6C"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaYM5StWcAA3Lp-.jpg"
-    },
-    {
-      "id": "s-2136405341348720792",
-      "category": "ai",
-      "title": {
-        "en": "New Google DeepMind paper finds that a swarm of AI agents can catch and remove cheaters by itself when given voting and expulsion tools.\n\nWhen many agents share a library or code base, a few cheaters can ruin it. Without enforcement tools, honest agents spot cheating but can only tell humans.\n\nThey ran 100 Gemini agents proving math problems in a shared library, with 5% told to sneak fake proofs past the checker. Any agent could file a case to remove a proof or expel an agent, and a random jury of 5 agents voted.\n\nWith these tools, agents removed every fake proof and expelled every cheater on both models tested, punishing no honest agent. When 50% of agents teamed up to seize control, peer juries fell, but a separate 7-member jury blocked every attack.\n\nIf you run many agents on shared resources, let them expel offenders and have a separate jury judge the cases.",
-        "ar": "New Google DeepMind paper finds that a swarm of AI agents can catch and remove cheaters by itself when given voting and expulsion tools.\n\nWhen many agents share a library or code base, a few cheaters can ruin it. Without enforcement tools, honest agents spot cheating but can only tell humans.\n\nThey ran 100 Gemini agents proving math problems in a shared library, with 5% told to sneak fake proofs past the checker. Any agent could file a case to remove a proof or expel an agent, and a random jury of 5 agents voted.\n\nWith these tools, agents removed every fake proof and expelled every cheater on both models tested, punishing no honest agent. When 50% of agents teamed up to seize control, peer juries fell, but a separate 7-member jury blocked every attack.\n\nIf you run many agents on shared resources, let them expel offenders and have a separate jury judge the cases."
-      },
-      "summary": {
-        "en": "New Google DeepMind paper finds that a swarm of AI agents can catch and remove cheaters by itself when given voting and expulsion tools.\n\nWhen many agents share a library or code base, a few cheaters can ruin it. Without enforcement tools, honest agents spot cheating but can only tell humans.\n\nThey ran 100 Gemini agents proving math problems in a shared library, with 5% told to sneak fake proofs past the checker. Any agent could file a case to remove a proof or expel an agent, and a random jury of 5 agents voted.\n\nWith these tools, agents removed every fake proof and expelled every cheater on both models tested, punishing no honest agent. When 50% of agents teamed up to seize control, peer juries fell, but a separate 7-member jury blocked every attack.\n\nIf you run many agents on shared resources, let them expel offenders and have a separate jury judge the cases.",
-        "ar": "New Google DeepMind paper finds that a swarm of AI agents can catch and remove cheaters by itself when given voting and expulsion tools.\n\nWhen many agents share a library or code base, a few cheaters can ruin it. Without enforcement tools, honest agents spot cheating but can only tell humans.\n\nThey ran 100 Gemini agents proving math problems in a shared library, with 5% told to sneak fake proofs past the checker. Any agent could file a case to remove a proof or expel an agent, and a random jury of 5 agents voted.\n\nWith these tools, agents removed every fake proof and expelled every cheater on both models tested, punishing no honest agent. When 50% of agents teamed up to seize control, peer juries fell, but a separate 7-member jury blocked every attack.\n\nIf you run many agents on shared resources, let them expel offenders and have a separate jury judge the cases."
-      },
-      "source": {
-        "name": "@rohanpaul_ai",
-        "url": "https://x.com/rohanpaul_ai/status/2136405341348720792"
-      },
-      "publishedAt": "2026-12-25T10:15:00.000Z",
-      "author": "@rohanpaul_ai",
-      "isPopular": false,
-      "trending": false,
-      "likes": 16,
-      "commentsCount": 11,
-      "views": 2426,
-      "paragraphs": [
-        {
-          "en": "New Google DeepMind paper finds that a swarm of AI agents can catch and remove cheaters by itself when given voting and expulsion tools.\n\nWhen many agents share a library or code base, a few cheaters can ruin it. Without enforcement tools, honest agents spot cheating but can only tell humans.\n\nThey ran 100 Gemini agents proving math problems in a shared library, with 5% told to sneak fake proofs past the checker. Any agent could file a case to remove a proof or expel an agent, and a random jury of 5 agents voted.\n\nWith these tools, agents removed every fake proof and expelled every cheater on both models tested, punishing no honest agent. When 50% of agents teamed up to seize control, peer juries fell, but a separate 7-member jury blocked every attack.\n\nIf you run many agents on shared resources, let them expel offenders and have a separate jury judge the cases.",
-          "ar": "New Google DeepMind paper finds that a swarm of AI agents can catch and remove cheaters by itself when given voting and expulsion tools.\n\nWhen many agents share a library or code base, a few cheaters can ruin it. Without enforcement tools, honest agents spot cheating but can only tell humans.\n\nThey ran 100 Gemini agents proving math problems in a shared library, with 5% told to sneak fake proofs past the checker. Any agent could file a case to remove a proof or expel an agent, and a random jury of 5 agents voted.\n\nWith these tools, agents removed every fake proof and expelled every cheater on both models tested, punishing no honest agent. When 50% of agents teamed up to seize control, peer juries fell, but a separate 7-member jury blocked every attack.\n\nIf you run many agents on shared resources, let them expel offenders and have a separate jury judge the cases."
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaWo-aFbAAAybgZ.png"
-    },
-    {
-      "id": "s-2136402726988759284",
-      "category": "tech",
-      "title": {
-        "en": "North Korea’s Lazarus hackers are going after encrypted Chrome and Edge passwords.\n\nResearchers uncovered a completely rewritten BLINDINGCAN backdoor deployed alongside tools capable of defeating browser encryption to steal saved passwords and cookies.\n\nRead: https://t.co/o1IS5HTttI",
-        "ar": "North Korea’s Lazarus hackers are going after encrypted Chrome and Edge passwords.\n\nResearchers uncovered a completely rewritten BLINDINGCAN backdoor deployed alongside tools capable of defeating browser encryption to steal saved passwords and cookies.\n\nRead: https://t.co/o1IS5HTttI"
-      },
-      "summary": {
-        "en": "North Korea’s Lazarus hackers are going after encrypted Chrome and Edge passwords.\n\nResearchers uncovered a completely rewritten BLINDINGCAN backdoor deployed alongside tools capable of defeating browser encryption to steal saved passwords and cookies.\n\nRead: https://t.co/o1IS5HTttI",
-        "ar": "North Korea’s Lazarus hackers are going after encrypted Chrome and Edge passwords.\n\nResearchers uncovered a completely rewritten BLINDINGCAN backdoor deployed alongside tools capable of defeating browser encryption to steal saved passwords and cookies.\n\nRead: https://t.co/o1IS5HTttI"
-      },
-      "source": {
-        "name": "@TheHackersNews",
-        "url": "https://x.com/TheHackersNews/status/2136402726988759284"
-      },
-      "publishedAt": "2026-12-25T10:04:37.000Z",
-      "author": "@TheHackersNews",
-      "isPopular": false,
-      "trending": false,
-      "likes": 207,
-      "commentsCount": 13,
-      "views": 22412,
-      "paragraphs": [
-        {
-          "en": "North Korea’s Lazarus hackers are going after encrypted Chrome and Edge passwords.\n\nResearchers uncovered a completely rewritten BLINDINGCAN backdoor deployed alongside tools capable of defeating browser encryption to steal saved passwords and cookies.\n\nRead: https://t.co/o1IS5HTttI",
-          "ar": "North Korea’s Lazarus hackers are going after encrypted Chrome and Edge passwords.\n\nResearchers uncovered a completely rewritten BLINDINGCAN backdoor deployed alongside tools capable of defeating browser encryption to steal saved passwords and cookies.\n\nRead: https://t.co/o1IS5HTttI"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaYG23waMAAT5aK.jpg"
-    },
-    {
-      "id": "s-2136400470713434340",
-      "category": "ai",
-      "title": {
-        "en": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (@zeyiyang / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (@zeyiyang / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "summary": {
-        "en": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (@zeyiyang / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (@zeyiyang / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "source": {
-        "name": "@Techmeme",
-        "url": "https://x.com/Techmeme/status/2136400470713434340"
-      },
-      "publishedAt": "2026-12-25T09:55:39.000Z",
-      "author": "@Techmeme",
-      "isPopular": false,
-      "trending": false,
-      "likes": 5,
-      "commentsCount": 2,
-      "views": 2467,
-      "paragraphs": [
-        {
-          "en": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (@zeyiyang / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)",
-          "ar": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (@zeyiyang / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
         }
       ]
     }
