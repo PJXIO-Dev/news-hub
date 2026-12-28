@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-28T09:00:00+03:00",
+  "lastUpdated": "2026-12-28T13:00:00+03:00",
   "alerts": [
+    {
+      "id": "alert-2137481597410496598",
+      "title": {
+        "en": "عاجل:\n\nأمريكا تهاجم كوبا.",
+        "ar": "عاجل:\n\nأمريكا تهاجم كوبا."
+      },
+      "publishedAt": "2026-12-28T09:31:39.000Z"
+    },
+    {
+      "id": "alert-2137483581802893713",
+      "title": {
+        "en": "🔴 BREAKING: The US Federal Aviation Administration (FAA) has prohibited US airlines and pilots from flying in Cuban airspace, citing ongoing military activity, according to a notice to airmen (NOTAM). https://t.co/vJrKkHSUxD",
+        "ar": "🔴 BREAKING: The US Federal Aviation Administration (FAA) has prohibited US airlines and pilots from flying in Cuban airspace, citing ongoing military activity, according to a notice to airmen (NOTAM). https://t.co/vJrKkHSUxD"
+      },
+      "publishedAt": "2026-12-28T09:39:33.000Z"
+    },
     {
       "id": "alert-2137316595798081778",
       "title": {
@@ -203,6 +219,843 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-2137483632008712693",
+      "category": "saudi",
+      "title": {
+        "en": "خلال الساعات القادمة..\n\nإعلان نتائج طلبات استبدال الأراضي السكنية ضمن برنامج التوازن العقاري بالرياض بهدف:\n\n• منح المستفيدين مرونة أكبر في اختيار مواقع الأراضي المخصصة لهم.\n\n• تحسين مواءمة توزيع الأراضي مع احتياجات المستفيدين وتفضيلاتهم السكنية.\n\nوالخميس المقبل آخر موعد للموافقة على العقود الجديدة عبر المنصة الإلكترونية.",
+        "ar": "خلال الساعات القادمة..\n\nإعلان نتائج طلبات استبدال الأراضي السكنية ضمن برنامج التوازن العقاري بالرياض بهدف:\n\n• منح المستفيدين مرونة أكبر في اختيار مواقع الأراضي المخصصة لهم.\n\n• تحسين مواءمة توزيع الأراضي مع احتياجات المستفيدين وتفضيلاتهم السكنية.\n\nوالخميس المقبل آخر موعد للموافقة على العقود الجديدة عبر المنصة الإلكترونية."
+      },
+      "summary": {
+        "en": "خلال الساعات القادمة..\n\nإعلان نتائج طلبات استبدال الأراضي السكنية ضمن برنامج التوازن العقاري بالرياض بهدف:\n\n• منح المستفيدين مرونة أكبر في اختيار مواقع الأراضي المخصصة لهم.\n\n• تحسين مواءمة توزيع الأراضي مع احتياجات المستفيدين وتفضيلاتهم السكنية.\n\nوالخميس المقبل آخر موعد للموافقة على العقود الجديدة عبر المنصة الإلكترونية.",
+        "ar": "خلال الساعات القادمة..\n\nإعلان نتائج طلبات استبدال الأراضي السكنية ضمن برنامج التوازن العقاري بالرياض بهدف:\n\n• منح المستفيدين مرونة أكبر في اختيار مواقع الأراضي المخصصة لهم.\n\n• تحسين مواءمة توزيع الأراضي مع احتياجات المستفيدين وتفضيلاتهم السكنية.\n\nوالخميس المقبل آخر موعد للموافقة على العقود الجديدة عبر المنصة الإلكترونية."
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2137483632008712693"
+      },
+      "publishedAt": "2026-12-28T09:39:45.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 11,
+      "commentsCount": 2,
+      "views": 11107,
+      "paragraphs": [
+        {
+          "en": "خلال الساعات القادمة..\n\nإعلان نتائج طلبات استبدال الأراضي السكنية ضمن برنامج التوازن العقاري بالرياض بهدف:\n\n• منح المستفيدين مرونة أكبر في اختيار مواقع الأراضي المخصصة لهم.\n\n• تحسين مواءمة توزيع الأراضي مع احتياجات المستفيدين وتفضيلاتهم السكنية.\n\nوالخميس المقبل آخر موعد للموافقة على العقود الجديدة عبر المنصة الإلكترونية.",
+          "ar": "خلال الساعات القادمة..\n\nإعلان نتائج طلبات استبدال الأراضي السكنية ضمن برنامج التوازن العقاري بالرياض بهدف:\n\n• منح المستفيدين مرونة أكبر في اختيار مواقع الأراضي المخصصة لهم.\n\n• تحسين مواءمة توزيع الأراضي مع احتياجات المستفيدين وتفضيلاتهم السكنية.\n\nوالخميس المقبل آخر موعد للموافقة على العقود الجديدة عبر المنصة الإلكترونية."
+        }
+      ]
+    },
+    {
+      "id": "s-2137435898027380770",
+      "category": "saudi",
+      "title": {
+        "en": "اختر أرقام وأحرف لوحة مركبتك بنفسك..\n\nخطوات طلب لوحة مركبة حسب رغبة المستفيد عبر أبشر، تمهيدًا لطرحها في المزاد الإلكتروني:\n\n• تسجيل الدخول إلى منصة أبشر.\n\n• اختيار المركبات ثم مزادات.\n\n• اختيار طلب لوحة مركبة.\n\n• تحديد اللوحة المطلوبة ومراجعة الطلب.\n\n• إضافة اللوحة في المزاد.\n\n-",
+        "ar": "اختر أرقام وأحرف لوحة مركبتك بنفسك..\n\nخطوات طلب لوحة مركبة حسب رغبة المستفيد عبر أبشر، تمهيدًا لطرحها في المزاد الإلكتروني:\n\n• تسجيل الدخول إلى منصة أبشر.\n\n• اختيار المركبات ثم مزادات.\n\n• اختيار طلب لوحة مركبة.\n\n• تحديد اللوحة المطلوبة ومراجعة الطلب.\n\n• إضافة اللوحة في المزاد.\n\n-"
+      },
+      "summary": {
+        "en": "اختر أرقام وأحرف لوحة مركبتك بنفسك..\n\nخطوات طلب لوحة مركبة حسب رغبة المستفيد عبر أبشر، تمهيدًا لطرحها في المزاد الإلكتروني:\n\n• تسجيل الدخول إلى منصة أبشر.\n\n• اختيار المركبات ثم مزادات.\n\n• اختيار طلب لوحة مركبة.\n\n• تحديد اللوحة المطلوبة ومراجعة الطلب.\n\n• إضافة اللوحة في المزاد.\n\n-",
+        "ar": "اختر أرقام وأحرف لوحة مركبتك بنفسك..\n\nخطوات طلب لوحة مركبة حسب رغبة المستفيد عبر أبشر، تمهيدًا لطرحها في المزاد الإلكتروني:\n\n• تسجيل الدخول إلى منصة أبشر.\n\n• اختيار المركبات ثم مزادات.\n\n• اختيار طلب لوحة مركبة.\n\n• تحديد اللوحة المطلوبة ومراجعة الطلب.\n\n• إضافة اللوحة في المزاد.\n\n-"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2137435898027380770"
+      },
+      "publishedAt": "2026-12-28T06:30:04.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 214,
+      "commentsCount": 21,
+      "views": 161992,
+      "paragraphs": [
+        {
+          "en": "اختر أرقام وأحرف لوحة مركبتك بنفسك..\n\nخطوات طلب لوحة مركبة حسب رغبة المستفيد عبر أبشر، تمهيدًا لطرحها في المزاد الإلكتروني:\n\n• تسجيل الدخول إلى منصة أبشر.\n\n• اختيار المركبات ثم مزادات.\n\n• اختيار طلب لوحة مركبة.\n\n• تحديد اللوحة المطلوبة ومراجعة الطلب.\n\n• إضافة اللوحة في المزاد.\n\n-",
+          "ar": "اختر أرقام وأحرف لوحة مركبتك بنفسك..\n\nخطوات طلب لوحة مركبة حسب رغبة المستفيد عبر أبشر، تمهيدًا لطرحها في المزاد الإلكتروني:\n\n• تسجيل الدخول إلى منصة أبشر.\n\n• اختيار المركبات ثم مزادات.\n\n• اختيار طلب لوحة مركبة.\n\n• تحديد اللوحة المطلوبة ومراجعة الطلب.\n\n• إضافة اللوحة في المزاد.\n\n-"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hamynl7WAAAJZiw.jpg"
+    },
+    {
+      "id": "s-2137434542369656967",
+      "category": "saudi",
+      "title": {
+        "en": "الحِجر.. أول كنوز السعودية في اليونسكو.\n\n- https://t.co/UqPKhc3A41",
+        "ar": "الحِجر.. أول كنوز السعودية في اليونسكو.\n\n- https://t.co/UqPKhc3A41"
+      },
+      "summary": {
+        "en": "الحِجر.. أول كنوز السعودية في اليونسكو.\n\n- https://t.co/UqPKhc3A41",
+        "ar": "الحِجر.. أول كنوز السعودية في اليونسكو.\n\n- https://t.co/UqPKhc3A41"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2137434542369656967"
+      },
+      "publishedAt": "2026-12-28T06:24:41.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "الحِجر.. أول كنوز السعودية في اليونسكو.\n\n- https://t.co/UqPKhc3A41",
+          "ar": "الحِجر.. أول كنوز السعودية في اليونسكو.\n\n- https://t.co/UqPKhc3A41"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HamxYc8WQAAfUD4.jpg"
+    },
+    {
+      "id": "s-2137466090875724144",
+      "category": "saudi",
+      "title": {
+        "en": "«الأرصاد»: أمطار أعلى من المعدل وأجواء أدفأ بالربع الأول 2027\nhttps://t.co/ZYWGrXmGK0",
+        "ar": "«الأرصاد»: أمطار أعلى من المعدل وأجواء أدفأ بالربع الأول 2027\nhttps://t.co/ZYWGrXmGK0"
+      },
+      "summary": {
+        "en": "«الأرصاد»: أمطار أعلى من المعدل وأجواء أدفأ بالربع الأول 2027\nhttps://t.co/ZYWGrXmGK0",
+        "ar": "«الأرصاد»: أمطار أعلى من المعدل وأجواء أدفأ بالربع الأول 2027\nhttps://t.co/ZYWGrXmGK0"
+      },
+      "source": {
+        "name": "@sabqorg",
+        "url": "https://x.com/sabqorg/status/2137466090875724144"
+      },
+      "publishedAt": "2026-12-28T08:30:02.000Z",
+      "author": "@sabqorg",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "«الأرصاد»: أمطار أعلى من المعدل وأجواء أدفأ بالربع الأول 2027\nhttps://t.co/ZYWGrXmGK0",
+          "ar": "«الأرصاد»: أمطار أعلى من المعدل وأجواء أدفأ بالربع الأول 2027\nhttps://t.co/ZYWGrXmGK0"
+        }
+      ]
+    },
+    {
+      "id": "s-2137426100019978730",
+      "category": "saudi",
+      "title": {
+        "en": "تعزيزًا للسلامة والجاهزية الإسعافية.. #هيئة_الحرمين تحصل على شهادة الامتثال لمعايير السلامة الإسعافية في بيئات العمل بأعلى تصنيف «6 نجوم» من هيئة الهلال الأحمر السعودي، لمقرها في المدينة المنورة. https://t.co/a8utqbBgr0",
+        "ar": "تعزيزًا للسلامة والجاهزية الإسعافية.. #هيئة_الحرمين تحصل على شهادة الامتثال لمعايير السلامة الإسعافية في بيئات العمل بأعلى تصنيف «6 نجوم» من هيئة الهلال الأحمر السعودي، لمقرها في المدينة المنورة. https://t.co/a8utqbBgr0"
+      },
+      "summary": {
+        "en": "تعزيزًا للسلامة والجاهزية الإسعافية.. #هيئة_الحرمين تحصل على شهادة الامتثال لمعايير السلامة الإسعافية في بيئات العمل بأعلى تصنيف «6 نجوم» من هيئة الهلال الأحمر السعودي، لمقرها في المدينة المنورة. https://t.co/a8utqbBgr0",
+        "ar": "تعزيزًا للسلامة والجاهزية الإسعافية.. #هيئة_الحرمين تحصل على شهادة الامتثال لمعايير السلامة الإسعافية في بيئات العمل بأعلى تصنيف «6 نجوم» من هيئة الهلال الأحمر السعودي، لمقرها في المدينة المنورة. https://t.co/a8utqbBgr0"
+      },
+      "source": {
+        "name": "@AlharamainSA",
+        "url": "https://x.com/AlharamainSA/status/2137426100019978730"
+      },
+      "publishedAt": "2026-12-28T05:51:08.000Z",
+      "author": "@AlharamainSA",
+      "isPopular": false,
+      "trending": false,
+      "likes": 16,
+      "commentsCount": 3,
+      "views": 6089,
+      "paragraphs": [
+        {
+          "en": "تعزيزًا للسلامة والجاهزية الإسعافية.. #هيئة_الحرمين تحصل على شهادة الامتثال لمعايير السلامة الإسعافية في بيئات العمل بأعلى تصنيف «6 نجوم» من هيئة الهلال الأحمر السعودي، لمقرها في المدينة المنورة. https://t.co/a8utqbBgr0",
+          "ar": "تعزيزًا للسلامة والجاهزية الإسعافية.. #هيئة_الحرمين تحصل على شهادة الامتثال لمعايير السلامة الإسعافية في بيئات العمل بأعلى تصنيف «6 نجوم» من هيئة الهلال الأحمر السعودي، لمقرها في المدينة المنورة. https://t.co/a8utqbBgr0"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hampsl6XgAAhXFz.jpg"
+    },
+    {
+      "id": "s-2137437752941572148",
+      "category": "economy",
+      "title": {
+        "en": "السعودية ثاني أدنى معدل تضخم بين دول G20:\n\n• الصين: 0.6%\n• السعودية: 1.7%\n• كندا: 2.4%\n• اليابان: 2.5%\n• ألمانيا: 2.6%\n• كوريا الجنوبية: 2.7%\n• فرنسا: 2.8%\n• إندونيسيا: 3.1%\n• بريطانيا: 3.6%\n• أمريكا: 3.7%\n• المكسيك: 3.88%\n• البرازيل: 4.82%\n• أستراليا: 4.9%\n• جنوب أفريقيا: 5.4%\n• إيطاليا: 5.4%\n• الهند: 6.17%\n• روسيا: 7.3%\n• تركيا: 30.8%\n• الأرجنتين: 31.9%\n\n(منصة تريدينغ إيكونوميكس)",
+        "ar": "السعودية ثاني أدنى معدل تضخم بين دول G20:\n\n• الصين: 0.6%\n• السعودية: 1.7%\n• كندا: 2.4%\n• اليابان: 2.5%\n• ألمانيا: 2.6%\n• كوريا الجنوبية: 2.7%\n• فرنسا: 2.8%\n• إندونيسيا: 3.1%\n• بريطانيا: 3.6%\n• أمريكا: 3.7%\n• المكسيك: 3.88%\n• البرازيل: 4.82%\n• أستراليا: 4.9%\n• جنوب أفريقيا: 5.4%\n• إيطاليا: 5.4%\n• الهند: 6.17%\n• روسيا: 7.3%\n• تركيا: 30.8%\n• الأرجنتين: 31.9%\n\n(منصة تريدينغ إيكونوميكس)"
+      },
+      "summary": {
+        "en": "السعودية ثاني أدنى معدل تضخم بين دول G20:\n\n• الصين: 0.6%\n• السعودية: 1.7%\n• كندا: 2.4%\n• اليابان: 2.5%\n• ألمانيا: 2.6%\n• كوريا الجنوبية: 2.7%\n• فرنسا: 2.8%\n• إندونيسيا: 3.1%\n• بريطانيا: 3.6%\n• أمريكا: 3.7%\n• المكسيك: 3.88%\n• البرازيل: 4.82%\n• أستراليا: 4.9%\n• جنوب أفريقيا: 5.4%\n• إيطاليا: 5.4%\n• الهند: 6.17%\n• روسيا: 7.3%\n• تركيا: 30.8%\n• الأرجنتين: 31.9%\n\n(منصة تريدينغ إيكونوميكس)",
+        "ar": "السعودية ثاني أدنى معدل تضخم بين دول G20:\n\n• الصين: 0.6%\n• السعودية: 1.7%\n• كندا: 2.4%\n• اليابان: 2.5%\n• ألمانيا: 2.6%\n• كوريا الجنوبية: 2.7%\n• فرنسا: 2.8%\n• إندونيسيا: 3.1%\n• بريطانيا: 3.6%\n• أمريكا: 3.7%\n• المكسيك: 3.88%\n• البرازيل: 4.82%\n• أستراليا: 4.9%\n• جنوب أفريقيا: 5.4%\n• إيطاليا: 5.4%\n• الهند: 6.17%\n• روسيا: 7.3%\n• تركيا: 30.8%\n• الأرجنتين: 31.9%\n\n(منصة تريدينغ إيكونوميكس)"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2137437752941572148"
+      },
+      "publishedAt": "2026-12-28T06:37:26.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 364,
+      "commentsCount": 52,
+      "views": 194716,
+      "paragraphs": [
+        {
+          "en": "السعودية ثاني أدنى معدل تضخم بين دول G20:\n\n• الصين: 0.6%\n• السعودية: 1.7%\n• كندا: 2.4%\n• اليابان: 2.5%\n• ألمانيا: 2.6%\n• كوريا الجنوبية: 2.7%\n• فرنسا: 2.8%\n• إندونيسيا: 3.1%\n• بريطانيا: 3.6%\n• أمريكا: 3.7%\n• المكسيك: 3.88%\n• البرازيل: 4.82%\n• أستراليا: 4.9%\n• جنوب أفريقيا: 5.4%\n• إيطاليا: 5.4%\n• الهند: 6.17%\n• روسيا: 7.3%\n• تركيا: 30.8%\n• الأرجنتين: 31.9%\n\n(منصة تريدينغ إيكونوميكس)",
+          "ar": "السعودية ثاني أدنى معدل تضخم بين دول G20:\n\n• الصين: 0.6%\n• السعودية: 1.7%\n• كندا: 2.4%\n• اليابان: 2.5%\n• ألمانيا: 2.6%\n• كوريا الجنوبية: 2.7%\n• فرنسا: 2.8%\n• إندونيسيا: 3.1%\n• بريطانيا: 3.6%\n• أمريكا: 3.7%\n• المكسيك: 3.88%\n• البرازيل: 4.82%\n• أستراليا: 4.9%\n• جنوب أفريقيا: 5.4%\n• إيطاليا: 5.4%\n• الهند: 6.17%\n• روسيا: 7.3%\n• تركيا: 30.8%\n• الأرجنتين: 31.9%\n\n(منصة تريدينغ إيكونوميكس)"
+        }
+      ]
+    },
+    {
+      "id": "s-2137485000001872193",
+      "category": "economy",
+      "title": {
+        "en": "📌ضعف سيولة الأسهم السعودية يعكس عدم الرغبة في البيع بهذه الأسعار \n\nبحسب كبير المحللين الماليين في صحيفة الاقتصادية، إكرامي عبدالله لـ\"الشرق بلومبرغ\"\n@ekramy20\n@aleqtisadiah\n 🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/JuIzT8Yivp",
+        "ar": "📌ضعف سيولة الأسهم السعودية يعكس عدم الرغبة في البيع بهذه الأسعار \n\nبحسب كبير المحللين الماليين في صحيفة الاقتصادية، إكرامي عبدالله لـ\"الشرق بلومبرغ\"\n@ekramy20\n@aleqtisadiah\n 🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/JuIzT8Yivp"
+      },
+      "summary": {
+        "en": "📌ضعف سيولة الأسهم السعودية يعكس عدم الرغبة في البيع بهذه الأسعار \n\nبحسب كبير المحللين الماليين في صحيفة الاقتصادية، إكرامي عبدالله لـ\"الشرق بلومبرغ\"\n@ekramy20\n@aleqtisadiah\n 🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/JuIzT8Yivp",
+        "ar": "📌ضعف سيولة الأسهم السعودية يعكس عدم الرغبة في البيع بهذه الأسعار \n\nبحسب كبير المحللين الماليين في صحيفة الاقتصادية، إكرامي عبدالله لـ\"الشرق بلومبرغ\"\n@ekramy20\n@aleqtisadiah\n 🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/JuIzT8Yivp"
+      },
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2137485000001872193"
+      },
+      "publishedAt": "2026-12-28T09:45:11.000Z",
+      "author": "@AsharqBusiness",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 215,
+      "paragraphs": [
+        {
+          "en": "📌ضعف سيولة الأسهم السعودية يعكس عدم الرغبة في البيع بهذه الأسعار \n\nبحسب كبير المحللين الماليين في صحيفة الاقتصادية، إكرامي عبدالله لـ\"الشرق بلومبرغ\"\n@ekramy20\n@aleqtisadiah\n 🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/JuIzT8Yivp",
+          "ar": "📌ضعف سيولة الأسهم السعودية يعكس عدم الرغبة في البيع بهذه الأسعار \n\nبحسب كبير المحللين الماليين في صحيفة الاقتصادية، إكرامي عبدالله لـ\"الشرق بلومبرغ\"\n@ekramy20\n@aleqtisadiah\n 🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/JuIzT8Yivp"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HanfR52WsAAz3fJ.jpg"
+    },
+    {
+      "id": "s-2137482452826271790",
+      "category": "economy",
+      "title": {
+        "en": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks https://t.co/ro1PDu5XGp",
+        "ar": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks https://t.co/ro1PDu5XGp"
+      },
+      "summary": {
+        "en": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks https://t.co/ro1PDu5XGp",
+        "ar": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks https://t.co/ro1PDu5XGp"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2137482452826271790"
+      },
+      "publishedAt": "2026-12-28T09:35:03.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks https://t.co/ro1PDu5XGp",
+          "ar": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks https://t.co/ro1PDu5XGp"
+        }
+      ]
+    },
+    {
+      "id": "s-2137471796719022199",
+      "category": "economy",
+      "title": {
+        "en": "⭕️ الأسواق تتجاهل الضربة الأميركية على كوبا.. مكاسب خليجية وأوروبية واستقرار أسعار النفط \n\n🔸 مكاسب لمعظم أسواق الأسهم الخليجية خلال تعاملات الاثنين بقيادة سوق دبي المالي\n\n🔸 الأسواق الأوروبية تسجل ارتفاعات طفيفة في منتصف التداولات\n\n🔸 العقود الآجلة للأسهم الأميركية تتحرك على انخفاض طفيف قبل افتتاح وول ستريت\n\n🔸 أسعار النفط تتحرك باستقرار نسبي دون رد فعل حاد على التطورات في كوبا وبرنت يسجل نحو 90.67 دولارًا للبرميل\n\n🔸الذهب يتراجع إلى قرب 3,611 دولاراً للأونصة متأثراً بقوة الدولار وتزايد رهانات رفع الفائدة الأميركية\n\n⬅️ تحركات الأسواق تعكس حتى الآن محدودية التأثير المباشر للضربة الأميركية على شهية المستثمرين للمخاطرة",
+        "ar": "⭕️ الأسواق تتجاهل الضربة الأميركية على كوبا.. مكاسب خليجية وأوروبية واستقرار أسعار النفط \n\n🔸 مكاسب لمعظم أسواق الأسهم الخليجية خلال تعاملات الاثنين بقيادة سوق دبي المالي\n\n🔸 الأسواق الأوروبية تسجل ارتفاعات طفيفة في منتصف التداولات\n\n🔸 العقود الآجلة للأسهم الأميركية تتحرك على انخفاض طفيف قبل افتتاح وول ستريت\n\n🔸 أسعار النفط تتحرك باستقرار نسبي دون رد فعل حاد على التطورات في كوبا وبرنت يسجل نحو 90.67 دولارًا للبرميل\n\n🔸الذهب يتراجع إلى قرب 3,611 دولاراً للأونصة متأثراً بقوة الدولار وتزايد رهانات رفع الفائدة الأميركية\n\n⬅️ تحركات الأسواق تعكس حتى الآن محدودية التأثير المباشر للضربة الأميركية على شهية المستثمرين للمخاطرة"
+      },
+      "summary": {
+        "en": "⭕️ الأسواق تتجاهل الضربة الأميركية على كوبا.. مكاسب خليجية وأوروبية واستقرار أسعار النفط \n\n🔸 مكاسب لمعظم أسواق الأسهم الخليجية خلال تعاملات الاثنين بقيادة سوق دبي المالي\n\n🔸 الأسواق الأوروبية تسجل ارتفاعات طفيفة في منتصف التداولات\n\n🔸 العقود الآجلة للأسهم الأميركية تتحرك على انخفاض طفيف قبل افتتاح وول ستريت\n\n🔸 أسعار النفط تتحرك باستقرار نسبي دون رد فعل حاد على التطورات في كوبا وبرنت يسجل نحو 90.67 دولارًا للبرميل\n\n🔸الذهب يتراجع إلى قرب 3,611 دولاراً للأونصة متأثراً بقوة الدولار وتزايد رهانات رفع الفائدة الأميركية\n\n⬅️ تحركات الأسواق تعكس حتى الآن محدودية التأثير المباشر للضربة الأميركية على شهية المستثمرين للمخاطرة",
+        "ar": "⭕️ الأسواق تتجاهل الضربة الأميركية على كوبا.. مكاسب خليجية وأوروبية واستقرار أسعار النفط \n\n🔸 مكاسب لمعظم أسواق الأسهم الخليجية خلال تعاملات الاثنين بقيادة سوق دبي المالي\n\n🔸 الأسواق الأوروبية تسجل ارتفاعات طفيفة في منتصف التداولات\n\n🔸 العقود الآجلة للأسهم الأميركية تتحرك على انخفاض طفيف قبل افتتاح وول ستريت\n\n🔸 أسعار النفط تتحرك باستقرار نسبي دون رد فعل حاد على التطورات في كوبا وبرنت يسجل نحو 90.67 دولارًا للبرميل\n\n🔸الذهب يتراجع إلى قرب 3,611 دولاراً للأونصة متأثراً بقوة الدولار وتزايد رهانات رفع الفائدة الأميركية\n\n⬅️ تحركات الأسواق تعكس حتى الآن محدودية التأثير المباشر للضربة الأميركية على شهية المستثمرين للمخاطرة"
+      },
+      "source": {
+        "name": "@CNBCArabia",
+        "url": "https://x.com/CNBCArabia/status/2137471796719022199"
+      },
+      "publishedAt": "2026-12-28T08:52:43.000Z",
+      "author": "@CNBCArabia",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 2778,
+      "paragraphs": [
+        {
+          "en": "⭕️ الأسواق تتجاهل الضربة الأميركية على كوبا.. مكاسب خليجية وأوروبية واستقرار أسعار النفط \n\n🔸 مكاسب لمعظم أسواق الأسهم الخليجية خلال تعاملات الاثنين بقيادة سوق دبي المالي\n\n🔸 الأسواق الأوروبية تسجل ارتفاعات طفيفة في منتصف التداولات\n\n🔸 العقود الآجلة للأسهم الأميركية تتحرك على انخفاض طفيف قبل افتتاح وول ستريت\n\n🔸 أسعار النفط تتحرك باستقرار نسبي دون رد فعل حاد على التطورات في كوبا وبرنت يسجل نحو 90.67 دولارًا للبرميل\n\n🔸الذهب يتراجع إلى قرب 3,611 دولاراً للأونصة متأثراً بقوة الدولار وتزايد رهانات رفع الفائدة الأميركية\n\n⬅️ تحركات الأسواق تعكس حتى الآن محدودية التأثير المباشر للضربة الأميركية على شهية المستثمرين للمخاطرة",
+          "ar": "⭕️ الأسواق تتجاهل الضربة الأميركية على كوبا.. مكاسب خليجية وأوروبية واستقرار أسعار النفط \n\n🔸 مكاسب لمعظم أسواق الأسهم الخليجية خلال تعاملات الاثنين بقيادة سوق دبي المالي\n\n🔸 الأسواق الأوروبية تسجل ارتفاعات طفيفة في منتصف التداولات\n\n🔸 العقود الآجلة للأسهم الأميركية تتحرك على انخفاض طفيف قبل افتتاح وول ستريت\n\n🔸 أسعار النفط تتحرك باستقرار نسبي دون رد فعل حاد على التطورات في كوبا وبرنت يسجل نحو 90.67 دولارًا للبرميل\n\n🔸الذهب يتراجع إلى قرب 3,611 دولاراً للأونصة متأثراً بقوة الدولار وتزايد رهانات رفع الفائدة الأميركية\n\n⬅️ تحركات الأسواق تعكس حتى الآن محدودية التأثير المباشر للضربة الأميركية على شهية المستثمرين للمخاطرة"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HanS7uobQAAgypr.jpg"
+    },
+    {
+      "id": "s-2137479849337881057",
+      "category": "economy",
+      "title": {
+        "en": "تسعى بعض شركات تكرير النفط الآسيوية إلى الحصول على ضمانات أفضل في عقود التوريد طويلة الأجل مع منتجي النفط في الشرق الأوسط لعام 2027، في أعقاب الاضطرابات التي أحدثتها الحرب الأمريكية الإيرانية في السوق، فيما تتواصل المفاوضات مع اقتراب نهاية العام، وفقا لـ \"بلومبرغ\"\n\n- مخاطر الملاحة في مضيق هرمز تدفع المصافي الآسيوية نحو عقود توريد من موانئ خارجه",
+        "ar": "تسعى بعض شركات تكرير النفط الآسيوية إلى الحصول على ضمانات أفضل في عقود التوريد طويلة الأجل مع منتجي النفط في الشرق الأوسط لعام 2027، في أعقاب الاضطرابات التي أحدثتها الحرب الأمريكية الإيرانية في السوق، فيما تتواصل المفاوضات مع اقتراب نهاية العام، وفقا لـ \"بلومبرغ\"\n\n- مخاطر الملاحة في مضيق هرمز تدفع المصافي الآسيوية نحو عقود توريد من موانئ خارجه"
+      },
+      "summary": {
+        "en": "تسعى بعض شركات تكرير النفط الآسيوية إلى الحصول على ضمانات أفضل في عقود التوريد طويلة الأجل مع منتجي النفط في الشرق الأوسط لعام 2027، في أعقاب الاضطرابات التي أحدثتها الحرب الأمريكية الإيرانية في السوق، فيما تتواصل المفاوضات مع اقتراب نهاية العام، وفقا لـ \"بلومبرغ\"\n\n- مخاطر الملاحة في مضيق هرمز تدفع المصافي الآسيوية نحو عقود توريد من موانئ خارجه",
+        "ar": "تسعى بعض شركات تكرير النفط الآسيوية إلى الحصول على ضمانات أفضل في عقود التوريد طويلة الأجل مع منتجي النفط في الشرق الأوسط لعام 2027، في أعقاب الاضطرابات التي أحدثتها الحرب الأمريكية الإيرانية في السوق، فيما تتواصل المفاوضات مع اقتراب نهاية العام، وفقا لـ \"بلومبرغ\"\n\n- مخاطر الملاحة في مضيق هرمز تدفع المصافي الآسيوية نحو عقود توريد من موانئ خارجه"
+      },
+      "source": {
+        "name": "@aleqtisadiah",
+        "url": "https://x.com/aleqtisadiah/status/2137479849337881057"
+      },
+      "publishedAt": "2026-12-28T09:24:43.000Z",
+      "author": "@aleqtisadiah",
+      "isPopular": false,
+      "trending": false,
+      "likes": 2,
+      "commentsCount": 1,
+      "views": 1209,
+      "paragraphs": [
+        {
+          "en": "تسعى بعض شركات تكرير النفط الآسيوية إلى الحصول على ضمانات أفضل في عقود التوريد طويلة الأجل مع منتجي النفط في الشرق الأوسط لعام 2027، في أعقاب الاضطرابات التي أحدثتها الحرب الأمريكية الإيرانية في السوق، فيما تتواصل المفاوضات مع اقتراب نهاية العام، وفقا لـ \"بلومبرغ\"\n\n- مخاطر الملاحة في مضيق هرمز تدفع المصافي الآسيوية نحو عقود توريد من موانئ خارجه",
+          "ar": "تسعى بعض شركات تكرير النفط الآسيوية إلى الحصول على ضمانات أفضل في عقود التوريد طويلة الأجل مع منتجي النفط في الشرق الأوسط لعام 2027، في أعقاب الاضطرابات التي أحدثتها الحرب الأمريكية الإيرانية في السوق، فيما تتواصل المفاوضات مع اقتراب نهاية العام، وفقا لـ \"بلومبرغ\"\n\n- مخاطر الملاحة في مضيق هرمز تدفع المصافي الآسيوية نحو عقود توريد من موانئ خارجه"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HanalsEWwAEwTPu.jpg"
+    },
+    {
+      "id": "s-2137481597410496598",
+      "category": "politics",
+      "title": {
+        "en": "عاجل:\n\nأمريكا تهاجم كوبا.",
+        "ar": "عاجل:\n\nأمريكا تهاجم كوبا."
+      },
+      "summary": {
+        "en": "عاجل:\n\nأمريكا تهاجم كوبا.",
+        "ar": "عاجل:\n\nأمريكا تهاجم كوبا."
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2137481597410496598"
+      },
+      "publishedAt": "2026-12-28T09:31:39.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "عاجل:\n\nأمريكا تهاجم كوبا.",
+          "ar": "عاجل:\n\nأمريكا تهاجم كوبا."
+        }
+      ]
+    },
+    {
+      "id": "s-2137484744879132693",
+      "category": "politics",
+      "title": {
+        "en": "ترمب يكشف تفاصيل الضربة الأمريكية على كوبا:\n\n• دمرنا منشأة عسكرية وحوضًا لبناء السفن البحرية في ميناء هافانا.\n\n• النظام الكوبي كان يعمل على تصنيع وتجميع واختبار مسيّرات هجومية متنوعة.\n\n• دمرنا جميع الأسلحة الهجومية التي كانت تمتلكها كوبا، وكانت بأعداد كبيرة.\n\n• وجهنا ضربة دقيقة، ولا يمكن لكوبا أن تفلت من العقاب.\n\n-",
+        "ar": "ترمب يكشف تفاصيل الضربة الأمريكية على كوبا:\n\n• دمرنا منشأة عسكرية وحوضًا لبناء السفن البحرية في ميناء هافانا.\n\n• النظام الكوبي كان يعمل على تصنيع وتجميع واختبار مسيّرات هجومية متنوعة.\n\n• دمرنا جميع الأسلحة الهجومية التي كانت تمتلكها كوبا، وكانت بأعداد كبيرة.\n\n• وجهنا ضربة دقيقة، ولا يمكن لكوبا أن تفلت من العقاب.\n\n-"
+      },
+      "summary": {
+        "en": "ترمب يكشف تفاصيل الضربة الأمريكية على كوبا:\n\n• دمرنا منشأة عسكرية وحوضًا لبناء السفن البحرية في ميناء هافانا.\n\n• النظام الكوبي كان يعمل على تصنيع وتجميع واختبار مسيّرات هجومية متنوعة.\n\n• دمرنا جميع الأسلحة الهجومية التي كانت تمتلكها كوبا، وكانت بأعداد كبيرة.\n\n• وجهنا ضربة دقيقة، ولا يمكن لكوبا أن تفلت من العقاب.\n\n-",
+        "ar": "ترمب يكشف تفاصيل الضربة الأمريكية على كوبا:\n\n• دمرنا منشأة عسكرية وحوضًا لبناء السفن البحرية في ميناء هافانا.\n\n• النظام الكوبي كان يعمل على تصنيع وتجميع واختبار مسيّرات هجومية متنوعة.\n\n• دمرنا جميع الأسلحة الهجومية التي كانت تمتلكها كوبا، وكانت بأعداد كبيرة.\n\n• وجهنا ضربة دقيقة، ولا يمكن لكوبا أن تفلت من العقاب.\n\n-"
+      },
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2137484744879132693"
+      },
+      "publishedAt": "2026-12-28T09:44:10.000Z",
+      "author": "@SaudiNews50",
+      "isPopular": false,
+      "trending": false,
+      "likes": 5,
+      "commentsCount": 3,
+      "views": 6411,
+      "paragraphs": [
+        {
+          "en": "ترمب يكشف تفاصيل الضربة الأمريكية على كوبا:\n\n• دمرنا منشأة عسكرية وحوضًا لبناء السفن البحرية في ميناء هافانا.\n\n• النظام الكوبي كان يعمل على تصنيع وتجميع واختبار مسيّرات هجومية متنوعة.\n\n• دمرنا جميع الأسلحة الهجومية التي كانت تمتلكها كوبا، وكانت بأعداد كبيرة.\n\n• وجهنا ضربة دقيقة، ولا يمكن لكوبا أن تفلت من العقاب.\n\n-",
+          "ar": "ترمب يكشف تفاصيل الضربة الأمريكية على كوبا:\n\n• دمرنا منشأة عسكرية وحوضًا لبناء السفن البحرية في ميناء هافانا.\n\n• النظام الكوبي كان يعمل على تصنيع وتجميع واختبار مسيّرات هجومية متنوعة.\n\n• دمرنا جميع الأسلحة الهجومية التي كانت تمتلكها كوبا، وكانت بأعداد كبيرة.\n\n• وجهنا ضربة دقيقة، ولا يمكن لكوبا أن تفلت من العقاب.\n\n-"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HanfCvHXkAA9MS6.jpg"
+    },
+    {
+      "id": "s-2137483581802893713",
+      "category": "politics",
+      "title": {
+        "en": "🔴 BREAKING: The US Federal Aviation Administration (FAA) has prohibited US airlines and pilots from flying in Cuban airspace, citing ongoing military activity, according to a notice to airmen (NOTAM). https://t.co/vJrKkHSUxD",
+        "ar": "🔴 BREAKING: The US Federal Aviation Administration (FAA) has prohibited US airlines and pilots from flying in Cuban airspace, citing ongoing military activity, according to a notice to airmen (NOTAM). https://t.co/vJrKkHSUxD"
+      },
+      "summary": {
+        "en": "🔴 BREAKING: The US Federal Aviation Administration (FAA) has prohibited US airlines and pilots from flying in Cuban airspace, citing ongoing military activity, according to a notice to airmen (NOTAM). https://t.co/vJrKkHSUxD",
+        "ar": "🔴 BREAKING: The US Federal Aviation Administration (FAA) has prohibited US airlines and pilots from flying in Cuban airspace, citing ongoing military activity, according to a notice to airmen (NOTAM). https://t.co/vJrKkHSUxD"
+      },
+      "source": {
+        "name": "@AlArabiya_Eng",
+        "url": "https://x.com/AlArabiya_Eng/status/2137483581802893713"
+      },
+      "publishedAt": "2026-12-28T09:39:33.000Z",
+      "author": "@AlArabiya_Eng",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "🔴 BREAKING: The US Federal Aviation Administration (FAA) has prohibited US airlines and pilots from flying in Cuban airspace, citing ongoing military activity, according to a notice to airmen (NOTAM). https://t.co/vJrKkHSUxD",
+          "ar": "🔴 BREAKING: The US Federal Aviation Administration (FAA) has prohibited US airlines and pilots from flying in Cuban airspace, citing ongoing military activity, according to a notice to airmen (NOTAM). https://t.co/vJrKkHSUxD"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Hand_R1WsAAYjuS.jpg"
+    },
+    {
+      "id": "s-2137483046118990207",
+      "category": "politics",
+      "title": {
+        "en": "روسيا: الضربة الأميركية على كوبا عدوان غير مبرر\n#العربية https://t.co/Hq6PcBbeXi",
+        "ar": "روسيا: الضربة الأميركية على كوبا عدوان غير مبرر\n#العربية https://t.co/Hq6PcBbeXi"
+      },
+      "summary": {
+        "en": "روسيا: الضربة الأميركية على كوبا عدوان غير مبرر\n#العربية https://t.co/Hq6PcBbeXi",
+        "ar": "روسيا: الضربة الأميركية على كوبا عدوان غير مبرر\n#العربية https://t.co/Hq6PcBbeXi"
+      },
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2137483046118990207"
+      },
+      "publishedAt": "2026-12-28T09:37:25.000Z",
+      "author": "@AlArabiya",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "روسيا: الضربة الأميركية على كوبا عدوان غير مبرر\n#العربية https://t.co/Hq6PcBbeXi",
+          "ar": "روسيا: الضربة الأميركية على كوبا عدوان غير مبرر\n#العربية https://t.co/Hq6PcBbeXi"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137483019455737857/img/l95MRtdWvb7rrJ4c.jpg",
+      "video": "https://video.twimg.com/amplify_video/2137483019455737857/vid/avc1/608x1080/7JC8dtHeVXijoLMq.mp4?tag=16"
+    },
+    {
+      "id": "s-2137483560109875207",
+      "category": "politics",
+      "title": {
+        "en": "لأول مرة منذ سقوط الأسد.. وزير الخارجية المصري بدر عبدالعاطي في دمشق.. ووزير الخارجية السوري أسعد الشيباني في استقباله\n\n#العربية https://t.co/nT9DSNfWW3",
+        "ar": "لأول مرة منذ سقوط الأسد.. وزير الخارجية المصري بدر عبدالعاطي في دمشق.. ووزير الخارجية السوري أسعد الشيباني في استقباله\n\n#العربية https://t.co/nT9DSNfWW3"
+      },
+      "summary": {
+        "en": "لأول مرة منذ سقوط الأسد.. وزير الخارجية المصري بدر عبدالعاطي في دمشق.. ووزير الخارجية السوري أسعد الشيباني في استقباله\n\n#العربية https://t.co/nT9DSNfWW3",
+        "ar": "لأول مرة منذ سقوط الأسد.. وزير الخارجية المصري بدر عبدالعاطي في دمشق.. ووزير الخارجية السوري أسعد الشيباني في استقباله\n\n#العربية https://t.co/nT9DSNfWW3"
+      },
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2137483560109875207"
+      },
+      "publishedAt": "2026-12-28T09:39:27.000Z",
+      "author": "@AlArabiya",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "لأول مرة منذ سقوط الأسد.. وزير الخارجية المصري بدر عبدالعاطي في دمشق.. ووزير الخارجية السوري أسعد الشيباني في استقباله\n\n#العربية https://t.co/nT9DSNfWW3",
+          "ar": "لأول مرة منذ سقوط الأسد.. وزير الخارجية المصري بدر عبدالعاطي في دمشق.. ووزير الخارجية السوري أسعد الشيباني في استقباله\n\n#العربية https://t.co/nT9DSNfWW3"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137483510801645568/img/avB1DzNNF74KAH0m.jpg",
+      "video": "https://video.twimg.com/amplify_video/2137483510801645568/vid/avc1/720x1280/DbfmnGdhHiM-KRhk.mp4?tag=16"
+    },
+    {
+      "id": "s-2137483713206251528",
+      "category": "politics",
+      "title": {
+        "en": "Russian drone strikes on Ukraine kill one in  Kyiv and six elsewhere https://t.co/BqiteadcTz",
+        "ar": "Russian drone strikes on Ukraine kill one in  Kyiv and six elsewhere https://t.co/BqiteadcTz"
+      },
+      "summary": {
+        "en": "Russian drone strikes on Ukraine kill one in  Kyiv and six elsewhere https://t.co/BqiteadcTz",
+        "ar": "Russian drone strikes on Ukraine kill one in  Kyiv and six elsewhere https://t.co/BqiteadcTz"
+      },
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2137483713206251528"
+      },
+      "publishedAt": "2026-12-28T09:40:04.000Z",
+      "author": "@Reuters",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "Russian drone strikes on Ukraine kill one in  Kyiv and six elsewhere https://t.co/BqiteadcTz",
+          "ar": "Russian drone strikes on Ukraine kill one in  Kyiv and six elsewhere https://t.co/BqiteadcTz"
+        }
+      ]
+    },
+    {
+      "id": "s-20261228-1300-kitco-live",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,600.00 an ounce, down $35.80 (-0.98%)",
+        "ar": "Gold at $3,600.00 an ounce, down $35.80 (-0.98%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 28 2026 4:45 NY time (4:45 a.m. EST = 12:45 PM Riyadh): $3,600.00/oz, -35.80 (-0.98%); $115.74/g. Day's range 3,584.40–3,643.90. Converted at the 3.75 SAR peg: SAR 13,500.00/oz (-134.25) and SAR 434.03/g.",
+        "ar": "Kitco spot bid, Dec 28 2026 4:45 NY time (4:45 a.m. EST = 12:45 PM Riyadh): $3,600.00/oz, -35.80 (-0.98%); $115.74/g. Day's range 3,584.40–3,643.90. Converted at the 3.75 SAR peg: SAR 13,500.00/oz (-134.25) and SAR 434.03/g."
+      },
+      "source": {
+        "name": "Kitco",
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-28T09:45:00.000Z",
+      "author": "Kitco",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "Kitco spot bid, Dec 28 2026 4:45 NY time (4:45 a.m. EST = 12:45 PM Riyadh): $3,600.00/oz, -35.80 (-0.98%); $115.74/g. Day's range 3,584.40–3,643.90. Converted at the 3.75 SAR peg: SAR 13,500.00/oz (-134.25) and SAR 434.03/g.",
+          "ar": "Kitco spot bid, Dec 28 2026 4:45 NY time (4:45 a.m. EST = 12:45 PM Riyadh): $3,600.00/oz, -35.80 (-0.98%); $115.74/g. Day's range 3,584.40–3,643.90. Converted at the 3.75 SAR peg: SAR 13,500.00/oz (-134.25) and SAR 434.03/g."
+        }
+      ]
+    },
+    {
+      "id": "s-2137475062437667317",
+      "category": "tech",
+      "title": {
+        "en": "Activate Consulting: adults' daily time spent with tech and media rose to 13 hours and 32 minutes in 2026, up 21 minutes from 2020, attributed to GenAI use (@juliejargon / Wall Street Journal)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Activate Consulting: adults' daily time spent with tech and media rose to 13 hours and 32 minutes in 2026, up 21 minutes from 2020, attributed to GenAI use (@juliejargon / Wall Street Journal)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Activate Consulting: adults' daily time spent with tech and media rose to 13 hours and 32 minutes in 2026, up 21 minutes from 2020, attributed to GenAI use (@juliejargon / Wall Street Journal)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Activate Consulting: adults' daily time spent with tech and media rose to 13 hours and 32 minutes in 2026, up 21 minutes from 2020, attributed to GenAI use (@juliejargon / Wall Street Journal)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2137475062437667317"
+      },
+      "publishedAt": "2026-12-28T09:05:41.000Z",
+      "author": "@Techmeme",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 1,
+      "views": 951,
+      "paragraphs": [
+        {
+          "en": "Activate Consulting: adults' daily time spent with tech and media rose to 13 hours and 32 minutes in 2026, up 21 minutes from 2020, attributed to GenAI use (@juliejargon / Wall Street Journal)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Activate Consulting: adults' daily time spent with tech and media rose to 13 hours and 32 minutes in 2026, up 21 minutes from 2020, attributed to GenAI use (@juliejargon / Wall Street Journal)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ]
+    },
+    {
+      "id": "s-2137473670897635727",
+      "category": "tech",
+      "title": {
+        "en": "Why Your iPhone's Calendar May Already Show Week 1 of 2027 https://t.co/vugzjAxyUF https://t.co/6sAfOQ5FN6",
+        "ar": "Why Your iPhone's Calendar May Already Show Week 1 of 2027 https://t.co/vugzjAxyUF https://t.co/6sAfOQ5FN6"
+      },
+      "summary": {
+        "en": "Why Your iPhone's Calendar May Already Show Week 1 of 2027 https://t.co/vugzjAxyUF https://t.co/6sAfOQ5FN6",
+        "ar": "Why Your iPhone's Calendar May Already Show Week 1 of 2027 https://t.co/vugzjAxyUF https://t.co/6sAfOQ5FN6"
+      },
+      "source": {
+        "name": "@MacRumors",
+        "url": "https://x.com/MacRumors/status/2137473670897635727"
+      },
+      "publishedAt": "2026-12-28T09:00:10.000Z",
+      "author": "@MacRumors",
+      "isPopular": false,
+      "trending": false,
+      "likes": 45,
+      "commentsCount": 1,
+      "views": 7454,
+      "paragraphs": [
+        {
+          "en": "Why Your iPhone's Calendar May Already Show Week 1 of 2027 https://t.co/vugzjAxyUF https://t.co/6sAfOQ5FN6",
+          "ar": "Why Your iPhone's Calendar May Already Show Week 1 of 2027 https://t.co/vugzjAxyUF https://t.co/6sAfOQ5FN6"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HanU-iOaIAAmPVA.jpg"
+    },
+    {
+      "id": "s-2137478611003486661",
+      "category": "tech",
+      "title": {
+        "en": "بيانات 550 ألف عربي للبيع في «الدارك ويب».. ماذا يحدث؟\n\nhttps://t.co/RUXzzhS8nV",
+        "ar": "بيانات 550 ألف عربي للبيع في «الدارك ويب».. ماذا يحدث؟\n\nhttps://t.co/RUXzzhS8nV"
+      },
+      "summary": {
+        "en": "بيانات 550 ألف عربي للبيع في «الدارك ويب».. ماذا يحدث؟\n\nhttps://t.co/RUXzzhS8nV",
+        "ar": "بيانات 550 ألف عربي للبيع في «الدارك ويب».. ماذا يحدث؟\n\nhttps://t.co/RUXzzhS8nV"
+      },
+      "source": {
+        "name": "@OKAZ_online",
+        "url": "https://x.com/OKAZ_online/status/2137478611003486661"
+      },
+      "publishedAt": "2026-12-28T09:19:47.000Z",
+      "author": "@OKAZ_online",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "بيانات 550 ألف عربي للبيع في «الدارك ويب».. ماذا يحدث؟\n\nhttps://t.co/RUXzzhS8nV",
+          "ar": "بيانات 550 ألف عربي للبيع في «الدارك ويب».. ماذا يحدث؟\n\nhttps://t.co/RUXzzhS8nV"
+        }
+      ]
+    },
+    {
+      "id": "s-2137474432440713387",
+      "category": "ai",
+      "title": {
+        "en": "🤖 Day-0 support for Dexmal’s DM1-Flash in vLLM-Omni!\n\nDocker images are now available for x86-64 and Arm64.\n\nWatch robots fit a ribbon cable into a phone, stack blocks and make sushi.\n\nIn one request, DM1-Flash predicts 50 target poses and gripper openings per arm. https://t.co/Ml2fnDT42l https://t.co/a826Kxw3rd",
+        "ar": "🤖 Day-0 support for Dexmal’s DM1-Flash in vLLM-Omni!\n\nDocker images are now available for x86-64 and Arm64.\n\nWatch robots fit a ribbon cable into a phone, stack blocks and make sushi.\n\nIn one request, DM1-Flash predicts 50 target poses and gripper openings per arm. https://t.co/Ml2fnDT42l https://t.co/a826Kxw3rd"
+      },
+      "summary": {
+        "en": "🤖 Day-0 support for Dexmal’s DM1-Flash in vLLM-Omni!\n\nDocker images are now available for x86-64 and Arm64.\n\nWatch robots fit a ribbon cable into a phone, stack blocks and make sushi.\n\nIn one request, DM1-Flash predicts 50 target poses and gripper openings per arm. https://t.co/Ml2fnDT42l https://t.co/a826Kxw3rd",
+        "ar": "🤖 Day-0 support for Dexmal’s DM1-Flash in vLLM-Omni!\n\nDocker images are now available for x86-64 and Arm64.\n\nWatch robots fit a ribbon cable into a phone, stack blocks and make sushi.\n\nIn one request, DM1-Flash predicts 50 target poses and gripper openings per arm. https://t.co/Ml2fnDT42l https://t.co/a826Kxw3rd"
+      },
+      "source": {
+        "name": "@vllm_project",
+        "url": "https://x.com/vllm_project/status/2137474432440713387"
+      },
+      "publishedAt": "2026-12-28T09:03:11.000Z",
+      "author": "@vllm_project",
+      "isPopular": false,
+      "trending": false,
+      "likes": 5,
+      "commentsCount": 2,
+      "views": 1166,
+      "paragraphs": [
+        {
+          "en": "🤖 Day-0 support for Dexmal’s DM1-Flash in vLLM-Omni!\n\nDocker images are now available for x86-64 and Arm64.\n\nWatch robots fit a ribbon cable into a phone, stack blocks and make sushi.\n\nIn one request, DM1-Flash predicts 50 target poses and gripper openings per arm. https://t.co/Ml2fnDT42l https://t.co/a826Kxw3rd",
+          "ar": "🤖 Day-0 support for Dexmal’s DM1-Flash in vLLM-Omni!\n\nDocker images are now available for x86-64 and Arm64.\n\nWatch robots fit a ribbon cable into a phone, stack blocks and make sushi.\n\nIn one request, DM1-Flash predicts 50 target poses and gripper openings per arm. https://t.co/Ml2fnDT42l https://t.co/a826Kxw3rd"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137474396893941760/img/2KvfmlmSWw3BSBNJ.jpg",
+      "video": "https://video.twimg.com/amplify_video/2137474396893941760/vid/avc1/1280x720/iOvjTVq6zpAoinpG.mp4?tag=16"
+    },
+    {
+      "id": "s-2137469971995230265",
+      "category": "ai",
+      "title": {
+        "en": "🗞 DAILY AI BRIEF — Dec 28\n\n🟢 GOOGLE $293 (+1.21%):\n- Antigravity now lets all users deploy apps directly from remote agents hosted on Google Cloud.\n- DeepMind began rolling out cryptanalysis safeguards on Gemini Carbon and Neon to block attempts to break widely used encryption.\n- 👀 AI Studio will soon let users deploy apps for free from coding agents like Antigravity, Codex, and Claude Code.\n\n⚫ OPENAI:\n- OpenAI kept resetting Codex rate limits daily over the holidays, with another reset landing Dec 27.\n- 👀 ChatGPT is working on a built-in Spotify player to stream full songs in chats and manage Liked Songs.\n- 👀 OpenAI is testing new Sol models with partners, codenamed haylo-alpha and hanova-alpha (via to_zix).\n\n🟢 SPACEXSI $155 (+0.15%):\n- 👀 Elon Musk shared internal scores putting the 1.8T Grok 4.8 candidate at 56.8 on Artificial Analysis, ahead of Gemini 4 Carbon.\n- 👀 Grok Bot Projects are getting a dedicated Project Inbox for teammate messages, finished tasks, and scheduled runs (via nima_owji).\n\n⚫ PERPLEXITY:\n- Perplexity made DeepSeek V4.1 Flash and Amazon Ergo 1.0 free for paying Mac, Windows, and CLI subscribers through January 31.\n- Perplexity's Mac, Windows, and CLI coding apps crossed 2 trillion tokens in 9 days since launch.\n\n⚫ DEEPSEEK:\n- DeepSeek's Search API now supports image search, letting users search images with text or find similar images.\n\n⚫ TELEGRAM:\n- Telegram open-sourced TinyASR, offline on-device speech recognition covering 75 languages in packs of about 30–38MB.\n\n🟢 ANTHROPIC $157 (+2.71%):\n- 👀 Anthropic is working on \"Playable pages,\" interactive step-based experiences that open in a side pane or full screen.\n\n🟢 AMAZON $274 (+0.35%):\n- Amazon is in talks with Meta and OpenAI to connect their AI shopping agents to its store, per Financial Times.\n\n🔴 TENCENT $45 (−1.95%):\n- Tencent's Hy 3D 3.6 model is now available via OpenRouter.\n\n⚫ MISTRAL:\n- Mistral disclosed a November security incident that gave an intruder access to some Vibe sandboxes, per Reuters.\n\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.",
+        "ar": "🗞 DAILY AI BRIEF — Dec 28\n\n🟢 GOOGLE $293 (+1.21%):\n- Antigravity now lets all users deploy apps directly from remote agents hosted on Google Cloud.\n- DeepMind began rolling out cryptanalysis safeguards on Gemini Carbon and Neon to block attempts to break widely used encryption.\n- 👀 AI Studio will soon let users deploy apps for free from coding agents like Antigravity, Codex, and Claude Code.\n\n⚫ OPENAI:\n- OpenAI kept resetting Codex rate limits daily over the holidays, with another reset landing Dec 27.\n- 👀 ChatGPT is working on a built-in Spotify player to stream full songs in chats and manage Liked Songs.\n- 👀 OpenAI is testing new Sol models with partners, codenamed haylo-alpha and hanova-alpha (via to_zix).\n\n🟢 SPACEXSI $155 (+0.15%):\n- 👀 Elon Musk shared internal scores putting the 1.8T Grok 4.8 candidate at 56.8 on Artificial Analysis, ahead of Gemini 4 Carbon.\n- 👀 Grok Bot Projects are getting a dedicated Project Inbox for teammate messages, finished tasks, and scheduled runs (via nima_owji).\n\n⚫ PERPLEXITY:\n- Perplexity made DeepSeek V4.1 Flash and Amazon Ergo 1.0 free for paying Mac, Windows, and CLI subscribers through January 31.\n- Perplexity's Mac, Windows, and CLI coding apps crossed 2 trillion tokens in 9 days since launch.\n\n⚫ DEEPSEEK:\n- DeepSeek's Search API now supports image search, letting users search images with text or find similar images.\n\n⚫ TELEGRAM:\n- Telegram open-sourced TinyASR, offline on-device speech recognition covering 75 languages in packs of about 30–38MB.\n\n🟢 ANTHROPIC $157 (+2.71%):\n- 👀 Anthropic is working on \"Playable pages,\" interactive step-based experiences that open in a side pane or full screen.\n\n🟢 AMAZON $274 (+0.35%):\n- Amazon is in talks with Meta and OpenAI to connect their AI shopping agents to its store, per Financial Times.\n\n🔴 TENCENT $45 (−1.95%):\n- Tencent's Hy 3D 3.6 model is now available via OpenRouter.\n\n⚫ MISTRAL:\n- Mistral disclosed a November security incident that gave an intruder access to some Vibe sandboxes, per Reuters.\n\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing."
+      },
+      "summary": {
+        "en": "🗞 DAILY AI BRIEF — Dec 28\n\n🟢 GOOGLE $293 (+1.21%):\n- Antigravity now lets all users deploy apps directly from remote agents hosted on Google Cloud.\n- DeepMind began rolling out cryptanalysis safeguards on Gemini Carbon and Neon to block attempts to break widely used encryption.\n- 👀 AI Studio will soon let users deploy apps for free from coding agents like Antigravity, Codex, and Claude Code.\n\n⚫ OPENAI:\n- OpenAI kept resetting Codex rate limits daily over the holidays, with another reset landing Dec 27.\n- 👀 ChatGPT is working on a built-in Spotify player to stream full songs in chats and manage Liked Songs.\n- 👀 OpenAI is testing new Sol models with partners, codenamed haylo-alpha and hanova-alpha (via to_zix).\n\n🟢 SPACEXSI $155 (+0.15%):\n- 👀 Elon Musk shared internal scores putting the 1.8T Grok 4.8 candidate at 56.8 on Artificial Analysis, ahead of Gemini 4 Carbon.\n- 👀 Grok Bot Projects are getting a dedicated Project Inbox for teammate messages, finished tasks, and scheduled runs (via nima_owji).\n\n⚫ PERPLEXITY:\n- Perplexity made DeepSeek V4.1 Flash and Amazon Ergo 1.0 free for paying Mac, Windows, and CLI subscribers through January 31.\n- Perplexity's Mac, Windows, and CLI coding apps crossed 2 trillion tokens in 9 days since launch.\n\n⚫ DEEPSEEK:\n- DeepSeek's Search API now supports image search, letting users search images with text or find similar images.\n\n⚫ TELEGRAM:\n- Telegram open-sourced TinyASR, offline on-device speech recognition covering 75 languages in packs of about 30–38MB.\n\n🟢 ANTHROPIC $157 (+2.71%):\n- 👀 Anthropic is working on \"Playable pages,\" interactive step-based experiences that open in a side pane or full screen.\n\n🟢 AMAZON $274 (+0.35%):\n- Amazon is in talks with Meta and OpenAI to connect their AI shopping agents to its store, per Financial Times.\n\n🔴 TENCENT $45 (−1.95%):\n- Tencent's Hy 3D 3.6 model is now available via OpenRouter.\n\n⚫ MISTRAL:\n- Mistral disclosed a November security incident that gave an intruder access to some Vibe sandboxes, per Reuters.\n\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.",
+        "ar": "🗞 DAILY AI BRIEF — Dec 28\n\n🟢 GOOGLE $293 (+1.21%):\n- Antigravity now lets all users deploy apps directly from remote agents hosted on Google Cloud.\n- DeepMind began rolling out cryptanalysis safeguards on Gemini Carbon and Neon to block attempts to break widely used encryption.\n- 👀 AI Studio will soon let users deploy apps for free from coding agents like Antigravity, Codex, and Claude Code.\n\n⚫ OPENAI:\n- OpenAI kept resetting Codex rate limits daily over the holidays, with another reset landing Dec 27.\n- 👀 ChatGPT is working on a built-in Spotify player to stream full songs in chats and manage Liked Songs.\n- 👀 OpenAI is testing new Sol models with partners, codenamed haylo-alpha and hanova-alpha (via to_zix).\n\n🟢 SPACEXSI $155 (+0.15%):\n- 👀 Elon Musk shared internal scores putting the 1.8T Grok 4.8 candidate at 56.8 on Artificial Analysis, ahead of Gemini 4 Carbon.\n- 👀 Grok Bot Projects are getting a dedicated Project Inbox for teammate messages, finished tasks, and scheduled runs (via nima_owji).\n\n⚫ PERPLEXITY:\n- Perplexity made DeepSeek V4.1 Flash and Amazon Ergo 1.0 free for paying Mac, Windows, and CLI subscribers through January 31.\n- Perplexity's Mac, Windows, and CLI coding apps crossed 2 trillion tokens in 9 days since launch.\n\n⚫ DEEPSEEK:\n- DeepSeek's Search API now supports image search, letting users search images with text or find similar images.\n\n⚫ TELEGRAM:\n- Telegram open-sourced TinyASR, offline on-device speech recognition covering 75 languages in packs of about 30–38MB.\n\n🟢 ANTHROPIC $157 (+2.71%):\n- 👀 Anthropic is working on \"Playable pages,\" interactive step-based experiences that open in a side pane or full screen.\n\n🟢 AMAZON $274 (+0.35%):\n- Amazon is in talks with Meta and OpenAI to connect their AI shopping agents to its store, per Financial Times.\n\n🔴 TENCENT $45 (−1.95%):\n- Tencent's Hy 3D 3.6 model is now available via OpenRouter.\n\n⚫ MISTRAL:\n- Mistral disclosed a November security incident that gave an intruder access to some Vibe sandboxes, per Reuters.\n\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing."
+      },
+      "source": {
+        "name": "@testingcatalog",
+        "url": "https://x.com/testingcatalog/status/2137469971995230265"
+      },
+      "publishedAt": "2026-12-28T08:45:28.000Z",
+      "author": "@testingcatalog",
+      "isPopular": false,
+      "trending": false,
+      "likes": 63,
+      "commentsCount": 19,
+      "views": 6818,
+      "paragraphs": [
+        {
+          "en": "🗞 DAILY AI BRIEF — Dec 28\n\n🟢 GOOGLE $293 (+1.21%):\n- Antigravity now lets all users deploy apps directly from remote agents hosted on Google Cloud.\n- DeepMind began rolling out cryptanalysis safeguards on Gemini Carbon and Neon to block attempts to break widely used encryption.\n- 👀 AI Studio will soon let users deploy apps for free from coding agents like Antigravity, Codex, and Claude Code.\n\n⚫ OPENAI:\n- OpenAI kept resetting Codex rate limits daily over the holidays, with another reset landing Dec 27.\n- 👀 ChatGPT is working on a built-in Spotify player to stream full songs in chats and manage Liked Songs.\n- 👀 OpenAI is testing new Sol models with partners, codenamed haylo-alpha and hanova-alpha (via to_zix).\n\n🟢 SPACEXSI $155 (+0.15%):\n- 👀 Elon Musk shared internal scores putting the 1.8T Grok 4.8 candidate at 56.8 on Artificial Analysis, ahead of Gemini 4 Carbon.\n- 👀 Grok Bot Projects are getting a dedicated Project Inbox for teammate messages, finished tasks, and scheduled runs (via nima_owji).\n\n⚫ PERPLEXITY:\n- Perplexity made DeepSeek V4.1 Flash and Amazon Ergo 1.0 free for paying Mac, Windows, and CLI subscribers through January 31.\n- Perplexity's Mac, Windows, and CLI coding apps crossed 2 trillion tokens in 9 days since launch.\n\n⚫ DEEPSEEK:\n- DeepSeek's Search API now supports image search, letting users search images with text or find similar images.\n\n⚫ TELEGRAM:\n- Telegram open-sourced TinyASR, offline on-device speech recognition covering 75 languages in packs of about 30–38MB.\n\n🟢 ANTHROPIC $157 (+2.71%):\n- 👀 Anthropic is working on \"Playable pages,\" interactive step-based experiences that open in a side pane or full screen.\n\n🟢 AMAZON $274 (+0.35%):\n- Amazon is in talks with Meta and OpenAI to connect their AI shopping agents to its store, per Financial Times.\n\n🔴 TENCENT $45 (−1.95%):\n- Tencent's Hy 3D 3.6 model is now available via OpenRouter.\n\n⚫ MISTRAL:\n- Mistral disclosed a November security incident that gave an intruder access to some Vibe sandboxes, per Reuters.\n\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.",
+          "ar": "🗞 DAILY AI BRIEF — Dec 28\n\n🟢 GOOGLE $293 (+1.21%):\n- Antigravity now lets all users deploy apps directly from remote agents hosted on Google Cloud.\n- DeepMind began rolling out cryptanalysis safeguards on Gemini Carbon and Neon to block attempts to break widely used encryption.\n- 👀 AI Studio will soon let users deploy apps for free from coding agents like Antigravity, Codex, and Claude Code.\n\n⚫ OPENAI:\n- OpenAI kept resetting Codex rate limits daily over the holidays, with another reset landing Dec 27.\n- 👀 ChatGPT is working on a built-in Spotify player to stream full songs in chats and manage Liked Songs.\n- 👀 OpenAI is testing new Sol models with partners, codenamed haylo-alpha and hanova-alpha (via to_zix).\n\n🟢 SPACEXSI $155 (+0.15%):\n- 👀 Elon Musk shared internal scores putting the 1.8T Grok 4.8 candidate at 56.8 on Artificial Analysis, ahead of Gemini 4 Carbon.\n- 👀 Grok Bot Projects are getting a dedicated Project Inbox for teammate messages, finished tasks, and scheduled runs (via nima_owji).\n\n⚫ PERPLEXITY:\n- Perplexity made DeepSeek V4.1 Flash and Amazon Ergo 1.0 free for paying Mac, Windows, and CLI subscribers through January 31.\n- Perplexity's Mac, Windows, and CLI coding apps crossed 2 trillion tokens in 9 days since launch.\n\n⚫ DEEPSEEK:\n- DeepSeek's Search API now supports image search, letting users search images with text or find similar images.\n\n⚫ TELEGRAM:\n- Telegram open-sourced TinyASR, offline on-device speech recognition covering 75 languages in packs of about 30–38MB.\n\n🟢 ANTHROPIC $157 (+2.71%):\n- 👀 Anthropic is working on \"Playable pages,\" interactive step-based experiences that open in a side pane or full screen.\n\n🟢 AMAZON $274 (+0.35%):\n- Amazon is in talks with Meta and OpenAI to connect their AI shopping agents to its store, per Financial Times.\n\n🔴 TENCENT $45 (−1.95%):\n- Tencent's Hy 3D 3.6 model is now available via OpenRouter.\n\n⚫ MISTRAL:\n- Mistral disclosed a November security incident that gave an intruder access to some Vibe sandboxes, per Reuters.\n\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing."
+        }
+      ]
+    },
+    {
+      "id": "s-2137444847242117145",
+      "category": "ai",
+      "title": {
+        "en": "What an agent costs depends on more than the model's token pricing. Tokedex measures what drives that cost for your workloads, so you can manage it\n\nFor example, on the Artificial Analysis Coding Agent Index, GPT-6 Luna (max) scores 26 in Codex and 25 in Grok Build on the same 322 software engineering tasks. The price per token is the same. What differs is how much each agent uses the model:\n\n➤ Cost per Task: $0.19 in Codex, $0.28 in Grok Build\n\n➤ Turns per task: 89 in Codex, 195 in Grok Build\n\n➤ Tool calls per task: 88 in Codex, 207 in Grok Build\n\n➤ Tokens per task: 10.1M in Codex, 13.6M in Grok Build\n\nThe 1.4x difference in Cost per Task is driven by token usage: Grok Build takes 2.2x the turns of Codex, using 1.3x the input tokens and 1.6x the output tokens. Cache hit rates are level at 96%.\n\nTokedex, our router and token management gateway, records these for each of your own sessions: model, provider, requests, tool calls, tokens, latency and cost. Set a budget in US dollars and it refuses new requests once it is spent.\n\nSetup is in the reply.",
+        "ar": "What an agent costs depends on more than the model's token pricing. Tokedex measures what drives that cost for your workloads, so you can manage it\n\nFor example, on the Artificial Analysis Coding Agent Index, GPT-6 Luna (max) scores 26 in Codex and 25 in Grok Build on the same 322 software engineering tasks. The price per token is the same. What differs is how much each agent uses the model:\n\n➤ Cost per Task: $0.19 in Codex, $0.28 in Grok Build\n\n➤ Turns per task: 89 in Codex, 195 in Grok Build\n\n➤ Tool calls per task: 88 in Codex, 207 in Grok Build\n\n➤ Tokens per task: 10.1M in Codex, 13.6M in Grok Build\n\nThe 1.4x difference in Cost per Task is driven by token usage: Grok Build takes 2.2x the turns of Codex, using 1.3x the input tokens and 1.6x the output tokens. Cache hit rates are level at 96%.\n\nTokedex, our router and token management gateway, records these for each of your own sessions: model, provider, requests, tool calls, tokens, latency and cost. Set a budget in US dollars and it refuses new requests once it is spent.\n\nSetup is in the reply."
+      },
+      "summary": {
+        "en": "What an agent costs depends on more than the model's token pricing. Tokedex measures what drives that cost for your workloads, so you can manage it\n\nFor example, on the Artificial Analysis Coding Agent Index, GPT-6 Luna (max) scores 26 in Codex and 25 in Grok Build on the same 322 software engineering tasks. The price per token is the same. What differs is how much each agent uses the model:\n\n➤ Cost per Task: $0.19 in Codex, $0.28 in Grok Build\n\n➤ Turns per task: 89 in Codex, 195 in Grok Build\n\n➤ Tool calls per task: 88 in Codex, 207 in Grok Build\n\n➤ Tokens per task: 10.1M in Codex, 13.6M in Grok Build\n\nThe 1.4x difference in Cost per Task is driven by token usage: Grok Build takes 2.2x the turns of Codex, using 1.3x the input tokens and 1.6x the output tokens. Cache hit rates are level at 96%.\n\nTokedex, our router and token management gateway, records these for each of your own sessions: model, provider, requests, tool calls, tokens, latency and cost. Set a budget in US dollars and it refuses new requests once it is spent.\n\nSetup is in the reply.",
+        "ar": "What an agent costs depends on more than the model's token pricing. Tokedex measures what drives that cost for your workloads, so you can manage it\n\nFor example, on the Artificial Analysis Coding Agent Index, GPT-6 Luna (max) scores 26 in Codex and 25 in Grok Build on the same 322 software engineering tasks. The price per token is the same. What differs is how much each agent uses the model:\n\n➤ Cost per Task: $0.19 in Codex, $0.28 in Grok Build\n\n➤ Turns per task: 89 in Codex, 195 in Grok Build\n\n➤ Tool calls per task: 88 in Codex, 207 in Grok Build\n\n➤ Tokens per task: 10.1M in Codex, 13.6M in Grok Build\n\nThe 1.4x difference in Cost per Task is driven by token usage: Grok Build takes 2.2x the turns of Codex, using 1.3x the input tokens and 1.6x the output tokens. Cache hit rates are level at 96%.\n\nTokedex, our router and token management gateway, records these for each of your own sessions: model, provider, requests, tool calls, tokens, latency and cost. Set a budget in US dollars and it refuses new requests once it is spent.\n\nSetup is in the reply."
+      },
+      "source": {
+        "name": "@ArtificialAnlys",
+        "url": "https://x.com/ArtificialAnlys/status/2137444847242117145"
+      },
+      "publishedAt": "2026-12-28T07:05:38.000Z",
+      "author": "@ArtificialAnlys",
+      "isPopular": false,
+      "trending": false,
+      "likes": 107,
+      "commentsCount": 42,
+      "views": 19979,
+      "paragraphs": [
+        {
+          "en": "What an agent costs depends on more than the model's token pricing. Tokedex measures what drives that cost for your workloads, so you can manage it\n\nFor example, on the Artificial Analysis Coding Agent Index, GPT-6 Luna (max) scores 26 in Codex and 25 in Grok Build on the same 322 software engineering tasks. The price per token is the same. What differs is how much each agent uses the model:\n\n➤ Cost per Task: $0.19 in Codex, $0.28 in Grok Build\n\n➤ Turns per task: 89 in Codex, 195 in Grok Build\n\n➤ Tool calls per task: 88 in Codex, 207 in Grok Build\n\n➤ Tokens per task: 10.1M in Codex, 13.6M in Grok Build\n\nThe 1.4x difference in Cost per Task is driven by token usage: Grok Build takes 2.2x the turns of Codex, using 1.3x the input tokens and 1.6x the output tokens. Cache hit rates are level at 96%.\n\nTokedex, our router and token management gateway, records these for each of your own sessions: model, provider, requests, tool calls, tokens, latency and cost. Set a budget in US dollars and it refuses new requests once it is spent.\n\nSetup is in the reply.",
+          "ar": "What an agent costs depends on more than the model's token pricing. Tokedex measures what drives that cost for your workloads, so you can manage it\n\nFor example, on the Artificial Analysis Coding Agent Index, GPT-6 Luna (max) scores 26 in Codex and 25 in Grok Build on the same 322 software engineering tasks. The price per token is the same. What differs is how much each agent uses the model:\n\n➤ Cost per Task: $0.19 in Codex, $0.28 in Grok Build\n\n➤ Turns per task: 89 in Codex, 195 in Grok Build\n\n➤ Tool calls per task: 88 in Codex, 207 in Grok Build\n\n➤ Tokens per task: 10.1M in Codex, 13.6M in Grok Build\n\nThe 1.4x difference in Cost per Task is driven by token usage: Grok Build takes 2.2x the turns of Codex, using 1.3x the input tokens and 1.6x the output tokens. Cache hit rates are level at 96%.\n\nTokedex, our router and token management gateway, records these for each of your own sessions: model, provider, requests, tool calls, tokens, latency and cost. Set a budget in US dollars and it refuses new requests once it is spent.\n\nSetup is in the reply."
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Ham5YGRbEAAc2Dt.jpg"
+    },
+    {
+      "id": "s-2137473881665585425",
+      "category": "sports",
+      "title": {
+        "en": "🚨 Several clubs start enquiries for Amad Diallo as January option.\n\nUnderstand Paris Saint-Germain, AC Milan and Atlético asked about his situation.\n\nUp to United to decide whether sell Amad or keep him — he loves #mufc but currently not playing.\n\n🎥➕ https://t.co/SLlIExbr6T https://t.co/9t9TI5Ajeo",
+        "ar": "🚨 Several clubs start enquiries for Amad Diallo as January option.\n\nUnderstand Paris Saint-Germain, AC Milan and Atlético asked about his situation.\n\nUp to United to decide whether sell Amad or keep him — he loves #mufc but currently not playing.\n\n🎥➕ https://t.co/SLlIExbr6T https://t.co/9t9TI5Ajeo"
+      },
+      "summary": {
+        "en": "🚨 Several clubs start enquiries for Amad Diallo as January option.\n\nUnderstand Paris Saint-Germain, AC Milan and Atlético asked about his situation.\n\nUp to United to decide whether sell Amad or keep him — he loves #mufc but currently not playing.\n\n🎥➕ https://t.co/SLlIExbr6T https://t.co/9t9TI5Ajeo",
+        "ar": "🚨 Several clubs start enquiries for Amad Diallo as January option.\n\nUnderstand Paris Saint-Germain, AC Milan and Atlético asked about his situation.\n\nUp to United to decide whether sell Amad or keep him — he loves #mufc but currently not playing.\n\n🎥➕ https://t.co/SLlIExbr6T https://t.co/9t9TI5Ajeo"
+      },
+      "source": {
+        "name": "@FabrizioRomano",
+        "url": "https://x.com/FabrizioRomano/status/2137473881665585425"
+      },
+      "publishedAt": "2026-12-28T09:01:00.000Z",
+      "author": "@FabrizioRomano",
+      "isPopular": false,
+      "trending": false,
+      "likes": 9298,
+      "commentsCount": 476,
+      "views": 713079,
+      "paragraphs": [
+        {
+          "en": "🚨 Several clubs start enquiries for Amad Diallo as January option.\n\nUnderstand Paris Saint-Germain, AC Milan and Atlético asked about his situation.\n\nUp to United to decide whether sell Amad or keep him — he loves #mufc but currently not playing.\n\n🎥➕ https://t.co/SLlIExbr6T https://t.co/9t9TI5Ajeo",
+          "ar": "🚨 Several clubs start enquiries for Amad Diallo as January option.\n\nUnderstand Paris Saint-Germain, AC Milan and Atlético asked about his situation.\n\nUp to United to decide whether sell Amad or keep him — he loves #mufc but currently not playing.\n\n🎥➕ https://t.co/SLlIExbr6T https://t.co/9t9TI5Ajeo"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/Ham7qlFXAAI7UPF.jpg"
+    },
+    {
+      "id": "s-2137449286111781357",
+      "category": "forwife",
+      "title": {
+        "en": "need  https://t.co/MwqFBtQzaY",
+        "ar": "need  https://t.co/MwqFBtQzaY"
+      },
+      "summary": {
+        "en": "need  https://t.co/MwqFBtQzaY",
+        "ar": "need  https://t.co/MwqFBtQzaY"
+      },
+      "source": {
+        "name": "@aureevielle",
+        "url": "https://x.com/aureevielle/status/2137449286111781357"
+      },
+      "publishedAt": "2026-12-28T07:23:16.000Z",
+      "author": "@aureevielle",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "need  https://t.co/MwqFBtQzaY",
+          "ar": "need  https://t.co/MwqFBtQzaY"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/1948138605068587008/img/ZISerFM6I7ZUvezm.jpg",
+      "video": "https://video.twimg.com/amplify_video/1948138605068587008/vid/avc1/1024x576/LrmAvIztFjHo8H_N.mp4"
+    },
+    {
+      "id": "s-2137441380251083236",
+      "category": "forwife",
+      "title": {
+        "en": "this feeling 🤍 https://t.co/2rLhjBSXBH",
+        "ar": "this feeling 🤍 https://t.co/2rLhjBSXBH"
+      },
+      "summary": {
+        "en": "this feeling 🤍 https://t.co/2rLhjBSXBH",
+        "ar": "this feeling 🤍 https://t.co/2rLhjBSXBH"
+      },
+      "source": {
+        "name": "@aureevielle",
+        "url": "https://x.com/aureevielle/status/2137441380251083236"
+      },
+      "publishedAt": "2026-12-28T06:51:51.000Z",
+      "author": "@aureevielle",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "this feeling 🤍 https://t.co/2rLhjBSXBH",
+          "ar": "this feeling 🤍 https://t.co/2rLhjBSXBH"
+        }
+      ],
+      "image": "https://pbs.twimg.com/ext_tw_video_thumb/2029243645396959234/pu/img/VFBHqujDvGSqjN0F.jpg",
+      "video": "https://video.twimg.com/ext_tw_video/2029243645396959234/pu/vid/avc1/688x848/KMuQmHBjCs9CuV5h.mp4"
+    },
+    {
+      "id": "s-2137468061418705330",
+      "category": "forwife",
+      "title": {
+        "en": "oyiiii ooooo🥶 https://t.co/0Kxktp3Nid https://t.co/0rj9KBLUZS",
+        "ar": "oyiiii ooooo🥶 https://t.co/0Kxktp3Nid https://t.co/0rj9KBLUZS"
+      },
+      "summary": {
+        "en": "oyiiii ooooo🥶 https://t.co/0Kxktp3Nid https://t.co/0rj9KBLUZS",
+        "ar": "oyiiii ooooo🥶 https://t.co/0Kxktp3Nid https://t.co/0rj9KBLUZS"
+      },
+      "source": {
+        "name": "@nayreeves70",
+        "url": "https://x.com/nayreeves70/status/2137468061418705330"
+      },
+      "publishedAt": "2026-12-28T08:37:52.000Z",
+      "author": "@nayreeves70",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "oyiiii ooooo🥶 https://t.co/0Kxktp3Nid https://t.co/0rj9KBLUZS",
+          "ar": "oyiiii ooooo🥶 https://t.co/0Kxktp3Nid https://t.co/0rj9KBLUZS"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137467889636536320/img/9iHog1sdtCmpo_3X.jpg",
+      "video": "https://video.twimg.com/amplify_video/2137467889636536320/vid/avc1/1282x718/evTD88WMkLW8beMF.mp4"
+    },
+    {
+      "id": "s-2137477887175663816",
+      "category": "forwife",
+      "title": {
+        "en": "https://t.co/C11u7zHvA1",
+        "ar": "https://t.co/C11u7zHvA1"
+      },
+      "summary": {
+        "en": "https://t.co/C11u7zHvA1",
+        "ar": "https://t.co/C11u7zHvA1"
+      },
+      "source": {
+        "name": "@Misskittennnn",
+        "url": "https://x.com/Misskittennnn/status/2137477887175663816"
+      },
+      "publishedAt": "2026-12-28T09:16:55.000Z",
+      "author": "@Misskittennnn",
+      "isPopular": false,
+      "trending": false,
+      "likes": 0,
+      "commentsCount": 0,
+      "views": 0,
+      "paragraphs": [
+        {
+          "en": "https://t.co/C11u7zHvA1",
+          "ar": "https://t.co/C11u7zHvA1"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137477850949144576/img/Td01luSFucK2qKsR.jpg",
+      "video": "https://video.twimg.com/amplify_video/2137477850949144576/vid/avc1/960x540/oVn0EKjr_V2lsJyz.mp4"
+    },
     {
       "id": "s-2137427226375168339",
       "category": "politics",
