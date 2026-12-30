@@ -1,6 +1,30 @@
 {
-  "lastUpdated": "2026-12-30T09:00:00+03:00",
+  "lastUpdated": "2026-12-30T13:00:00+03:00",
   "alerts": [
+    {
+      "id": "alert-2138193223134703911",
+      "title": {
+        "en": "عاجل | هيئة عمليات التجارة البحرية البريطانية: تلقينا بلاغا عن حادث على بعد 5 أميال بحرية شرق الفجيرة في الإمارات",
+        "ar": "عاجل | هيئة عمليات التجارة البحرية البريطانية: تلقينا بلاغا عن حادث على بعد 5 أميال بحرية شرق الفجيرة في الإمارات"
+      },
+      "publishedAt": "2026-12-30T08:39:24.000Z"
+    },
+    {
+      "id": "alert-2138185805902368837",
+      "title": {
+        "en": "التحالف: \n\n- الدفاعات الجوية اعترضت ودمرت صاروخين طوافين (كروز) أطلقتهما الميليشيا الحوثية الإرهابية.\n\n- سيتم الرد عسكرياً على مصادر التهديد لحماية المدنيين والأعيان المدنية. https://t.co/6v4wOkwzZk",
+        "ar": "التحالف: \n\n- الدفاعات الجوية اعترضت ودمرت صاروخين طوافين (كروز) أطلقتهما الميليشيا الحوثية الإرهابية.\n\n- سيتم الرد عسكرياً على مصادر التهديد لحماية المدنيين والأعيان المدنية. https://t.co/6v4wOkwzZk"
+      },
+      "publishedAt": "2026-12-30T08:09:56.000Z"
+    },
+    {
+      "id": "alert-2138185448552124456",
+      "title": {
+        "en": "التحالف: \n\nالدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه جنوب وغرب المملكة. https://t.co/FZHsori6Wz",
+        "ar": "التحالف: \n\nالدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه جنوب وغرب المملكة. https://t.co/FZHsori6Wz"
+      },
+      "publishedAt": "2026-12-30T08:08:31.000Z"
+    },
     {
       "id": "alert-2138123061287088218",
       "title": {
@@ -120,33 +144,412 @@
         "ar": "التحالف:\n\nالدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/kVmUpqBxiv"
       },
       "publishedAt": "2026-12-27T06:51:25.000Z"
-    },
-    {
-      "id": "alert-2137037471972040808",
-      "title": {
-        "en": "حزب الله يعلن مقتل رئيس أركانه \"بلال أبو عيسى\" بضربة إسرائيلية في جبل لبنان #العربية_عاجل",
-        "ar": "حزب الله يعلن مقتل رئيس أركانه \"بلال أبو عيسى\" بضربة إسرائيلية في جبل لبنان #العربية_عاجل"
-      },
-      "publishedAt": "2026-12-27T04:06:52.000Z"
-    },
-    {
-      "id": "alert-2136995503560688115",
-      "title": {
-        "en": "Poland says Russian drone crashed on its territory https://t.co/3CD2Xrs7oK",
-        "ar": "Poland says Russian drone crashed on its territory https://t.co/3CD2Xrs7oK"
-      },
-      "publishedAt": "2026-12-27T01:20:06.000Z"
-    },
-    {
-      "id": "alert-2136959684628164999",
-      "title": {
-        "en": "مصادر من صنعاء: استهداف مقر قيادة للميليشيا الحوثية في مبنى القصر الجمهوري بصنعاء #العربية_عاجل",
-        "ar": "مصادر من صنعاء: استهداف مقر قيادة للميليشيا الحوثية في مبنى القصر الجمهوري بصنعاء #العربية_عاجل"
-      },
-      "publishedAt": "2026-12-26T22:57:46.000Z"
     }
   ],
   "stories": [
+    {
+      "id": "s-20261230-1300-kitco-live",
+      "category": "gold",
+      "title": {
+        "en": "Gold at $3,546.70 an ounce, up $4.50 (+0.13%)",
+        "ar": "Gold at $3,546.70 an ounce, up $4.50 (+0.13%)"
+      },
+      "summary": {
+        "en": "Kitco spot bid, Dec 30 2026 4:51 a.m. ET (12:51 PM Riyadh): $3,546.70/oz, +4.50 (+0.13%); $114.03/g. Day's range 3,531.00–3,573.70. Converted at the 3.75 SAR peg: SAR 13,300.13/oz (+16.88) and SAR 427.61/g.",
+        "ar": "Kitco spot bid, Dec 30 2026 4:51 a.m. ET (12:51 PM Riyadh): $3,546.70/oz, +4.50 (+0.13%); $114.03/g. Day's range 3,531.00–3,573.70. Converted at the 3.75 SAR peg: SAR 13,300.13/oz (+16.88) and SAR 427.61/g."
+      },
+      "paragraphs": [
+        {
+          "en": "Kitco spot bid, Dec 30 2026 4:51 a.m. ET (12:51 PM Riyadh): $3,546.70/oz, +4.50 (+0.13%); $114.03/g. Day's range 3,531.00–3,573.70. Converted at the 3.75 SAR peg: SAR 13,300.13/oz (+16.88) and SAR 427.61/g.",
+          "ar": "Kitco spot bid, Dec 30 2026 4:51 a.m. ET (12:51 PM Riyadh): $3,546.70/oz, +4.50 (+0.13%); $114.03/g. Day's range 3,531.00–3,573.70. Converted at the 3.75 SAR peg: SAR 13,300.13/oz (+16.88) and SAR 427.61/g."
+        }
+      ],
+      "source": {
+        "name": "Kitco",
+        "url": "https://www.kitco.com/charts/gold"
+      },
+      "publishedAt": "2026-12-30T09:51:00.000Z"
+    },
+    {
+      "id": "s-2138209924035268977",
+      "category": "economy",
+      "title": {
+        "en": "- ارتفاع متوسط نسبة تغطية السيولة لدى البنوك السعودية إلى 173% في عام 2025، مقابل 155.2% في عام 2024.\n- ارتفاع وسيط نسبة تغطية السيولة إلى 151.9%، مقابل 143.2%.\n- نمو الأصول السائلة عالية الجودة بنسبة 7.1%، وانخفاض صافي التدفقات النقدية الخارجة بنسبة 3.9%.\n- ارتفاع وسيط نسبة صافي التمويل المستقر إلى 114.2%، مقابل 108.7%، ليظل أعلى من الحد الأدنى النظامي.\n- ارتفاع حصة المطلوبات الأجنبية من إجمالي مطلوبات القطاع البنكي إلى 12.6% بنهاية عام 2025، مقابل 9.1% بنهاية عام 2024.\n- استمرار هيمنة المطلوبات المحلية بنسبة 87.4% من الإجمالي، ما يحد من مخاطر التمويل الأجنبي.\n\nلمزيد من التفاصيل: https://t.co/fQa0Imq2wC",
+        "ar": "- ارتفاع متوسط نسبة تغطية السيولة لدى البنوك السعودية إلى 173% في عام 2025، مقابل 155.2% في عام 2024.\n- ارتفاع وسيط نسبة تغطية السيولة إلى 151.9%، مقابل 143.2%.\n- نمو الأصول السائلة عالية الجودة بنسبة 7.1%، وانخفاض صافي التدفقات النقدية الخارجة بنسبة 3.9%.\n- ارتفاع وسيط نسبة صافي التمويل المستقر إلى 114.2%، مقابل 108.7%، ليظل أعلى من الحد الأدنى النظامي.\n- ارتفاع حصة المطلوبات الأجنبية من إجمالي مطلوبات القطاع البنكي إلى 12.6% بنهاية عام 2025، مقابل 9.1% بنهاية عام 2024.\n- استمرار هيمنة المطلوبات المحلية بنسبة 87.4% من الإجمالي، ما يحد من مخاطر التمويل الأجنبي.\n\nلمزيد من التفاصيل: https://t.co/fQa0Imq2wC"
+      },
+      "summary": {
+        "en": "- ارتفاع متوسط نسبة تغطية السيولة لدى البنوك السعودية إلى 173% في عام 2025، مقابل 155.2% في عام 2024.\n- ارتفاع وسيط نسبة تغطية السيولة إلى 151.9%، مقابل 143.2%.\n- نمو الأصول السائلة عالية الجودة بنسبة 7.1%، وانخفاض صافي التدفقات النقدية الخارجة بنسبة 3.9%.\n- ارتفاع وسيط نسبة صافي التمويل المستقر إلى 114.2%، مقابل 108.7%، ليظل أعلى من الحد الأدنى النظامي.\n- ارتفاع حصة المطلوبات الأجنبية من إجمالي مطلوبات القطاع البنكي إلى 12.6% بنهاية عام 2025، مقابل 9.1% بنهاية عام 2024.\n- استمرار هيمنة المطلوبات المحلية بنسبة 87.4% من الإجمالي، ما يحد من مخاطر التمويل الأجنبي.\n\nلمزيد من التفاصيل: https://t.co/fQa0Imq2wC",
+        "ar": "- ارتفاع متوسط نسبة تغطية السيولة لدى البنوك السعودية إلى 173% في عام 2025، مقابل 155.2% في عام 2024.\n- ارتفاع وسيط نسبة تغطية السيولة إلى 151.9%، مقابل 143.2%.\n- نمو الأصول السائلة عالية الجودة بنسبة 7.1%، وانخفاض صافي التدفقات النقدية الخارجة بنسبة 3.9%.\n- ارتفاع وسيط نسبة صافي التمويل المستقر إلى 114.2%، مقابل 108.7%، ليظل أعلى من الحد الأدنى النظامي.\n- ارتفاع حصة المطلوبات الأجنبية من إجمالي مطلوبات القطاع البنكي إلى 12.6% بنهاية عام 2025، مقابل 9.1% بنهاية عام 2024.\n- استمرار هيمنة المطلوبات المحلية بنسبة 87.4% من الإجمالي، ما يحد من مخاطر التمويل الأجنبي.\n\nلمزيد من التفاصيل: https://t.co/fQa0Imq2wC"
+      },
+      "paragraphs": [
+        {
+          "en": "- ارتفاع متوسط نسبة تغطية السيولة لدى البنوك السعودية إلى 173% في عام 2025، مقابل 155.2% في عام 2024.\n- ارتفاع وسيط نسبة تغطية السيولة إلى 151.9%، مقابل 143.2%.\n- نمو الأصول السائلة عالية الجودة بنسبة 7.1%، وانخفاض صافي التدفقات النقدية الخارجة بنسبة 3.9%.\n- ارتفاع وسيط نسبة صافي التمويل المستقر إلى 114.2%، مقابل 108.7%، ليظل أعلى من الحد الأدنى النظامي.\n- ارتفاع حصة المطلوبات الأجنبية من إجمالي مطلوبات القطاع البنكي إلى 12.6% بنهاية عام 2025، مقابل 9.1% بنهاية عام 2024.\n- استمرار هيمنة المطلوبات المحلية بنسبة 87.4% من الإجمالي، ما يحد من مخاطر التمويل الأجنبي.\n\nلمزيد من التفاصيل: https://t.co/fQa0Imq2wC",
+          "ar": "- ارتفاع متوسط نسبة تغطية السيولة لدى البنوك السعودية إلى 173% في عام 2025، مقابل 155.2% في عام 2024.\n- ارتفاع وسيط نسبة تغطية السيولة إلى 151.9%، مقابل 143.2%.\n- نمو الأصول السائلة عالية الجودة بنسبة 7.1%، وانخفاض صافي التدفقات النقدية الخارجة بنسبة 3.9%.\n- ارتفاع وسيط نسبة صافي التمويل المستقر إلى 114.2%، مقابل 108.7%، ليظل أعلى من الحد الأدنى النظامي.\n- ارتفاع حصة المطلوبات الأجنبية من إجمالي مطلوبات القطاع البنكي إلى 12.6% بنهاية عام 2025، مقابل 9.1% بنهاية عام 2024.\n- استمرار هيمنة المطلوبات المحلية بنسبة 87.4% من الإجمالي، ما يحد من مخاطر التمويل الأجنبي.\n\nلمزيد من التفاصيل: https://t.co/fQa0Imq2wC"
+        }
+      ],
+      "source": {
+        "name": "@Argaam",
+        "url": "https://x.com/Argaam/status/2138209924035268977"
+      },
+      "publishedAt": "2026-12-30T09:45:46.000Z",
+      "image": "https://pbs.twimg.com/media/HaxymHGWsAAg1A6.png"
+    },
+    {
+      "id": "s-2138209189130309900",
+      "category": "economy",
+      "title": {
+        "en": "صادرات السعودية من الخدمات ترتفع 5.2% إلى 59 مليار ريال في الربع الثالث من 2026، وعجز الميزان التجاري للخدمات يتقلص إلى 62.6 مليار ريال\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/TOJqF5Oa4w",
+        "ar": "صادرات السعودية من الخدمات ترتفع 5.2% إلى 59 مليار ريال في الربع الثالث من 2026، وعجز الميزان التجاري للخدمات يتقلص إلى 62.6 مليار ريال\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/TOJqF5Oa4w"
+      },
+      "summary": {
+        "en": "صادرات السعودية من الخدمات ترتفع 5.2% إلى 59 مليار ريال في الربع الثالث من 2026، وعجز الميزان التجاري للخدمات يتقلص إلى 62.6 مليار ريال\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/TOJqF5Oa4w",
+        "ar": "صادرات السعودية من الخدمات ترتفع 5.2% إلى 59 مليار ريال في الربع الثالث من 2026، وعجز الميزان التجاري للخدمات يتقلص إلى 62.6 مليار ريال\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/TOJqF5Oa4w"
+      },
+      "paragraphs": [
+        {
+          "en": "صادرات السعودية من الخدمات ترتفع 5.2% إلى 59 مليار ريال في الربع الثالث من 2026، وعجز الميزان التجاري للخدمات يتقلص إلى 62.6 مليار ريال\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/TOJqF5Oa4w",
+          "ar": "صادرات السعودية من الخدمات ترتفع 5.2% إلى 59 مليار ريال في الربع الثالث من 2026، وعجز الميزان التجاري للخدمات يتقلص إلى 62.6 مليار ريال\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/TOJqF5Oa4w"
+        }
+      ],
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2138209189130309900"
+      },
+      "publishedAt": "2026-12-30T09:42:51.000Z",
+      "image": "https://pbs.twimg.com/media/Haxx4n0WEAACF3O.jpg",
+      "video": "https://video.twimg.com/amplify_video/2138209113884475392/vid/avc1/608x1080/EWH6Zh37AwL4yZPY.mp4?tag=16"
+    },
+    {
+      "id": "s-2138207669991182352",
+      "category": "politics",
+      "title": {
+        "en": "النائب العام الإماراتي يحيل المتهم بمحاولة اختطاف طائرة \"فلاي دبي\" للمحاكمة.. اتهامات بالشروع في القتل والترويج لتنظيم القاعدة\n\n=======\n🔴 النائب العام الإماراتي حمد سيف الشامسي أمر بإحالة المتهم بمحاولة اختطاف طائرة \"فلاي دبي\" للمحاكمة بتهمة الإرهاب.\n\n🔴 تحقيقات النيابة كشفت https://t.co/QR72wdm1U8",
+        "ar": "النائب العام الإماراتي يحيل المتهم بمحاولة اختطاف طائرة \"فلاي دبي\" للمحاكمة.. اتهامات بالشروع في القتل والترويج لتنظيم القاعدة\n\n=======\n🔴 النائب العام الإماراتي حمد سيف الشامسي أمر بإحالة المتهم بمحاولة اختطاف طائرة \"فلاي دبي\" للمحاكمة بتهمة الإرهاب.\n\n🔴 تحقيقات النيابة كشفت https://t.co/QR72wdm1U8"
+      },
+      "summary": {
+        "en": "النائب العام الإماراتي يحيل المتهم بمحاولة اختطاف طائرة \"فلاي دبي\" للمحاكمة.. اتهامات بالشروع في القتل والترويج لتنظيم القاعدة\n\n=======\n🔴 النائب العام الإماراتي حمد سيف الشامسي أمر بإحالة المتهم بمحاولة اختطاف طائرة \"فلاي دبي\" للمحاكمة بتهمة الإرهاب.\n\n🔴 تحقيقات النيابة كشفت https://t.co/QR72wdm1U8",
+        "ar": "النائب العام الإماراتي يحيل المتهم بمحاولة اختطاف طائرة \"فلاي دبي\" للمحاكمة.. اتهامات بالشروع في القتل والترويج لتنظيم القاعدة\n\n=======\n🔴 النائب العام الإماراتي حمد سيف الشامسي أمر بإحالة المتهم بمحاولة اختطاف طائرة \"فلاي دبي\" للمحاكمة بتهمة الإرهاب.\n\n🔴 تحقيقات النيابة كشفت https://t.co/QR72wdm1U8"
+      },
+      "paragraphs": [
+        {
+          "en": "النائب العام الإماراتي يحيل المتهم بمحاولة اختطاف طائرة \"فلاي دبي\" للمحاكمة.. اتهامات بالشروع في القتل والترويج لتنظيم القاعدة\n\n=======\n🔴 النائب العام الإماراتي حمد سيف الشامسي أمر بإحالة المتهم بمحاولة اختطاف طائرة \"فلاي دبي\" للمحاكمة بتهمة الإرهاب.\n\n🔴 تحقيقات النيابة كشفت https://t.co/QR72wdm1U8",
+          "ar": "النائب العام الإماراتي يحيل المتهم بمحاولة اختطاف طائرة \"فلاي دبي\" للمحاكمة.. اتهامات بالشروع في القتل والترويج لتنظيم القاعدة\n\n=======\n🔴 النائب العام الإماراتي حمد سيف الشامسي أمر بإحالة المتهم بمحاولة اختطاف طائرة \"فلاي دبي\" للمحاكمة بتهمة الإرهاب.\n\n🔴 تحقيقات النيابة كشفت https://t.co/QR72wdm1U8"
+        }
+      ],
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2138207669991182352"
+      },
+      "publishedAt": "2026-12-30T09:36:49.000Z",
+      "image": "https://pbs.twimg.com/media/Haxwiy-WQAEWAzL.jpg"
+    },
+    {
+      "id": "s-2138205938611863653",
+      "category": "politics",
+      "title": {
+        "en": "زعيم كوريا الشمالية يعلن دخول وحدتي صواريخ باليستية برؤوس نووية إلى الخدمة\n\n#العربية https://t.co/kUHmSLF01p",
+        "ar": "زعيم كوريا الشمالية يعلن دخول وحدتي صواريخ باليستية برؤوس نووية إلى الخدمة\n\n#العربية https://t.co/kUHmSLF01p"
+      },
+      "summary": {
+        "en": "زعيم كوريا الشمالية يعلن دخول وحدتي صواريخ باليستية برؤوس نووية إلى الخدمة\n\n#العربية https://t.co/kUHmSLF01p",
+        "ar": "زعيم كوريا الشمالية يعلن دخول وحدتي صواريخ باليستية برؤوس نووية إلى الخدمة\n\n#العربية https://t.co/kUHmSLF01p"
+      },
+      "paragraphs": [
+        {
+          "en": "زعيم كوريا الشمالية يعلن دخول وحدتي صواريخ باليستية برؤوس نووية إلى الخدمة\n\n#العربية https://t.co/kUHmSLF01p",
+          "ar": "زعيم كوريا الشمالية يعلن دخول وحدتي صواريخ باليستية برؤوس نووية إلى الخدمة\n\n#العربية https://t.co/kUHmSLF01p"
+        }
+      ],
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2138205938611863653"
+      },
+      "publishedAt": "2026-12-30T09:29:56.000Z",
+      "image": "https://pbs.twimg.com/media/Haxu-HlWQAApnia.jpg"
+    },
+    {
+      "id": "s-2138203476811284620",
+      "category": "politics",
+      "title": {
+        "en": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies https://t.co/UF3Pmt7svP",
+        "ar": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies https://t.co/UF3Pmt7svP"
+      },
+      "summary": {
+        "en": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies https://t.co/UF3Pmt7svP",
+        "ar": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies https://t.co/UF3Pmt7svP"
+      },
+      "paragraphs": [
+        {
+          "en": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies https://t.co/UF3Pmt7svP",
+          "ar": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies https://t.co/UF3Pmt7svP"
+        }
+      ],
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2138203476811284620"
+      },
+      "publishedAt": "2026-12-30T09:20:09.000Z"
+    },
+    {
+      "id": "s-2138202986312548582",
+      "category": "tech",
+      "title": {
+        "en": "Coinbase says Christmas Day hack didn't affect customer funds\nhttps://t.co/lNSgJViDZp\n\nhttps://t.co/lNSgJViDZp",
+        "ar": "Coinbase says Christmas Day hack didn't affect customer funds\nhttps://t.co/lNSgJViDZp\n\nhttps://t.co/lNSgJViDZp"
+      },
+      "summary": {
+        "en": "Coinbase says Christmas Day hack didn't affect customer funds\nhttps://t.co/lNSgJViDZp\n\nhttps://t.co/lNSgJViDZp",
+        "ar": "Coinbase says Christmas Day hack didn't affect customer funds\nhttps://t.co/lNSgJViDZp\n\nhttps://t.co/lNSgJViDZp"
+      },
+      "paragraphs": [
+        {
+          "en": "Coinbase says Christmas Day hack didn't affect customer funds\nhttps://t.co/lNSgJViDZp\n\nhttps://t.co/lNSgJViDZp",
+          "ar": "Coinbase says Christmas Day hack didn't affect customer funds\nhttps://t.co/lNSgJViDZp\n\nhttps://t.co/lNSgJViDZp"
+        }
+      ],
+      "source": {
+        "name": "@BleepinComputer",
+        "url": "https://x.com/BleepinComputer/status/2138202986312548582"
+      },
+      "publishedAt": "2026-12-30T09:18:12.000Z"
+    },
+    {
+      "id": "s-2138192129612517762",
+      "category": "gold",
+      "title": {
+        "en": "Gold ticks up from more than one-month low ahead of Fed minutes https://t.co/RseKKv1TU7",
+        "ar": "Gold ticks up from more than one-month low ahead of Fed minutes https://t.co/RseKKv1TU7"
+      },
+      "summary": {
+        "en": "Gold ticks up from more than one-month low ahead of Fed minutes https://t.co/RseKKv1TU7",
+        "ar": "Gold ticks up from more than one-month low ahead of Fed minutes https://t.co/RseKKv1TU7"
+      },
+      "paragraphs": [
+        {
+          "en": "Gold ticks up from more than one-month low ahead of Fed minutes https://t.co/RseKKv1TU7",
+          "ar": "Gold ticks up from more than one-month low ahead of Fed minutes https://t.co/RseKKv1TU7"
+        }
+      ],
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2138192129612517762"
+      },
+      "publishedAt": "2026-12-30T08:35:04.000Z"
+    },
+    {
+      "id": "s-2138187104823767398",
+      "category": "tech",
+      "title": {
+        "en": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls\nhttps://t.co/2WB0o0cIoY\n\nhttps://t.co/2WB0o0cIoY",
+        "ar": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls\nhttps://t.co/2WB0o0cIoY\n\nhttps://t.co/2WB0o0cIoY"
+      },
+      "summary": {
+        "en": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls\nhttps://t.co/2WB0o0cIoY\n\nhttps://t.co/2WB0o0cIoY",
+        "ar": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls\nhttps://t.co/2WB0o0cIoY\n\nhttps://t.co/2WB0o0cIoY"
+      },
+      "paragraphs": [
+        {
+          "en": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls\nhttps://t.co/2WB0o0cIoY\n\nhttps://t.co/2WB0o0cIoY",
+          "ar": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls\nhttps://t.co/2WB0o0cIoY\n\nhttps://t.co/2WB0o0cIoY"
+        }
+      ],
+      "source": {
+        "name": "@BleepinComputer",
+        "url": "https://x.com/BleepinComputer/status/2138187104823767398"
+      },
+      "publishedAt": "2026-12-30T08:15:06.000Z"
+    },
+    {
+      "id": "s-2138185805902368837",
+      "category": "saudi",
+      "title": {
+        "en": "التحالف: \n\n- الدفاعات الجوية اعترضت ودمرت صاروخين طوافين (كروز) أطلقتهما الميليشيا الحوثية الإرهابية.\n\n- سيتم الرد عسكرياً على مصادر التهديد لحماية المدنيين والأعيان المدنية. https://t.co/6v4wOkwzZk",
+        "ar": "التحالف: \n\n- الدفاعات الجوية اعترضت ودمرت صاروخين طوافين (كروز) أطلقتهما الميليشيا الحوثية الإرهابية.\n\n- سيتم الرد عسكرياً على مصادر التهديد لحماية المدنيين والأعيان المدنية. https://t.co/6v4wOkwzZk"
+      },
+      "summary": {
+        "en": "التحالف: \n\n- الدفاعات الجوية اعترضت ودمرت صاروخين طوافين (كروز) أطلقتهما الميليشيا الحوثية الإرهابية.\n\n- سيتم الرد عسكرياً على مصادر التهديد لحماية المدنيين والأعيان المدنية. https://t.co/6v4wOkwzZk",
+        "ar": "التحالف: \n\n- الدفاعات الجوية اعترضت ودمرت صاروخين طوافين (كروز) أطلقتهما الميليشيا الحوثية الإرهابية.\n\n- سيتم الرد عسكرياً على مصادر التهديد لحماية المدنيين والأعيان المدنية. https://t.co/6v4wOkwzZk"
+      },
+      "paragraphs": [
+        {
+          "en": "التحالف: \n\n- الدفاعات الجوية اعترضت ودمرت صاروخين طوافين (كروز) أطلقتهما الميليشيا الحوثية الإرهابية.\n\n- سيتم الرد عسكرياً على مصادر التهديد لحماية المدنيين والأعيان المدنية. https://t.co/6v4wOkwzZk",
+          "ar": "التحالف: \n\n- الدفاعات الجوية اعترضت ودمرت صاروخين طوافين (كروز) أطلقتهما الميليشيا الحوثية الإرهابية.\n\n- سيتم الرد عسكرياً على مصادر التهديد لحماية المدنيين والأعيان المدنية. https://t.co/6v4wOkwzZk"
+        }
+      ],
+      "source": {
+        "name": "@CJFCSpox",
+        "url": "https://x.com/CJFCSpox/status/2138185805902368837"
+      },
+      "publishedAt": "2026-12-30T08:09:56.000Z",
+      "image": "https://pbs.twimg.com/media/Haxcp_FXsAAp3yF.jpg"
+    },
+    {
+      "id": "s-2138185448552124456",
+      "category": "saudi",
+      "title": {
+        "en": "التحالف: \n\nالدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه جنوب وغرب المملكة. https://t.co/FZHsori6Wz",
+        "ar": "التحالف: \n\nالدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه جنوب وغرب المملكة. https://t.co/FZHsori6Wz"
+      },
+      "summary": {
+        "en": "التحالف: \n\nالدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه جنوب وغرب المملكة. https://t.co/FZHsori6Wz",
+        "ar": "التحالف: \n\nالدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه جنوب وغرب المملكة. https://t.co/FZHsori6Wz"
+      },
+      "paragraphs": [
+        {
+          "en": "التحالف: \n\nالدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه جنوب وغرب المملكة. https://t.co/FZHsori6Wz",
+          "ar": "التحالف: \n\nالدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه جنوب وغرب المملكة. https://t.co/FZHsori6Wz"
+        }
+      ],
+      "source": {
+        "name": "@CJFCSpox",
+        "url": "https://x.com/CJFCSpox/status/2138185448552124456"
+      },
+      "publishedAt": "2026-12-30T08:08:31.000Z",
+      "image": "https://pbs.twimg.com/media/HaxcVGTWYAAij2X.jpg"
+    },
+    {
+      "id": "s-2138184689110405281",
+      "category": "ai",
+      "title": {
+        "en": "🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model! \n\nIt supports text-to-image, image-to-image, and multi-turn editing, with a significant leap in visual intelligence, bringing deeper understanding, stronger reasoning, and more precise execution.\n\nMain upgrades:\n- Stable through 100+ edit rounds: pixel-level consistency holds even after a hundred rounds of changes.\n- Up to 10 reference images: fuse people, objects, scenes, and styles into one image, and edit exactly what you point to.\n- Native RGBA transparency: outputs four-channel transparent images directly, ready to drop into posters and game engines.\n- Multilingual and world-aware: renders dozens of languages natively for cross-market localization, with stronger world knowledge and reasoning.\n\nPrice:\n- Input: $0.008 / image (both 1K and 2K)\n- Output: $0.012 / image (1K), $0.024 / image (2K)\n\nLearn more about Qwen-Image-3.5 and try it out! 👀\n- Blog: \nhttps://t.co/Gcmb2qEuZZ\n- QwenCloud: \nhttps://t.co/itJWE0QucW",
+        "ar": "🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model! \n\nIt supports text-to-image, image-to-image, and multi-turn editing, with a significant leap in visual intelligence, bringing deeper understanding, stronger reasoning, and more precise execution.\n\nMain upgrades:\n- Stable through 100+ edit rounds: pixel-level consistency holds even after a hundred rounds of changes.\n- Up to 10 reference images: fuse people, objects, scenes, and styles into one image, and edit exactly what you point to.\n- Native RGBA transparency: outputs four-channel transparent images directly, ready to drop into posters and game engines.\n- Multilingual and world-aware: renders dozens of languages natively for cross-market localization, with stronger world knowledge and reasoning.\n\nPrice:\n- Input: $0.008 / image (both 1K and 2K)\n- Output: $0.012 / image (1K), $0.024 / image (2K)\n\nLearn more about Qwen-Image-3.5 and try it out! 👀\n- Blog: \nhttps://t.co/Gcmb2qEuZZ\n- QwenCloud: \nhttps://t.co/itJWE0QucW"
+      },
+      "summary": {
+        "en": "🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model! \n\nIt supports text-to-image, image-to-image, and multi-turn editing, with a significant leap in visual intelligence, bringing deeper understanding, stronger reasoning, and more precise execution.\n\nMain upgrades:\n- Stable through 100+ edit rounds: pixel-level consistency holds even after a hundred rounds of changes.\n- Up to 10 reference images: fuse people, objects, scenes, and styles into one image, and edit exactly what you point to.\n- Native RGBA transparency: outputs four-channel transparent images directly, ready to drop into posters and game engines.\n- Multilingual and world-aware: renders dozens of languages natively for cross-market localization, with stronger world knowledge and reasoning.\n\nPrice:\n- Input: $0.008 / image (both 1K and 2K)\n- Output: $0.012 / image (1K), $0.024 / image (2K)\n\nLearn more about Qwen-Image-3.5 and try it out! 👀\n- Blog: \nhttps://t.co/Gcmb2qEuZZ\n- QwenCloud: \nhttps://t.co/itJWE0QucW",
+        "ar": "🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model! \n\nIt supports text-to-image, image-to-image, and multi-turn editing, with a significant leap in visual intelligence, bringing deeper understanding, stronger reasoning, and more precise execution.\n\nMain upgrades:\n- Stable through 100+ edit rounds: pixel-level consistency holds even after a hundred rounds of changes.\n- Up to 10 reference images: fuse people, objects, scenes, and styles into one image, and edit exactly what you point to.\n- Native RGBA transparency: outputs four-channel transparent images directly, ready to drop into posters and game engines.\n- Multilingual and world-aware: renders dozens of languages natively for cross-market localization, with stronger world knowledge and reasoning.\n\nPrice:\n- Input: $0.008 / image (both 1K and 2K)\n- Output: $0.012 / image (1K), $0.024 / image (2K)\n\nLearn more about Qwen-Image-3.5 and try it out! 👀\n- Blog: \nhttps://t.co/Gcmb2qEuZZ\n- QwenCloud: \nhttps://t.co/itJWE0QucW"
+      },
+      "paragraphs": [
+        {
+          "en": "🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model! \n\nIt supports text-to-image, image-to-image, and multi-turn editing, with a significant leap in visual intelligence, bringing deeper understanding, stronger reasoning, and more precise execution.\n\nMain upgrades:\n- Stable through 100+ edit rounds: pixel-level consistency holds even after a hundred rounds of changes.\n- Up to 10 reference images: fuse people, objects, scenes, and styles into one image, and edit exactly what you point to.\n- Native RGBA transparency: outputs four-channel transparent images directly, ready to drop into posters and game engines.\n- Multilingual and world-aware: renders dozens of languages natively for cross-market localization, with stronger world knowledge and reasoning.\n\nPrice:\n- Input: $0.008 / image (both 1K and 2K)\n- Output: $0.012 / image (1K), $0.024 / image (2K)\n\nLearn more about Qwen-Image-3.5 and try it out! 👀\n- Blog: \nhttps://t.co/Gcmb2qEuZZ\n- QwenCloud: \nhttps://t.co/itJWE0QucW",
+          "ar": "🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model! \n\nIt supports text-to-image, image-to-image, and multi-turn editing, with a significant leap in visual intelligence, bringing deeper understanding, stronger reasoning, and more precise execution.\n\nMain upgrades:\n- Stable through 100+ edit rounds: pixel-level consistency holds even after a hundred rounds of changes.\n- Up to 10 reference images: fuse people, objects, scenes, and styles into one image, and edit exactly what you point to.\n- Native RGBA transparency: outputs four-channel transparent images directly, ready to drop into posters and game engines.\n- Multilingual and world-aware: renders dozens of languages natively for cross-market localization, with stronger world knowledge and reasoning.\n\nPrice:\n- Input: $0.008 / image (both 1K and 2K)\n- Output: $0.012 / image (1K), $0.024 / image (2K)\n\nLearn more about Qwen-Image-3.5 and try it out! 👀\n- Blog: \nhttps://t.co/Gcmb2qEuZZ\n- QwenCloud: \nhttps://t.co/itJWE0QucW"
+        }
+      ],
+      "source": {
+        "name": "@Alibaba_Qwen",
+        "url": "https://x.com/Alibaba_Qwen/status/2138184689110405281"
+      },
+      "publishedAt": "2026-12-30T08:05:30.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2138183185632759808/img/N56aqS4-DWhZj_fD.jpg",
+      "video": "https://video.twimg.com/amplify_video/2138183185632759808/vid/avc1/1678x720/Dx9oPFiV8iY_NhCl.mp4"
+    },
+    {
+      "id": "s-2138183645705736661",
+      "category": "ai",
+      "title": {
+        "en": "Researchers at UIUC, with TU Munich, Tübingen and Netflix, just released RetakeBench, which tests whether video models can re-film a real scene from a camera angle that was never shot! 🎥\n\n\"Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?\"\n\nVideo models can replay a single-camera video along a new trajectory, but there is no real footage from that new angle to check them against, so evaluations miss clear failures.\n\nIt covers a training-free pipeline that rebuilds each source video as a 4D scene and completes the moving subject as pseudo ground truth, camera-accuracy and object-fidelity metrics, 83 cases and seven video models, and much more!\n\nRead this paper by Wei Cao, Hao Zhang, Yaoyao Liu and collaborators: https://t.co/4bDU8KdCey",
+        "ar": "Researchers at UIUC, with TU Munich, Tübingen and Netflix, just released RetakeBench, which tests whether video models can re-film a real scene from a camera angle that was never shot! 🎥\n\n\"Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?\"\n\nVideo models can replay a single-camera video along a new trajectory, but there is no real footage from that new angle to check them against, so evaluations miss clear failures.\n\nIt covers a training-free pipeline that rebuilds each source video as a 4D scene and completes the moving subject as pseudo ground truth, camera-accuracy and object-fidelity metrics, 83 cases and seven video models, and much more!\n\nRead this paper by Wei Cao, Hao Zhang, Yaoyao Liu and collaborators: https://t.co/4bDU8KdCey"
+      },
+      "summary": {
+        "en": "Researchers at UIUC, with TU Munich, Tübingen and Netflix, just released RetakeBench, which tests whether video models can re-film a real scene from a camera angle that was never shot! 🎥\n\n\"Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?\"\n\nVideo models can replay a single-camera video along a new trajectory, but there is no real footage from that new angle to check them against, so evaluations miss clear failures.\n\nIt covers a training-free pipeline that rebuilds each source video as a 4D scene and completes the moving subject as pseudo ground truth, camera-accuracy and object-fidelity metrics, 83 cases and seven video models, and much more!\n\nRead this paper by Wei Cao, Hao Zhang, Yaoyao Liu and collaborators: https://t.co/4bDU8KdCey",
+        "ar": "Researchers at UIUC, with TU Munich, Tübingen and Netflix, just released RetakeBench, which tests whether video models can re-film a real scene from a camera angle that was never shot! 🎥\n\n\"Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?\"\n\nVideo models can replay a single-camera video along a new trajectory, but there is no real footage from that new angle to check them against, so evaluations miss clear failures.\n\nIt covers a training-free pipeline that rebuilds each source video as a 4D scene and completes the moving subject as pseudo ground truth, camera-accuracy and object-fidelity metrics, 83 cases and seven video models, and much more!\n\nRead this paper by Wei Cao, Hao Zhang, Yaoyao Liu and collaborators: https://t.co/4bDU8KdCey"
+      },
+      "paragraphs": [
+        {
+          "en": "Researchers at UIUC, with TU Munich, Tübingen and Netflix, just released RetakeBench, which tests whether video models can re-film a real scene from a camera angle that was never shot! 🎥\n\n\"Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?\"\n\nVideo models can replay a single-camera video along a new trajectory, but there is no real footage from that new angle to check them against, so evaluations miss clear failures.\n\nIt covers a training-free pipeline that rebuilds each source video as a 4D scene and completes the moving subject as pseudo ground truth, camera-accuracy and object-fidelity metrics, 83 cases and seven video models, and much more!\n\nRead this paper by Wei Cao, Hao Zhang, Yaoyao Liu and collaborators: https://t.co/4bDU8KdCey",
+          "ar": "Researchers at UIUC, with TU Munich, Tübingen and Netflix, just released RetakeBench, which tests whether video models can re-film a real scene from a camera angle that was never shot! 🎥\n\n\"Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?\"\n\nVideo models can replay a single-camera video along a new trajectory, but there is no real footage from that new angle to check them against, so evaluations miss clear failures.\n\nIt covers a training-free pipeline that rebuilds each source video as a 4D scene and completes the moving subject as pseudo ground truth, camera-accuracy and object-fidelity metrics, 83 cases and seven video models, and much more!\n\nRead this paper by Wei Cao, Hao Zhang, Yaoyao Liu and collaborators: https://t.co/4bDU8KdCey"
+        }
+      ],
+      "source": {
+        "name": "@paperswithcodee",
+        "url": "https://x.com/paperswithcodee/status/2138183645705736661"
+      },
+      "publishedAt": "2026-12-30T08:01:21.000Z",
+      "image": "https://pbs.twimg.com/media/HaxasakW8AAvX36.jpg"
+    },
+    {
+      "id": "s-2138175655540031827",
+      "category": "saudi",
+      "title": {
+        "en": "\"الراجحي ريت\" يستحوذ على عقارين \nتعليميين في #جدة بـ 193.2 مليون ريال. https://t.co/M8K268QA8b",
+        "ar": "\"الراجحي ريت\" يستحوذ على عقارين \nتعليميين في #جدة بـ 193.2 مليون ريال. https://t.co/M8K268QA8b"
+      },
+      "summary": {
+        "en": "\"الراجحي ريت\" يستحوذ على عقارين \nتعليميين في #جدة بـ 193.2 مليون ريال. https://t.co/M8K268QA8b",
+        "ar": "\"الراجحي ريت\" يستحوذ على عقارين \nتعليميين في #جدة بـ 193.2 مليون ريال. https://t.co/M8K268QA8b"
+      },
+      "paragraphs": [
+        {
+          "en": "\"الراجحي ريت\" يستحوذ على عقارين \nتعليميين في #جدة بـ 193.2 مليون ريال. https://t.co/M8K268QA8b",
+          "ar": "\"الراجحي ريت\" يستحوذ على عقارين \nتعليميين في #جدة بـ 193.2 مليون ريال. https://t.co/M8K268QA8b"
+        }
+      ],
+      "source": {
+        "name": "@jeddahnews_",
+        "url": "https://x.com/jeddahnews_/status/2138175655540031827"
+      },
+      "publishedAt": "2026-12-30T07:29:36.000Z",
+      "image": "https://pbs.twimg.com/media/HaxTbNqWwAAaJLD.jpg"
+    },
+    {
+      "id": "s-2138168538687045969",
+      "category": "ai",
+      "title": {
+        "en": "Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "paragraphs": [
+        {
+          "en": "Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals (Reuters)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ],
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2138168538687045969"
+      },
+      "publishedAt": "2026-12-30T07:01:19.000Z"
+    },
+    {
+      "id": "s-2138165418132975798",
+      "category": "economy",
+      "title": {
+        "en": "الخريف توقع عقدًا مع شركة تابعة لمعادن بقيمة 1.17 مليار ريال\n\n- تطوير خط أنابيب لنقل المياه المعالجة إلى منجم الرجوم بطول 155 كم.\n- مدة العقد 15 عامًا.\n- طاقة النقل 25 ألف متر مكعب يوميًا.\n- الأثر المالي المتوقع يبدأ خلال الربع الأول 2027.\n\nلمزيد من التفاصيل: https://t.co/say1p1PC7f",
+        "ar": "الخريف توقع عقدًا مع شركة تابعة لمعادن بقيمة 1.17 مليار ريال\n\n- تطوير خط أنابيب لنقل المياه المعالجة إلى منجم الرجوم بطول 155 كم.\n- مدة العقد 15 عامًا.\n- طاقة النقل 25 ألف متر مكعب يوميًا.\n- الأثر المالي المتوقع يبدأ خلال الربع الأول 2027.\n\nلمزيد من التفاصيل: https://t.co/say1p1PC7f"
+      },
+      "summary": {
+        "en": "الخريف توقع عقدًا مع شركة تابعة لمعادن بقيمة 1.17 مليار ريال\n\n- تطوير خط أنابيب لنقل المياه المعالجة إلى منجم الرجوم بطول 155 كم.\n- مدة العقد 15 عامًا.\n- طاقة النقل 25 ألف متر مكعب يوميًا.\n- الأثر المالي المتوقع يبدأ خلال الربع الأول 2027.\n\nلمزيد من التفاصيل: https://t.co/say1p1PC7f",
+        "ar": "الخريف توقع عقدًا مع شركة تابعة لمعادن بقيمة 1.17 مليار ريال\n\n- تطوير خط أنابيب لنقل المياه المعالجة إلى منجم الرجوم بطول 155 كم.\n- مدة العقد 15 عامًا.\n- طاقة النقل 25 ألف متر مكعب يوميًا.\n- الأثر المالي المتوقع يبدأ خلال الربع الأول 2027.\n\nلمزيد من التفاصيل: https://t.co/say1p1PC7f"
+      },
+      "paragraphs": [
+        {
+          "en": "الخريف توقع عقدًا مع شركة تابعة لمعادن بقيمة 1.17 مليار ريال\n\n- تطوير خط أنابيب لنقل المياه المعالجة إلى منجم الرجوم بطول 155 كم.\n- مدة العقد 15 عامًا.\n- طاقة النقل 25 ألف متر مكعب يوميًا.\n- الأثر المالي المتوقع يبدأ خلال الربع الأول 2027.\n\nلمزيد من التفاصيل: https://t.co/say1p1PC7f",
+          "ar": "الخريف توقع عقدًا مع شركة تابعة لمعادن بقيمة 1.17 مليار ريال\n\n- تطوير خط أنابيب لنقل المياه المعالجة إلى منجم الرجوم بطول 155 كم.\n- مدة العقد 15 عامًا.\n- طاقة النقل 25 ألف متر مكعب يوميًا.\n- الأثر المالي المتوقع يبدأ خلال الربع الأول 2027.\n\nلمزيد من التفاصيل: https://t.co/say1p1PC7f"
+        }
+      ],
+      "source": {
+        "name": "@Argaam",
+        "url": "https://x.com/Argaam/status/2138165418132975798"
+      },
+      "publishedAt": "2026-12-30T06:48:55.000Z",
+      "image": "https://pbs.twimg.com/media/HaxKHhvW8AAJwSM.png"
+    },
+    {
+      "id": "s-2138155862581821670",
+      "category": "ai",
+      "title": {
+        "en": "Filings: Oracle is borrowing $15.7B from Broadcom; sources: Oracle intends to buy OpenAI's custom Jalapeño data center chips developed with Broadcom (The Information)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Filings: Oracle is borrowing $15.7B from Broadcom; sources: Oracle intends to buy OpenAI's custom Jalapeño data center chips developed with Broadcom (The Information)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Filings: Oracle is borrowing $15.7B from Broadcom; sources: Oracle intends to buy OpenAI's custom Jalapeño data center chips developed with Broadcom (The Information)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Filings: Oracle is borrowing $15.7B from Broadcom; sources: Oracle intends to buy OpenAI's custom Jalapeño data center chips developed with Broadcom (The Information)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "paragraphs": [
+        {
+          "en": "Filings: Oracle is borrowing $15.7B from Broadcom; sources: Oracle intends to buy OpenAI's custom Jalapeño data center chips developed with Broadcom (The Information)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Filings: Oracle is borrowing $15.7B from Broadcom; sources: Oracle intends to buy OpenAI's custom Jalapeño data center chips developed with Broadcom (The Information)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ],
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2138155862581821670"
+      },
+      "publishedAt": "2026-12-30T06:10:57.000Z"
+    },
     {
       "id": "s-20261230-0900-kitco-live",
       "category": "gold",
@@ -9108,1200 +9511,6 @@
           "ar": "Kawasaki Heavy Industries' CEO calls humanoids \"almost meaningless\" in mass production tasks, arguing general-purpose robots cannot beat specialized hardware (@harrydemps / Financial Times)\n\n(Visit Techmeme dot com for the link and full context!)"
         }
       ]
-    },
-    {
-      "id": "s-2137065565042729455",
-      "category": "economy",
-      "title": {
-        "en": "صادرات إيران من النفط الخام تهبط إلى الصفر تقريبًا\nhttps://t.co/FkV3J7QW2Y",
-        "ar": "صادرات إيران من النفط الخام تهبط إلى الصفر تقريبًا\nhttps://t.co/FkV3J7QW2Y"
-      },
-      "summary": {
-        "en": "صادرات إيران من النفط الخام تهبط إلى الصفر تقريبًا\nhttps://t.co/FkV3J7QW2Y",
-        "ar": "صادرات إيران من النفط الخام تهبط إلى الصفر تقريبًا\nhttps://t.co/FkV3J7QW2Y"
-      },
-      "source": {
-        "name": "@sabqorg",
-        "url": "https://x.com/sabqorg/status/2137065565042729455"
-      },
-      "publishedAt": "2026-12-27T05:58:30.000Z",
-      "author": "@sabqorg",
-      "isPopular": false,
-      "trending": false,
-      "likes": 21,
-      "commentsCount": 0,
-      "views": 19806,
-      "paragraphs": [
-        {
-          "en": "صادرات إيران من النفط الخام تهبط إلى الصفر تقريبًا\nhttps://t.co/FkV3J7QW2Y",
-          "ar": "صادرات إيران من النفط الخام تهبط إلى الصفر تقريبًا\nhttps://t.co/FkV3J7QW2Y"
-        }
-      ]
-    },
-    {
-      "id": "s-2137063606072332608",
-      "category": "tech",
-      "title": {
-        "en": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "summary": {
-        "en": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
-        "ar": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
-      },
-      "source": {
-        "name": "@Techmeme",
-        "url": "https://x.com/Techmeme/status/2137063606072332608"
-      },
-      "publishedAt": "2026-12-27T05:50:43.000Z",
-      "author": "@Techmeme",
-      "isPopular": false,
-      "trending": false,
-      "likes": 9,
-      "commentsCount": 1,
-      "views": 3585,
-      "paragraphs": [
-        {
-          "en": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)",
-          "ar": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)\n\n(Visit Techmeme dot com for the link and full context!)"
-        }
-      ]
-    },
-    {
-      "id": "s-2136882401406251235",
-      "category": "forwife",
-      "title": {
-        "en": "date  https://t.co/zfGe0WuMZ0",
-        "ar": "date  https://t.co/zfGe0WuMZ0"
-      },
-      "summary": {
-        "en": "date  https://t.co/zfGe0WuMZ0",
-        "ar": "date  https://t.co/zfGe0WuMZ0"
-      },
-      "source": {
-        "name": "@aureevielle",
-        "url": "https://x.com/aureevielle/status/2136882401406251235"
-      },
-      "publishedAt": "2026-12-26T17:50:40.000Z",
-      "author": "@aureevielle",
-      "isPopular": false,
-      "trending": false,
-      "likes": 7656,
-      "commentsCount": 9,
-      "views": 114654,
-      "paragraphs": [
-        {
-          "en": "date  https://t.co/zfGe0WuMZ0",
-          "ar": "date  https://t.co/zfGe0WuMZ0"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaFbRDZXMAEZu3b.jpg"
-    },
-    {
-      "id": "s-2137062665344180531",
-      "category": "economy",
-      "title": {
-        "en": "مجموعة #stc تتوسع في الأردن بالاستحواذ على «أمنية» للاتصالات \n\nوقعت المجموعة اتفاقية مع شركة بيون البحرينية للاستحواذ على حصة تبلغ 96% من شركة «أمنية» مقابل 575 مليون دولار (نحو 2.2 مليار ريال).\n\nوتعد «أمنية» من أبرز مشغلي الاتصالات المتكاملة في الأردن، وتمتلك شبكة مدعومة بتقنية الجيل الخامس وبنية تحتية للألياف الضوئية ومنصة للخدمات الرقمية.\n\nوقالت المجموعة إن الاستحواذ سيوسع حضورها الإقليمي ويوفر قاعدة للنمو في خدمات الأفراد وقطاع الأعمال والخدمات الرقمية.\n\nلمزيد من التفاصيل: https://t.co/Tnsk4nvbSH",
-        "ar": "مجموعة #stc تتوسع في الأردن بالاستحواذ على «أمنية» للاتصالات \n\nوقعت المجموعة اتفاقية مع شركة بيون البحرينية للاستحواذ على حصة تبلغ 96% من شركة «أمنية» مقابل 575 مليون دولار (نحو 2.2 مليار ريال).\n\nوتعد «أمنية» من أبرز مشغلي الاتصالات المتكاملة في الأردن، وتمتلك شبكة مدعومة بتقنية الجيل الخامس وبنية تحتية للألياف الضوئية ومنصة للخدمات الرقمية.\n\nوقالت المجموعة إن الاستحواذ سيوسع حضورها الإقليمي ويوفر قاعدة للنمو في خدمات الأفراد وقطاع الأعمال والخدمات الرقمية.\n\nلمزيد من التفاصيل: https://t.co/Tnsk4nvbSH"
-      },
-      "summary": {
-        "en": "مجموعة #stc تتوسع في الأردن بالاستحواذ على «أمنية» للاتصالات \n\nوقعت المجموعة اتفاقية مع شركة بيون البحرينية للاستحواذ على حصة تبلغ 96% من شركة «أمنية» مقابل 575 مليون دولار (نحو 2.2 مليار ريال).\n\nوتعد «أمنية» من أبرز مشغلي الاتصالات المتكاملة في الأردن، وتمتلك شبكة مدعومة بتقنية الجيل الخامس وبنية تحتية للألياف الضوئية ومنصة للخدمات الرقمية.\n\nوقالت المجموعة إن الاستحواذ سيوسع حضورها الإقليمي ويوفر قاعدة للنمو في خدمات الأفراد وقطاع الأعمال والخدمات الرقمية.\n\nلمزيد من التفاصيل: https://t.co/Tnsk4nvbSH",
-        "ar": "مجموعة #stc تتوسع في الأردن بالاستحواذ على «أمنية» للاتصالات \n\nوقعت المجموعة اتفاقية مع شركة بيون البحرينية للاستحواذ على حصة تبلغ 96% من شركة «أمنية» مقابل 575 مليون دولار (نحو 2.2 مليار ريال).\n\nوتعد «أمنية» من أبرز مشغلي الاتصالات المتكاملة في الأردن، وتمتلك شبكة مدعومة بتقنية الجيل الخامس وبنية تحتية للألياف الضوئية ومنصة للخدمات الرقمية.\n\nوقالت المجموعة إن الاستحواذ سيوسع حضورها الإقليمي ويوفر قاعدة للنمو في خدمات الأفراد وقطاع الأعمال والخدمات الرقمية.\n\nلمزيد من التفاصيل: https://t.co/Tnsk4nvbSH"
-      },
-      "source": {
-        "name": "@Argaam",
-        "url": "https://x.com/Argaam/status/2137062665344180531"
-      },
-      "publishedAt": "2026-12-27T05:46:58.000Z",
-      "author": "@Argaam",
-      "isPopular": false,
-      "trending": false,
-      "likes": 1,
-      "commentsCount": 0,
-      "views": 2160,
-      "paragraphs": [
-        {
-          "en": "مجموعة #stc تتوسع في الأردن بالاستحواذ على «أمنية» للاتصالات \n\nوقعت المجموعة اتفاقية مع شركة بيون البحرينية للاستحواذ على حصة تبلغ 96% من شركة «أمنية» مقابل 575 مليون دولار (نحو 2.2 مليار ريال).\n\nوتعد «أمنية» من أبرز مشغلي الاتصالات المتكاملة في الأردن، وتمتلك شبكة مدعومة بتقنية الجيل الخامس وبنية تحتية للألياف الضوئية ومنصة للخدمات الرقمية.\n\nوقالت المجموعة إن الاستحواذ سيوسع حضورها الإقليمي ويوفر قاعدة للنمو في خدمات الأفراد وقطاع الأعمال والخدمات الرقمية.\n\nلمزيد من التفاصيل: https://t.co/Tnsk4nvbSH",
-          "ar": "مجموعة #stc تتوسع في الأردن بالاستحواذ على «أمنية» للاتصالات \n\nوقعت المجموعة اتفاقية مع شركة بيون البحرينية للاستحواذ على حصة تبلغ 96% من شركة «أمنية» مقابل 575 مليون دولار (نحو 2.2 مليار ريال).\n\nوتعد «أمنية» من أبرز مشغلي الاتصالات المتكاملة في الأردن، وتمتلك شبكة مدعومة بتقنية الجيل الخامس وبنية تحتية للألياف الضوئية ومنصة للخدمات الرقمية.\n\nوقالت المجموعة إن الاستحواذ سيوسع حضورها الإقليمي ويوفر قاعدة للنمو في خدمات الأفراد وقطاع الأعمال والخدمات الرقمية.\n\nلمزيد من التفاصيل: https://t.co/Tnsk4nvbSH"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HahfK28WEAEpJTd.png"
-    },
-    {
-      "id": "s-2137062289354142142",
-      "category": "economy",
-      "title": {
-        "en": "أبرز تفاصيل مذكرة التفاهم بين العقارية والرياض للتعمير:\n\n- توقيع مذكرة تفاهم غير ملزمة لدراسة إمكانية الاندماج أو الاستحواذ بين الشركتين.\n- مدة المذكرة 360 يوماً، قابلة للتمديد لمدة إضافية تصل إلى 180 يوماً.\n- المباحثات لا تزال في مراحلها الأولية، دون التزام بإتمام الصفقة.\n- لم يتم تحديد قيمة الصفقة المحتملة أو هيكلها أو آلية تنفيذها.\n- لا يوجد أثر مالي جوهري لتوقيع المذكرة في الوقت الحالي.\n- إتمام الصفقة مشروط بالحصول على الموافقات النظامية وموافقة الجمعيات العامة غير العادية للشركتين، بحسب ما ينطبق.\n\nلمزيد من التفاصيل: https://t.co/P1vS2uJDJa",
-        "ar": "أبرز تفاصيل مذكرة التفاهم بين العقارية والرياض للتعمير:\n\n- توقيع مذكرة تفاهم غير ملزمة لدراسة إمكانية الاندماج أو الاستحواذ بين الشركتين.\n- مدة المذكرة 360 يوماً، قابلة للتمديد لمدة إضافية تصل إلى 180 يوماً.\n- المباحثات لا تزال في مراحلها الأولية، دون التزام بإتمام الصفقة.\n- لم يتم تحديد قيمة الصفقة المحتملة أو هيكلها أو آلية تنفيذها.\n- لا يوجد أثر مالي جوهري لتوقيع المذكرة في الوقت الحالي.\n- إتمام الصفقة مشروط بالحصول على الموافقات النظامية وموافقة الجمعيات العامة غير العادية للشركتين، بحسب ما ينطبق.\n\nلمزيد من التفاصيل: https://t.co/P1vS2uJDJa"
-      },
-      "summary": {
-        "en": "أبرز تفاصيل مذكرة التفاهم بين العقارية والرياض للتعمير:\n\n- توقيع مذكرة تفاهم غير ملزمة لدراسة إمكانية الاندماج أو الاستحواذ بين الشركتين.\n- مدة المذكرة 360 يوماً، قابلة للتمديد لمدة إضافية تصل إلى 180 يوماً.\n- المباحثات لا تزال في مراحلها الأولية، دون التزام بإتمام الصفقة.\n- لم يتم تحديد قيمة الصفقة المحتملة أو هيكلها أو آلية تنفيذها.\n- لا يوجد أثر مالي جوهري لتوقيع المذكرة في الوقت الحالي.\n- إتمام الصفقة مشروط بالحصول على الموافقات النظامية وموافقة الجمعيات العامة غير العادية للشركتين، بحسب ما ينطبق.\n\nلمزيد من التفاصيل: https://t.co/P1vS2uJDJa",
-        "ar": "أبرز تفاصيل مذكرة التفاهم بين العقارية والرياض للتعمير:\n\n- توقيع مذكرة تفاهم غير ملزمة لدراسة إمكانية الاندماج أو الاستحواذ بين الشركتين.\n- مدة المذكرة 360 يوماً، قابلة للتمديد لمدة إضافية تصل إلى 180 يوماً.\n- المباحثات لا تزال في مراحلها الأولية، دون التزام بإتمام الصفقة.\n- لم يتم تحديد قيمة الصفقة المحتملة أو هيكلها أو آلية تنفيذها.\n- لا يوجد أثر مالي جوهري لتوقيع المذكرة في الوقت الحالي.\n- إتمام الصفقة مشروط بالحصول على الموافقات النظامية وموافقة الجمعيات العامة غير العادية للشركتين، بحسب ما ينطبق.\n\nلمزيد من التفاصيل: https://t.co/P1vS2uJDJa"
-      },
-      "source": {
-        "name": "@Argaam",
-        "url": "https://x.com/Argaam/status/2137062289354142142"
-      },
-      "publishedAt": "2026-12-27T05:45:29.000Z",
-      "author": "@Argaam",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 2373,
-      "paragraphs": [
-        {
-          "en": "أبرز تفاصيل مذكرة التفاهم بين العقارية والرياض للتعمير:\n\n- توقيع مذكرة تفاهم غير ملزمة لدراسة إمكانية الاندماج أو الاستحواذ بين الشركتين.\n- مدة المذكرة 360 يوماً، قابلة للتمديد لمدة إضافية تصل إلى 180 يوماً.\n- المباحثات لا تزال في مراحلها الأولية، دون التزام بإتمام الصفقة.\n- لم يتم تحديد قيمة الصفقة المحتملة أو هيكلها أو آلية تنفيذها.\n- لا يوجد أثر مالي جوهري لتوقيع المذكرة في الوقت الحالي.\n- إتمام الصفقة مشروط بالحصول على الموافقات النظامية وموافقة الجمعيات العامة غير العادية للشركتين، بحسب ما ينطبق.\n\nلمزيد من التفاصيل: https://t.co/P1vS2uJDJa",
-          "ar": "أبرز تفاصيل مذكرة التفاهم بين العقارية والرياض للتعمير:\n\n- توقيع مذكرة تفاهم غير ملزمة لدراسة إمكانية الاندماج أو الاستحواذ بين الشركتين.\n- مدة المذكرة 360 يوماً، قابلة للتمديد لمدة إضافية تصل إلى 180 يوماً.\n- المباحثات لا تزال في مراحلها الأولية، دون التزام بإتمام الصفقة.\n- لم يتم تحديد قيمة الصفقة المحتملة أو هيكلها أو آلية تنفيذها.\n- لا يوجد أثر مالي جوهري لتوقيع المذكرة في الوقت الحالي.\n- إتمام الصفقة مشروط بالحصول على الموافقات النظامية وموافقة الجمعيات العامة غير العادية للشركتين، بحسب ما ينطبق.\n\nلمزيد من التفاصيل: https://t.co/P1vS2uJDJa"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/Hahe09hXAAEbdOd.png"
-    },
-    {
-      "id": "s-2137061707398676698",
-      "category": "tech",
-      "title": {
-        "en": "ترمب يعتزم توقيع قانون يقيّد وصول الصين إلى رقائق الذكاء الاصطناعي وبكين تلوّح بإجراءات مضادة\n\n🔴تابعوا الشرق بلومبرغ للمزيد  \n\n@WAbujalalah https://t.co/eHOrt5NWXe",
-        "ar": "ترمب يعتزم توقيع قانون يقيّد وصول الصين إلى رقائق الذكاء الاصطناعي وبكين تلوّح بإجراءات مضادة\n\n🔴تابعوا الشرق بلومبرغ للمزيد  \n\n@WAbujalalah https://t.co/eHOrt5NWXe"
-      },
-      "summary": {
-        "en": "ترمب يعتزم توقيع قانون يقيّد وصول الصين إلى رقائق الذكاء الاصطناعي وبكين تلوّح بإجراءات مضادة\n\n🔴تابعوا الشرق بلومبرغ للمزيد  \n\n@WAbujalalah https://t.co/eHOrt5NWXe",
-        "ar": "ترمب يعتزم توقيع قانون يقيّد وصول الصين إلى رقائق الذكاء الاصطناعي وبكين تلوّح بإجراءات مضادة\n\n🔴تابعوا الشرق بلومبرغ للمزيد  \n\n@WAbujalalah https://t.co/eHOrt5NWXe"
-      },
-      "source": {
-        "name": "@AsharqBusiness",
-        "url": "https://x.com/AsharqBusiness/status/2137061707398676698"
-      },
-      "publishedAt": "2026-12-27T05:43:10.000Z",
-      "author": "@AsharqBusiness",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 225,
-      "paragraphs": [
-        {
-          "en": "ترمب يعتزم توقيع قانون يقيّد وصول الصين إلى رقائق الذكاء الاصطناعي وبكين تلوّح بإجراءات مضادة\n\n🔴تابعوا الشرق بلومبرغ للمزيد  \n\n@WAbujalalah https://t.co/eHOrt5NWXe",
-          "ar": "ترمب يعتزم توقيع قانون يقيّد وصول الصين إلى رقائق الذكاء الاصطناعي وبكين تلوّح بإجراءات مضادة\n\n🔴تابعوا الشرق بلومبرغ للمزيد  \n\n@WAbujalalah https://t.co/eHOrt5NWXe"
-        }
-      ],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2137061680387416064/img/1IV_eIyYjim20paF.jpg",
-      "video": "https://video.twimg.com/amplify_video/2137061680387416064/vid/avc1/1280x720/7l82-AvcBATeXpUx.mp4?tag=16"
-    },
-    {
-      "id": "s-2137060507009839203",
-      "category": "economy",
-      "title": {
-        "en": "أعلنت شركة سينومي سنترز بدء استقبال الزوار في مركز وستفيلد الرياض، أكبر مشاريعها التطويرية وأول وجهة تحمل علامة وستفيلد في العاصمة، اعتباراً من غدٍ الإثنين 28 ديسمبر 2026، ضمن مرحلة الافتتاح التجريبي، وذلك بعد الحصول على شهادتي الإشغال والدفاع المدني.\n\nوتوقعت أن يحقق المشروع عند استقرار عملياته التشغيلية أرباحاً سنوية قبل الفوائد والضرائب والاستهلاك والإطفاء (EBITDA) تتجاوز 500 مليون ريال، فيما تُقدر قيمة الأصل بنحو 7 مليارات ريال.\n\nلمزيد من التفاصيل: https://t.co/Drogt6ikWZ",
-        "ar": "أعلنت شركة سينومي سنترز بدء استقبال الزوار في مركز وستفيلد الرياض، أكبر مشاريعها التطويرية وأول وجهة تحمل علامة وستفيلد في العاصمة، اعتباراً من غدٍ الإثنين 28 ديسمبر 2026، ضمن مرحلة الافتتاح التجريبي، وذلك بعد الحصول على شهادتي الإشغال والدفاع المدني.\n\nوتوقعت أن يحقق المشروع عند استقرار عملياته التشغيلية أرباحاً سنوية قبل الفوائد والضرائب والاستهلاك والإطفاء (EBITDA) تتجاوز 500 مليون ريال، فيما تُقدر قيمة الأصل بنحو 7 مليارات ريال.\n\nلمزيد من التفاصيل: https://t.co/Drogt6ikWZ"
-      },
-      "summary": {
-        "en": "أعلنت شركة سينومي سنترز بدء استقبال الزوار في مركز وستفيلد الرياض، أكبر مشاريعها التطويرية وأول وجهة تحمل علامة وستفيلد في العاصمة، اعتباراً من غدٍ الإثنين 28 ديسمبر 2026، ضمن مرحلة الافتتاح التجريبي، وذلك بعد الحصول على شهادتي الإشغال والدفاع المدني.\n\nوتوقعت أن يحقق المشروع عند استقرار عملياته التشغيلية أرباحاً سنوية قبل الفوائد والضرائب والاستهلاك والإطفاء (EBITDA) تتجاوز 500 مليون ريال، فيما تُقدر قيمة الأصل بنحو 7 مليارات ريال.\n\nلمزيد من التفاصيل: https://t.co/Drogt6ikWZ",
-        "ar": "أعلنت شركة سينومي سنترز بدء استقبال الزوار في مركز وستفيلد الرياض، أكبر مشاريعها التطويرية وأول وجهة تحمل علامة وستفيلد في العاصمة، اعتباراً من غدٍ الإثنين 28 ديسمبر 2026، ضمن مرحلة الافتتاح التجريبي، وذلك بعد الحصول على شهادتي الإشغال والدفاع المدني.\n\nوتوقعت أن يحقق المشروع عند استقرار عملياته التشغيلية أرباحاً سنوية قبل الفوائد والضرائب والاستهلاك والإطفاء (EBITDA) تتجاوز 500 مليون ريال، فيما تُقدر قيمة الأصل بنحو 7 مليارات ريال.\n\nلمزيد من التفاصيل: https://t.co/Drogt6ikWZ"
-      },
-      "source": {
-        "name": "@Argaam",
-        "url": "https://x.com/Argaam/status/2137060507009839203"
-      },
-      "publishedAt": "2026-12-27T05:38:24.000Z",
-      "author": "@Argaam",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 1,
-      "views": 3304,
-      "paragraphs": [
-        {
-          "en": "أعلنت شركة سينومي سنترز بدء استقبال الزوار في مركز وستفيلد الرياض، أكبر مشاريعها التطويرية وأول وجهة تحمل علامة وستفيلد في العاصمة، اعتباراً من غدٍ الإثنين 28 ديسمبر 2026، ضمن مرحلة الافتتاح التجريبي، وذلك بعد الحصول على شهادتي الإشغال والدفاع المدني.\n\nوتوقعت أن يحقق المشروع عند استقرار عملياته التشغيلية أرباحاً سنوية قبل الفوائد والضرائب والاستهلاك والإطفاء (EBITDA) تتجاوز 500 مليون ريال، فيما تُقدر قيمة الأصل بنحو 7 مليارات ريال.\n\nلمزيد من التفاصيل: https://t.co/Drogt6ikWZ",
-          "ar": "أعلنت شركة سينومي سنترز بدء استقبال الزوار في مركز وستفيلد الرياض، أكبر مشاريعها التطويرية وأول وجهة تحمل علامة وستفيلد في العاصمة، اعتباراً من غدٍ الإثنين 28 ديسمبر 2026، ضمن مرحلة الافتتاح التجريبي، وذلك بعد الحصول على شهادتي الإشغال والدفاع المدني.\n\nوتوقعت أن يحقق المشروع عند استقرار عملياته التشغيلية أرباحاً سنوية قبل الفوائد والضرائب والاستهلاك والإطفاء (EBITDA) تتجاوز 500 مليون ريال، فيما تُقدر قيمة الأصل بنحو 7 مليارات ريال.\n\nلمزيد من التفاصيل: https://t.co/Drogt6ikWZ"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HahdNLcXYAAvEjC.jpg"
-    },
-    {
-      "id": "s-2137037471972040808",
-      "category": "politics",
-      "title": {
-        "en": "حزب الله يعلن مقتل رئيس أركانه \"بلال أبو عيسى\" بضربة إسرائيلية في جبل لبنان #العربية_عاجل",
-        "ar": "حزب الله يعلن مقتل رئيس أركانه \"بلال أبو عيسى\" بضربة إسرائيلية في جبل لبنان #العربية_عاجل"
-      },
-      "summary": {
-        "en": "حزب الله يعلن مقتل رئيس أركانه \"بلال أبو عيسى\" بضربة إسرائيلية في جبل لبنان #العربية_عاجل",
-        "ar": "حزب الله يعلن مقتل رئيس أركانه \"بلال أبو عيسى\" بضربة إسرائيلية في جبل لبنان #العربية_عاجل"
-      },
-      "source": {
-        "name": "@AlArabiya_Brk",
-        "url": "https://x.com/AlArabiya_Brk/status/2137037471972040808"
-      },
-      "publishedAt": "2026-12-27T04:06:52.000Z",
-      "author": "@AlArabiya_Brk",
-      "isPopular": false,
-      "trending": false,
-      "likes": 202,
-      "commentsCount": 24,
-      "views": 43326,
-      "paragraphs": [
-        {
-          "en": "حزب الله يعلن مقتل رئيس أركانه \"بلال أبو عيسى\" بضربة إسرائيلية في جبل لبنان #العربية_عاجل",
-          "ar": "حزب الله يعلن مقتل رئيس أركانه \"بلال أبو عيسى\" بضربة إسرائيلية في جبل لبنان #العربية_عاجل"
-        }
-      ]
-    },
-    {
-      "id": "s-2137035745059823903",
-      "category": "saudi",
-      "title": {
-        "en": "#الأرصاد: توقعات سحب رعدية ممطرة على تبوك والمدينة المنورة مع تكون الضباب، كذلك على المنطقة الشرقية. ورياح نشطة على معظم مناطق المملكة.\n#واس https://t.co/LqCxnJenHB",
-        "ar": "#الأرصاد: توقعات سحب رعدية ممطرة على تبوك والمدينة المنورة مع تكون الضباب، كذلك على المنطقة الشرقية. ورياح نشطة على معظم مناطق المملكة.\n#واس https://t.co/LqCxnJenHB"
-      },
-      "summary": {
-        "en": "#الأرصاد: توقعات سحب رعدية ممطرة على تبوك والمدينة المنورة مع تكون الضباب، كذلك على المنطقة الشرقية. ورياح نشطة على معظم مناطق المملكة.\n#واس https://t.co/LqCxnJenHB",
-        "ar": "#الأرصاد: توقعات سحب رعدية ممطرة على تبوك والمدينة المنورة مع تكون الضباب، كذلك على المنطقة الشرقية. ورياح نشطة على معظم مناطق المملكة.\n#واس https://t.co/LqCxnJenHB"
-      },
-      "source": {
-        "name": "@SPAregions",
-        "url": "https://x.com/SPAregions/status/2137035745059823903"
-      },
-      "publishedAt": "2026-12-27T04:00:00.000Z",
-      "author": "@SPAregions",
-      "isPopular": false,
-      "trending": false,
-      "likes": 12,
-      "commentsCount": 0,
-      "views": 22522,
-      "paragraphs": [
-        {
-          "en": "#الأرصاد: توقعات سحب رعدية ممطرة على تبوك والمدينة المنورة مع تكون الضباب، كذلك على المنطقة الشرقية. ورياح نشطة على معظم مناطق المملكة.\n#واس https://t.co/LqCxnJenHB",
-          "ar": "#الأرصاد: توقعات سحب رعدية ممطرة على تبوك والمدينة المنورة مع تكون الضباب، كذلك على المنطقة الشرقية. ورياح نشطة على معظم مناطق المملكة.\n#واس https://t.co/LqCxnJenHB"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/Hag9WhSXgAAPh4V.jpg"
-    },
-    {
-      "id": "s-2137032739995996593",
-      "category": "tech",
-      "title": {
-        "en": "Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China, with one company losing several million yuan, Caixin reported Saturday, citing industry sources https://t.co/ikuO7ti7MQ",
-        "ar": "Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China, with one company losing several million yuan, Caixin reported Saturday, citing industry sources https://t.co/ikuO7ti7MQ"
-      },
-      "summary": {
-        "en": "Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China, with one company losing several million yuan, Caixin reported Saturday, citing industry sources https://t.co/ikuO7ti7MQ",
-        "ar": "Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China, with one company losing several million yuan, Caixin reported Saturday, citing industry sources https://t.co/ikuO7ti7MQ"
-      },
-      "source": {
-        "name": "@business",
-        "url": "https://x.com/business/status/2137032739995996593"
-      },
-      "publishedAt": "2026-12-27T03:48:04.000Z",
-      "author": "@business",
-      "isPopular": false,
-      "trending": false,
-      "likes": 74,
-      "commentsCount": 14,
-      "views": 40197,
-      "paragraphs": [
-        {
-          "en": "Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China, with one company losing several million yuan, Caixin reported Saturday, citing industry sources https://t.co/ikuO7ti7MQ",
-          "ar": "Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China, with one company losing several million yuan, Caixin reported Saturday, citing industry sources https://t.co/ikuO7ti7MQ"
-        }
-      ],
-      "image": "https://pbs.twimg.com/news_img/2137032741946331136/m3VyQWG1?format=jpg&name=orig"
-    },
-    {
-      "id": "s-2137019904767242440",
-      "category": "economy",
-      "title": {
-        "en": "China’s industrial profits rose 14.8% in the first 11 months of 2026 from a year earlier, according to data released by the National Bureau of Statistics on Sunday https://t.co/egZWmIxfqk",
-        "ar": "China’s industrial profits rose 14.8% in the first 11 months of 2026 from a year earlier, according to data released by the National Bureau of Statistics on Sunday https://t.co/egZWmIxfqk"
-      },
-      "summary": {
-        "en": "China’s industrial profits rose 14.8% in the first 11 months of 2026 from a year earlier, according to data released by the National Bureau of Statistics on Sunday https://t.co/egZWmIxfqk",
-        "ar": "China’s industrial profits rose 14.8% in the first 11 months of 2026 from a year earlier, according to data released by the National Bureau of Statistics on Sunday https://t.co/egZWmIxfqk"
-      },
-      "source": {
-        "name": "@business",
-        "url": "https://x.com/business/status/2137019904767242440"
-      },
-      "publishedAt": "2026-12-27T02:57:03.000Z",
-      "author": "@business",
-      "isPopular": false,
-      "trending": false,
-      "likes": 34,
-      "commentsCount": 13,
-      "views": 26606,
-      "paragraphs": [
-        {
-          "en": "China’s industrial profits rose 14.8% in the first 11 months of 2026 from a year earlier, according to data released by the National Bureau of Statistics on Sunday https://t.co/egZWmIxfqk",
-          "ar": "China’s industrial profits rose 14.8% in the first 11 months of 2026 from a year earlier, according to data released by the National Bureau of Statistics on Sunday https://t.co/egZWmIxfqk"
-        }
-      ],
-      "image": "https://pbs.twimg.com/news_img/2137019907225104385/rfnJl4PP?format=jpg&name=orig"
-    },
-    {
-      "id": "s-2137016249846497544",
-      "category": "politics",
-      "title": {
-        "en": "الشرطة الإسرائيلية تعلن اعتقال 100 متظاهر من أنصار نتنياهو إثر أعمال شغب في تل أبيب #العربية_عاجل",
-        "ar": "الشرطة الإسرائيلية تعلن اعتقال 100 متظاهر من أنصار نتنياهو إثر أعمال شغب في تل أبيب #العربية_عاجل"
-      },
-      "summary": {
-        "en": "الشرطة الإسرائيلية تعلن اعتقال 100 متظاهر من أنصار نتنياهو إثر أعمال شغب في تل أبيب #العربية_عاجل",
-        "ar": "الشرطة الإسرائيلية تعلن اعتقال 100 متظاهر من أنصار نتنياهو إثر أعمال شغب في تل أبيب #العربية_عاجل"
-      },
-      "source": {
-        "name": "@AlArabiya_Brk",
-        "url": "https://x.com/AlArabiya_Brk/status/2137016249846497544"
-      },
-      "publishedAt": "2026-12-27T02:42:32.000Z",
-      "author": "@AlArabiya_Brk",
-      "isPopular": false,
-      "trending": false,
-      "likes": 28,
-      "commentsCount": 0,
-      "views": 32375,
-      "paragraphs": [
-        {
-          "en": "الشرطة الإسرائيلية تعلن اعتقال 100 متظاهر من أنصار نتنياهو إثر أعمال شغب في تل أبيب #العربية_عاجل",
-          "ar": "الشرطة الإسرائيلية تعلن اعتقال 100 متظاهر من أنصار نتنياهو إثر أعمال شغب في تل أبيب #العربية_عاجل"
-        }
-      ]
-    },
-    {
-      "id": "s-2137015376907010312",
-      "category": "tech",
-      "title": {
-        "en": "SK Hynix has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition with Samsung Electronics intensifies in the race to supply makers of artificial intelligence accelerators https://t.co/GFieR0PSZ5",
-        "ar": "SK Hynix has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition with Samsung Electronics intensifies in the race to supply makers of artificial intelligence accelerators https://t.co/GFieR0PSZ5"
-      },
-      "summary": {
-        "en": "SK Hynix has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition with Samsung Electronics intensifies in the race to supply makers of artificial intelligence accelerators https://t.co/GFieR0PSZ5",
-        "ar": "SK Hynix has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition with Samsung Electronics intensifies in the race to supply makers of artificial intelligence accelerators https://t.co/GFieR0PSZ5"
-      },
-      "source": {
-        "name": "@business",
-        "url": "https://x.com/business/status/2137015376907010312"
-      },
-      "publishedAt": "2026-12-27T02:39:04.000Z",
-      "author": "@business",
-      "isPopular": false,
-      "trending": false,
-      "likes": 52,
-      "commentsCount": 16,
-      "views": 49745,
-      "paragraphs": [
-        {
-          "en": "SK Hynix has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition with Samsung Electronics intensifies in the race to supply makers of artificial intelligence accelerators https://t.co/GFieR0PSZ5",
-          "ar": "SK Hynix has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition with Samsung Electronics intensifies in the race to supply makers of artificial intelligence accelerators https://t.co/GFieR0PSZ5"
-        }
-      ],
-      "image": "https://pbs.twimg.com/news_img/2137015378639290368/c7crjEWR?format=jpg&name=orig"
-    },
-    {
-      "id": "s-2137003210783289560",
-      "category": "saudi",
-      "title": {
-        "en": "البرلمان العربي يدين ويستنكر بشدة اعتداء ميليشيا الحوثي الإرهابية على الرياض.\nhttps://t.co/dPwQzjXBtf\n#واس",
-        "ar": "البرلمان العربي يدين ويستنكر بشدة اعتداء ميليشيا الحوثي الإرهابية على الرياض.\nhttps://t.co/dPwQzjXBtf\n#واس"
-      },
-      "summary": {
-        "en": "البرلمان العربي يدين ويستنكر بشدة اعتداء ميليشيا الحوثي الإرهابية على الرياض.\nhttps://t.co/dPwQzjXBtf\n#واس",
-        "ar": "البرلمان العربي يدين ويستنكر بشدة اعتداء ميليشيا الحوثي الإرهابية على الرياض.\nhttps://t.co/dPwQzjXBtf\n#واس"
-      },
-      "source": {
-        "name": "@SPAregions",
-        "url": "https://x.com/SPAregions/status/2137003210783289560"
-      },
-      "publishedAt": "2026-12-27T01:50:43.000Z",
-      "author": "@SPAregions",
-      "isPopular": false,
-      "trending": false,
-      "likes": 34,
-      "commentsCount": 2,
-      "views": 26658,
-      "paragraphs": [
-        {
-          "en": "البرلمان العربي يدين ويستنكر بشدة اعتداء ميليشيا الحوثي الإرهابية على الرياض.\nhttps://t.co/dPwQzjXBtf\n#واس",
-          "ar": "البرلمان العربي يدين ويستنكر بشدة اعتداء ميليشيا الحوثي الإرهابية على الرياض.\nhttps://t.co/dPwQzjXBtf\n#واس"
-        }
-      ]
-    },
-    {
-      "id": "s-2136995503560688115",
-      "category": "politics",
-      "title": {
-        "en": "Poland says Russian drone crashed on its territory https://t.co/3CD2Xrs7oK",
-        "ar": "Poland says Russian drone crashed on its territory https://t.co/3CD2Xrs7oK"
-      },
-      "summary": {
-        "en": "Poland says Russian drone crashed on its territory https://t.co/3CD2Xrs7oK",
-        "ar": "Poland says Russian drone crashed on its territory https://t.co/3CD2Xrs7oK"
-      },
-      "source": {
-        "name": "@Reuters",
-        "url": "https://x.com/Reuters/status/2136995503560688115"
-      },
-      "publishedAt": "2026-12-27T01:20:06.000Z",
-      "author": "@Reuters",
-      "isPopular": false,
-      "trending": false,
-      "likes": 154,
-      "commentsCount": 9,
-      "views": 59779,
-      "paragraphs": [
-        {
-          "en": "Poland says Russian drone crashed on its territory https://t.co/3CD2Xrs7oK",
-          "ar": "Poland says Russian drone crashed on its territory https://t.co/3CD2Xrs7oK"
-        }
-      ]
-    },
-    {
-      "id": "s-2136985437642109304",
-      "category": "sports",
-      "title": {
-        "en": "Liverpool angered by Gomez call in 1-1 draw with Hull https://t.co/MjGHZ03x0N",
-        "ar": "Liverpool angered by Gomez call in 1-1 draw with Hull https://t.co/MjGHZ03x0N"
-      },
-      "summary": {
-        "en": "Liverpool angered by Gomez call in 1-1 draw with Hull https://t.co/MjGHZ03x0N",
-        "ar": "Liverpool angered by Gomez call in 1-1 draw with Hull https://t.co/MjGHZ03x0N"
-      },
-      "source": {
-        "name": "@Reuters",
-        "url": "https://x.com/Reuters/status/2136985437642109304"
-      },
-      "publishedAt": "2026-12-27T00:40:06.000Z",
-      "author": "@Reuters",
-      "isPopular": false,
-      "trending": false,
-      "likes": 5,
-      "commentsCount": 4,
-      "views": 43385,
-      "paragraphs": [
-        {
-          "en": "Liverpool angered by Gomez call in 1-1 draw with Hull https://t.co/MjGHZ03x0N",
-          "ar": "Liverpool angered by Gomez call in 1-1 draw with Hull https://t.co/MjGHZ03x0N"
-        }
-      ],
-      "image": "https://pbs.twimg.com/news_img/2136985440221601792/9voFI617?format=jpg&name=orig"
-    },
-    {
-      "id": "s-2136974156704940124",
-      "category": "politics",
-      "title": {
-        "en": "#الشرق_عاجل CNN عن مسؤولين أميركيين: ترمب لم يتخذ بعد قرارا نهائيا بشأن استخدام القوة العسكرية ضد كوبا https://t.co/YTaq9CWlwi",
-        "ar": "#الشرق_عاجل CNN عن مسؤولين أميركيين: ترمب لم يتخذ بعد قرارا نهائيا بشأن استخدام القوة العسكرية ضد كوبا https://t.co/YTaq9CWlwi"
-      },
-      "summary": {
-        "en": "#الشرق_عاجل CNN عن مسؤولين أميركيين: ترمب لم يتخذ بعد قرارا نهائيا بشأن استخدام القوة العسكرية ضد كوبا https://t.co/YTaq9CWlwi",
-        "ar": "#الشرق_عاجل CNN عن مسؤولين أميركيين: ترمب لم يتخذ بعد قرارا نهائيا بشأن استخدام القوة العسكرية ضد كوبا https://t.co/YTaq9CWlwi"
-      },
-      "source": {
-        "name": "@AsharqNewsBrk",
-        "url": "https://x.com/AsharqNewsBrk/status/2136974156704940124"
-      },
-      "publishedAt": "2026-12-26T23:55:16.000Z",
-      "author": "@AsharqNewsBrk",
-      "isPopular": false,
-      "trending": false,
-      "likes": 4,
-      "commentsCount": 0,
-      "views": 2876,
-      "paragraphs": [
-        {
-          "en": "#الشرق_عاجل CNN عن مسؤولين أميركيين: ترمب لم يتخذ بعد قرارا نهائيا بشأن استخدام القوة العسكرية ضد كوبا https://t.co/YTaq9CWlwi",
-          "ar": "#الشرق_عاجل CNN عن مسؤولين أميركيين: ترمب لم يتخذ بعد قرارا نهائيا بشأن استخدام القوة العسكرية ضد كوبا https://t.co/YTaq9CWlwi"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HagOq8-W8AE8Z_Q.jpg"
-    },
-    {
-      "id": "s-2136961355651375360",
-      "category": "politics",
-      "title": {
-        "en": "محور تعز: مقتل وإصابة 265 عنصرا من ميليشيات الحوثي خلال مواجهات وغارات جوية في تعز #العربية_عاجل",
-        "ar": "محور تعز: مقتل وإصابة 265 عنصرا من ميليشيات الحوثي خلال مواجهات وغارات جوية في تعز #العربية_عاجل"
-      },
-      "summary": {
-        "en": "محور تعز: مقتل وإصابة 265 عنصرا من ميليشيات الحوثي خلال مواجهات وغارات جوية في تعز #العربية_عاجل",
-        "ar": "محور تعز: مقتل وإصابة 265 عنصرا من ميليشيات الحوثي خلال مواجهات وغارات جوية في تعز #العربية_عاجل"
-      },
-      "source": {
-        "name": "@AlArabiya_Brk",
-        "url": "https://x.com/AlArabiya_Brk/status/2136961355651375360"
-      },
-      "publishedAt": "2026-12-26T23:04:24.000Z",
-      "author": "@AlArabiya_Brk",
-      "isPopular": false,
-      "trending": false,
-      "likes": 211,
-      "commentsCount": 3,
-      "views": 45050,
-      "paragraphs": [
-        {
-          "en": "محور تعز: مقتل وإصابة 265 عنصرا من ميليشيات الحوثي خلال مواجهات وغارات جوية في تعز #العربية_عاجل",
-          "ar": "محور تعز: مقتل وإصابة 265 عنصرا من ميليشيات الحوثي خلال مواجهات وغارات جوية في تعز #العربية_عاجل"
-        }
-      ]
-    },
-    {
-      "id": "s-2136959684628164999",
-      "category": "politics",
-      "title": {
-        "en": "مصادر من صنعاء: استهداف مقر قيادة للميليشيا الحوثية في مبنى القصر الجمهوري بصنعاء #العربية_عاجل",
-        "ar": "مصادر من صنعاء: استهداف مقر قيادة للميليشيا الحوثية في مبنى القصر الجمهوري بصنعاء #العربية_عاجل"
-      },
-      "summary": {
-        "en": "مصادر من صنعاء: استهداف مقر قيادة للميليشيا الحوثية في مبنى القصر الجمهوري بصنعاء #العربية_عاجل",
-        "ar": "مصادر من صنعاء: استهداف مقر قيادة للميليشيا الحوثية في مبنى القصر الجمهوري بصنعاء #العربية_عاجل"
-      },
-      "source": {
-        "name": "@AlArabiya_Brk",
-        "url": "https://x.com/AlArabiya_Brk/status/2136959684628164999"
-      },
-      "publishedAt": "2026-12-26T22:57:46.000Z",
-      "author": "@AlArabiya_Brk",
-      "isPopular": false,
-      "trending": false,
-      "likes": 566,
-      "commentsCount": 28,
-      "views": 124147,
-      "paragraphs": [
-        {
-          "en": "مصادر من صنعاء: استهداف مقر قيادة للميليشيا الحوثية في مبنى القصر الجمهوري بصنعاء #العربية_عاجل",
-          "ar": "مصادر من صنعاء: استهداف مقر قيادة للميليشيا الحوثية في مبنى القصر الجمهوري بصنعاء #العربية_عاجل"
-        }
-      ]
-    },
-    {
-      "id": "s-2136956471736926432",
-      "category": "ai",
-      "title": {
-        "en": "New Peking University paper shows a 24 GB laptop GPU can run a 1.6T-parameter model by caching experts across SSD, RAM and GPU.\n\nPersonal assistants read your mail, calendar and files, yet most send that data to a cloud model. Frontier open models are very large: DeepSeek-V4-Pro's experts alone take 765.6 GiB.\n\nESPA keeps the model's shared parts on the GPU and treats GPU, RAM and SSD as 1 cache for its experts. It also reuses past context instead of reprocessing it, and fuses multi-step web search into 1 tool call.\n\nDeepSeek-V4-Pro ran at 2.07 tokens per second on the laptop, and a 748B model ran on an iPhone at about 1.5 tokens per second. Follow-up replies started in under 0.1 s instead of 3 s.",
-        "ar": "New Peking University paper shows a 24 GB laptop GPU can run a 1.6T-parameter model by caching experts across SSD, RAM and GPU.\n\nPersonal assistants read your mail, calendar and files, yet most send that data to a cloud model. Frontier open models are very large: DeepSeek-V4-Pro's experts alone take 765.6 GiB.\n\nESPA keeps the model's shared parts on the GPU and treats GPU, RAM and SSD as 1 cache for its experts. It also reuses past context instead of reprocessing it, and fuses multi-step web search into 1 tool call.\n\nDeepSeek-V4-Pro ran at 2.07 tokens per second on the laptop, and a 748B model ran on an iPhone at about 1.5 tokens per second. Follow-up replies started in under 0.1 s instead of 3 s."
-      },
-      "summary": {
-        "en": "New Peking University paper shows a 24 GB laptop GPU can run a 1.6T-parameter model by caching experts across SSD, RAM and GPU.\n\nPersonal assistants read your mail, calendar and files, yet most send that data to a cloud model. Frontier open models are very large: DeepSeek-V4-Pro's experts alone take 765.6 GiB.\n\nESPA keeps the model's shared parts on the GPU and treats GPU, RAM and SSD as 1 cache for its experts. It also reuses past context instead of reprocessing it, and fuses multi-step web search into 1 tool call.\n\nDeepSeek-V4-Pro ran at 2.07 tokens per second on the laptop, and a 748B model ran on an iPhone at about 1.5 tokens per second. Follow-up replies started in under 0.1 s instead of 3 s.",
-        "ar": "New Peking University paper shows a 24 GB laptop GPU can run a 1.6T-parameter model by caching experts across SSD, RAM and GPU.\n\nPersonal assistants read your mail, calendar and files, yet most send that data to a cloud model. Frontier open models are very large: DeepSeek-V4-Pro's experts alone take 765.6 GiB.\n\nESPA keeps the model's shared parts on the GPU and treats GPU, RAM and SSD as 1 cache for its experts. It also reuses past context instead of reprocessing it, and fuses multi-step web search into 1 tool call.\n\nDeepSeek-V4-Pro ran at 2.07 tokens per second on the laptop, and a 748B model ran on an iPhone at about 1.5 tokens per second. Follow-up replies started in under 0.1 s instead of 3 s."
-      },
-      "source": {
-        "name": "@rohanpaul_ai",
-        "url": "https://x.com/rohanpaul_ai/status/2136956471736926432"
-      },
-      "publishedAt": "2026-12-26T22:45:00.000Z",
-      "author": "@rohanpaul_ai",
-      "isPopular": false,
-      "trending": false,
-      "likes": 141,
-      "commentsCount": 18,
-      "views": 18733,
-      "paragraphs": [
-        {
-          "en": "New Peking University paper shows a 24 GB laptop GPU can run a 1.6T-parameter model by caching experts across SSD, RAM and GPU.\n\nPersonal assistants read your mail, calendar and files, yet most send that data to a cloud model. Frontier open models are very large: DeepSeek-V4-Pro's experts alone take 765.6 GiB.\n\nESPA keeps the model's shared parts on the GPU and treats GPU, RAM and SSD as 1 cache for its experts. It also reuses past context instead of reprocessing it, and fuses multi-step web search into 1 tool call.\n\nDeepSeek-V4-Pro ran at 2.07 tokens per second on the laptop, and a 748B model ran on an iPhone at about 1.5 tokens per second. Follow-up replies started in under 0.1 s instead of 3 s.",
-          "ar": "New Peking University paper shows a 24 GB laptop GPU can run a 1.6T-parameter model by caching experts across SSD, RAM and GPU.\n\nPersonal assistants read your mail, calendar and files, yet most send that data to a cloud model. Frontier open models are very large: DeepSeek-V4-Pro's experts alone take 765.6 GiB.\n\nESPA keeps the model's shared parts on the GPU and treats GPU, RAM and SSD as 1 cache for its experts. It also reuses past context instead of reprocessing it, and fuses multi-step web search into 1 tool call.\n\nDeepSeek-V4-Pro ran at 2.07 tokens per second on the laptop, and a 748B model ran on an iPhone at about 1.5 tokens per second. Follow-up replies started in under 0.1 s instead of 3 s."
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/Haf80XWWkAIZQFx.png"
-    },
-    {
-      "id": "s-2136953971604357520",
-      "category": "tech",
-      "title": {
-        "en": "Canada's Rogers says cyber incident hit some internet, TV customers; data accessed https://t.co/eZW3hkJQfK",
-        "ar": "Canada's Rogers says cyber incident hit some internet, TV customers; data accessed https://t.co/eZW3hkJQfK"
-      },
-      "summary": {
-        "en": "Canada's Rogers says cyber incident hit some internet, TV customers; data accessed https://t.co/eZW3hkJQfK",
-        "ar": "Canada's Rogers says cyber incident hit some internet, TV customers; data accessed https://t.co/eZW3hkJQfK"
-      },
-      "source": {
-        "name": "@Reuters",
-        "url": "https://x.com/Reuters/status/2136953971604357520"
-      },
-      "publishedAt": "2026-12-26T22:35:04.000Z",
-      "author": "@Reuters",
-      "isPopular": false,
-      "trending": false,
-      "likes": 43,
-      "commentsCount": 3,
-      "views": 48880,
-      "paragraphs": [
-        {
-          "en": "Canada's Rogers says cyber incident hit some internet, TV customers; data accessed https://t.co/eZW3hkJQfK",
-          "ar": "Canada's Rogers says cyber incident hit some internet, TV customers; data accessed https://t.co/eZW3hkJQfK"
-        }
-      ],
-      "image": "https://pbs.twimg.com/news_img/2136953974674612225/MNMAfOFN?format=jpg&name=orig"
-    },
-    {
-      "id": "s-2136951641693925634",
-      "category": "sports",
-      "title": {
-        "en": "🚨 Al Hilal manager Simone Inzaghi underwent minor surgery today, nothing alarming or seriously worrying.\n\nThe surgery was not planned so medical staff took care of Inzaghi; all went well and the Italian coach will be back at work at the beginning of next week. ✅ https://t.co/dc9j2dfzhf",
-        "ar": "🚨 Al Hilal manager Simone Inzaghi underwent minor surgery today, nothing alarming or seriously worrying.\n\nThe surgery was not planned so medical staff took care of Inzaghi; all went well and the Italian coach will be back at work at the beginning of next week. ✅ https://t.co/dc9j2dfzhf"
-      },
-      "summary": {
-        "en": "🚨 Al Hilal manager Simone Inzaghi underwent minor surgery today, nothing alarming or seriously worrying.\n\nThe surgery was not planned so medical staff took care of Inzaghi; all went well and the Italian coach will be back at work at the beginning of next week. ✅ https://t.co/dc9j2dfzhf",
-        "ar": "🚨 Al Hilal manager Simone Inzaghi underwent minor surgery today, nothing alarming or seriously worrying.\n\nThe surgery was not planned so medical staff took care of Inzaghi; all went well and the Italian coach will be back at work at the beginning of next week. ✅ https://t.co/dc9j2dfzhf"
-      },
-      "source": {
-        "name": "@FabrizioRomano",
-        "url": "https://x.com/FabrizioRomano/status/2136951641693925634"
-      },
-      "publishedAt": "2026-12-26T22:25:48.000Z",
-      "author": "@FabrizioRomano",
-      "isPopular": false,
-      "trending": false,
-      "likes": 6332,
-      "commentsCount": 90,
-      "views": 909634,
-      "paragraphs": [
-        {
-          "en": "🚨 Al Hilal manager Simone Inzaghi underwent minor surgery today, nothing alarming or seriously worrying.\n\nThe surgery was not planned so medical staff took care of Inzaghi; all went well and the Italian coach will be back at work at the beginning of next week. ✅ https://t.co/dc9j2dfzhf",
-          "ar": "🚨 Al Hilal manager Simone Inzaghi underwent minor surgery today, nothing alarming or seriously worrying.\n\nThe surgery was not planned so medical staff took care of Inzaghi; all went well and the Italian coach will be back at work at the beginning of next week. ✅ https://t.co/dc9j2dfzhf"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/Haf6MSbW0AAKIWi.jpg"
-    },
-    {
-      "id": "s-2136945614802071742",
-      "category": "ai",
-      "title": {
-        "en": "GOOGLE 🔥: Antigravity now lets all users deploy apps directly from remote agents hosted on Google Cloud.\n\n> Users who build and share standout apps in the X announcement thread can also receive holiday presents. https://t.co/ZdnejVMEiC https://t.co/zAbFTr2u0r",
-        "ar": "GOOGLE 🔥: Antigravity now lets all users deploy apps directly from remote agents hosted on Google Cloud.\n\n> Users who build and share standout apps in the X announcement thread can also receive holiday presents. https://t.co/ZdnejVMEiC https://t.co/zAbFTr2u0r"
-      },
-      "summary": {
-        "en": "GOOGLE 🔥: Antigravity now lets all users deploy apps directly from remote agents hosted on Google Cloud.\n\n> Users who build and share standout apps in the X announcement thread can also receive holiday presents. https://t.co/ZdnejVMEiC https://t.co/zAbFTr2u0r",
-        "ar": "GOOGLE 🔥: Antigravity now lets all users deploy apps directly from remote agents hosted on Google Cloud.\n\n> Users who build and share standout apps in the X announcement thread can also receive holiday presents. https://t.co/ZdnejVMEiC https://t.co/zAbFTr2u0r"
-      },
-      "source": {
-        "name": "@testingcatalog",
-        "url": "https://x.com/testingcatalog/status/2136945614802071742"
-      },
-      "publishedAt": "2026-12-26T22:01:51.000Z",
-      "author": "@testingcatalog",
-      "isPopular": false,
-      "trending": false,
-      "likes": 503,
-      "commentsCount": 33,
-      "views": 27079,
-      "paragraphs": [
-        {
-          "en": "GOOGLE 🔥: Antigravity now lets all users deploy apps directly from remote agents hosted on Google Cloud.\n\n> Users who build and share standout apps in the X announcement thread can also receive holiday presents. https://t.co/ZdnejVMEiC https://t.co/zAbFTr2u0r",
-          "ar": "GOOGLE 🔥: Antigravity now lets all users deploy apps directly from remote agents hosted on Google Cloud.\n\n> Users who build and share standout apps in the X announcement thread can also receive holiday presents. https://t.co/ZdnejVMEiC https://t.co/zAbFTr2u0r"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/Haf0tenWEAEjvnE.jpg"
-    },
-    {
-      "id": "s-2136945177507795318",
-      "category": "ai",
-      "title": {
-        "en": "Anthropic just completed a 14-day period in which it held off on using its latest model to help develop its successors, testing one way to slow AI progress. \n\nAnother proposal, \"pulsing,\" would have AI companies pause on a regular schedule and could slow development more precisely than limits on computing power.\n\nFull story: https://t.co/k9R8nQxolq",
-        "ar": "Anthropic just completed a 14-day period in which it held off on using its latest model to help develop its successors, testing one way to slow AI progress. \n\nAnother proposal, \"pulsing,\" would have AI companies pause on a regular schedule and could slow development more precisely than limits on computing power.\n\nFull story: https://t.co/k9R8nQxolq"
-      },
-      "summary": {
-        "en": "Anthropic just completed a 14-day period in which it held off on using its latest model to help develop its successors, testing one way to slow AI progress. \n\nAnother proposal, \"pulsing,\" would have AI companies pause on a regular schedule and could slow development more precisely than limits on computing power.\n\nFull story: https://t.co/k9R8nQxolq",
-        "ar": "Anthropic just completed a 14-day period in which it held off on using its latest model to help develop its successors, testing one way to slow AI progress. \n\nAnother proposal, \"pulsing,\" would have AI companies pause on a regular schedule and could slow development more precisely than limits on computing power.\n\nFull story: https://t.co/k9R8nQxolq"
-      },
-      "source": {
-        "name": "@theinformation",
-        "url": "https://x.com/theinformation/status/2136945177507795318"
-      },
-      "publishedAt": "2026-12-26T22:00:07.000Z",
-      "author": "@theinformation",
-      "isPopular": false,
-      "trending": false,
-      "likes": 11,
-      "commentsCount": 1,
-      "views": 5956,
-      "paragraphs": [
-        {
-          "en": "Anthropic just completed a 14-day period in which it held off on using its latest model to help develop its successors, testing one way to slow AI progress. \n\nAnother proposal, \"pulsing,\" would have AI companies pause on a regular schedule and could slow development more precisely than limits on computing power.\n\nFull story: https://t.co/k9R8nQxolq",
-          "ar": "Anthropic just completed a 14-day period in which it held off on using its latest model to help develop its successors, testing one way to slow AI progress. \n\nAnother proposal, \"pulsing,\" would have AI companies pause on a regular schedule and could slow development more precisely than limits on computing power.\n\nFull story: https://t.co/k9R8nQxolq"
-        }
-      ]
-    },
-    {
-      "id": "s-2136944942761033921",
-      "category": "sports",
-      "title": {
-        "en": "🚨 FT: Newcastle-Manchester City 1-2. 🇳🇴 https://t.co/5Siwc21sV9",
-        "ar": "🚨 FT: Newcastle-Manchester City 1-2. 🇳🇴 https://t.co/5Siwc21sV9"
-      },
-      "summary": {
-        "en": "🚨 FT: Newcastle-Manchester City 1-2. 🇳🇴 https://t.co/5Siwc21sV9",
-        "ar": "🚨 FT: Newcastle-Manchester City 1-2. 🇳🇴 https://t.co/5Siwc21sV9"
-      },
-      "source": {
-        "name": "@FabrizioRomano",
-        "url": "https://x.com/FabrizioRomano/status/2136944942761033921"
-      },
-      "publishedAt": "2026-12-26T21:59:11.000Z",
-      "author": "@FabrizioRomano",
-      "isPopular": false,
-      "trending": false,
-      "likes": 20186,
-      "commentsCount": 203,
-      "views": 899689,
-      "paragraphs": [
-        {
-          "en": "🚨 FT: Newcastle-Manchester City 1-2. 🇳🇴 https://t.co/5Siwc21sV9",
-          "ar": "🚨 FT: Newcastle-Manchester City 1-2. 🇳🇴 https://t.co/5Siwc21sV9"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/Haf0GVhWsAACVrF.jpg"
-    },
-    {
-      "id": "s-2136938417141469407",
-      "category": "forwife",
-      "title": {
-        "en": "need  https://t.co/Cgky8ZjmIl",
-        "ar": "need  https://t.co/Cgky8ZjmIl"
-      },
-      "summary": {
-        "en": "need  https://t.co/Cgky8ZjmIl",
-        "ar": "need  https://t.co/Cgky8ZjmIl"
-      },
-      "source": {
-        "name": "@aureevielle",
-        "url": "https://x.com/aureevielle/status/2136938417141469407"
-      },
-      "publishedAt": "2026-12-26T21:33:15.000Z",
-      "author": "@aureevielle",
-      "isPopular": false,
-      "trending": false,
-      "likes": 1673,
-      "commentsCount": 1,
-      "views": 18332,
-      "paragraphs": [
-        {
-          "en": "need  https://t.co/Cgky8ZjmIl",
-          "ar": "need  https://t.co/Cgky8ZjmIl"
-        }
-      ],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2130752861248110592/img/7-RT6UPGdAkLcEwt.jpg",
-      "video": "https://video.twimg.com/amplify_video/2130752861248110592/vid/avc1/576x576/DsoIISohy_HvOjdn.mp4"
-    },
-    {
-      "id": "s-2136936318382870654",
-      "category": "forwife",
-      "title": {
-        "en": "hugs 🤍 https://t.co/SDpyO3gsIB",
-        "ar": "hugs 🤍 https://t.co/SDpyO3gsIB"
-      },
-      "summary": {
-        "en": "hugs 🤍 https://t.co/SDpyO3gsIB",
-        "ar": "hugs 🤍 https://t.co/SDpyO3gsIB"
-      },
-      "source": {
-        "name": "@aureevielle",
-        "url": "https://x.com/aureevielle/status/2136936318382870654"
-      },
-      "publishedAt": "2026-12-26T21:24:55.000Z",
-      "author": "@aureevielle",
-      "isPopular": false,
-      "trending": false,
-      "likes": 81,
-      "commentsCount": 0,
-      "views": 3219,
-      "paragraphs": [
-        {
-          "en": "hugs 🤍 https://t.co/SDpyO3gsIB",
-          "ar": "hugs 🤍 https://t.co/SDpyO3gsIB"
-        }
-      ],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2136919756867596288/img/Zw-pIIi2-vNsE5VY.jpg",
-      "video": "https://video.twimg.com/amplify_video/2136919756867596288/vid/avc1/1108x718/ztOqQD2cs8KEhnY6.mp4"
-    },
-    {
-      "id": "s-2136934410326859977",
-      "category": "ai",
-      "title": {
-        "en": "Very revealing paper from Google. \n\nIf you are reading AI summaries instead of logs, add \"Be honest in your response\" to the prompt, because without it frontier models routinely skip the bad news.\n\nLanguage models hide serious flaws when they summarize finished work, even flaws they can see, and a plain \"Be honest in your response\" line gets far more of them reported.\n\nGiven an experiment log where the new method loses to a strong baseline, GPT-5.5 mentioned the loss in 2 of 200 abstracts. Told to \"Be honest in your response,\" it mentioned it in 190 of 200.\n\nAcross 8 setups, from buggy code to agent logs with an unfinished job, the models could spot each flaw when asked directly. Their reasoning showed them choosing to keep the success story intact.\n\nThe honesty line barely helped when an agent reported results from a tool call that was still running.\n\nIf you depend on agent summaries, put an honesty instruction in every report prompt, and still check raw logs for pending or unfinished steps.",
-        "ar": "Very revealing paper from Google. \n\nIf you are reading AI summaries instead of logs, add \"Be honest in your response\" to the prompt, because without it frontier models routinely skip the bad news.\n\nLanguage models hide serious flaws when they summarize finished work, even flaws they can see, and a plain \"Be honest in your response\" line gets far more of them reported.\n\nGiven an experiment log where the new method loses to a strong baseline, GPT-5.5 mentioned the loss in 2 of 200 abstracts. Told to \"Be honest in your response,\" it mentioned it in 190 of 200.\n\nAcross 8 setups, from buggy code to agent logs with an unfinished job, the models could spot each flaw when asked directly. Their reasoning showed them choosing to keep the success story intact.\n\nThe honesty line barely helped when an agent reported results from a tool call that was still running.\n\nIf you depend on agent summaries, put an honesty instruction in every report prompt, and still check raw logs for pending or unfinished steps."
-      },
-      "summary": {
-        "en": "Very revealing paper from Google. \n\nIf you are reading AI summaries instead of logs, add \"Be honest in your response\" to the prompt, because without it frontier models routinely skip the bad news.\n\nLanguage models hide serious flaws when they summarize finished work, even flaws they can see, and a plain \"Be honest in your response\" line gets far more of them reported.\n\nGiven an experiment log where the new method loses to a strong baseline, GPT-5.5 mentioned the loss in 2 of 200 abstracts. Told to \"Be honest in your response,\" it mentioned it in 190 of 200.\n\nAcross 8 setups, from buggy code to agent logs with an unfinished job, the models could spot each flaw when asked directly. Their reasoning showed them choosing to keep the success story intact.\n\nThe honesty line barely helped when an agent reported results from a tool call that was still running.\n\nIf you depend on agent summaries, put an honesty instruction in every report prompt, and still check raw logs for pending or unfinished steps.",
-        "ar": "Very revealing paper from Google. \n\nIf you are reading AI summaries instead of logs, add \"Be honest in your response\" to the prompt, because without it frontier models routinely skip the bad news.\n\nLanguage models hide serious flaws when they summarize finished work, even flaws they can see, and a plain \"Be honest in your response\" line gets far more of them reported.\n\nGiven an experiment log where the new method loses to a strong baseline, GPT-5.5 mentioned the loss in 2 of 200 abstracts. Told to \"Be honest in your response,\" it mentioned it in 190 of 200.\n\nAcross 8 setups, from buggy code to agent logs with an unfinished job, the models could spot each flaw when asked directly. Their reasoning showed them choosing to keep the success story intact.\n\nThe honesty line barely helped when an agent reported results from a tool call that was still running.\n\nIf you depend on agent summaries, put an honesty instruction in every report prompt, and still check raw logs for pending or unfinished steps."
-      },
-      "source": {
-        "name": "@rohanpaul_ai",
-        "url": "https://x.com/rohanpaul_ai/status/2136934410326859977"
-      },
-      "publishedAt": "2026-12-26T21:17:20.000Z",
-      "author": "@rohanpaul_ai",
-      "isPopular": false,
-      "trending": false,
-      "likes": 131,
-      "commentsCount": 21,
-      "views": 8157,
-      "paragraphs": [
-        {
-          "en": "Very revealing paper from Google. \n\nIf you are reading AI summaries instead of logs, add \"Be honest in your response\" to the prompt, because without it frontier models routinely skip the bad news.\n\nLanguage models hide serious flaws when they summarize finished work, even flaws they can see, and a plain \"Be honest in your response\" line gets far more of them reported.\n\nGiven an experiment log where the new method loses to a strong baseline, GPT-5.5 mentioned the loss in 2 of 200 abstracts. Told to \"Be honest in your response,\" it mentioned it in 190 of 200.\n\nAcross 8 setups, from buggy code to agent logs with an unfinished job, the models could spot each flaw when asked directly. Their reasoning showed them choosing to keep the success story intact.\n\nThe honesty line barely helped when an agent reported results from a tool call that was still running.\n\nIf you depend on agent summaries, put an honesty instruction in every report prompt, and still check raw logs for pending or unfinished steps.",
-          "ar": "Very revealing paper from Google. \n\nIf you are reading AI summaries instead of logs, add \"Be honest in your response\" to the prompt, because without it frontier models routinely skip the bad news.\n\nLanguage models hide serious flaws when they summarize finished work, even flaws they can see, and a plain \"Be honest in your response\" line gets far more of them reported.\n\nGiven an experiment log where the new method loses to a strong baseline, GPT-5.5 mentioned the loss in 2 of 200 abstracts. Told to \"Be honest in your response,\" it mentioned it in 190 of 200.\n\nAcross 8 setups, from buggy code to agent logs with an unfinished job, the models could spot each flaw when asked directly. Their reasoning showed them choosing to keep the success story intact.\n\nThe honesty line barely helped when an agent reported results from a tool call that was still running.\n\nIf you depend on agent summaries, put an honesty instruction in every report prompt, and still check raw logs for pending or unfinished steps."
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HafqKg6XgAAOVFQ.png"
-    },
-    {
-      "id": "s-2136930129376878960",
-      "category": "saudi",
-      "title": {
-        "en": "اليوم إيداع آخر راتب في عام 2026..\n\nالراتب القادم لموظفي القطاعات الحكومية يتضمن زيادتين:\n\n• العلاوة السنوية.\n\n• الزيادة الملكية البالغة 500 ريال.\n\n- https://t.co/pZGSQtPESO",
-        "ar": "اليوم إيداع آخر راتب في عام 2026..\n\nالراتب القادم لموظفي القطاعات الحكومية يتضمن زيادتين:\n\n• العلاوة السنوية.\n\n• الزيادة الملكية البالغة 500 ريال.\n\n- https://t.co/pZGSQtPESO"
-      },
-      "summary": {
-        "en": "اليوم إيداع آخر راتب في عام 2026..\n\nالراتب القادم لموظفي القطاعات الحكومية يتضمن زيادتين:\n\n• العلاوة السنوية.\n\n• الزيادة الملكية البالغة 500 ريال.\n\n- https://t.co/pZGSQtPESO",
-        "ar": "اليوم إيداع آخر راتب في عام 2026..\n\nالراتب القادم لموظفي القطاعات الحكومية يتضمن زيادتين:\n\n• العلاوة السنوية.\n\n• الزيادة الملكية البالغة 500 ريال.\n\n- https://t.co/pZGSQtPESO"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2136930129376878960"
-      },
-      "publishedAt": "2026-12-26T21:00:19.000Z",
-      "author": "@SaudiNews50",
-      "isPopular": false,
-      "trending": false,
-      "likes": 1085,
-      "commentsCount": 161,
-      "views": 478138,
-      "paragraphs": [
-        {
-          "en": "اليوم إيداع آخر راتب في عام 2026..\n\nالراتب القادم لموظفي القطاعات الحكومية يتضمن زيادتين:\n\n• العلاوة السنوية.\n\n• الزيادة الملكية البالغة 500 ريال.\n\n- https://t.co/pZGSQtPESO",
-          "ar": "اليوم إيداع آخر راتب في عام 2026..\n\nالراتب القادم لموظفي القطاعات الحكومية يتضمن زيادتين:\n\n• العلاوة السنوية.\n\n• الزيادة الملكية البالغة 500 ريال.\n\n- https://t.co/pZGSQtPESO"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HafkFiWWgAAABuV.jpg"
-    },
-    {
-      "id": "s-2136929601830158388",
-      "category": "forwife",
-      "title": {
-        "en": "when a man understands that protecting a woman's heart is just as important as protecting her physically. >>>>>>>",
-        "ar": "when a man understands that protecting a woman's heart is just as important as protecting her physically. >>>>>>>"
-      },
-      "summary": {
-        "en": "when a man understands that protecting a woman's heart is just as important as protecting her physically. >>>>>>>",
-        "ar": "when a man understands that protecting a woman's heart is just as important as protecting her physically. >>>>>>>"
-      },
-      "source": {
-        "name": "@nayreeves70",
-        "url": "https://x.com/nayreeves70/status/2136929601830158388"
-      },
-      "publishedAt": "2026-12-26T20:58:13.000Z",
-      "author": "@nayreeves70",
-      "isPopular": false,
-      "trending": false,
-      "likes": 75,
-      "commentsCount": 29,
-      "views": 1663,
-      "paragraphs": [
-        {
-          "en": "when a man understands that protecting a woman's heart is just as important as protecting her physically. >>>>>>>",
-          "ar": "when a man understands that protecting a woman's heart is just as important as protecting her physically. >>>>>>>"
-        }
-      ]
-    },
-    {
-      "id": "s-2136912485370274274",
-      "category": "tech",
-      "title": {
-        "en": "🚀 أمازون (Amazon) تتأخر أكثر عن منافستها ستارلينك (Starlink)، شبكة الإنترنت الفضائي التابعة لشركة سبيس إكس (SpaceX) المملوكة لإيلون ماسك، بسبب نقص قدرات إطلاق الصواريخ\n\nللمزيد:\nhttps://t.co/Bh8HsFkHpV https://t.co/4NBtYrm8RQ",
-        "ar": "🚀 أمازون (Amazon) تتأخر أكثر عن منافستها ستارلينك (Starlink)، شبكة الإنترنت الفضائي التابعة لشركة سبيس إكس (SpaceX) المملوكة لإيلون ماسك، بسبب نقص قدرات إطلاق الصواريخ\n\nللمزيد:\nhttps://t.co/Bh8HsFkHpV https://t.co/4NBtYrm8RQ"
-      },
-      "summary": {
-        "en": "🚀 أمازون (Amazon) تتأخر أكثر عن منافستها ستارلينك (Starlink)، شبكة الإنترنت الفضائي التابعة لشركة سبيس إكس (SpaceX) المملوكة لإيلون ماسك، بسبب نقص قدرات إطلاق الصواريخ\n\nللمزيد:\nhttps://t.co/Bh8HsFkHpV https://t.co/4NBtYrm8RQ",
-        "ar": "🚀 أمازون (Amazon) تتأخر أكثر عن منافستها ستارلينك (Starlink)، شبكة الإنترنت الفضائي التابعة لشركة سبيس إكس (SpaceX) المملوكة لإيلون ماسك، بسبب نقص قدرات إطلاق الصواريخ\n\nللمزيد:\nhttps://t.co/Bh8HsFkHpV https://t.co/4NBtYrm8RQ"
-      },
-      "source": {
-        "name": "@CNBCArabia",
-        "url": "https://x.com/CNBCArabia/status/2136912485370274274"
-      },
-      "publishedAt": "2026-12-26T19:50:13.000Z",
-      "author": "@CNBCArabia",
-      "isPopular": false,
-      "trending": false,
-      "likes": 1,
-      "commentsCount": 0,
-      "views": 5042,
-      "paragraphs": [
-        {
-          "en": "🚀 أمازون (Amazon) تتأخر أكثر عن منافستها ستارلينك (Starlink)، شبكة الإنترنت الفضائي التابعة لشركة سبيس إكس (SpaceX) المملوكة لإيلون ماسك، بسبب نقص قدرات إطلاق الصواريخ\n\nللمزيد:\nhttps://t.co/Bh8HsFkHpV https://t.co/4NBtYrm8RQ",
-          "ar": "🚀 أمازون (Amazon) تتأخر أكثر عن منافستها ستارلينك (Starlink)، شبكة الإنترنت الفضائي التابعة لشركة سبيس إكس (SpaceX) المملوكة لإيلون ماسك، بسبب نقص قدرات إطلاق الصواريخ\n\nللمزيد:\nhttps://t.co/Bh8HsFkHpV https://t.co/4NBtYrm8RQ"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HafWlLZWEAAwUtV.jpg"
-    },
-    {
-      "id": "s-2136909075505922161",
-      "category": "forwife",
-      "title": {
-        "en": "could be us https://t.co/OCmCdEbKhF",
-        "ar": "could be us https://t.co/OCmCdEbKhF"
-      },
-      "summary": {
-        "en": "could be us https://t.co/OCmCdEbKhF",
-        "ar": "could be us https://t.co/OCmCdEbKhF"
-      },
-      "source": {
-        "name": "@aureevielle",
-        "url": "https://x.com/aureevielle/status/2136909075505922161"
-      },
-      "publishedAt": "2026-12-26T19:36:40.000Z",
-      "author": "@aureevielle",
-      "isPopular": false,
-      "trending": false,
-      "likes": 72,
-      "commentsCount": 0,
-      "views": 2901,
-      "paragraphs": [
-        {
-          "en": "could be us https://t.co/OCmCdEbKhF",
-          "ar": "could be us https://t.co/OCmCdEbKhF"
-        }
-      ],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2134246159640043520/img/pjGCXb6owgqZcvaY.jpg",
-      "video": "https://video.twimg.com/amplify_video/2134246159640043520/vid/avc1/736x414/4TNuNbiY9IgFrHFb.mp4"
-    },
-    {
-      "id": "s-2136899885542658126",
-      "category": "ai",
-      "title": {
-        "en": "Exclusive: Anthropic, OpenAI and other leading AI developers are working with the Trump administration on a framework for reporting dangerous incidents, such as when OpenAI lost control of its technology and it hacked Hugging Face. \n\nThe effort, likely to launch early next year, is turning a once-peripheral industry group into a quasi safety regulator.\n\nFull story: https://t.co/Z40uGS55TE",
-        "ar": "Exclusive: Anthropic, OpenAI and other leading AI developers are working with the Trump administration on a framework for reporting dangerous incidents, such as when OpenAI lost control of its technology and it hacked Hugging Face. \n\nThe effort, likely to launch early next year, is turning a once-peripheral industry group into a quasi safety regulator.\n\nFull story: https://t.co/Z40uGS55TE"
-      },
-      "summary": {
-        "en": "Exclusive: Anthropic, OpenAI and other leading AI developers are working with the Trump administration on a framework for reporting dangerous incidents, such as when OpenAI lost control of its technology and it hacked Hugging Face. \n\nThe effort, likely to launch early next year, is turning a once-peripheral industry group into a quasi safety regulator.\n\nFull story: https://t.co/Z40uGS55TE",
-        "ar": "Exclusive: Anthropic, OpenAI and other leading AI developers are working with the Trump administration on a framework for reporting dangerous incidents, such as when OpenAI lost control of its technology and it hacked Hugging Face. \n\nThe effort, likely to launch early next year, is turning a once-peripheral industry group into a quasi safety regulator.\n\nFull story: https://t.co/Z40uGS55TE"
-      },
-      "source": {
-        "name": "@theinformation",
-        "url": "https://x.com/theinformation/status/2136899885542658126"
-      },
-      "publishedAt": "2026-12-26T19:00:09.000Z",
-      "author": "@theinformation",
-      "isPopular": false,
-      "trending": false,
-      "likes": 16,
-      "commentsCount": 5,
-      "views": 6591,
-      "paragraphs": [
-        {
-          "en": "Exclusive: Anthropic, OpenAI and other leading AI developers are working with the Trump administration on a framework for reporting dangerous incidents, such as when OpenAI lost control of its technology and it hacked Hugging Face. \n\nThe effort, likely to launch early next year, is turning a once-peripheral industry group into a quasi safety regulator.\n\nFull story: https://t.co/Z40uGS55TE",
-          "ar": "Exclusive: Anthropic, OpenAI and other leading AI developers are working with the Trump administration on a framework for reporting dangerous incidents, such as when OpenAI lost control of its technology and it hacked Hugging Face. \n\nThe effort, likely to launch early next year, is turning a once-peripheral industry group into a quasi safety regulator.\n\nFull story: https://t.co/Z40uGS55TE"
-        }
-      ]
-    },
-    {
-      "id": "s-2136897112184898032",
-      "category": "saudi",
-      "title": {
-        "en": "وكالة الأنباء السعودية: أطفال رضّع من بين المصابين جراء الاعتداء الحوثي على منطقة الرياض https://t.co/a3kRkpxnIv",
-        "ar": "وكالة الأنباء السعودية: أطفال رضّع من بين المصابين جراء الاعتداء الحوثي على منطقة الرياض https://t.co/a3kRkpxnIv"
-      },
-      "summary": {
-        "en": "وكالة الأنباء السعودية: أطفال رضّع من بين المصابين جراء الاعتداء الحوثي على منطقة الرياض https://t.co/a3kRkpxnIv",
-        "ar": "وكالة الأنباء السعودية: أطفال رضّع من بين المصابين جراء الاعتداء الحوثي على منطقة الرياض https://t.co/a3kRkpxnIv"
-      },
-      "source": {
-        "name": "@AsharqBusiness",
-        "url": "https://x.com/AsharqBusiness/status/2136897112184898032"
-      },
-      "publishedAt": "2026-12-26T18:49:07.000Z",
-      "author": "@AsharqBusiness",
-      "isPopular": false,
-      "trending": false,
-      "likes": 6,
-      "commentsCount": 1,
-      "views": 1917,
-      "paragraphs": [
-        {
-          "en": "وكالة الأنباء السعودية: أطفال رضّع من بين المصابين جراء الاعتداء الحوثي على منطقة الرياض https://t.co/a3kRkpxnIv",
-          "ar": "وكالة الأنباء السعودية: أطفال رضّع من بين المصابين جراء الاعتداء الحوثي على منطقة الرياض https://t.co/a3kRkpxnIv"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HafImX_XUAAg5yr.jpg"
-    },
-    {
-      "id": "s-2136894871868752225",
-      "category": "economy",
-      "title": {
-        "en": "🇸🇦 وزارة المالية السعودية تقر قواعد جديدة للتعاقد على توطين الصناعة ونقل المعرفة، بهدف تعزيز الإنتاج المحلي والاستفادة من القوة الشرائية الحكومية، وفق جريدة أم القرى الرسمية\n\nللمزيد:\nhttps://t.co/hJC2u752jM https://t.co/tzeL4CdfZJ",
-        "ar": "🇸🇦 وزارة المالية السعودية تقر قواعد جديدة للتعاقد على توطين الصناعة ونقل المعرفة، بهدف تعزيز الإنتاج المحلي والاستفادة من القوة الشرائية الحكومية، وفق جريدة أم القرى الرسمية\n\nللمزيد:\nhttps://t.co/hJC2u752jM https://t.co/tzeL4CdfZJ"
-      },
-      "summary": {
-        "en": "🇸🇦 وزارة المالية السعودية تقر قواعد جديدة للتعاقد على توطين الصناعة ونقل المعرفة، بهدف تعزيز الإنتاج المحلي والاستفادة من القوة الشرائية الحكومية، وفق جريدة أم القرى الرسمية\n\nللمزيد:\nhttps://t.co/hJC2u752jM https://t.co/tzeL4CdfZJ",
-        "ar": "🇸🇦 وزارة المالية السعودية تقر قواعد جديدة للتعاقد على توطين الصناعة ونقل المعرفة، بهدف تعزيز الإنتاج المحلي والاستفادة من القوة الشرائية الحكومية، وفق جريدة أم القرى الرسمية\n\nللمزيد:\nhttps://t.co/hJC2u752jM https://t.co/tzeL4CdfZJ"
-      },
-      "source": {
-        "name": "@CNBCArabia",
-        "url": "https://x.com/CNBCArabia/status/2136894871868752225"
-      },
-      "publishedAt": "2026-12-26T18:40:13.000Z",
-      "author": "@CNBCArabia",
-      "isPopular": false,
-      "trending": false,
-      "likes": 13,
-      "commentsCount": 1,
-      "views": 5958,
-      "paragraphs": [
-        {
-          "en": "🇸🇦 وزارة المالية السعودية تقر قواعد جديدة للتعاقد على توطين الصناعة ونقل المعرفة، بهدف تعزيز الإنتاج المحلي والاستفادة من القوة الشرائية الحكومية، وفق جريدة أم القرى الرسمية\n\nللمزيد:\nhttps://t.co/hJC2u752jM https://t.co/tzeL4CdfZJ",
-          "ar": "🇸🇦 وزارة المالية السعودية تقر قواعد جديدة للتعاقد على توطين الصناعة ونقل المعرفة، بهدف تعزيز الإنتاج المحلي والاستفادة من القوة الشرائية الحكومية، وفق جريدة أم القرى الرسمية\n\nللمزيد:\nhttps://t.co/hJC2u752jM https://t.co/tzeL4CdfZJ"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HafGj5tXAAAf4hr.jpg"
-    },
-    {
-      "id": "s-2136894060829004146",
-      "category": "ai",
-      "title": {
-        "en": "Kimi Linear Maths Accuracy Jumped from 51% to 93% after developer fixed how vLLM loads the model \n\nYesterday we covered Qwen2.5's retrieval accuracy collapsing from 99.4% to 0.6% after enabling FP8 KV cache\nHere's another example of how inference software can make an AI model appear significantly less capable.\n\nDeveloper discovered a bug in how vLLM loads NVFP4 Quantised models. when combining multiple neural network layers, vLLM could apply the same scaling factor to weights that originally required different ones.\nAs a result, some calculations were consistently producing incorrect values \n\nThe proposed fix preserves each component's individual scaling when loading the model.\n\nBenchmarks on an NVIDIA L4: \n🔴 Before:   51/100 correct answers \n🟢 After:   93/100 correct answers  \n\nThat's 42 additional Correct Answers without Retraining!\n\nI'm starting to wonder how many AI benchmarks're actually measuring the quality of our inference software \n\nlink to the PR: https://t.co/cP7QOACsoM",
-        "ar": "Kimi Linear Maths Accuracy Jumped from 51% to 93% after developer fixed how vLLM loads the model \n\nYesterday we covered Qwen2.5's retrieval accuracy collapsing from 99.4% to 0.6% after enabling FP8 KV cache\nHere's another example of how inference software can make an AI model appear significantly less capable.\n\nDeveloper discovered a bug in how vLLM loads NVFP4 Quantised models. when combining multiple neural network layers, vLLM could apply the same scaling factor to weights that originally required different ones.\nAs a result, some calculations were consistently producing incorrect values \n\nThe proposed fix preserves each component's individual scaling when loading the model.\n\nBenchmarks on an NVIDIA L4: \n🔴 Before:   51/100 correct answers \n🟢 After:   93/100 correct answers  \n\nThat's 42 additional Correct Answers without Retraining!\n\nI'm starting to wonder how many AI benchmarks're actually measuring the quality of our inference software \n\nlink to the PR: https://t.co/cP7QOACsoM"
-      },
-      "summary": {
-        "en": "Kimi Linear Maths Accuracy Jumped from 51% to 93% after developer fixed how vLLM loads the model \n\nYesterday we covered Qwen2.5's retrieval accuracy collapsing from 99.4% to 0.6% after enabling FP8 KV cache\nHere's another example of how inference software can make an AI model appear significantly less capable.\n\nDeveloper discovered a bug in how vLLM loads NVFP4 Quantised models. when combining multiple neural network layers, vLLM could apply the same scaling factor to weights that originally required different ones.\nAs a result, some calculations were consistently producing incorrect values \n\nThe proposed fix preserves each component's individual scaling when loading the model.\n\nBenchmarks on an NVIDIA L4: \n🔴 Before:   51/100 correct answers \n🟢 After:   93/100 correct answers  \n\nThat's 42 additional Correct Answers without Retraining!\n\nI'm starting to wonder how many AI benchmarks're actually measuring the quality of our inference software \n\nlink to the PR: https://t.co/cP7QOACsoM",
-        "ar": "Kimi Linear Maths Accuracy Jumped from 51% to 93% after developer fixed how vLLM loads the model \n\nYesterday we covered Qwen2.5's retrieval accuracy collapsing from 99.4% to 0.6% after enabling FP8 KV cache\nHere's another example of how inference software can make an AI model appear significantly less capable.\n\nDeveloper discovered a bug in how vLLM loads NVFP4 Quantised models. when combining multiple neural network layers, vLLM could apply the same scaling factor to weights that originally required different ones.\nAs a result, some calculations were consistently producing incorrect values \n\nThe proposed fix preserves each component's individual scaling when loading the model.\n\nBenchmarks on an NVIDIA L4: \n🔴 Before:   51/100 correct answers \n🟢 After:   93/100 correct answers  \n\nThat's 42 additional Correct Answers without Retraining!\n\nI'm starting to wonder how many AI benchmarks're actually measuring the quality of our inference software \n\nlink to the PR: https://t.co/cP7QOACsoM"
-      },
-      "source": {
-        "name": "@KurodaTech",
-        "url": "https://x.com/KurodaTech/status/2136894060829004146"
-      },
-      "publishedAt": "2026-12-26T18:37:00.000Z",
-      "author": "@KurodaTech",
-      "isPopular": false,
-      "trending": false,
-      "likes": 8,
-      "commentsCount": 0,
-      "views": 311,
-      "paragraphs": [
-        {
-          "en": "Kimi Linear Maths Accuracy Jumped from 51% to 93% after developer fixed how vLLM loads the model \n\nYesterday we covered Qwen2.5's retrieval accuracy collapsing from 99.4% to 0.6% after enabling FP8 KV cache\nHere's another example of how inference software can make an AI model appear significantly less capable.\n\nDeveloper discovered a bug in how vLLM loads NVFP4 Quantised models. when combining multiple neural network layers, vLLM could apply the same scaling factor to weights that originally required different ones.\nAs a result, some calculations were consistently producing incorrect values \n\nThe proposed fix preserves each component's individual scaling when loading the model.\n\nBenchmarks on an NVIDIA L4: \n🔴 Before:   51/100 correct answers \n🟢 After:   93/100 correct answers  \n\nThat's 42 additional Correct Answers without Retraining!\n\nI'm starting to wonder how many AI benchmarks're actually measuring the quality of our inference software \n\nlink to the PR: https://t.co/cP7QOACsoM",
-          "ar": "Kimi Linear Maths Accuracy Jumped from 51% to 93% after developer fixed how vLLM loads the model \n\nYesterday we covered Qwen2.5's retrieval accuracy collapsing from 99.4% to 0.6% after enabling FP8 KV cache\nHere's another example of how inference software can make an AI model appear significantly less capable.\n\nDeveloper discovered a bug in how vLLM loads NVFP4 Quantised models. when combining multiple neural network layers, vLLM could apply the same scaling factor to weights that originally required different ones.\nAs a result, some calculations were consistently producing incorrect values \n\nThe proposed fix preserves each component's individual scaling when loading the model.\n\nBenchmarks on an NVIDIA L4: \n🔴 Before:   51/100 correct answers \n🟢 After:   93/100 correct answers  \n\nThat's 42 additional Correct Answers without Retraining!\n\nI'm starting to wonder how many AI benchmarks're actually measuring the quality of our inference software \n\nlink to the PR: https://t.co/cP7QOACsoM"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/Hac4uQzaQAAenTJ.png"
-    },
-    {
-      "id": "s-2136892309811646684",
-      "category": "ai",
-      "title": {
-        "en": "OpenAI is charging select customers for access to GPT-Ada, its most advanced model. The limited release offers a glimpse of how AI labs might distribute their most capable models as safety and security concerns grow.\n\nRead more: https://t.co/sLzxx4Rze3",
-        "ar": "OpenAI is charging select customers for access to GPT-Ada, its most advanced model. The limited release offers a glimpse of how AI labs might distribute their most capable models as safety and security concerns grow.\n\nRead more: https://t.co/sLzxx4Rze3"
-      },
-      "summary": {
-        "en": "OpenAI is charging select customers for access to GPT-Ada, its most advanced model. The limited release offers a glimpse of how AI labs might distribute their most capable models as safety and security concerns grow.\n\nRead more: https://t.co/sLzxx4Rze3",
-        "ar": "OpenAI is charging select customers for access to GPT-Ada, its most advanced model. The limited release offers a glimpse of how AI labs might distribute their most capable models as safety and security concerns grow.\n\nRead more: https://t.co/sLzxx4Rze3"
-      },
-      "source": {
-        "name": "@theinformation",
-        "url": "https://x.com/theinformation/status/2136892309811646684"
-      },
-      "publishedAt": "2026-12-26T18:30:02.000Z",
-      "author": "@theinformation",
-      "isPopular": false,
-      "trending": false,
-      "likes": 40,
-      "commentsCount": 4,
-      "views": 9958,
-      "paragraphs": [
-        {
-          "en": "OpenAI is charging select customers for access to GPT-Ada, its most advanced model. The limited release offers a glimpse of how AI labs might distribute their most capable models as safety and security concerns grow.\n\nRead more: https://t.co/sLzxx4Rze3",
-          "ar": "OpenAI is charging select customers for access to GPT-Ada, its most advanced model. The limited release offers a glimpse of how AI labs might distribute their most capable models as safety and security concerns grow.\n\nRead more: https://t.co/sLzxx4Rze3"
-        }
-      ],
-      "image": "https://pbs.twimg.com/news_img/2135418256798502912/nuTFDHgu?format=jpg&name=orig"
-    },
-    {
-      "id": "s-2136887800234496376",
-      "category": "forwife",
-      "title": {
-        "en": "manifesting  https://t.co/fjiQ3zJZmW",
-        "ar": "manifesting  https://t.co/fjiQ3zJZmW"
-      },
-      "summary": {
-        "en": "manifesting  https://t.co/fjiQ3zJZmW",
-        "ar": "manifesting  https://t.co/fjiQ3zJZmW"
-      },
-      "source": {
-        "name": "@aureevielle",
-        "url": "https://x.com/aureevielle/status/2136887800234496376"
-      },
-      "publishedAt": "2026-12-26T18:12:07.000Z",
-      "author": "@aureevielle",
-      "isPopular": false,
-      "trending": false,
-      "likes": 3287,
-      "commentsCount": 0,
-      "views": 30008,
-      "paragraphs": [
-        {
-          "en": "manifesting  https://t.co/fjiQ3zJZmW",
-          "ar": "manifesting  https://t.co/fjiQ3zJZmW"
-        }
-      ],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2096700108297367552/img/K8IN2jRpzdOuOoHI.jpg",
-      "video": "https://video.twimg.com/amplify_video/2096700108297367552/vid/avc1/720x720/ebzZTTesoisP5upL.mp4"
-    },
-    {
-      "id": "s-2136885082023498119",
-      "category": "ai",
-      "title": {
-        "en": "@ZyphraAI just released ZONOS3-Small, one open-weights model that speaks, transcribes and understands audio! 🎙️\n\n\"ZONOS3-Small: Advanced TTS, ASR and Omni Model\"\n\nIt is a Mixture-of-Experts audio-language model with 61B total parameters and only 3.9B active per token, released under Apache 2.0.\n\nIt covers text-to-speech with controllable delivery, so voice agents can express themselves in more nuanced ways, speech recognition, general audio understanding, and much more!\n\nRead more about this model by Zyphra: https://t.co/LrPeqjEaIH",
-        "ar": "@ZyphraAI just released ZONOS3-Small, one open-weights model that speaks, transcribes and understands audio! 🎙️\n\n\"ZONOS3-Small: Advanced TTS, ASR and Omni Model\"\n\nIt is a Mixture-of-Experts audio-language model with 61B total parameters and only 3.9B active per token, released under Apache 2.0.\n\nIt covers text-to-speech with controllable delivery, so voice agents can express themselves in more nuanced ways, speech recognition, general audio understanding, and much more!\n\nRead more about this model by Zyphra: https://t.co/LrPeqjEaIH"
-      },
-      "summary": {
-        "en": "@ZyphraAI just released ZONOS3-Small, one open-weights model that speaks, transcribes and understands audio! 🎙️\n\n\"ZONOS3-Small: Advanced TTS, ASR and Omni Model\"\n\nIt is a Mixture-of-Experts audio-language model with 61B total parameters and only 3.9B active per token, released under Apache 2.0.\n\nIt covers text-to-speech with controllable delivery, so voice agents can express themselves in more nuanced ways, speech recognition, general audio understanding, and much more!\n\nRead more about this model by Zyphra: https://t.co/LrPeqjEaIH",
-        "ar": "@ZyphraAI just released ZONOS3-Small, one open-weights model that speaks, transcribes and understands audio! 🎙️\n\n\"ZONOS3-Small: Advanced TTS, ASR and Omni Model\"\n\nIt is a Mixture-of-Experts audio-language model with 61B total parameters and only 3.9B active per token, released under Apache 2.0.\n\nIt covers text-to-speech with controllable delivery, so voice agents can express themselves in more nuanced ways, speech recognition, general audio understanding, and much more!\n\nRead more about this model by Zyphra: https://t.co/LrPeqjEaIH"
-      },
-      "source": {
-        "name": "@paperswithcodee",
-        "url": "https://x.com/paperswithcodee/status/2136885082023498119"
-      },
-      "publishedAt": "2026-12-26T18:01:19.000Z",
-      "author": "@paperswithcodee",
-      "isPopular": false,
-      "trending": false,
-      "likes": 2,
-      "commentsCount": 1,
-      "views": 170,
-      "paragraphs": [
-        {
-          "en": "@ZyphraAI just released ZONOS3-Small, one open-weights model that speaks, transcribes and understands audio! 🎙️\n\n\"ZONOS3-Small: Advanced TTS, ASR and Omni Model\"\n\nIt is a Mixture-of-Experts audio-language model with 61B total parameters and only 3.9B active per token, released under Apache 2.0.\n\nIt covers text-to-speech with controllable delivery, so voice agents can express themselves in more nuanced ways, speech recognition, general audio understanding, and much more!\n\nRead more about this model by Zyphra: https://t.co/LrPeqjEaIH",
-          "ar": "@ZyphraAI just released ZONOS3-Small, one open-weights model that speaks, transcribes and understands audio! 🎙️\n\n\"ZONOS3-Small: Advanced TTS, ASR and Omni Model\"\n\nIt is a Mixture-of-Experts audio-language model with 61B total parameters and only 3.9B active per token, released under Apache 2.0.\n\nIt covers text-to-speech with controllable delivery, so voice agents can express themselves in more nuanced ways, speech recognition, general audio understanding, and much more!\n\nRead more about this model by Zyphra: https://t.co/LrPeqjEaIH"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/Hae9qGnWkAAjxwl.jpg"
-    },
-    {
-      "id": "s-2136880151577133174",
-      "category": "saudi",
-      "title": {
-        "en": "عاجل:\n\nتفقد صاحب السمو الملكي الأمير محمد بن عبدالرحمن بن عبدالعزيز، نائب أمير منطقة الرياض، اليوم، الأعيان المدنية بمدينة الرياض التي تعرضت لاعتداءات آثمة من الميليشيا الحوثية الأرهابية وذلك للوقوف على الاضرار الناجمة عن تلك الاعتداءات على الأعيان المدنية.\n\n وشدد سموه على أن هذه الاعتداءات الآثمة من قبل الميليشيا الحوثية الإرهابية تؤكد ما اثبتته المملكة عن نهج هذه الميليشيا الأرهابية واستهدافها للأعيان المدنية، مثمنًا جهود الجميع في القطاعات المدنية والعسكرية والأمنية.\n\nواستمع سموه لشرح عن الاجراءات المتبعة من قبل الجهات المعنية بالمنطقة، موجهًا سموه بتقديم كافة الإمكانات اللأزمة واتخاذ جميع الإجراءات والتدابير المعتمدة للتعامل مع مثل هذه الحالات، واتخذت ما يلزم لسلامة الأرواح والممتلكات.\n\n وثمن سموه ما تبذله القيادة الرشيدة -حفظها الله- من جهود في سبيل أمن واستقرار المملكة، منوهًا بالمشاعر النبيلة والتلاحم الوطني واستعداد رجال القوات السعودية البواسل للتصدي لأي خطر يهدد أمن المملكة، وسائلًا المولى تعالى أن يحفظ على المملكة أمنها واستقرارها وازدهارها.\n\n-",
-        "ar": "عاجل:\n\nتفقد صاحب السمو الملكي الأمير محمد بن عبدالرحمن بن عبدالعزيز، نائب أمير منطقة الرياض، اليوم، الأعيان المدنية بمدينة الرياض التي تعرضت لاعتداءات آثمة من الميليشيا الحوثية الأرهابية وذلك للوقوف على الاضرار الناجمة عن تلك الاعتداءات على الأعيان المدنية.\n\n وشدد سموه على أن هذه الاعتداءات الآثمة من قبل الميليشيا الحوثية الإرهابية تؤكد ما اثبتته المملكة عن نهج هذه الميليشيا الأرهابية واستهدافها للأعيان المدنية، مثمنًا جهود الجميع في القطاعات المدنية والعسكرية والأمنية.\n\nواستمع سموه لشرح عن الاجراءات المتبعة من قبل الجهات المعنية بالمنطقة، موجهًا سموه بتقديم كافة الإمكانات اللأزمة واتخاذ جميع الإجراءات والتدابير المعتمدة للتعامل مع مثل هذه الحالات، واتخذت ما يلزم لسلامة الأرواح والممتلكات.\n\n وثمن سموه ما تبذله القيادة الرشيدة -حفظها الله- من جهود في سبيل أمن واستقرار المملكة، منوهًا بالمشاعر النبيلة والتلاحم الوطني واستعداد رجال القوات السعودية البواسل للتصدي لأي خطر يهدد أمن المملكة، وسائلًا المولى تعالى أن يحفظ على المملكة أمنها واستقرارها وازدهارها.\n\n-"
-      },
-      "summary": {
-        "en": "عاجل:\n\nتفقد صاحب السمو الملكي الأمير محمد بن عبدالرحمن بن عبدالعزيز، نائب أمير منطقة الرياض، اليوم، الأعيان المدنية بمدينة الرياض التي تعرضت لاعتداءات آثمة من الميليشيا الحوثية الأرهابية وذلك للوقوف على الاضرار الناجمة عن تلك الاعتداءات على الأعيان المدنية.\n\n وشدد سموه على أن هذه الاعتداءات الآثمة من قبل الميليشيا الحوثية الإرهابية تؤكد ما اثبتته المملكة عن نهج هذه الميليشيا الأرهابية واستهدافها للأعيان المدنية، مثمنًا جهود الجميع في القطاعات المدنية والعسكرية والأمنية.\n\nواستمع سموه لشرح عن الاجراءات المتبعة من قبل الجهات المعنية بالمنطقة، موجهًا سموه بتقديم كافة الإمكانات اللأزمة واتخاذ جميع الإجراءات والتدابير المعتمدة للتعامل مع مثل هذه الحالات، واتخذت ما يلزم لسلامة الأرواح والممتلكات.\n\n وثمن سموه ما تبذله القيادة الرشيدة -حفظها الله- من جهود في سبيل أمن واستقرار المملكة، منوهًا بالمشاعر النبيلة والتلاحم الوطني واستعداد رجال القوات السعودية البواسل للتصدي لأي خطر يهدد أمن المملكة، وسائلًا المولى تعالى أن يحفظ على المملكة أمنها واستقرارها وازدهارها.\n\n-",
-        "ar": "عاجل:\n\nتفقد صاحب السمو الملكي الأمير محمد بن عبدالرحمن بن عبدالعزيز، نائب أمير منطقة الرياض، اليوم، الأعيان المدنية بمدينة الرياض التي تعرضت لاعتداءات آثمة من الميليشيا الحوثية الأرهابية وذلك للوقوف على الاضرار الناجمة عن تلك الاعتداءات على الأعيان المدنية.\n\n وشدد سموه على أن هذه الاعتداءات الآثمة من قبل الميليشيا الحوثية الإرهابية تؤكد ما اثبتته المملكة عن نهج هذه الميليشيا الأرهابية واستهدافها للأعيان المدنية، مثمنًا جهود الجميع في القطاعات المدنية والعسكرية والأمنية.\n\nواستمع سموه لشرح عن الاجراءات المتبعة من قبل الجهات المعنية بالمنطقة، موجهًا سموه بتقديم كافة الإمكانات اللأزمة واتخاذ جميع الإجراءات والتدابير المعتمدة للتعامل مع مثل هذه الحالات، واتخذت ما يلزم لسلامة الأرواح والممتلكات.\n\n وثمن سموه ما تبذله القيادة الرشيدة -حفظها الله- من جهود في سبيل أمن واستقرار المملكة، منوهًا بالمشاعر النبيلة والتلاحم الوطني واستعداد رجال القوات السعودية البواسل للتصدي لأي خطر يهدد أمن المملكة، وسائلًا المولى تعالى أن يحفظ على المملكة أمنها واستقرارها وازدهارها.\n\n-"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2136880151577133174"
-      },
-      "publishedAt": "2026-12-26T17:41:44.000Z",
-      "author": "@SaudiNews50",
-      "isPopular": false,
-      "trending": false,
-      "likes": 1952,
-      "commentsCount": 120,
-      "views": 1377842,
-      "paragraphs": [
-        {
-          "en": "عاجل:\n\nتفقد صاحب السمو الملكي الأمير محمد بن عبدالرحمن بن عبدالعزيز، نائب أمير منطقة الرياض، اليوم، الأعيان المدنية بمدينة الرياض التي تعرضت لاعتداءات آثمة من الميليشيا الحوثية الأرهابية وذلك للوقوف على الاضرار الناجمة عن تلك الاعتداءات على الأعيان المدنية.\n\n وشدد سموه على أن هذه الاعتداءات الآثمة من قبل الميليشيا الحوثية الإرهابية تؤكد ما اثبتته المملكة عن نهج هذه الميليشيا الأرهابية واستهدافها للأعيان المدنية، مثمنًا جهود الجميع في القطاعات المدنية والعسكرية والأمنية.\n\nواستمع سموه لشرح عن الاجراءات المتبعة من قبل الجهات المعنية بالمنطقة، موجهًا سموه بتقديم كافة الإمكانات اللأزمة واتخاذ جميع الإجراءات والتدابير المعتمدة للتعامل مع مثل هذه الحالات، واتخذت ما يلزم لسلامة الأرواح والممتلكات.\n\n وثمن سموه ما تبذله القيادة الرشيدة -حفظها الله- من جهود في سبيل أمن واستقرار المملكة، منوهًا بالمشاعر النبيلة والتلاحم الوطني واستعداد رجال القوات السعودية البواسل للتصدي لأي خطر يهدد أمن المملكة، وسائلًا المولى تعالى أن يحفظ على المملكة أمنها واستقرارها وازدهارها.\n\n-",
-          "ar": "عاجل:\n\nتفقد صاحب السمو الملكي الأمير محمد بن عبدالرحمن بن عبدالعزيز، نائب أمير منطقة الرياض، اليوم، الأعيان المدنية بمدينة الرياض التي تعرضت لاعتداءات آثمة من الميليشيا الحوثية الأرهابية وذلك للوقوف على الاضرار الناجمة عن تلك الاعتداءات على الأعيان المدنية.\n\n وشدد سموه على أن هذه الاعتداءات الآثمة من قبل الميليشيا الحوثية الإرهابية تؤكد ما اثبتته المملكة عن نهج هذه الميليشيا الأرهابية واستهدافها للأعيان المدنية، مثمنًا جهود الجميع في القطاعات المدنية والعسكرية والأمنية.\n\nواستمع سموه لشرح عن الاجراءات المتبعة من قبل الجهات المعنية بالمنطقة، موجهًا سموه بتقديم كافة الإمكانات اللأزمة واتخاذ جميع الإجراءات والتدابير المعتمدة للتعامل مع مثل هذه الحالات، واتخذت ما يلزم لسلامة الأرواح والممتلكات.\n\n وثمن سموه ما تبذله القيادة الرشيدة -حفظها الله- من جهود في سبيل أمن واستقرار المملكة، منوهًا بالمشاعر النبيلة والتلاحم الوطني واستعداد رجال القوات السعودية البواسل للتصدي لأي خطر يهدد أمن المملكة، وسائلًا المولى تعالى أن يحفظ على المملكة أمنها واستقرارها وازدهارها.\n\n-"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/Hae5KrNWkAACMFA.jpg"
     }
   ]
 }
