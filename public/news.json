@@ -1,6 +1,30 @@
 {
-  "lastUpdated": "2027-01-01T08:52:17+03:00",
+  "lastUpdated": "2027-01-01T16:01:22+03:00",
   "alerts": [
+    {
+      "id": "alert-2138974550167585271",
+      "title": {
+        "en": "مركز عمليات التجارة البحرية البريطاني: هجوم يستهدف ناقلة نفط قرب سلطنة عمان.. وطاقمها يبلغ عن انفجار بمقذوف مجهول شمال صحار دون إصابات\n\n#العربية https://t.co/DW9sKPVF34",
+        "ar": "مركز عمليات التجارة البحرية البريطاني: هجوم يستهدف ناقلة نفط قرب سلطنة عمان.. وطاقمها يبلغ عن انفجار بمقذوف مجهول شمال صحار دون إصابات\n\n#العربية https://t.co/DW9sKPVF34"
+      },
+      "publishedAt": "2027-01-01T12:24:07.000Z"
+    },
+    {
+      "id": "alert-2138950848466087981",
+      "title": {
+        "en": "عاجل | مكتب شؤون الحصار في #تعز: عشرات الضحايا إثر قصف مليشيا الحوثي جامع عقبة بن نافع في المدينة أثناء صلاة الجمعة",
+        "ar": "عاجل | مكتب شؤون الحصار في #تعز: عشرات الضحايا إثر قصف مليشيا الحوثي جامع عقبة بن نافع في المدينة أثناء صلاة الجمعة"
+      },
+      "publishedAt": "2027-01-01T10:49:56.000Z"
+    },
+    {
+      "id": "alert-2138945939939197085",
+      "title": {
+        "en": "عاجل | الحرس الثوري الإيراني: حرائق بناقلتي نفط إثر اصطدامهما بألغام شرقي مضيق هرمز وشمال جزيرة أم الغنم العمانية",
+        "ar": "عاجل | الحرس الثوري الإيراني: حرائق بناقلتي نفط إثر اصطدامهما بألغام شرقي مضيق هرمز وشمال جزيرة أم الغنم العمانية"
+      },
+      "publishedAt": "2027-01-01T10:30:26.000Z"
+    },
     {
       "id": "alert-2138738257995145609",
       "title": {
@@ -80,25 +104,388 @@
         "ar": "Drone attack kills Indian seafarer in Strait of Hormuz https://t.co/mRtxZdcrTi"
       },
       "publishedAt": "2026-12-29T12:00:21.000Z"
-    },
-    {
-      "id": "alert-2137779548057903378",
-      "title": {
-        "en": "عاجل | شركة ناقلات القطرية: ناقلتنا للغاز الطبيعي المسال \"بو سمرة\" تعرضت للإصابة بأجسام مجهولة في مضيق هرمز أمس",
-        "ar": "عاجل | شركة ناقلات القطرية: ناقلتنا للغاز الطبيعي المسال \"بو سمرة\" تعرضت للإصابة بأجسام مجهولة في مضيق هرمز أمس"
-      },
-      "publishedAt": "2026-12-29T05:15:36.000Z"
-    },
-    {
-      "id": "alert-2137765956248084791",
-      "title": {
-        "en": "عاجل | الحرس الثوري الإيراني: انفجار 3 ناقلات نفط لاصطدامها بألغام بحرية غربي مضيق هرمز وشمالي ميناء خصب العماني",
-        "ar": "عاجل | الحرس الثوري الإيراني: انفجار 3 ناقلات نفط لاصطدامها بألغام بحرية غربي مضيق هرمز وشمالي ميناء خصب العماني"
-      },
-      "publishedAt": "2026-12-29T04:21:36.000Z"
     }
   ],
   "stories": [
+    {
+      "id": "s-2138982795829485953",
+      "category": "saudi",
+      "title": {
+        "en": "عاجل:\n\nتحمل الدولة سداد القروض العقارية غير الحكومية للمسكن الأساسي، بحد أقصى 500 ألف ريال للشهيد والمصاب والأسير الذي أمضى أكثر من 180 يومًا في الأسر، وفق الشروط المحددة في القواعد.\n\n- https://t.co/sFg2Zwimrc",
+        "ar": "عاجل:\n\nتحمل الدولة سداد القروض العقارية غير الحكومية للمسكن الأساسي، بحد أقصى 500 ألف ريال للشهيد والمصاب والأسير الذي أمضى أكثر من 180 يومًا في الأسر، وفق الشروط المحددة في القواعد.\n\n- https://t.co/sFg2Zwimrc"
+      },
+      "summary": {
+        "en": "عاجل:\n\nتحمل الدولة سداد القروض العقارية غير الحكومية للمسكن الأساسي، بحد أقصى 500 ألف ريال للشهيد والمصاب والأسير الذي أمضى أكثر من 180 يومًا في الأسر، وفق الشروط المحددة في القواعد.\n\n- https://t.co/sFg2Zwimrc",
+        "ar": "عاجل:\n\nتحمل الدولة سداد القروض العقارية غير الحكومية للمسكن الأساسي، بحد أقصى 500 ألف ريال للشهيد والمصاب والأسير الذي أمضى أكثر من 180 يومًا في الأسر، وفق الشروط المحددة في القواعد.\n\n- https://t.co/sFg2Zwimrc"
+      },
+      "paragraphs": [
+        {
+          "en": "عاجل:\n\nتحمل الدولة سداد القروض العقارية غير الحكومية للمسكن الأساسي، بحد أقصى 500 ألف ريال للشهيد والمصاب والأسير الذي أمضى أكثر من 180 يومًا في الأسر، وفق الشروط المحددة في القواعد.\n\n- https://t.co/sFg2Zwimrc",
+          "ar": "عاجل:\n\nتحمل الدولة سداد القروض العقارية غير الحكومية للمسكن الأساسي، بحد أقصى 500 ألف ريال للشهيد والمصاب والأسير الذي أمضى أكثر من 180 يومًا في الأسر، وفق الشروط المحددة في القواعد.\n\n- https://t.co/sFg2Zwimrc"
+        }
+      ],
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2138982795829485953"
+      },
+      "publishedAt": "2027-01-01T12:56:53.000Z",
+      "image": "https://pbs.twimg.com/media/Ha8xg2WXQAADypC.jpg"
+    },
+    {
+      "id": "s-2138982678682902962",
+      "category": "saudi",
+      "title": {
+        "en": "عاجل..\n\nرسميًا:\n\nإعفاء الشهيد والمصاب والأسير الذي أمضى أكثر من 180 يومًا في الأسر، من سداد القروض الحكومية المتبقية في ذمته.",
+        "ar": "عاجل..\n\nرسميًا:\n\nإعفاء الشهيد والمصاب والأسير الذي أمضى أكثر من 180 يومًا في الأسر، من سداد القروض الحكومية المتبقية في ذمته."
+      },
+      "summary": {
+        "en": "عاجل..\n\nرسميًا:\n\nإعفاء الشهيد والمصاب والأسير الذي أمضى أكثر من 180 يومًا في الأسر، من سداد القروض الحكومية المتبقية في ذمته.",
+        "ar": "عاجل..\n\nرسميًا:\n\nإعفاء الشهيد والمصاب والأسير الذي أمضى أكثر من 180 يومًا في الأسر، من سداد القروض الحكومية المتبقية في ذمته."
+      },
+      "paragraphs": [
+        {
+          "en": "عاجل..\n\nرسميًا:\n\nإعفاء الشهيد والمصاب والأسير الذي أمضى أكثر من 180 يومًا في الأسر، من سداد القروض الحكومية المتبقية في ذمته.",
+          "ar": "عاجل..\n\nرسميًا:\n\nإعفاء الشهيد والمصاب والأسير الذي أمضى أكثر من 180 يومًا في الأسر، من سداد القروض الحكومية المتبقية في ذمته."
+        }
+      ],
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2138982678682902962"
+      },
+      "publishedAt": "2027-01-01T12:56:25.000Z"
+    },
+    {
+      "id": "s-2138982315724353559",
+      "category": "saudi",
+      "title": {
+        "en": "عاجل:\n\nاستضافة المصابين وأفراد أسرهم وأسر الشهداء والأسرى الذين أمضوا أكثر من 180 يومًا في الأسر، لأداء فريضة الحج لمرة واحدة، مع استضافة مرافق عند الحاجة، والأولوية لمن لم يسبق له الحج.",
+        "ar": "عاجل:\n\nاستضافة المصابين وأفراد أسرهم وأسر الشهداء والأسرى الذين أمضوا أكثر من 180 يومًا في الأسر، لأداء فريضة الحج لمرة واحدة، مع استضافة مرافق عند الحاجة، والأولوية لمن لم يسبق له الحج."
+      },
+      "summary": {
+        "en": "عاجل:\n\nاستضافة المصابين وأفراد أسرهم وأسر الشهداء والأسرى الذين أمضوا أكثر من 180 يومًا في الأسر، لأداء فريضة الحج لمرة واحدة، مع استضافة مرافق عند الحاجة، والأولوية لمن لم يسبق له الحج.",
+        "ar": "عاجل:\n\nاستضافة المصابين وأفراد أسرهم وأسر الشهداء والأسرى الذين أمضوا أكثر من 180 يومًا في الأسر، لأداء فريضة الحج لمرة واحدة، مع استضافة مرافق عند الحاجة، والأولوية لمن لم يسبق له الحج."
+      },
+      "paragraphs": [
+        {
+          "en": "عاجل:\n\nاستضافة المصابين وأفراد أسرهم وأسر الشهداء والأسرى الذين أمضوا أكثر من 180 يومًا في الأسر، لأداء فريضة الحج لمرة واحدة، مع استضافة مرافق عند الحاجة، والأولوية لمن لم يسبق له الحج.",
+          "ar": "عاجل:\n\nاستضافة المصابين وأفراد أسرهم وأسر الشهداء والأسرى الذين أمضوا أكثر من 180 يومًا في الأسر، لأداء فريضة الحج لمرة واحدة، مع استضافة مرافق عند الحاجة، والأولوية لمن لم يسبق له الحج."
+        }
+      ],
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2138982315724353559"
+      },
+      "publishedAt": "2027-01-01T12:54:59.000Z"
+    },
+    {
+      "id": "s-2138978661227221291",
+      "category": "politics",
+      "title": {
+        "en": "عاجل | مصادر في مستشفيات غزة: 17 شهيدا بنيران قوات الاحتلال منذ فجر اليوم بينهم 7 من عائلة واحدة في حي التفاح",
+        "ar": "عاجل | مصادر في مستشفيات غزة: 17 شهيدا بنيران قوات الاحتلال منذ فجر اليوم بينهم 7 من عائلة واحدة في حي التفاح"
+      },
+      "summary": {
+        "en": "عاجل | مصادر في مستشفيات غزة: 17 شهيدا بنيران قوات الاحتلال منذ فجر اليوم بينهم 7 من عائلة واحدة في حي التفاح",
+        "ar": "عاجل | مصادر في مستشفيات غزة: 17 شهيدا بنيران قوات الاحتلال منذ فجر اليوم بينهم 7 من عائلة واحدة في حي التفاح"
+      },
+      "paragraphs": [
+        {
+          "en": "عاجل | مصادر في مستشفيات غزة: 17 شهيدا بنيران قوات الاحتلال منذ فجر اليوم بينهم 7 من عائلة واحدة في حي التفاح",
+          "ar": "عاجل | مصادر في مستشفيات غزة: 17 شهيدا بنيران قوات الاحتلال منذ فجر اليوم بينهم 7 من عائلة واحدة في حي التفاح"
+        }
+      ],
+      "source": {
+        "name": "@AJABreaking",
+        "url": "https://x.com/AJABreaking/status/2138978661227221291"
+      },
+      "publishedAt": "2027-01-01T12:40:27.000Z"
+    },
+    {
+      "id": "s-2138976144766480831",
+      "category": "sports",
+      "title": {
+        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nشركة النادي الأهلي تؤكد عبر بيان رسمي انها ترفض تصرف المدرب بوسيتش تجاه الجماهير وستتخذ الاجراءات اللازمة حيال ذلك \n\n😱😱😱😱😱😱😱😱🔥🔥🔥🔥🔥🔥🔥🔥🔥 https://t.co/QSBd0Zozps https://t.co/4F2FKp1DDJ",
+        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nشركة النادي الأهلي تؤكد عبر بيان رسمي انها ترفض تصرف المدرب بوسيتش تجاه الجماهير وستتخذ الاجراءات اللازمة حيال ذلك \n\n😱😱😱😱😱😱😱😱🔥🔥🔥🔥🔥🔥🔥🔥🔥 https://t.co/QSBd0Zozps https://t.co/4F2FKp1DDJ"
+      },
+      "summary": {
+        "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nشركة النادي الأهلي تؤكد عبر بيان رسمي انها ترفض تصرف المدرب بوسيتش تجاه الجماهير وستتخذ الاجراءات اللازمة حيال ذلك \n\n😱😱😱😱😱😱😱😱🔥🔥🔥🔥🔥🔥🔥🔥🔥 https://t.co/QSBd0Zozps https://t.co/4F2FKp1DDJ",
+        "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nشركة النادي الأهلي تؤكد عبر بيان رسمي انها ترفض تصرف المدرب بوسيتش تجاه الجماهير وستتخذ الاجراءات اللازمة حيال ذلك \n\n😱😱😱😱😱😱😱😱🔥🔥🔥🔥🔥🔥🔥🔥🔥 https://t.co/QSBd0Zozps https://t.co/4F2FKp1DDJ"
+      },
+      "paragraphs": [
+        {
+          "en": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nشركة النادي الأهلي تؤكد عبر بيان رسمي انها ترفض تصرف المدرب بوسيتش تجاه الجماهير وستتخذ الاجراءات اللازمة حيال ذلك \n\n😱😱😱😱😱😱😱😱🔥🔥🔥🔥🔥🔥🔥🔥🔥 https://t.co/QSBd0Zozps https://t.co/4F2FKp1DDJ",
+          "ar": "🚨🚨🚨⚠️ عــاجــل ورســمــيًــا ⚠️🚨🚨🚨 \n\nشركة النادي الأهلي تؤكد عبر بيان رسمي انها ترفض تصرف المدرب بوسيتش تجاه الجماهير وستتخذ الاجراءات اللازمة حيال ذلك \n\n😱😱😱😱😱😱😱😱🔥🔥🔥🔥🔥🔥🔥🔥🔥 https://t.co/QSBd0Zozps https://t.co/4F2FKp1DDJ"
+        }
+      ],
+      "source": {
+        "name": "@1SMi_",
+        "url": "https://x.com/1SMi_/status/2138976144766480831"
+      },
+      "publishedAt": "2027-01-01T12:30:27.000Z",
+      "image": "https://pbs.twimg.com/media/Ha8rdcbWQAA5yFt.jpg"
+    },
+    {
+      "id": "s-2138974550167585271",
+      "category": "politics",
+      "title": {
+        "en": "مركز عمليات التجارة البحرية البريطاني: هجوم يستهدف ناقلة نفط قرب سلطنة عمان.. وطاقمها يبلغ عن انفجار بمقذوف مجهول شمال صحار دون إصابات\n\n#العربية https://t.co/DW9sKPVF34",
+        "ar": "مركز عمليات التجارة البحرية البريطاني: هجوم يستهدف ناقلة نفط قرب سلطنة عمان.. وطاقمها يبلغ عن انفجار بمقذوف مجهول شمال صحار دون إصابات\n\n#العربية https://t.co/DW9sKPVF34"
+      },
+      "summary": {
+        "en": "مركز عمليات التجارة البحرية البريطاني: هجوم يستهدف ناقلة نفط قرب سلطنة عمان.. وطاقمها يبلغ عن انفجار بمقذوف مجهول شمال صحار دون إصابات\n\n#العربية https://t.co/DW9sKPVF34",
+        "ar": "مركز عمليات التجارة البحرية البريطاني: هجوم يستهدف ناقلة نفط قرب سلطنة عمان.. وطاقمها يبلغ عن انفجار بمقذوف مجهول شمال صحار دون إصابات\n\n#العربية https://t.co/DW9sKPVF34"
+      },
+      "paragraphs": [
+        {
+          "en": "مركز عمليات التجارة البحرية البريطاني: هجوم يستهدف ناقلة نفط قرب سلطنة عمان.. وطاقمها يبلغ عن انفجار بمقذوف مجهول شمال صحار دون إصابات\n\n#العربية https://t.co/DW9sKPVF34",
+          "ar": "مركز عمليات التجارة البحرية البريطاني: هجوم يستهدف ناقلة نفط قرب سلطنة عمان.. وطاقمها يبلغ عن انفجار بمقذوف مجهول شمال صحار دون إصابات\n\n#العربية https://t.co/DW9sKPVF34"
+        }
+      ],
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2138974550167585271"
+      },
+      "publishedAt": "2027-01-01T12:24:07.000Z",
+      "image": "https://pbs.twimg.com/media/Ha8qBEGWsAAnSFV.jpg",
+      "video": "https://video.twimg.com/amplify_video/2138974506135773184/vid/avc1/1280x720/6L5EIRLTkUC20cot.mp4?tag=16"
+    },
+    {
+      "id": "s-2138971924478693556",
+      "category": "economy",
+      "title": {
+        "en": "📌 حرب إيران تشعل أسعار النفط في 2026 بعد 3 سنوات من الخسائر\n\n📍 قفز خام برنت 48.5% خلال العام، مسجلاً أكبر مكسب سنوي منذ 2021، لينهي ديسمبر عند 90.3 دولار للبرميل، بحسب بيانات \"بلومبرغ\"\n\n📍 ويأتي ذلك بعد تراجعه 18.5% في 2025، و3.1% في 2024، و10.3% في 2023\n\n🔴 تابعوا الشرق https://t.co/tsZSs9uLOR",
+        "ar": "📌 حرب إيران تشعل أسعار النفط في 2026 بعد 3 سنوات من الخسائر\n\n📍 قفز خام برنت 48.5% خلال العام، مسجلاً أكبر مكسب سنوي منذ 2021، لينهي ديسمبر عند 90.3 دولار للبرميل، بحسب بيانات \"بلومبرغ\"\n\n📍 ويأتي ذلك بعد تراجعه 18.5% في 2025، و3.1% في 2024، و10.3% في 2023\n\n🔴 تابعوا الشرق https://t.co/tsZSs9uLOR"
+      },
+      "summary": {
+        "en": "📌 حرب إيران تشعل أسعار النفط في 2026 بعد 3 سنوات من الخسائر\n\n📍 قفز خام برنت 48.5% خلال العام، مسجلاً أكبر مكسب سنوي منذ 2021، لينهي ديسمبر عند 90.3 دولار للبرميل، بحسب بيانات \"بلومبرغ\"\n\n📍 ويأتي ذلك بعد تراجعه 18.5% في 2025، و3.1% في 2024، و10.3% في 2023\n\n🔴 تابعوا الشرق https://t.co/tsZSs9uLOR",
+        "ar": "📌 حرب إيران تشعل أسعار النفط في 2026 بعد 3 سنوات من الخسائر\n\n📍 قفز خام برنت 48.5% خلال العام، مسجلاً أكبر مكسب سنوي منذ 2021، لينهي ديسمبر عند 90.3 دولار للبرميل، بحسب بيانات \"بلومبرغ\"\n\n📍 ويأتي ذلك بعد تراجعه 18.5% في 2025، و3.1% في 2024، و10.3% في 2023\n\n🔴 تابعوا الشرق https://t.co/tsZSs9uLOR"
+      },
+      "paragraphs": [
+        {
+          "en": "📌 حرب إيران تشعل أسعار النفط في 2026 بعد 3 سنوات من الخسائر\n\n📍 قفز خام برنت 48.5% خلال العام، مسجلاً أكبر مكسب سنوي منذ 2021، لينهي ديسمبر عند 90.3 دولار للبرميل، بحسب بيانات \"بلومبرغ\"\n\n📍 ويأتي ذلك بعد تراجعه 18.5% في 2025، و3.1% في 2024، و10.3% في 2023\n\n🔴 تابعوا الشرق https://t.co/tsZSs9uLOR",
+          "ar": "📌 حرب إيران تشعل أسعار النفط في 2026 بعد 3 سنوات من الخسائر\n\n📍 قفز خام برنت 48.5% خلال العام، مسجلاً أكبر مكسب سنوي منذ 2021، لينهي ديسمبر عند 90.3 دولار للبرميل، بحسب بيانات \"بلومبرغ\"\n\n📍 ويأتي ذلك بعد تراجعه 18.5% في 2025، و3.1% في 2024، و10.3% في 2023\n\n🔴 تابعوا الشرق https://t.co/tsZSs9uLOR"
+        }
+      ],
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2138971924478693556"
+      },
+      "publishedAt": "2027-01-01T12:13:41.000Z",
+      "image": "https://pbs.twimg.com/media/Ha8nn8jXsAAsyO7.jpg"
+    },
+    {
+      "id": "s-2138962204837748977",
+      "category": "ai",
+      "title": {
+        "en": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours https://t.co/18njGaG90R",
+        "ar": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours https://t.co/18njGaG90R"
+      },
+      "summary": {
+        "en": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours https://t.co/18njGaG90R",
+        "ar": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours https://t.co/18njGaG90R"
+      },
+      "paragraphs": [
+        {
+          "en": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours https://t.co/18njGaG90R",
+          "ar": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours https://t.co/18njGaG90R"
+        }
+      ],
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2138962204837748977"
+      },
+      "publishedAt": "2027-01-01T11:35:04.000Z"
+    },
+    {
+      "id": "s-2138953747133051376",
+      "category": "ai",
+      "title": {
+        "en": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (@huizhong_wu / Associated Press)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (@huizhong_wu / Associated Press)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (@huizhong_wu / Associated Press)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (@huizhong_wu / Associated Press)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "paragraphs": [
+        {
+          "en": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (@huizhong_wu / Associated Press)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (@huizhong_wu / Associated Press)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ],
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2138953747133051376"
+      },
+      "publishedAt": "2027-01-01T11:01:27.000Z"
+    },
+    {
+      "id": "s-2138950848466087981",
+      "category": "politics",
+      "title": {
+        "en": "عاجل | مكتب شؤون الحصار في #تعز: عشرات الضحايا إثر قصف مليشيا الحوثي جامع عقبة بن نافع في المدينة أثناء صلاة الجمعة",
+        "ar": "عاجل | مكتب شؤون الحصار في #تعز: عشرات الضحايا إثر قصف مليشيا الحوثي جامع عقبة بن نافع في المدينة أثناء صلاة الجمعة"
+      },
+      "summary": {
+        "en": "عاجل | مكتب شؤون الحصار في #تعز: عشرات الضحايا إثر قصف مليشيا الحوثي جامع عقبة بن نافع في المدينة أثناء صلاة الجمعة",
+        "ar": "عاجل | مكتب شؤون الحصار في #تعز: عشرات الضحايا إثر قصف مليشيا الحوثي جامع عقبة بن نافع في المدينة أثناء صلاة الجمعة"
+      },
+      "paragraphs": [
+        {
+          "en": "عاجل | مكتب شؤون الحصار في #تعز: عشرات الضحايا إثر قصف مليشيا الحوثي جامع عقبة بن نافع في المدينة أثناء صلاة الجمعة",
+          "ar": "عاجل | مكتب شؤون الحصار في #تعز: عشرات الضحايا إثر قصف مليشيا الحوثي جامع عقبة بن نافع في المدينة أثناء صلاة الجمعة"
+        }
+      ],
+      "source": {
+        "name": "@AJABreaking",
+        "url": "https://x.com/AJABreaking/status/2138950848466087981"
+      },
+      "publishedAt": "2027-01-01T10:49:56.000Z"
+    },
+    {
+      "id": "s-2138938620325060706",
+      "category": "ai",
+      "title": {
+        "en": "Researchers at Fudan, UT Austin, the Chinese Academy of Sciences and more just released a text reader with no neural network inside, trained only on fonts! 🔍\n\n\"OCR Without Neural Nets\"\n\nDeep learning transformed OCR, but how a model reads stays hidden in a black box. This paper https://t.co/yOjDTKNOny",
+        "ar": "Researchers at Fudan, UT Austin, the Chinese Academy of Sciences and more just released a text reader with no neural network inside, trained only on fonts! 🔍\n\n\"OCR Without Neural Nets\"\n\nDeep learning transformed OCR, but how a model reads stays hidden in a black box. This paper https://t.co/yOjDTKNOny"
+      },
+      "summary": {
+        "en": "Researchers at Fudan, UT Austin, the Chinese Academy of Sciences and more just released a text reader with no neural network inside, trained only on fonts! 🔍\n\n\"OCR Without Neural Nets\"\n\nDeep learning transformed OCR, but how a model reads stays hidden in a black box. This paper https://t.co/yOjDTKNOny",
+        "ar": "Researchers at Fudan, UT Austin, the Chinese Academy of Sciences and more just released a text reader with no neural network inside, trained only on fonts! 🔍\n\n\"OCR Without Neural Nets\"\n\nDeep learning transformed OCR, but how a model reads stays hidden in a black box. This paper https://t.co/yOjDTKNOny"
+      },
+      "paragraphs": [
+        {
+          "en": "Researchers at Fudan, UT Austin, the Chinese Academy of Sciences and more just released a text reader with no neural network inside, trained only on fonts! 🔍\n\n\"OCR Without Neural Nets\"\n\nDeep learning transformed OCR, but how a model reads stays hidden in a black box. This paper https://t.co/yOjDTKNOny",
+          "ar": "Researchers at Fudan, UT Austin, the Chinese Academy of Sciences and more just released a text reader with no neural network inside, trained only on fonts! 🔍\n\n\"OCR Without Neural Nets\"\n\nDeep learning transformed OCR, but how a model reads stays hidden in a black box. This paper https://t.co/yOjDTKNOny"
+        }
+      ],
+      "source": {
+        "name": "@paperswithcodee",
+        "url": "https://x.com/paperswithcodee/status/2138938620325060706"
+      },
+      "publishedAt": "2027-01-01T10:01:21.000Z",
+      "image": "https://pbs.twimg.com/media/Ha8JVuGXEAAE4hP.jpg"
+    },
+    {
+      "id": "s-2138937736283222448",
+      "category": "economy",
+      "title": {
+        "en": "📌 السعودية تمدد مبادرة إلغاء الغرامات الضريبية حتى 30 يونيو 2027\n\nما الغرامات التي يشملها الإعفاء؟ وما شروط الاستفادة منه؟ وهل يمكن تقسيط المستحقات؟\n\nتمتد المبادرة 6 أشهر اعتباراً من الجمعة 1 يناير 2027، بعد قرار وزير المالية الذي أعلنته هيئة الزكاة والضريبة والجمارك \"زاتكا\"، https://t.co/jpRMkVABGt",
+        "ar": "📌 السعودية تمدد مبادرة إلغاء الغرامات الضريبية حتى 30 يونيو 2027\n\nما الغرامات التي يشملها الإعفاء؟ وما شروط الاستفادة منه؟ وهل يمكن تقسيط المستحقات؟\n\nتمتد المبادرة 6 أشهر اعتباراً من الجمعة 1 يناير 2027، بعد قرار وزير المالية الذي أعلنته هيئة الزكاة والضريبة والجمارك \"زاتكا\"، https://t.co/jpRMkVABGt"
+      },
+      "summary": {
+        "en": "📌 السعودية تمدد مبادرة إلغاء الغرامات الضريبية حتى 30 يونيو 2027\n\nما الغرامات التي يشملها الإعفاء؟ وما شروط الاستفادة منه؟ وهل يمكن تقسيط المستحقات؟\n\nتمتد المبادرة 6 أشهر اعتباراً من الجمعة 1 يناير 2027، بعد قرار وزير المالية الذي أعلنته هيئة الزكاة والضريبة والجمارك \"زاتكا\"، https://t.co/jpRMkVABGt",
+        "ar": "📌 السعودية تمدد مبادرة إلغاء الغرامات الضريبية حتى 30 يونيو 2027\n\nما الغرامات التي يشملها الإعفاء؟ وما شروط الاستفادة منه؟ وهل يمكن تقسيط المستحقات؟\n\nتمتد المبادرة 6 أشهر اعتباراً من الجمعة 1 يناير 2027، بعد قرار وزير المالية الذي أعلنته هيئة الزكاة والضريبة والجمارك \"زاتكا\"، https://t.co/jpRMkVABGt"
+      },
+      "paragraphs": [
+        {
+          "en": "📌 السعودية تمدد مبادرة إلغاء الغرامات الضريبية حتى 30 يونيو 2027\n\nما الغرامات التي يشملها الإعفاء؟ وما شروط الاستفادة منه؟ وهل يمكن تقسيط المستحقات؟\n\nتمتد المبادرة 6 أشهر اعتباراً من الجمعة 1 يناير 2027، بعد قرار وزير المالية الذي أعلنته هيئة الزكاة والضريبة والجمارك \"زاتكا\"، https://t.co/jpRMkVABGt",
+          "ar": "📌 السعودية تمدد مبادرة إلغاء الغرامات الضريبية حتى 30 يونيو 2027\n\nما الغرامات التي يشملها الإعفاء؟ وما شروط الاستفادة منه؟ وهل يمكن تقسيط المستحقات؟\n\nتمتد المبادرة 6 أشهر اعتباراً من الجمعة 1 يناير 2027، بعد قرار وزير المالية الذي أعلنته هيئة الزكاة والضريبة والجمارك \"زاتكا\"، https://t.co/jpRMkVABGt"
+        }
+      ],
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2138937736283222448"
+      },
+      "publishedAt": "2027-01-01T09:57:50.000Z",
+      "image": "https://pbs.twimg.com/media/Ha8IiRfXYAA58R6.jpg"
+    },
+    {
+      "id": "s-2138909978400268427",
+      "category": "economy",
+      "title": {
+        "en": "أنهى مؤشر السوق السعودي تاسي آخر أسابيع التداول من عام 2026 على انخفاض بنسبة 0.5% عند 9782 نقطة، وسط تراجع متوسط قيمة التداولات اليومية بنسبة 11% إلى 2.04 مليار ريال، فيما بلغت القيمة السوقية للأسهم المدرجة نحو 9.19 تريليون ريال.\n \nوشهد الأسبوع تراجع مؤشرات 17 قطاعاً من أصل 22 قطاعاً، مقابل ارتفاع 5 قطاعات، فيما تصدر قطاع تجزئة وتوزيع السلع الاستهلاكية قائمة القطاعات المنخفضة بنسبة 2.6%.\n \nإليكم أبرز تحركات المؤشر والأسهم والقطاعات خلال الأسبوع في حصاد أرقام: https://t.co/D4kvM2fYZQ",
+        "ar": "أنهى مؤشر السوق السعودي تاسي آخر أسابيع التداول من عام 2026 على انخفاض بنسبة 0.5% عند 9782 نقطة، وسط تراجع متوسط قيمة التداولات اليومية بنسبة 11% إلى 2.04 مليار ريال، فيما بلغت القيمة السوقية للأسهم المدرجة نحو 9.19 تريليون ريال.\n \nوشهد الأسبوع تراجع مؤشرات 17 قطاعاً من أصل 22 قطاعاً، مقابل ارتفاع 5 قطاعات، فيما تصدر قطاع تجزئة وتوزيع السلع الاستهلاكية قائمة القطاعات المنخفضة بنسبة 2.6%.\n \nإليكم أبرز تحركات المؤشر والأسهم والقطاعات خلال الأسبوع في حصاد أرقام: https://t.co/D4kvM2fYZQ"
+      },
+      "summary": {
+        "en": "أنهى مؤشر السوق السعودي تاسي آخر أسابيع التداول من عام 2026 على انخفاض بنسبة 0.5% عند 9782 نقطة، وسط تراجع متوسط قيمة التداولات اليومية بنسبة 11% إلى 2.04 مليار ريال، فيما بلغت القيمة السوقية للأسهم المدرجة نحو 9.19 تريليون ريال.\n \nوشهد الأسبوع تراجع مؤشرات 17 قطاعاً من أصل 22 قطاعاً، مقابل ارتفاع 5 قطاعات، فيما تصدر قطاع تجزئة وتوزيع السلع الاستهلاكية قائمة القطاعات المنخفضة بنسبة 2.6%.\n \nإليكم أبرز تحركات المؤشر والأسهم والقطاعات خلال الأسبوع في حصاد أرقام: https://t.co/D4kvM2fYZQ",
+        "ar": "أنهى مؤشر السوق السعودي تاسي آخر أسابيع التداول من عام 2026 على انخفاض بنسبة 0.5% عند 9782 نقطة، وسط تراجع متوسط قيمة التداولات اليومية بنسبة 11% إلى 2.04 مليار ريال، فيما بلغت القيمة السوقية للأسهم المدرجة نحو 9.19 تريليون ريال.\n \nوشهد الأسبوع تراجع مؤشرات 17 قطاعاً من أصل 22 قطاعاً، مقابل ارتفاع 5 قطاعات، فيما تصدر قطاع تجزئة وتوزيع السلع الاستهلاكية قائمة القطاعات المنخفضة بنسبة 2.6%.\n \nإليكم أبرز تحركات المؤشر والأسهم والقطاعات خلال الأسبوع في حصاد أرقام: https://t.co/D4kvM2fYZQ"
+      },
+      "paragraphs": [
+        {
+          "en": "أنهى مؤشر السوق السعودي تاسي آخر أسابيع التداول من عام 2026 على انخفاض بنسبة 0.5% عند 9782 نقطة، وسط تراجع متوسط قيمة التداولات اليومية بنسبة 11% إلى 2.04 مليار ريال، فيما بلغت القيمة السوقية للأسهم المدرجة نحو 9.19 تريليون ريال.\n \nوشهد الأسبوع تراجع مؤشرات 17 قطاعاً من أصل 22 قطاعاً، مقابل ارتفاع 5 قطاعات، فيما تصدر قطاع تجزئة وتوزيع السلع الاستهلاكية قائمة القطاعات المنخفضة بنسبة 2.6%.\n \nإليكم أبرز تحركات المؤشر والأسهم والقطاعات خلال الأسبوع في حصاد أرقام: https://t.co/D4kvM2fYZQ",
+          "ar": "أنهى مؤشر السوق السعودي تاسي آخر أسابيع التداول من عام 2026 على انخفاض بنسبة 0.5% عند 9782 نقطة، وسط تراجع متوسط قيمة التداولات اليومية بنسبة 11% إلى 2.04 مليار ريال، فيما بلغت القيمة السوقية للأسهم المدرجة نحو 9.19 تريليون ريال.\n \nوشهد الأسبوع تراجع مؤشرات 17 قطاعاً من أصل 22 قطاعاً، مقابل ارتفاع 5 قطاعات، فيما تصدر قطاع تجزئة وتوزيع السلع الاستهلاكية قائمة القطاعات المنخفضة بنسبة 2.6%.\n \nإليكم أبرز تحركات المؤشر والأسهم والقطاعات خلال الأسبوع في حصاد أرقام: https://t.co/D4kvM2fYZQ"
+        }
+      ],
+      "source": {
+        "name": "@Argaam",
+        "url": "https://x.com/Argaam/status/2138909978400268427"
+      },
+      "publishedAt": "2027-01-01T08:07:32.000Z",
+      "image": "https://pbs.twimg.com/media/Ha7vSlDWAAATLio.jpg"
+    },
+    {
+      "id": "s-2138908420165992449",
+      "category": "ai",
+      "title": {
+        "en": "Xuelong Li's team at TeleAI (China Telecom), with Gamma Robotics, just released γ0, a model that teaches humanoid robots to walk and handle objects at the same time, trained on over 11,000 hours of egocentric demonstrations! 🤖\n\n\"Gamma-Zero (γ0): A Coarse-to-Fine World-Action https://t.co/ew0mTeWvDT",
+        "ar": "Xuelong Li's team at TeleAI (China Telecom), with Gamma Robotics, just released γ0, a model that teaches humanoid robots to walk and handle objects at the same time, trained on over 11,000 hours of egocentric demonstrations! 🤖\n\n\"Gamma-Zero (γ0): A Coarse-to-Fine World-Action https://t.co/ew0mTeWvDT"
+      },
+      "summary": {
+        "en": "Xuelong Li's team at TeleAI (China Telecom), with Gamma Robotics, just released γ0, a model that teaches humanoid robots to walk and handle objects at the same time, trained on over 11,000 hours of egocentric demonstrations! 🤖\n\n\"Gamma-Zero (γ0): A Coarse-to-Fine World-Action https://t.co/ew0mTeWvDT",
+        "ar": "Xuelong Li's team at TeleAI (China Telecom), with Gamma Robotics, just released γ0, a model that teaches humanoid robots to walk and handle objects at the same time, trained on over 11,000 hours of egocentric demonstrations! 🤖\n\n\"Gamma-Zero (γ0): A Coarse-to-Fine World-Action https://t.co/ew0mTeWvDT"
+      },
+      "paragraphs": [
+        {
+          "en": "Xuelong Li's team at TeleAI (China Telecom), with Gamma Robotics, just released γ0, a model that teaches humanoid robots to walk and handle objects at the same time, trained on over 11,000 hours of egocentric demonstrations! 🤖\n\n\"Gamma-Zero (γ0): A Coarse-to-Fine World-Action https://t.co/ew0mTeWvDT",
+          "ar": "Xuelong Li's team at TeleAI (China Telecom), with Gamma Robotics, just released γ0, a model that teaches humanoid robots to walk and handle objects at the same time, trained on over 11,000 hours of egocentric demonstrations! 🤖\n\n\"Gamma-Zero (γ0): A Coarse-to-Fine World-Action https://t.co/ew0mTeWvDT"
+        }
+      ],
+      "source": {
+        "name": "@paperswithcodee",
+        "url": "https://x.com/paperswithcodee/status/2138908420165992449"
+      },
+      "publishedAt": "2027-01-01T08:01:21.000Z",
+      "image": "https://pbs.twimg.com/media/Ha7t30xWkAA-6b1.jpg"
+    },
+    {
+      "id": "s-2138900534845161718",
+      "category": "gold",
+      "title": {
+        "en": "الذهب سيصل إلى 5000 دولار قبل نهاية 2027\n\nمدير التداول السابق في \"بنك نيويورك ميلون\"، روبرت سافاج لـ\"الشرق بلومبرغ\":\n\n📌 سيتحرك الذهب بين 3300 و4000 دولار في الأشهر الأولى من العام، ثم يخترق هذا النطاق\n\n📌 في 2027، الأسهم أولاً والذهب ثانياً\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/kYDFn7POhz",
+        "ar": "الذهب سيصل إلى 5000 دولار قبل نهاية 2027\n\nمدير التداول السابق في \"بنك نيويورك ميلون\"، روبرت سافاج لـ\"الشرق بلومبرغ\":\n\n📌 سيتحرك الذهب بين 3300 و4000 دولار في الأشهر الأولى من العام، ثم يخترق هذا النطاق\n\n📌 في 2027، الأسهم أولاً والذهب ثانياً\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/kYDFn7POhz"
+      },
+      "summary": {
+        "en": "الذهب سيصل إلى 5000 دولار قبل نهاية 2027\n\nمدير التداول السابق في \"بنك نيويورك ميلون\"، روبرت سافاج لـ\"الشرق بلومبرغ\":\n\n📌 سيتحرك الذهب بين 3300 و4000 دولار في الأشهر الأولى من العام، ثم يخترق هذا النطاق\n\n📌 في 2027، الأسهم أولاً والذهب ثانياً\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/kYDFn7POhz",
+        "ar": "الذهب سيصل إلى 5000 دولار قبل نهاية 2027\n\nمدير التداول السابق في \"بنك نيويورك ميلون\"، روبرت سافاج لـ\"الشرق بلومبرغ\":\n\n📌 سيتحرك الذهب بين 3300 و4000 دولار في الأشهر الأولى من العام، ثم يخترق هذا النطاق\n\n📌 في 2027، الأسهم أولاً والذهب ثانياً\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/kYDFn7POhz"
+      },
+      "paragraphs": [
+        {
+          "en": "الذهب سيصل إلى 5000 دولار قبل نهاية 2027\n\nمدير التداول السابق في \"بنك نيويورك ميلون\"، روبرت سافاج لـ\"الشرق بلومبرغ\":\n\n📌 سيتحرك الذهب بين 3300 و4000 دولار في الأشهر الأولى من العام، ثم يخترق هذا النطاق\n\n📌 في 2027، الأسهم أولاً والذهب ثانياً\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/kYDFn7POhz",
+          "ar": "الذهب سيصل إلى 5000 دولار قبل نهاية 2027\n\nمدير التداول السابق في \"بنك نيويورك ميلون\"، روبرت سافاج لـ\"الشرق بلومبرغ\":\n\n📌 سيتحرك الذهب بين 3300 و4000 دولار في الأشهر الأولى من العام، ثم يخترق هذا النطاق\n\n📌 في 2027، الأسهم أولاً والذهب ثانياً\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/kYDFn7POhz"
+        }
+      ],
+      "source": {
+        "name": "@AsharqBusiness",
+        "url": "https://x.com/AsharqBusiness/status/2138900534845161718"
+      },
+      "publishedAt": "2027-01-01T07:30:01.000Z",
+      "image": "https://pbs.twimg.com/media/Ha5dgaZWwAAFD-r.jpg",
+      "video": "https://video.twimg.com/amplify_video/2138749626387685376/vid/avc1/608x1080/TP2FXHUBSEnYiqhP.mp4?tag=16"
+    },
+    {
+      "id": "s-2138891939433042358",
+      "category": "tech",
+      "title": {
+        "en": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (@cbinkley / Associated Press)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (@cbinkley / Associated Press)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (@cbinkley / Associated Press)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (@cbinkley / Associated Press)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "paragraphs": [
+        {
+          "en": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (@cbinkley / Associated Press)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (@cbinkley / Associated Press)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ],
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2138891939433042358"
+      },
+      "publishedAt": "2027-01-01T06:55:51.000Z"
+    },
     {
       "id": "s-2138874709122900422",
       "category": "politics",
@@ -5914,636 +6301,6 @@
       ],
       "image": "https://pbs.twimg.com/amplify_video_thumb/2137814861014810624/img/r2ElUThp6k1MzY6-.jpg",
       "video": "https://video.twimg.com/amplify_video/2137814861014810624/vid/avc1/1280x720/fFn-PIJ_9YAH5PWL.mp4?tag=16"
-    },
-    {
-      "id": "s-20261229-0900-kitco-live",
-      "category": "gold",
-      "title": {
-        "en": "Gold at $3,606.10 an ounce, up $13.20 (+0.37%)",
-        "ar": "Gold at $3,606.10 an ounce, up $13.20 (+0.37%)"
-      },
-      "summary": {
-        "en": "Kitco spot bid, Dec 29 2026 12:47 NY time (12:47 a.m. ET = 8:47 AM Riyadh): $3,606.10/oz, +13.20 (+0.37%); $115.94/g. Day's range 3,588.80–3,617.30. Converted at the 3.75 SAR peg: SAR 13,522.88/oz (+49.50) and SAR 434.78/g.",
-        "ar": "Kitco spot bid, Dec 29 2026 12:47 NY time (12:47 a.m. ET = 8:47 AM Riyadh): $3,606.10/oz, +13.20 (+0.37%); $115.94/g. Day's range 3,588.80–3,617.30. Converted at the 3.75 SAR peg: SAR 13,522.88/oz (+49.50) and SAR 434.78/g."
-      },
-      "source": {
-        "name": "Kitco",
-        "url": "https://www.kitco.com/charts/gold"
-      },
-      "publishedAt": "2026-12-29T05:47:00.000Z",
-      "author": "Kitco",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "Kitco spot bid, Dec 29 2026 12:47 NY time (12:47 a.m. ET = 8:47 AM Riyadh): $3,606.10/oz, +13.20 (+0.37%); $115.94/g. Day's range 3,588.80–3,617.30. Converted at the 3.75 SAR peg: SAR 13,522.88/oz (+49.50) and SAR 434.78/g.",
-          "ar": "Kitco spot bid, Dec 29 2026 12:47 NY time (12:47 a.m. ET = 8:47 AM Riyadh): $3,606.10/oz, +13.20 (+0.37%); $115.94/g. Day's range 3,588.80–3,617.30. Converted at the 3.75 SAR peg: SAR 13,522.88/oz (+49.50) and SAR 434.78/g."
-        }
-      ]
-    },
-    {
-      "id": "s-2137783612539896234",
-      "category": "politics",
-      "title": {
-        "en": "الرئيس الأميركي دونالد ترمب يهدد هافانا بعمليات عسكرية إضافية .. مهلة قصيرة أمام كوبا للتفاوض وتجنب التصعيد\n\n#العربية https://t.co/gK8M5WExau",
-        "ar": "الرئيس الأميركي دونالد ترمب يهدد هافانا بعمليات عسكرية إضافية .. مهلة قصيرة أمام كوبا للتفاوض وتجنب التصعيد\n\n#العربية https://t.co/gK8M5WExau"
-      },
-      "summary": {
-        "en": "الرئيس الأميركي دونالد ترمب يهدد هافانا بعمليات عسكرية إضافية .. مهلة قصيرة أمام كوبا للتفاوض وتجنب التصعيد\n\n#العربية https://t.co/gK8M5WExau",
-        "ar": "الرئيس الأميركي دونالد ترمب يهدد هافانا بعمليات عسكرية إضافية .. مهلة قصيرة أمام كوبا للتفاوض وتجنب التصعيد\n\n#العربية https://t.co/gK8M5WExau"
-      },
-      "source": {
-        "name": "@AlArabiya",
-        "url": "https://x.com/AlArabiya/status/2137783612539896234"
-      },
-      "publishedAt": "2026-12-29T05:31:45.000Z",
-      "author": "@AlArabiya",
-      "isPopular": false,
-      "trending": false,
-      "likes": 5,
-      "commentsCount": 0,
-      "views": 5247,
-      "paragraphs": [
-        {
-          "en": "الرئيس الأميركي دونالد ترمب يهدد هافانا بعمليات عسكرية إضافية .. مهلة قصيرة أمام كوبا للتفاوض وتجنب التصعيد\n\n#العربية https://t.co/gK8M5WExau",
-          "ar": "الرئيس الأميركي دونالد ترمب يهدد هافانا بعمليات عسكرية إضافية .. مهلة قصيرة أمام كوبا للتفاوض وتجنب التصعيد\n\n#العربية https://t.co/gK8M5WExau"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/Haru3faXoAAkMU7.jpg",
-      "video": "https://video.twimg.com/amplify_video/2137783576871546881/vid/avc1/720x1280/XaL67Xx-MJLQ4UUx.mp4?tag=16"
-    },
-    {
-      "id": "s-2137780443260878853",
-      "category": "saudi",
-      "title": {
-        "en": "السعودية بدأت أولى مراحل تجارب تقنية القيادة الذاتية لشركة تسلا في مدينة الرياض، بهدف جمع البيانات والتحقق من الجاهزية التشغيلية قبل أي توسع داخل المملكة، بحسب بيان وزارة النقل والخدمات اللوجستية\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/61cdIb44w3",
-        "ar": "السعودية بدأت أولى مراحل تجارب تقنية القيادة الذاتية لشركة تسلا في مدينة الرياض، بهدف جمع البيانات والتحقق من الجاهزية التشغيلية قبل أي توسع داخل المملكة، بحسب بيان وزارة النقل والخدمات اللوجستية\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/61cdIb44w3"
-      },
-      "summary": {
-        "en": "السعودية بدأت أولى مراحل تجارب تقنية القيادة الذاتية لشركة تسلا في مدينة الرياض، بهدف جمع البيانات والتحقق من الجاهزية التشغيلية قبل أي توسع داخل المملكة، بحسب بيان وزارة النقل والخدمات اللوجستية\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/61cdIb44w3",
-        "ar": "السعودية بدأت أولى مراحل تجارب تقنية القيادة الذاتية لشركة تسلا في مدينة الرياض، بهدف جمع البيانات والتحقق من الجاهزية التشغيلية قبل أي توسع داخل المملكة، بحسب بيان وزارة النقل والخدمات اللوجستية\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/61cdIb44w3"
-      },
-      "source": {
-        "name": "@AsharqBusiness",
-        "url": "https://x.com/AsharqBusiness/status/2137780443260878853"
-      },
-      "publishedAt": "2026-12-29T05:19:10.000Z",
-      "author": "@AsharqBusiness",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "السعودية بدأت أولى مراحل تجارب تقنية القيادة الذاتية لشركة تسلا في مدينة الرياض، بهدف جمع البيانات والتحقق من الجاهزية التشغيلية قبل أي توسع داخل المملكة، بحسب بيان وزارة النقل والخدمات اللوجستية\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/61cdIb44w3",
-          "ar": "السعودية بدأت أولى مراحل تجارب تقنية القيادة الذاتية لشركة تسلا في مدينة الرياض، بهدف جمع البيانات والتحقق من الجاهزية التشغيلية قبل أي توسع داخل المملكة، بحسب بيان وزارة النقل والخدمات اللوجستية\n\n🔴 تابعوا الشرق بلومبرغ للمزيد https://t.co/61cdIb44w3"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/Harr-8bWcAA_O_b.jpg"
-    },
-    {
-      "id": "s-2137780279750111233",
-      "category": "economy",
-      "title": {
-        "en": "المملكة القابضة تبيع جزءًا من حصصها في 12 شركة دولية بـ7.77 مليار ريال\n\n- أبرزها سيتي جروب وميتا وأوبر وعلي بابا.\n- لا أثر على صافي الأرباح نظرا لتصنيف هذه الاستثمارات بالقيمة العادلة\n- تحويل مكاسب متراكمة بـ186.2 مليون ريال إلى الأرباح المبقاة.\n- توظيف المتحصلات في استثمارات جديدة وإمكانية خفض الديون.\n\nلمزيد من التفاصيل: https://t.co/edDVYPnXh2",
-        "ar": "المملكة القابضة تبيع جزءًا من حصصها في 12 شركة دولية بـ7.77 مليار ريال\n\n- أبرزها سيتي جروب وميتا وأوبر وعلي بابا.\n- لا أثر على صافي الأرباح نظرا لتصنيف هذه الاستثمارات بالقيمة العادلة\n- تحويل مكاسب متراكمة بـ186.2 مليون ريال إلى الأرباح المبقاة.\n- توظيف المتحصلات في استثمارات جديدة وإمكانية خفض الديون.\n\nلمزيد من التفاصيل: https://t.co/edDVYPnXh2"
-      },
-      "summary": {
-        "en": "المملكة القابضة تبيع جزءًا من حصصها في 12 شركة دولية بـ7.77 مليار ريال\n\n- أبرزها سيتي جروب وميتا وأوبر وعلي بابا.\n- لا أثر على صافي الأرباح نظرا لتصنيف هذه الاستثمارات بالقيمة العادلة\n- تحويل مكاسب متراكمة بـ186.2 مليون ريال إلى الأرباح المبقاة.\n- توظيف المتحصلات في استثمارات جديدة وإمكانية خفض الديون.\n\nلمزيد من التفاصيل: https://t.co/edDVYPnXh2",
-        "ar": "المملكة القابضة تبيع جزءًا من حصصها في 12 شركة دولية بـ7.77 مليار ريال\n\n- أبرزها سيتي جروب وميتا وأوبر وعلي بابا.\n- لا أثر على صافي الأرباح نظرا لتصنيف هذه الاستثمارات بالقيمة العادلة\n- تحويل مكاسب متراكمة بـ186.2 مليون ريال إلى الأرباح المبقاة.\n- توظيف المتحصلات في استثمارات جديدة وإمكانية خفض الديون.\n\nلمزيد من التفاصيل: https://t.co/edDVYPnXh2"
-      },
-      "source": {
-        "name": "@Argaam",
-        "url": "https://x.com/Argaam/status/2137780279750111233"
-      },
-      "publishedAt": "2026-12-29T05:18:31.000Z",
-      "author": "@Argaam",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "المملكة القابضة تبيع جزءًا من حصصها في 12 شركة دولية بـ7.77 مليار ريال\n\n- أبرزها سيتي جروب وميتا وأوبر وعلي بابا.\n- لا أثر على صافي الأرباح نظرا لتصنيف هذه الاستثمارات بالقيمة العادلة\n- تحويل مكاسب متراكمة بـ186.2 مليون ريال إلى الأرباح المبقاة.\n- توظيف المتحصلات في استثمارات جديدة وإمكانية خفض الديون.\n\nلمزيد من التفاصيل: https://t.co/edDVYPnXh2",
-          "ar": "المملكة القابضة تبيع جزءًا من حصصها في 12 شركة دولية بـ7.77 مليار ريال\n\n- أبرزها سيتي جروب وميتا وأوبر وعلي بابا.\n- لا أثر على صافي الأرباح نظرا لتصنيف هذه الاستثمارات بالقيمة العادلة\n- تحويل مكاسب متراكمة بـ186.2 مليون ريال إلى الأرباح المبقاة.\n- توظيف المتحصلات في استثمارات جديدة وإمكانية خفض الديون.\n\nلمزيد من التفاصيل: https://t.co/edDVYPnXh2"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/Harr1dLW4AEW4k9.png"
-    },
-    {
-      "id": "s-2137775664853836016",
-      "category": "politics",
-      "title": {
-        "en": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says https://t.co/UltHBbJDNq",
-        "ar": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says https://t.co/UltHBbJDNq"
-      },
-      "summary": {
-        "en": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says https://t.co/UltHBbJDNq",
-        "ar": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says https://t.co/UltHBbJDNq"
-      },
-      "source": {
-        "name": "@Reuters",
-        "url": "https://x.com/Reuters/status/2137775664853836016"
-      },
-      "publishedAt": "2026-12-29T05:00:11.000Z",
-      "author": "@Reuters",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says https://t.co/UltHBbJDNq",
-          "ar": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says https://t.co/UltHBbJDNq"
-        }
-      ]
-    },
-    {
-      "id": "s-2137770983415033971",
-      "category": "economy",
-      "title": {
-        "en": "📌أسعار النفط ترتفع في التعاملات المبكرة اليوم الثلاثاء، مع ترقب الأسواق لمخاطر الإمدادات من الخليج، بعدما تلاشى الأثر المؤقت للضربات الجوية الأميركية على كوبا\n\n📌تعرّضت ناقلة نفط في مضيق هرمز لهجوم بمقذوف يوم الإثنين، بحسب هيئة عمليات التجارة البحرية البريطانية\n\n🛢️العقود الآجلة لخام برنت ترتفع بنحو 1% إلى 91.04 دولار للبرميل\n\n🛢️العقود الآجلة للخام الأميركي تصعد 1% إلى 80.69 دولار للبرميل\n\nالتفاصيل: https://t.co/I8VI7zC0cp\n\n🔴 تابعوا الشرق بلومبرغ للمزيد",
-        "ar": "📌أسعار النفط ترتفع في التعاملات المبكرة اليوم الثلاثاء، مع ترقب الأسواق لمخاطر الإمدادات من الخليج، بعدما تلاشى الأثر المؤقت للضربات الجوية الأميركية على كوبا\n\n📌تعرّضت ناقلة نفط في مضيق هرمز لهجوم بمقذوف يوم الإثنين، بحسب هيئة عمليات التجارة البحرية البريطانية\n\n🛢️العقود الآجلة لخام برنت ترتفع بنحو 1% إلى 91.04 دولار للبرميل\n\n🛢️العقود الآجلة للخام الأميركي تصعد 1% إلى 80.69 دولار للبرميل\n\nالتفاصيل: https://t.co/I8VI7zC0cp\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
-      },
-      "summary": {
-        "en": "📌أسعار النفط ترتفع في التعاملات المبكرة اليوم الثلاثاء، مع ترقب الأسواق لمخاطر الإمدادات من الخليج، بعدما تلاشى الأثر المؤقت للضربات الجوية الأميركية على كوبا\n\n📌تعرّضت ناقلة نفط في مضيق هرمز لهجوم بمقذوف يوم الإثنين، بحسب هيئة عمليات التجارة البحرية البريطانية\n\n🛢️العقود الآجلة لخام برنت ترتفع بنحو 1% إلى 91.04 دولار للبرميل\n\n🛢️العقود الآجلة للخام الأميركي تصعد 1% إلى 80.69 دولار للبرميل\n\nالتفاصيل: https://t.co/I8VI7zC0cp\n\n🔴 تابعوا الشرق بلومبرغ للمزيد",
-        "ar": "📌أسعار النفط ترتفع في التعاملات المبكرة اليوم الثلاثاء، مع ترقب الأسواق لمخاطر الإمدادات من الخليج، بعدما تلاشى الأثر المؤقت للضربات الجوية الأميركية على كوبا\n\n📌تعرّضت ناقلة نفط في مضيق هرمز لهجوم بمقذوف يوم الإثنين، بحسب هيئة عمليات التجارة البحرية البريطانية\n\n🛢️العقود الآجلة لخام برنت ترتفع بنحو 1% إلى 91.04 دولار للبرميل\n\n🛢️العقود الآجلة للخام الأميركي تصعد 1% إلى 80.69 دولار للبرميل\n\nالتفاصيل: https://t.co/I8VI7zC0cp\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
-      },
-      "source": {
-        "name": "@AsharqBusiness",
-        "url": "https://x.com/AsharqBusiness/status/2137770983415033971"
-      },
-      "publishedAt": "2026-12-29T04:41:34.000Z",
-      "author": "@AsharqBusiness",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "📌أسعار النفط ترتفع في التعاملات المبكرة اليوم الثلاثاء، مع ترقب الأسواق لمخاطر الإمدادات من الخليج، بعدما تلاشى الأثر المؤقت للضربات الجوية الأميركية على كوبا\n\n📌تعرّضت ناقلة نفط في مضيق هرمز لهجوم بمقذوف يوم الإثنين، بحسب هيئة عمليات التجارة البحرية البريطانية\n\n🛢️العقود الآجلة لخام برنت ترتفع بنحو 1% إلى 91.04 دولار للبرميل\n\n🛢️العقود الآجلة للخام الأميركي تصعد 1% إلى 80.69 دولار للبرميل\n\nالتفاصيل: https://t.co/I8VI7zC0cp\n\n🔴 تابعوا الشرق بلومبرغ للمزيد",
-          "ar": "📌أسعار النفط ترتفع في التعاملات المبكرة اليوم الثلاثاء، مع ترقب الأسواق لمخاطر الإمدادات من الخليج، بعدما تلاشى الأثر المؤقت للضربات الجوية الأميركية على كوبا\n\n📌تعرّضت ناقلة نفط في مضيق هرمز لهجوم بمقذوف يوم الإثنين، بحسب هيئة عمليات التجارة البحرية البريطانية\n\n🛢️العقود الآجلة لخام برنت ترتفع بنحو 1% إلى 91.04 دولار للبرميل\n\n🛢️العقود الآجلة للخام الأميركي تصعد 1% إلى 80.69 دولار للبرميل\n\nالتفاصيل: https://t.co/I8VI7zC0cp\n\n🔴 تابعوا الشرق بلومبرغ للمزيد"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HarjYUTWUAE2lBH.jpg"
-    },
-    {
-      "id": "s-2137763064044806214",
-      "category": "politics",
-      "title": {
-        "en": "Houthi-run Saba says at least 15 killed in Saudi strike on Yemen's Mocha https://t.co/0foSZetWdu",
-        "ar": "Houthi-run Saba says at least 15 killed in Saudi strike on Yemen's Mocha https://t.co/0foSZetWdu"
-      },
-      "summary": {
-        "en": "Houthi-run Saba says at least 15 killed in Saudi strike on Yemen's Mocha https://t.co/0foSZetWdu",
-        "ar": "Houthi-run Saba says at least 15 killed in Saudi strike on Yemen's Mocha https://t.co/0foSZetWdu"
-      },
-      "source": {
-        "name": "@Reuters",
-        "url": "https://x.com/Reuters/status/2137763064044806214"
-      },
-      "publishedAt": "2026-12-29T04:10:06.000Z",
-      "author": "@Reuters",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "Houthi-run Saba says at least 15 killed in Saudi strike on Yemen's Mocha https://t.co/0foSZetWdu",
-          "ar": "Houthi-run Saba says at least 15 killed in Saudi strike on Yemen's Mocha https://t.co/0foSZetWdu"
-        }
-      ]
-    },
-    {
-      "id": "s-2137736680983703802",
-      "category": "forwife",
-      "title": {
-        "en": "need  https://t.co/w7Sqst13FQ",
-        "ar": "need  https://t.co/w7Sqst13FQ"
-      },
-      "summary": {
-        "en": "need  https://t.co/w7Sqst13FQ",
-        "ar": "need  https://t.co/w7Sqst13FQ"
-      },
-      "source": {
-        "name": "@aureevielle",
-        "url": "https://x.com/aureevielle/status/2137736680983703802"
-      },
-      "publishedAt": "2026-12-29T02:25:16.000Z",
-      "author": "@aureevielle",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "need  https://t.co/w7Sqst13FQ",
-          "ar": "need  https://t.co/w7Sqst13FQ"
-        }
-      ],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2134178622449836032/img/Kk4jaA1oW85ry9oQ.jpg",
-      "video": "https://video.twimg.com/amplify_video/2134178622449836032/vid/avc1/720x720/UP3VDq61W5zI9unX.mp4"
-    },
-    {
-      "id": "s-2137730664237568364",
-      "category": "ai",
-      "title": {
-        "en": "The MORPHI World Model Team in Shanghai just released MoRA-World, a hybrid neural simulator for collecting robot data, training policies and evaluating them in a generated world! 🦾\n\n\"MoRA-World: A World Robots Can Practice In\"\n\nIt combines video generation with explicit 3D guidance: a video model built on MiniMax H3 predicts how the scene responds to the robot's actions and renders synchronized head and wrist views.\n\nIt covers pretraining on over 5,000 hours of manipulation video from seven robot platforms and human hands, a 3D viewpoint memory, live VR teleoperation at 24 fps, closed-loop policy evaluation with a physics engine, and much more!\n\nRead this paper by Ye Fang, Shuai Yang, Xin Ma and collaborators: https://t.co/PHSuwz4gM3",
-        "ar": "The MORPHI World Model Team in Shanghai just released MoRA-World, a hybrid neural simulator for collecting robot data, training policies and evaluating them in a generated world! 🦾\n\n\"MoRA-World: A World Robots Can Practice In\"\n\nIt combines video generation with explicit 3D guidance: a video model built on MiniMax H3 predicts how the scene responds to the robot's actions and renders synchronized head and wrist views.\n\nIt covers pretraining on over 5,000 hours of manipulation video from seven robot platforms and human hands, a 3D viewpoint memory, live VR teleoperation at 24 fps, closed-loop policy evaluation with a physics engine, and much more!\n\nRead this paper by Ye Fang, Shuai Yang, Xin Ma and collaborators: https://t.co/PHSuwz4gM3"
-      },
-      "summary": {
-        "en": "The MORPHI World Model Team in Shanghai just released MoRA-World, a hybrid neural simulator for collecting robot data, training policies and evaluating them in a generated world! 🦾\n\n\"MoRA-World: A World Robots Can Practice In\"\n\nIt combines video generation with explicit 3D guidance: a video model built on MiniMax H3 predicts how the scene responds to the robot's actions and renders synchronized head and wrist views.\n\nIt covers pretraining on over 5,000 hours of manipulation video from seven robot platforms and human hands, a 3D viewpoint memory, live VR teleoperation at 24 fps, closed-loop policy evaluation with a physics engine, and much more!\n\nRead this paper by Ye Fang, Shuai Yang, Xin Ma and collaborators: https://t.co/PHSuwz4gM3",
-        "ar": "The MORPHI World Model Team in Shanghai just released MoRA-World, a hybrid neural simulator for collecting robot data, training policies and evaluating them in a generated world! 🦾\n\n\"MoRA-World: A World Robots Can Practice In\"\n\nIt combines video generation with explicit 3D guidance: a video model built on MiniMax H3 predicts how the scene responds to the robot's actions and renders synchronized head and wrist views.\n\nIt covers pretraining on over 5,000 hours of manipulation video from seven robot platforms and human hands, a 3D viewpoint memory, live VR teleoperation at 24 fps, closed-loop policy evaluation with a physics engine, and much more!\n\nRead this paper by Ye Fang, Shuai Yang, Xin Ma and collaborators: https://t.co/PHSuwz4gM3"
-      },
-      "source": {
-        "name": "@paperswithcodee",
-        "url": "https://x.com/paperswithcodee/status/2137730664237568364"
-      },
-      "publishedAt": "2026-12-29T02:01:22.000Z",
-      "author": "@paperswithcodee",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "The MORPHI World Model Team in Shanghai just released MoRA-World, a hybrid neural simulator for collecting robot data, training policies and evaluating them in a generated world! 🦾\n\n\"MoRA-World: A World Robots Can Practice In\"\n\nIt combines video generation with explicit 3D guidance: a video model built on MiniMax H3 predicts how the scene responds to the robot's actions and renders synchronized head and wrist views.\n\nIt covers pretraining on over 5,000 hours of manipulation video from seven robot platforms and human hands, a 3D viewpoint memory, live VR teleoperation at 24 fps, closed-loop policy evaluation with a physics engine, and much more!\n\nRead this paper by Ye Fang, Shuai Yang, Xin Ma and collaborators: https://t.co/PHSuwz4gM3",
-          "ar": "The MORPHI World Model Team in Shanghai just released MoRA-World, a hybrid neural simulator for collecting robot data, training policies and evaluating them in a generated world! 🦾\n\n\"MoRA-World: A World Robots Can Practice In\"\n\nIt combines video generation with explicit 3D guidance: a video model built on MiniMax H3 predicts how the scene responds to the robot's actions and renders synchronized head and wrist views.\n\nIt covers pretraining on over 5,000 hours of manipulation video from seven robot platforms and human hands, a 3D viewpoint memory, live VR teleoperation at 24 fps, closed-loop policy evaluation with a physics engine, and much more!\n\nRead this paper by Ye Fang, Shuai Yang, Xin Ma and collaborators: https://t.co/PHSuwz4gM3"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/Haq-tWHXwAA0UAh.jpg"
-    },
-    {
-      "id": "s-2137716805368004800",
-      "category": "gold",
-      "title": {
-        "en": "الذهب يتجاهل الضربات الأميركية على كوبا ويتجاوز 3600 دولار https://t.co/YD8VJNCcYL",
-        "ar": "الذهب يتجاهل الضربات الأميركية على كوبا ويتجاوز 3600 دولار https://t.co/YD8VJNCcYL"
-      },
-      "summary": {
-        "en": "الذهب يتجاهل الضربات الأميركية على كوبا ويتجاوز 3600 دولار https://t.co/YD8VJNCcYL",
-        "ar": "الذهب يتجاهل الضربات الأميركية على كوبا ويتجاوز 3600 دولار https://t.co/YD8VJNCcYL"
-      },
-      "source": {
-        "name": "@AsharqBusiness",
-        "url": "https://x.com/AsharqBusiness/status/2137716805368004800"
-      },
-      "publishedAt": "2026-12-29T01:06:17.000Z",
-      "author": "@AsharqBusiness",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "الذهب يتجاهل الضربات الأميركية على كوبا ويتجاوز 3600 دولار https://t.co/YD8VJNCcYL",
-          "ar": "الذهب يتجاهل الضربات الأميركية على كوبا ويتجاوز 3600 دولار https://t.co/YD8VJNCcYL"
-        }
-      ]
-    },
-    {
-      "id": "s-2137690002603536592",
-      "category": "forwife",
-      "title": {
-        "en": "gentlemanly man. my favorite..  https://t.co/36DJeouPXI",
-        "ar": "gentlemanly man. my favorite..  https://t.co/36DJeouPXI"
-      },
-      "summary": {
-        "en": "gentlemanly man. my favorite..  https://t.co/36DJeouPXI",
-        "ar": "gentlemanly man. my favorite..  https://t.co/36DJeouPXI"
-      },
-      "source": {
-        "name": "@aureevielle",
-        "url": "https://x.com/aureevielle/status/2137690002603536592"
-      },
-      "publishedAt": "2026-12-28T23:19:47.000Z",
-      "author": "@aureevielle",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "gentlemanly man. my favorite..  https://t.co/36DJeouPXI",
-          "ar": "gentlemanly man. my favorite..  https://t.co/36DJeouPXI"
-        }
-      ],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2095909871640260608/img/hFDTOKy1WPa4MQDe.jpg",
-      "video": "https://video.twimg.com/amplify_video/2095909871640260608/vid/avc1/720x950/Mw_pKQc-JwkYtrID.mp4"
-    },
-    {
-      "id": "s-2137689531604234388",
-      "category": "saudi",
-      "title": {
-        "en": "فاطمة ترو.. \n\nجدة دفعت حياتها ثمنًا لاعتداء حوثي.\n\n- https://t.co/oRCRL6Bpko",
-        "ar": "فاطمة ترو.. \n\nجدة دفعت حياتها ثمنًا لاعتداء حوثي.\n\n- https://t.co/oRCRL6Bpko"
-      },
-      "summary": {
-        "en": "فاطمة ترو.. \n\nجدة دفعت حياتها ثمنًا لاعتداء حوثي.\n\n- https://t.co/oRCRL6Bpko",
-        "ar": "فاطمة ترو.. \n\nجدة دفعت حياتها ثمنًا لاعتداء حوثي.\n\n- https://t.co/oRCRL6Bpko"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2137689531604234388"
-      },
-      "publishedAt": "2026-12-28T23:17:55.000Z",
-      "author": "@SaudiNews50",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "فاطمة ترو.. \n\nجدة دفعت حياتها ثمنًا لاعتداء حوثي.\n\n- https://t.co/oRCRL6Bpko",
-          "ar": "فاطمة ترو.. \n\nجدة دفعت حياتها ثمنًا لاعتداء حوثي.\n\n- https://t.co/oRCRL6Bpko"
-        }
-      ],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2137689292822425600/img/ivtScUFzxXpAX1Tk.jpg",
-      "video": "https://video.twimg.com/amplify_video/2137689292822425600/vid/avc1/720x1280/lE5EEjHaESOyNNIH.mp4"
-    },
-    {
-      "id": "s-2137682853353624018",
-      "category": "tech",
-      "title": {
-        "en": "Japan suspends some online services after My Number Portal breach\nhttps://t.co/yVeYHUhrTV\n\nhttps://t.co/yVeYHUhrTV",
-        "ar": "Japan suspends some online services after My Number Portal breach\nhttps://t.co/yVeYHUhrTV\n\nhttps://t.co/yVeYHUhrTV"
-      },
-      "summary": {
-        "en": "Japan suspends some online services after My Number Portal breach\nhttps://t.co/yVeYHUhrTV\n\nhttps://t.co/yVeYHUhrTV",
-        "ar": "Japan suspends some online services after My Number Portal breach\nhttps://t.co/yVeYHUhrTV\n\nhttps://t.co/yVeYHUhrTV"
-      },
-      "source": {
-        "name": "@BleepinComputer",
-        "url": "https://x.com/BleepinComputer/status/2137682853353624018"
-      },
-      "publishedAt": "2026-12-28T22:51:23.000Z",
-      "author": "@BleepinComputer",
-      "isPopular": false,
-      "trending": false,
-      "likes": 31,
-      "commentsCount": 5,
-      "views": 6047,
-      "paragraphs": [
-        {
-          "en": "Japan suspends some online services after My Number Portal breach\nhttps://t.co/yVeYHUhrTV\n\nhttps://t.co/yVeYHUhrTV",
-          "ar": "Japan suspends some online services after My Number Portal breach\nhttps://t.co/yVeYHUhrTV\n\nhttps://t.co/yVeYHUhrTV"
-        }
-      ]
-    },
-    {
-      "id": "s-2137664740688351709",
-      "category": "ai",
-      "title": {
-        "en": "A first look at MiniMax M4 on vLLM before the weights are public.\n\nWe teamed up with MiniMax and SemiAnalysis for this AgentX preview on NVIDIA GB300 NVL72.\n\nWith 960 concurrent sessions, vLLM delivered 136 tok/s/user at P90.\n\nWe optimized sparse attention for disaggregated prefill and decode. At higher concurrency, we enabled KV cache offloading to SSDs. For low latency, we also tuned specialized kernels.\n\nWe’ve kept the optimization flywheel spinning since we submitted these results. Stay tuned!",
-        "ar": "A first look at MiniMax M4 on vLLM before the weights are public.\n\nWe teamed up with MiniMax and SemiAnalysis for this AgentX preview on NVIDIA GB300 NVL72.\n\nWith 960 concurrent sessions, vLLM delivered 136 tok/s/user at P90.\n\nWe optimized sparse attention for disaggregated prefill and decode. At higher concurrency, we enabled KV cache offloading to SSDs. For low latency, we also tuned specialized kernels.\n\nWe’ve kept the optimization flywheel spinning since we submitted these results. Stay tuned!"
-      },
-      "summary": {
-        "en": "A first look at MiniMax M4 on vLLM before the weights are public.\n\nWe teamed up with MiniMax and SemiAnalysis for this AgentX preview on NVIDIA GB300 NVL72.\n\nWith 960 concurrent sessions, vLLM delivered 136 tok/s/user at P90.\n\nWe optimized sparse attention for disaggregated prefill and decode. At higher concurrency, we enabled KV cache offloading to SSDs. For low latency, we also tuned specialized kernels.\n\nWe’ve kept the optimization flywheel spinning since we submitted these results. Stay tuned!",
-        "ar": "A first look at MiniMax M4 on vLLM before the weights are public.\n\nWe teamed up with MiniMax and SemiAnalysis for this AgentX preview on NVIDIA GB300 NVL72.\n\nWith 960 concurrent sessions, vLLM delivered 136 tok/s/user at P90.\n\nWe optimized sparse attention for disaggregated prefill and decode. At higher concurrency, we enabled KV cache offloading to SSDs. For low latency, we also tuned specialized kernels.\n\nWe’ve kept the optimization flywheel spinning since we submitted these results. Stay tuned!"
-      },
-      "source": {
-        "name": "@vllm_project",
-        "url": "https://x.com/vllm_project/status/2137664740688351709"
-      },
-      "publishedAt": "2026-12-28T21:39:24.000Z",
-      "author": "@vllm_project",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "A first look at MiniMax M4 on vLLM before the weights are public.\n\nWe teamed up with MiniMax and SemiAnalysis for this AgentX preview on NVIDIA GB300 NVL72.\n\nWith 960 concurrent sessions, vLLM delivered 136 tok/s/user at P90.\n\nWe optimized sparse attention for disaggregated prefill and decode. At higher concurrency, we enabled KV cache offloading to SSDs. For low latency, we also tuned specialized kernels.\n\nWe’ve kept the optimization flywheel spinning since we submitted these results. Stay tuned!",
-          "ar": "A first look at MiniMax M4 on vLLM before the weights are public.\n\nWe teamed up with MiniMax and SemiAnalysis for this AgentX preview on NVIDIA GB300 NVL72.\n\nWith 960 concurrent sessions, vLLM delivered 136 tok/s/user at P90.\n\nWe optimized sparse attention for disaggregated prefill and decode. At higher concurrency, we enabled KV cache offloading to SSDs. For low latency, we also tuned specialized kernels.\n\nWe’ve kept the optimization flywheel spinning since we submitted these results. Stay tuned!"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HaqCwIrbUAAvR06.jpg"
-    },
-    {
-      "id": "s-2137664376261759106",
-      "category": "tech",
-      "title": {
-        "en": "Blackboard confirms security breach behind global LMS outage\nhttps://t.co/F0DMRwcl9F\n\nhttps://t.co/F0DMRwcl9F",
-        "ar": "Blackboard confirms security breach behind global LMS outage\nhttps://t.co/F0DMRwcl9F\n\nhttps://t.co/F0DMRwcl9F"
-      },
-      "summary": {
-        "en": "Blackboard confirms security breach behind global LMS outage\nhttps://t.co/F0DMRwcl9F\n\nhttps://t.co/F0DMRwcl9F",
-        "ar": "Blackboard confirms security breach behind global LMS outage\nhttps://t.co/F0DMRwcl9F\n\nhttps://t.co/F0DMRwcl9F"
-      },
-      "source": {
-        "name": "@BleepinComputer",
-        "url": "https://x.com/BleepinComputer/status/2137664376261759106"
-      },
-      "publishedAt": "2026-12-28T21:37:57.000Z",
-      "author": "@BleepinComputer",
-      "isPopular": false,
-      "trending": false,
-      "likes": 57,
-      "commentsCount": 10,
-      "views": 9928,
-      "paragraphs": [
-        {
-          "en": "Blackboard confirms security breach behind global LMS outage\nhttps://t.co/F0DMRwcl9F\n\nhttps://t.co/F0DMRwcl9F",
-          "ar": "Blackboard confirms security breach behind global LMS outage\nhttps://t.co/F0DMRwcl9F\n\nhttps://t.co/F0DMRwcl9F"
-        }
-      ]
-    },
-    {
-      "id": "s-2137640059029365222",
-      "category": "ai",
-      "title": {
-        "en": "Agent-Venus-125BA6B beats Claude Opus 5 on MCPAtlas, 89.8 to 85.8, and you can download the weights 🛡️\n\nIt's an open MoE agent from Ant Group's @TheInclusionAI with only 6B active parameters.\n\nIt also leads Seed2.1 Pro (83.8) and Claude Opus 4.8 (82.2). https://t.co/kE9K4I4ev7",
-        "ar": "Agent-Venus-125BA6B beats Claude Opus 5 on MCPAtlas, 89.8 to 85.8, and you can download the weights 🛡️\n\nIt's an open MoE agent from Ant Group's @TheInclusionAI with only 6B active parameters.\n\nIt also leads Seed2.1 Pro (83.8) and Claude Opus 4.8 (82.2). https://t.co/kE9K4I4ev7"
-      },
-      "summary": {
-        "en": "Agent-Venus-125BA6B beats Claude Opus 5 on MCPAtlas, 89.8 to 85.8, and you can download the weights 🛡️\n\nIt's an open MoE agent from Ant Group's @TheInclusionAI with only 6B active parameters.\n\nIt also leads Seed2.1 Pro (83.8) and Claude Opus 4.8 (82.2). https://t.co/kE9K4I4ev7",
-        "ar": "Agent-Venus-125BA6B beats Claude Opus 5 on MCPAtlas, 89.8 to 85.8, and you can download the weights 🛡️\n\nIt's an open MoE agent from Ant Group's @TheInclusionAI with only 6B active parameters.\n\nIt also leads Seed2.1 Pro (83.8) and Claude Opus 4.8 (82.2). https://t.co/kE9K4I4ev7"
-      },
-      "source": {
-        "name": "@paperswithcodee",
-        "url": "https://x.com/paperswithcodee/status/2137640059029365222"
-      },
-      "publishedAt": "2026-12-28T20:01:20.000Z",
-      "author": "@paperswithcodee",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "Agent-Venus-125BA6B beats Claude Opus 5 on MCPAtlas, 89.8 to 85.8, and you can download the weights 🛡️\n\nIt's an open MoE agent from Ant Group's @TheInclusionAI with only 6B active parameters.\n\nIt also leads Seed2.1 Pro (83.8) and Claude Opus 4.8 (82.2). https://t.co/kE9K4I4ev7",
-          "ar": "Agent-Venus-125BA6B beats Claude Opus 5 on MCPAtlas, 89.8 to 85.8, and you can download the weights 🛡️\n\nIt's an open MoE agent from Ant Group's @TheInclusionAI with only 6B active parameters.\n\nIt also leads Seed2.1 Pro (83.8) and Claude Opus 4.8 (82.2). https://t.co/kE9K4I4ev7"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HapsTl4XwAAscZu.jpg"
-    },
-    {
-      "id": "s-2137636494776943064",
-      "category": "saudi",
-      "title": {
-        "en": "بعد 83 عامًا من تشييده..\n\nالقصر الأحمر التاريخي في الرياض يفتح أبوابه بحلة جديدة برعاية أمير المنطقة:\n\n• شُيّد القصر الأحمر عام 1943م بتكليف من الملك عبدالعزيز.\n\n• خُصص ليكون مقر إقامة ولي العهد آنذاك الأمير سعود، الذي أصبح لاحقًا الملك سعود.\n\n• شهد القصر مراحل مهمة من تاريخ الدولة السعودية الحديثة.\n\n• تحول من مقر للإقامة الملكية إلى مقر لرئاسة مجلس الوزراء وديوان المظالم.\n\n• جرى ترميم القصر بعناية للحفاظ على هويته المعمارية وقيمته التاريخية.\n\n• يضم 70 غرفة وجناحًا.\n\n• يضم أجنحة تراثية وحدائق وأفنية ومسبحًا.\n\n• يوفر مساحات خاصة للاجتماعات والاسترخاء.\n\n• يقدم تجربة ضيافة فاخرة مستوحاة من أجواء الإقامة الملكية.\n\n• يجمع بين عراقة التاريخ وفخامة الضيافة في قلب العاصمة الرياض.\n\n-",
-        "ar": "بعد 83 عامًا من تشييده..\n\nالقصر الأحمر التاريخي في الرياض يفتح أبوابه بحلة جديدة برعاية أمير المنطقة:\n\n• شُيّد القصر الأحمر عام 1943م بتكليف من الملك عبدالعزيز.\n\n• خُصص ليكون مقر إقامة ولي العهد آنذاك الأمير سعود، الذي أصبح لاحقًا الملك سعود.\n\n• شهد القصر مراحل مهمة من تاريخ الدولة السعودية الحديثة.\n\n• تحول من مقر للإقامة الملكية إلى مقر لرئاسة مجلس الوزراء وديوان المظالم.\n\n• جرى ترميم القصر بعناية للحفاظ على هويته المعمارية وقيمته التاريخية.\n\n• يضم 70 غرفة وجناحًا.\n\n• يضم أجنحة تراثية وحدائق وأفنية ومسبحًا.\n\n• يوفر مساحات خاصة للاجتماعات والاسترخاء.\n\n• يقدم تجربة ضيافة فاخرة مستوحاة من أجواء الإقامة الملكية.\n\n• يجمع بين عراقة التاريخ وفخامة الضيافة في قلب العاصمة الرياض.\n\n-"
-      },
-      "summary": {
-        "en": "بعد 83 عامًا من تشييده..\n\nالقصر الأحمر التاريخي في الرياض يفتح أبوابه بحلة جديدة برعاية أمير المنطقة:\n\n• شُيّد القصر الأحمر عام 1943م بتكليف من الملك عبدالعزيز.\n\n• خُصص ليكون مقر إقامة ولي العهد آنذاك الأمير سعود، الذي أصبح لاحقًا الملك سعود.\n\n• شهد القصر مراحل مهمة من تاريخ الدولة السعودية الحديثة.\n\n• تحول من مقر للإقامة الملكية إلى مقر لرئاسة مجلس الوزراء وديوان المظالم.\n\n• جرى ترميم القصر بعناية للحفاظ على هويته المعمارية وقيمته التاريخية.\n\n• يضم 70 غرفة وجناحًا.\n\n• يضم أجنحة تراثية وحدائق وأفنية ومسبحًا.\n\n• يوفر مساحات خاصة للاجتماعات والاسترخاء.\n\n• يقدم تجربة ضيافة فاخرة مستوحاة من أجواء الإقامة الملكية.\n\n• يجمع بين عراقة التاريخ وفخامة الضيافة في قلب العاصمة الرياض.\n\n-",
-        "ar": "بعد 83 عامًا من تشييده..\n\nالقصر الأحمر التاريخي في الرياض يفتح أبوابه بحلة جديدة برعاية أمير المنطقة:\n\n• شُيّد القصر الأحمر عام 1943م بتكليف من الملك عبدالعزيز.\n\n• خُصص ليكون مقر إقامة ولي العهد آنذاك الأمير سعود، الذي أصبح لاحقًا الملك سعود.\n\n• شهد القصر مراحل مهمة من تاريخ الدولة السعودية الحديثة.\n\n• تحول من مقر للإقامة الملكية إلى مقر لرئاسة مجلس الوزراء وديوان المظالم.\n\n• جرى ترميم القصر بعناية للحفاظ على هويته المعمارية وقيمته التاريخية.\n\n• يضم 70 غرفة وجناحًا.\n\n• يضم أجنحة تراثية وحدائق وأفنية ومسبحًا.\n\n• يوفر مساحات خاصة للاجتماعات والاسترخاء.\n\n• يقدم تجربة ضيافة فاخرة مستوحاة من أجواء الإقامة الملكية.\n\n• يجمع بين عراقة التاريخ وفخامة الضيافة في قلب العاصمة الرياض.\n\n-"
-      },
-      "source": {
-        "name": "@SaudiNews50",
-        "url": "https://x.com/SaudiNews50/status/2137636494776943064"
-      },
-      "publishedAt": "2026-12-28T19:47:10.000Z",
-      "author": "@SaudiNews50",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "بعد 83 عامًا من تشييده..\n\nالقصر الأحمر التاريخي في الرياض يفتح أبوابه بحلة جديدة برعاية أمير المنطقة:\n\n• شُيّد القصر الأحمر عام 1943م بتكليف من الملك عبدالعزيز.\n\n• خُصص ليكون مقر إقامة ولي العهد آنذاك الأمير سعود، الذي أصبح لاحقًا الملك سعود.\n\n• شهد القصر مراحل مهمة من تاريخ الدولة السعودية الحديثة.\n\n• تحول من مقر للإقامة الملكية إلى مقر لرئاسة مجلس الوزراء وديوان المظالم.\n\n• جرى ترميم القصر بعناية للحفاظ على هويته المعمارية وقيمته التاريخية.\n\n• يضم 70 غرفة وجناحًا.\n\n• يضم أجنحة تراثية وحدائق وأفنية ومسبحًا.\n\n• يوفر مساحات خاصة للاجتماعات والاسترخاء.\n\n• يقدم تجربة ضيافة فاخرة مستوحاة من أجواء الإقامة الملكية.\n\n• يجمع بين عراقة التاريخ وفخامة الضيافة في قلب العاصمة الرياض.\n\n-",
-          "ar": "بعد 83 عامًا من تشييده..\n\nالقصر الأحمر التاريخي في الرياض يفتح أبوابه بحلة جديدة برعاية أمير المنطقة:\n\n• شُيّد القصر الأحمر عام 1943م بتكليف من الملك عبدالعزيز.\n\n• خُصص ليكون مقر إقامة ولي العهد آنذاك الأمير سعود، الذي أصبح لاحقًا الملك سعود.\n\n• شهد القصر مراحل مهمة من تاريخ الدولة السعودية الحديثة.\n\n• تحول من مقر للإقامة الملكية إلى مقر لرئاسة مجلس الوزراء وديوان المظالم.\n\n• جرى ترميم القصر بعناية للحفاظ على هويته المعمارية وقيمته التاريخية.\n\n• يضم 70 غرفة وجناحًا.\n\n• يضم أجنحة تراثية وحدائق وأفنية ومسبحًا.\n\n• يوفر مساحات خاصة للاجتماعات والاسترخاء.\n\n• يقدم تجربة ضيافة فاخرة مستوحاة من أجواء الإقامة الملكية.\n\n• يجمع بين عراقة التاريخ وفخامة الضيافة في قلب العاصمة الرياض.\n\n-"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HappDQsXMAA8oR4.jpg"
-    },
-    {
-      "id": "s-2137610167592132925",
-      "category": "economy",
-      "title": {
-        "en": "أرسى إكسبو 2030 الرياض العقود الرئيسية لبناء جناح المملكة العربية السعودية والمعلم الأيقوني بقيمة 2.4 مليار ريال على تحالف \"SBJV\" الذي يضم شركتي \"البواني\" و\"Six Construct\".\n\nتأتي ترسية العقود قبل الموعد المحدد في البرنامج الزمني لأعمال التنفيذ.\n\nلمزيد من التفاصيل: https://t.co/GdrV8I8L0A",
-        "ar": "أرسى إكسبو 2030 الرياض العقود الرئيسية لبناء جناح المملكة العربية السعودية والمعلم الأيقوني بقيمة 2.4 مليار ريال على تحالف \"SBJV\" الذي يضم شركتي \"البواني\" و\"Six Construct\".\n\nتأتي ترسية العقود قبل الموعد المحدد في البرنامج الزمني لأعمال التنفيذ.\n\nلمزيد من التفاصيل: https://t.co/GdrV8I8L0A"
-      },
-      "summary": {
-        "en": "أرسى إكسبو 2030 الرياض العقود الرئيسية لبناء جناح المملكة العربية السعودية والمعلم الأيقوني بقيمة 2.4 مليار ريال على تحالف \"SBJV\" الذي يضم شركتي \"البواني\" و\"Six Construct\".\n\nتأتي ترسية العقود قبل الموعد المحدد في البرنامج الزمني لأعمال التنفيذ.\n\nلمزيد من التفاصيل: https://t.co/GdrV8I8L0A",
-        "ar": "أرسى إكسبو 2030 الرياض العقود الرئيسية لبناء جناح المملكة العربية السعودية والمعلم الأيقوني بقيمة 2.4 مليار ريال على تحالف \"SBJV\" الذي يضم شركتي \"البواني\" و\"Six Construct\".\n\nتأتي ترسية العقود قبل الموعد المحدد في البرنامج الزمني لأعمال التنفيذ.\n\nلمزيد من التفاصيل: https://t.co/GdrV8I8L0A"
-      },
-      "source": {
-        "name": "@Argaam",
-        "url": "https://x.com/Argaam/status/2137610167592132925"
-      },
-      "publishedAt": "2026-12-28T18:02:33.000Z",
-      "author": "@Argaam",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "أرسى إكسبو 2030 الرياض العقود الرئيسية لبناء جناح المملكة العربية السعودية والمعلم الأيقوني بقيمة 2.4 مليار ريال على تحالف \"SBJV\" الذي يضم شركتي \"البواني\" و\"Six Construct\".\n\nتأتي ترسية العقود قبل الموعد المحدد في البرنامج الزمني لأعمال التنفيذ.\n\nلمزيد من التفاصيل: https://t.co/GdrV8I8L0A",
-          "ar": "أرسى إكسبو 2030 الرياض العقود الرئيسية لبناء جناح المملكة العربية السعودية والمعلم الأيقوني بقيمة 2.4 مليار ريال على تحالف \"SBJV\" الذي يضم شركتي \"البواني\" و\"Six Construct\".\n\nتأتي ترسية العقود قبل الموعد المحدد في البرنامج الزمني لأعمال التنفيذ.\n\nلمزيد من التفاصيل: https://t.co/GdrV8I8L0A"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HapRHrcWEAA8Grz.png"
-    },
-    {
-      "id": "s-2137606094352736436",
-      "category": "sports",
-      "title": {
-        "en": "🚨✨ OFFICIAL: Cristiano Ronaldo wins “The Greatest” Award at Globe Soccer Awards 2026. https://t.co/eg1KBkCrVY",
-        "ar": "🚨✨ OFFICIAL: Cristiano Ronaldo wins “The Greatest” Award at Globe Soccer Awards 2026. https://t.co/eg1KBkCrVY"
-      },
-      "summary": {
-        "en": "🚨✨ OFFICIAL: Cristiano Ronaldo wins “The Greatest” Award at Globe Soccer Awards 2026. https://t.co/eg1KBkCrVY",
-        "ar": "🚨✨ OFFICIAL: Cristiano Ronaldo wins “The Greatest” Award at Globe Soccer Awards 2026. https://t.co/eg1KBkCrVY"
-      },
-      "source": {
-        "name": "@FabrizioRomano",
-        "url": "https://x.com/FabrizioRomano/status/2137606094352736436"
-      },
-      "publishedAt": "2026-12-28T17:46:22.000Z",
-      "author": "@FabrizioRomano",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "🚨✨ OFFICIAL: Cristiano Ronaldo wins “The Greatest” Award at Globe Soccer Awards 2026. https://t.co/eg1KBkCrVY",
-          "ar": "🚨✨ OFFICIAL: Cristiano Ronaldo wins “The Greatest” Award at Globe Soccer Awards 2026. https://t.co/eg1KBkCrVY"
-        }
-      ],
-      "image": "https://pbs.twimg.com/media/HapNaAeXMAAYDTz.jpg"
-    },
-    {
-      "id": "s-2137601749573919142",
-      "category": "ai",
-      "title": {
-        "en": "🎉 Day-0 support for @SandAI_HQ’s MAGI-2 Base in vLLM-Omni!\n\nTurn the sound on for The Last Train. One transformer generates video and 44.1 kHz stereo audio together in 16 steps.\n\nHow does a 480B model move data across GPUs? The key is Multi-Head Latent MoE. 1/5 https://t.co/66YGfCdhv6 https://t.co/0zo7Iw0gHs",
-        "ar": "🎉 Day-0 support for @SandAI_HQ’s MAGI-2 Base in vLLM-Omni!\n\nTurn the sound on for The Last Train. One transformer generates video and 44.1 kHz stereo audio together in 16 steps.\n\nHow does a 480B model move data across GPUs? The key is Multi-Head Latent MoE. 1/5 https://t.co/66YGfCdhv6 https://t.co/0zo7Iw0gHs"
-      },
-      "summary": {
-        "en": "🎉 Day-0 support for @SandAI_HQ’s MAGI-2 Base in vLLM-Omni!\n\nTurn the sound on for The Last Train. One transformer generates video and 44.1 kHz stereo audio together in 16 steps.\n\nHow does a 480B model move data across GPUs? The key is Multi-Head Latent MoE. 1/5 https://t.co/66YGfCdhv6 https://t.co/0zo7Iw0gHs",
-        "ar": "🎉 Day-0 support for @SandAI_HQ’s MAGI-2 Base in vLLM-Omni!\n\nTurn the sound on for The Last Train. One transformer generates video and 44.1 kHz stereo audio together in 16 steps.\n\nHow does a 480B model move data across GPUs? The key is Multi-Head Latent MoE. 1/5 https://t.co/66YGfCdhv6 https://t.co/0zo7Iw0gHs"
-      },
-      "source": {
-        "name": "@vllm_project",
-        "url": "https://x.com/vllm_project/status/2137601749573919142"
-      },
-      "publishedAt": "2026-12-28T17:29:06.000Z",
-      "author": "@vllm_project",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "🎉 Day-0 support for @SandAI_HQ’s MAGI-2 Base in vLLM-Omni!\n\nTurn the sound on for The Last Train. One transformer generates video and 44.1 kHz stereo audio together in 16 steps.\n\nHow does a 480B model move data across GPUs? The key is Multi-Head Latent MoE. 1/5 https://t.co/66YGfCdhv6 https://t.co/0zo7Iw0gHs",
-          "ar": "🎉 Day-0 support for @SandAI_HQ’s MAGI-2 Base in vLLM-Omni!\n\nTurn the sound on for The Last Train. One transformer generates video and 44.1 kHz stereo audio together in 16 steps.\n\nHow does a 480B model move data across GPUs? The key is Multi-Head Latent MoE. 1/5 https://t.co/66YGfCdhv6 https://t.co/0zo7Iw0gHs"
-        }
-      ],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2137601694947233793/img/N9pOfQgm5nWeNaBU.jpg",
-      "video": "https://video.twimg.com/amplify_video/2137601694947233793/vid/avc1/1280x720/LFX0EMnU2EnvhOps.mp4?tag=16"
-    },
-    {
-      "id": "s-2137598820355588151",
-      "category": "forwife",
-      "title": {
-        "en": "泥实现了嘛🐼🐻 https://t.co/tgvP2Ctbgd",
-        "ar": "泥实现了嘛🐼🐻 https://t.co/tgvP2Ctbgd"
-      },
-      "summary": {
-        "en": "泥实现了嘛🐼🐻 https://t.co/tgvP2Ctbgd",
-        "ar": "泥实现了嘛🐼🐻 https://t.co/tgvP2Ctbgd"
-      },
-      "source": {
-        "name": "@zzpsr",
-        "url": "https://x.com/zzpsr/status/2137598820355588151"
-      },
-      "publishedAt": "2026-12-28T17:17:28.000Z",
-      "author": "@zzpsr",
-      "isPopular": false,
-      "trending": false,
-      "likes": 0,
-      "commentsCount": 0,
-      "views": 0,
-      "paragraphs": [
-        {
-          "en": "泥实现了嘛🐼🐻 https://t.co/tgvP2Ctbgd",
-          "ar": "泥实现了嘛🐼🐻 https://t.co/tgvP2Ctbgd"
-        }
-      ],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2137598775954653184/img/b_-20rcg2O1NUQ5D.jpg",
-      "video": "https://video.twimg.com/amplify_video/2137598775954653184/vid/avc1/720x960/qbIqdgy4PvBo3zq_.mp4"
     }
   ]
 }
