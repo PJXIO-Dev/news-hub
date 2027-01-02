@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2027-01-01T19:51:08+03:00",
+  "lastUpdated": "2027-01-02T08:56:45+03:00",
   "alerts": [
+    {
+      "id": "alert-2139083174500045186",
+      "title": {
+        "en": "تدمير زورق مُفخخ للميليشيا الحوثية الإرهابية وإحباط عمل إرهابي وشيك بجنوب البحر الأحمر. https://t.co/zrqyKMpNW0",
+        "ar": "تدمير زورق مُفخخ للميليشيا الحوثية الإرهابية وإحباط عمل إرهابي وشيك بجنوب البحر الأحمر. https://t.co/zrqyKMpNW0"
+      },
+      "publishedAt": "2027-01-01T19:35:45.000Z"
+    },
     {
       "id": "alert-2138974550167585271",
       "title": {
@@ -99,6 +107,409 @@
     }
   ],
   "stories": [
+    {
+      "id": "s-2139237916698087586",
+      "category": "politics",
+      "title": {
+        "en": "عاجل | التلفزيون الإيراني: 13 قتيلا و20 مصابا في هجمات أمريكا وإسرائيل على محافظة فارس جنوبي البلاد",
+        "ar": "عاجل | التلفزيون الإيراني: 13 قتيلا و20 مصابا في هجمات أمريكا وإسرائيل على محافظة فارس جنوبي البلاد"
+      },
+      "summary": {
+        "en": "عاجل | التلفزيون الإيراني: 13 قتيلا و20 مصابا في هجمات أمريكا وإسرائيل على محافظة فارس جنوبي البلاد",
+        "ar": "عاجل | التلفزيون الإيراني: 13 قتيلا و20 مصابا في هجمات أمريكا وإسرائيل على محافظة فارس جنوبي البلاد"
+      },
+      "paragraphs": [
+        {
+          "en": "عاجل | التلفزيون الإيراني: 13 قتيلا و20 مصابا في هجمات أمريكا وإسرائيل على محافظة فارس جنوبي البلاد",
+          "ar": "عاجل | التلفزيون الإيراني: 13 قتيلا و20 مصابا في هجمات أمريكا وإسرائيل على محافظة فارس جنوبي البلاد"
+        }
+      ],
+      "source": {
+        "name": "@AJABreaking",
+        "url": "https://x.com/AJABreaking/status/2139237916698087586"
+      },
+      "publishedAt": "2027-01-02T05:50:39.000Z"
+    },
+    {
+      "id": "s-2139237790734864483",
+      "category": "saudi",
+      "title": {
+        "en": "عاجل | الدفاع #السعودية: الدفاعات الجوية اعترضت صاروخين باليستيين أُطلقا من #إيران باتجاه محافظة الخرج",
+        "ar": "عاجل | الدفاع #السعودية: الدفاعات الجوية اعترضت صاروخين باليستيين أُطلقا من #إيران باتجاه محافظة الخرج"
+      },
+      "summary": {
+        "en": "عاجل | الدفاع #السعودية: الدفاعات الجوية اعترضت صاروخين باليستيين أُطلقا من #إيران باتجاه محافظة الخرج",
+        "ar": "عاجل | الدفاع #السعودية: الدفاعات الجوية اعترضت صاروخين باليستيين أُطلقا من #إيران باتجاه محافظة الخرج"
+      },
+      "paragraphs": [
+        {
+          "en": "عاجل | الدفاع #السعودية: الدفاعات الجوية اعترضت صاروخين باليستيين أُطلقا من #إيران باتجاه محافظة الخرج",
+          "ar": "عاجل | الدفاع #السعودية: الدفاعات الجوية اعترضت صاروخين باليستيين أُطلقا من #إيران باتجاه محافظة الخرج"
+        }
+      ],
+      "source": {
+        "name": "@AJABreaking",
+        "url": "https://x.com/AJABreaking/status/2139237790734864483"
+      },
+      "publishedAt": "2027-01-02T05:50:09.000Z"
+    },
+    {
+      "id": "s-2139237782845325552",
+      "category": "economy",
+      "title": {
+        "en": "Renewed attacks on Iran put fresh upward pressure on oil prices https://t.co/gXnrDFfhEm",
+        "ar": "Renewed attacks on Iran put fresh upward pressure on oil prices https://t.co/gXnrDFfhEm"
+      },
+      "summary": {
+        "en": "Renewed attacks on Iran put fresh upward pressure on oil prices https://t.co/gXnrDFfhEm",
+        "ar": "Renewed attacks on Iran put fresh upward pressure on oil prices https://t.co/gXnrDFfhEm"
+      },
+      "paragraphs": [
+        {
+          "en": "Renewed attacks on Iran put fresh upward pressure on oil prices https://t.co/gXnrDFfhEm",
+          "ar": "Renewed attacks on Iran put fresh upward pressure on oil prices https://t.co/gXnrDFfhEm"
+        }
+      ],
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2139237782845325552"
+      },
+      "publishedAt": "2027-01-02T05:50:07.000Z"
+    },
+    {
+      "id": "s-2139236975702094038",
+      "category": "tech",
+      "title": {
+        "en": "The Indian government grants satellite communication licenses to SpaceX Starlink, Reliance Jio, and Eutelsat OneWeb, which are now awaiting spectrum allocation (@pragyasingharoy / Livemint)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "The Indian government grants satellite communication licenses to SpaceX Starlink, Reliance Jio, and Eutelsat OneWeb, which are now awaiting spectrum allocation (@pragyasingharoy / Livemint)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "The Indian government grants satellite communication licenses to SpaceX Starlink, Reliance Jio, and Eutelsat OneWeb, which are now awaiting spectrum allocation (@pragyasingharoy / Livemint)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "The Indian government grants satellite communication licenses to SpaceX Starlink, Reliance Jio, and Eutelsat OneWeb, which are now awaiting spectrum allocation (@pragyasingharoy / Livemint)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "paragraphs": [
+        {
+          "en": "The Indian government grants satellite communication licenses to SpaceX Starlink, Reliance Jio, and Eutelsat OneWeb, which are now awaiting spectrum allocation (@pragyasingharoy / Livemint)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "The Indian government grants satellite communication licenses to SpaceX Starlink, Reliance Jio, and Eutelsat OneWeb, which are now awaiting spectrum allocation (@pragyasingharoy / Livemint)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ],
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2139236975702094038"
+      },
+      "publishedAt": "2027-01-02T05:46:54.000Z"
+    },
+    {
+      "id": "s-2139225288651284872",
+      "category": "politics",
+      "title": {
+        "en": "حكومة دبي: وفاة شخص وإصابة 2 جراء سقوط شظايا على مبنى في منطقة ند الشبا \n\n#العربية https://t.co/ccnOAjDaOR",
+        "ar": "حكومة دبي: وفاة شخص وإصابة 2 جراء سقوط شظايا على مبنى في منطقة ند الشبا \n\n#العربية https://t.co/ccnOAjDaOR"
+      },
+      "summary": {
+        "en": "حكومة دبي: وفاة شخص وإصابة 2 جراء سقوط شظايا على مبنى في منطقة ند الشبا \n\n#العربية https://t.co/ccnOAjDaOR",
+        "ar": "حكومة دبي: وفاة شخص وإصابة 2 جراء سقوط شظايا على مبنى في منطقة ند الشبا \n\n#العربية https://t.co/ccnOAjDaOR"
+      },
+      "paragraphs": [
+        {
+          "en": "حكومة دبي: وفاة شخص وإصابة 2 جراء سقوط شظايا على مبنى في منطقة ند الشبا \n\n#العربية https://t.co/ccnOAjDaOR",
+          "ar": "حكومة دبي: وفاة شخص وإصابة 2 جراء سقوط شظايا على مبنى في منطقة ند الشبا \n\n#العربية https://t.co/ccnOAjDaOR"
+        }
+      ],
+      "source": {
+        "name": "@AlArabiya",
+        "url": "https://x.com/AlArabiya/status/2139225288651284872"
+      },
+      "publishedAt": "2027-01-02T05:00:28.000Z",
+      "image": "https://pbs.twimg.com/media/HbAOD-xWsAAmGbH.jpg",
+      "video": "https://video.twimg.com/amplify_video/2139225252005564416/vid/avc1/1280x720/2jxuqnoqY_CvWWWT.mp4?tag=16"
+    },
+    {
+      "id": "s-2139214312770249106",
+      "category": "tech",
+      "title": {
+        "en": "Stewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88 (Robert D. McFadden / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Stewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88 (Robert D. McFadden / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Stewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88 (Robert D. McFadden / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Stewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88 (Robert D. McFadden / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "paragraphs": [
+        {
+          "en": "Stewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88 (Robert D. McFadden / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Stewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88 (Robert D. McFadden / New York Times)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ],
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2139214312770249106"
+      },
+      "publishedAt": "2027-01-02T04:16:51.000Z"
+    },
+    {
+      "id": "s-2139200694401802355",
+      "category": "saudi",
+      "title": {
+        "en": "عاجل..\n\nصدور بيان سعودي هام:\n\nتدين وزارة الخارجية بالمملكة العربية السعودية وتستنكر بأشد العبارات الاعتداءات الإيرانية السافرة وغير المسؤولة التي استهدفت محافظة الخرج، وتم اعتراضها بحمد الله، والتي أتت على الرغم من الجهود الكبيرة التي بذلتها المملكة خلال الفترة الماضية لتجنب العودة للتصعيد، وتجنيب الجمهورية الإسلامية الإيرانية الانعكاسات السلبية للتصعيد.\n\nوتؤكد الوزارة على حق المملكة المشروع باتخاذ كل ما يلزم من إجراءات للحفاظ على أمنها ومصالحها وحماية أراضيها وأجوائها ومواطنيها والمقيمين فيها، استناداً إلى القانون الدولي والمادة (51) من ميثاق الأمم المتحدة.\n\n-",
+        "ar": "عاجل..\n\nصدور بيان سعودي هام:\n\nتدين وزارة الخارجية بالمملكة العربية السعودية وتستنكر بأشد العبارات الاعتداءات الإيرانية السافرة وغير المسؤولة التي استهدفت محافظة الخرج، وتم اعتراضها بحمد الله، والتي أتت على الرغم من الجهود الكبيرة التي بذلتها المملكة خلال الفترة الماضية لتجنب العودة للتصعيد، وتجنيب الجمهورية الإسلامية الإيرانية الانعكاسات السلبية للتصعيد.\n\nوتؤكد الوزارة على حق المملكة المشروع باتخاذ كل ما يلزم من إجراءات للحفاظ على أمنها ومصالحها وحماية أراضيها وأجوائها ومواطنيها والمقيمين فيها، استناداً إلى القانون الدولي والمادة (51) من ميثاق الأمم المتحدة.\n\n-"
+      },
+      "summary": {
+        "en": "عاجل..\n\nصدور بيان سعودي هام:\n\nتدين وزارة الخارجية بالمملكة العربية السعودية وتستنكر بأشد العبارات الاعتداءات الإيرانية السافرة وغير المسؤولة التي استهدفت محافظة الخرج، وتم اعتراضها بحمد الله، والتي أتت على الرغم من الجهود الكبيرة التي بذلتها المملكة خلال الفترة الماضية لتجنب العودة للتصعيد، وتجنيب الجمهورية الإسلامية الإيرانية الانعكاسات السلبية للتصعيد.\n\nوتؤكد الوزارة على حق المملكة المشروع باتخاذ كل ما يلزم من إجراءات للحفاظ على أمنها ومصالحها وحماية أراضيها وأجوائها ومواطنيها والمقيمين فيها، استناداً إلى القانون الدولي والمادة (51) من ميثاق الأمم المتحدة.\n\n-",
+        "ar": "عاجل..\n\nصدور بيان سعودي هام:\n\nتدين وزارة الخارجية بالمملكة العربية السعودية وتستنكر بأشد العبارات الاعتداءات الإيرانية السافرة وغير المسؤولة التي استهدفت محافظة الخرج، وتم اعتراضها بحمد الله، والتي أتت على الرغم من الجهود الكبيرة التي بذلتها المملكة خلال الفترة الماضية لتجنب العودة للتصعيد، وتجنيب الجمهورية الإسلامية الإيرانية الانعكاسات السلبية للتصعيد.\n\nوتؤكد الوزارة على حق المملكة المشروع باتخاذ كل ما يلزم من إجراءات للحفاظ على أمنها ومصالحها وحماية أراضيها وأجوائها ومواطنيها والمقيمين فيها، استناداً إلى القانون الدولي والمادة (51) من ميثاق الأمم المتحدة.\n\n-"
+      },
+      "paragraphs": [
+        {
+          "en": "عاجل..\n\nصدور بيان سعودي هام:\n\nتدين وزارة الخارجية بالمملكة العربية السعودية وتستنكر بأشد العبارات الاعتداءات الإيرانية السافرة وغير المسؤولة التي استهدفت محافظة الخرج، وتم اعتراضها بحمد الله، والتي أتت على الرغم من الجهود الكبيرة التي بذلتها المملكة خلال الفترة الماضية لتجنب العودة للتصعيد، وتجنيب الجمهورية الإسلامية الإيرانية الانعكاسات السلبية للتصعيد.\n\nوتؤكد الوزارة على حق المملكة المشروع باتخاذ كل ما يلزم من إجراءات للحفاظ على أمنها ومصالحها وحماية أراضيها وأجوائها ومواطنيها والمقيمين فيها، استناداً إلى القانون الدولي والمادة (51) من ميثاق الأمم المتحدة.\n\n-",
+          "ar": "عاجل..\n\nصدور بيان سعودي هام:\n\nتدين وزارة الخارجية بالمملكة العربية السعودية وتستنكر بأشد العبارات الاعتداءات الإيرانية السافرة وغير المسؤولة التي استهدفت محافظة الخرج، وتم اعتراضها بحمد الله، والتي أتت على الرغم من الجهود الكبيرة التي بذلتها المملكة خلال الفترة الماضية لتجنب العودة للتصعيد، وتجنيب الجمهورية الإسلامية الإيرانية الانعكاسات السلبية للتصعيد.\n\nوتؤكد الوزارة على حق المملكة المشروع باتخاذ كل ما يلزم من إجراءات للحفاظ على أمنها ومصالحها وحماية أراضيها وأجوائها ومواطنيها والمقيمين فيها، استناداً إلى القانون الدولي والمادة (51) من ميثاق الأمم المتحدة.\n\n-"
+        }
+      ],
+      "source": {
+        "name": "@SaudiNews50",
+        "url": "https://x.com/SaudiNews50/status/2139200694401802355"
+      },
+      "publishedAt": "2027-01-02T03:22:44.000Z",
+      "image": "https://pbs.twimg.com/media/Ha_3sI1XQAAYr6R.jpg"
+    },
+    {
+      "id": "s-2139189961098174817",
+      "category": "politics",
+      "title": {
+        "en": "US, Israel launch new airstrikes against Iran after months-long lull in fighting https://t.co/6uDB8Yv7my",
+        "ar": "US, Israel launch new airstrikes against Iran after months-long lull in fighting https://t.co/6uDB8Yv7my"
+      },
+      "summary": {
+        "en": "US, Israel launch new airstrikes against Iran after months-long lull in fighting https://t.co/6uDB8Yv7my",
+        "ar": "US, Israel launch new airstrikes against Iran after months-long lull in fighting https://t.co/6uDB8Yv7my"
+      },
+      "paragraphs": [
+        {
+          "en": "US, Israel launch new airstrikes against Iran after months-long lull in fighting https://t.co/6uDB8Yv7my",
+          "ar": "US, Israel launch new airstrikes against Iran after months-long lull in fighting https://t.co/6uDB8Yv7my"
+        }
+      ],
+      "source": {
+        "name": "@Reuters",
+        "url": "https://x.com/Reuters/status/2139189961098174817"
+      },
+      "publishedAt": "2027-01-02T02:40:05.000Z"
+    },
+    {
+      "id": "s-2139147385570034022",
+      "category": "ai",
+      "title": {
+        "en": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "paragraphs": [
+        {
+          "en": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ],
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2139147385570034022"
+      },
+      "publishedAt": "2027-01-01T23:50:54.000Z"
+    },
+    {
+      "id": "s-2139113003098550435",
+      "category": "forwife",
+      "title": {
+        "en": "https://t.co/z6U3sPerlS",
+        "ar": "https://t.co/z6U3sPerlS"
+      },
+      "summary": {
+        "en": "https://t.co/z6U3sPerlS",
+        "ar": "https://t.co/z6U3sPerlS"
+      },
+      "paragraphs": [
+        {
+          "en": "https://t.co/z6U3sPerlS",
+          "ar": "https://t.co/z6U3sPerlS"
+        }
+      ],
+      "source": {
+        "name": "@Bubududu27",
+        "url": "https://x.com/Bubududu27/status/2139113003098550435"
+      },
+      "publishedAt": "2027-01-01T21:34:17.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2139112820331413504/img/BjouNkZ_RYIYg3mw.jpg",
+      "video": "https://video.twimg.com/amplify_video/2139112820331413504/vid/avc1/576x1024/0cbVUdikgglmI_mE.mp4"
+    },
+    {
+      "id": "s-2139101061810163765",
+      "category": "ai",
+      "title": {
+        "en": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "paragraphs": [
+        {
+          "en": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ],
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2139101061810163765"
+      },
+      "publishedAt": "2027-01-01T20:46:50.000Z"
+    },
+    {
+      "id": "s-2139080754563096578",
+      "category": "saudi",
+      "title": {
+        "en": "عاجل ‼️ الدفاع المدني 🚨\n\nتوقعات بهطول أمطار على #جدة من \nمتوسطة الى غزيرة ابتداءً من غدٍ السبت\nالى يوم الثلاثاء المقبل وذلك بمشيئة الله -\n\nوقد تؤدي الى جريان السيول وتساقط البرد\n ورياح هابطة مثيرة للغبار والأتربة . https://t.co/vumEzOn2pW",
+        "ar": "عاجل ‼️ الدفاع المدني 🚨\n\nتوقعات بهطول أمطار على #جدة من \nمتوسطة الى غزيرة ابتداءً من غدٍ السبت\nالى يوم الثلاثاء المقبل وذلك بمشيئة الله -\n\nوقد تؤدي الى جريان السيول وتساقط البرد\n ورياح هابطة مثيرة للغبار والأتربة . https://t.co/vumEzOn2pW"
+      },
+      "summary": {
+        "en": "عاجل ‼️ الدفاع المدني 🚨\n\nتوقعات بهطول أمطار على #جدة من \nمتوسطة الى غزيرة ابتداءً من غدٍ السبت\nالى يوم الثلاثاء المقبل وذلك بمشيئة الله -\n\nوقد تؤدي الى جريان السيول وتساقط البرد\n ورياح هابطة مثيرة للغبار والأتربة . https://t.co/vumEzOn2pW",
+        "ar": "عاجل ‼️ الدفاع المدني 🚨\n\nتوقعات بهطول أمطار على #جدة من \nمتوسطة الى غزيرة ابتداءً من غدٍ السبت\nالى يوم الثلاثاء المقبل وذلك بمشيئة الله -\n\nوقد تؤدي الى جريان السيول وتساقط البرد\n ورياح هابطة مثيرة للغبار والأتربة . https://t.co/vumEzOn2pW"
+      },
+      "paragraphs": [
+        {
+          "en": "عاجل ‼️ الدفاع المدني 🚨\n\nتوقعات بهطول أمطار على #جدة من \nمتوسطة الى غزيرة ابتداءً من غدٍ السبت\nالى يوم الثلاثاء المقبل وذلك بمشيئة الله -\n\nوقد تؤدي الى جريان السيول وتساقط البرد\n ورياح هابطة مثيرة للغبار والأتربة . https://t.co/vumEzOn2pW",
+          "ar": "عاجل ‼️ الدفاع المدني 🚨\n\nتوقعات بهطول أمطار على #جدة من \nمتوسطة الى غزيرة ابتداءً من غدٍ السبت\nالى يوم الثلاثاء المقبل وذلك بمشيئة الله -\n\nوقد تؤدي الى جريان السيول وتساقط البرد\n ورياح هابطة مثيرة للغبار والأتربة . https://t.co/vumEzOn2pW"
+        }
+      ],
+      "source": {
+        "name": "@jeddahnews_",
+        "url": "https://x.com/jeddahnews_/status/2139080754563096578"
+      },
+      "publishedAt": "2027-01-01T19:26:08.000Z",
+      "image": "https://pbs.twimg.com/media/Ha-Kms4WQAAmee-.jpg"
+    },
+    {
+      "id": "s-2139077896094523810",
+      "category": "sports",
+      "title": {
+        "en": "🚨🟡🔴 AS Roma in direct club to club talks with Chelsea for Alejandro Garnacho.\n\nAston Villa loan will be cancelled but #CFC want their conditions to be fully respected ahead of new loan.\n\nRoma spoke to Garnacho’s agents twice as plan to anticipate Turkish/Saudi clubs keen. https://t.co/ADHcuPkFRt",
+        "ar": "🚨🟡🔴 AS Roma in direct club to club talks with Chelsea for Alejandro Garnacho.\n\nAston Villa loan will be cancelled but #CFC want their conditions to be fully respected ahead of new loan.\n\nRoma spoke to Garnacho’s agents twice as plan to anticipate Turkish/Saudi clubs keen. https://t.co/ADHcuPkFRt"
+      },
+      "summary": {
+        "en": "🚨🟡🔴 AS Roma in direct club to club talks with Chelsea for Alejandro Garnacho.\n\nAston Villa loan will be cancelled but #CFC want their conditions to be fully respected ahead of new loan.\n\nRoma spoke to Garnacho’s agents twice as plan to anticipate Turkish/Saudi clubs keen. https://t.co/ADHcuPkFRt",
+        "ar": "🚨🟡🔴 AS Roma in direct club to club talks with Chelsea for Alejandro Garnacho.\n\nAston Villa loan will be cancelled but #CFC want their conditions to be fully respected ahead of new loan.\n\nRoma spoke to Garnacho’s agents twice as plan to anticipate Turkish/Saudi clubs keen. https://t.co/ADHcuPkFRt"
+      },
+      "paragraphs": [
+        {
+          "en": "🚨🟡🔴 AS Roma in direct club to club talks with Chelsea for Alejandro Garnacho.\n\nAston Villa loan will be cancelled but #CFC want their conditions to be fully respected ahead of new loan.\n\nRoma spoke to Garnacho’s agents twice as plan to anticipate Turkish/Saudi clubs keen. https://t.co/ADHcuPkFRt",
+          "ar": "🚨🟡🔴 AS Roma in direct club to club talks with Chelsea for Alejandro Garnacho.\n\nAston Villa loan will be cancelled but #CFC want their conditions to be fully respected ahead of new loan.\n\nRoma spoke to Garnacho’s agents twice as plan to anticipate Turkish/Saudi clubs keen. https://t.co/ADHcuPkFRt"
+        }
+      ],
+      "source": {
+        "name": "@FabrizioRomano",
+        "url": "https://x.com/FabrizioRomano/status/2139077896094523810"
+      },
+      "publishedAt": "2027-01-01T19:14:47.000Z",
+      "image": "https://pbs.twimg.com/media/Ha-IAjnXQAAC5D5.jpg"
+    },
+    {
+      "id": "s-2139070160560361722",
+      "category": "forwife",
+      "title": {
+        "en": "布布这是在秀恩爱吧😂 https://t.co/oCyqgPKq7y",
+        "ar": "布布这是在秀恩爱吧😂 https://t.co/oCyqgPKq7y"
+      },
+      "summary": {
+        "en": "布布这是在秀恩爱吧😂 https://t.co/oCyqgPKq7y",
+        "ar": "布布这是在秀恩爱吧😂 https://t.co/oCyqgPKq7y"
+      },
+      "paragraphs": [
+        {
+          "en": "布布这是在秀恩爱吧😂 https://t.co/oCyqgPKq7y",
+          "ar": "布布这是在秀恩爱吧😂 https://t.co/oCyqgPKq7y"
+        }
+      ],
+      "source": {
+        "name": "@zzpsr",
+        "url": "https://x.com/zzpsr/status/2139070160560361722"
+      },
+      "publishedAt": "2027-01-01T18:44:02.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2139070021263400960/img/util6RnUAoAN7Cd5.jpg",
+      "video": "https://video.twimg.com/amplify_video/2139070021263400960/vid/avc1/960x720/iHOApMo2eCVAjiht.mp4"
+    },
+    {
+      "id": "s-2139053003084894707",
+      "category": "ai",
+      "title": {
+        "en": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "summary": {
+        "en": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)\n\n(Visit Techmeme dot com for the link and full context!)",
+        "ar": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)\n\n(Visit Techmeme dot com for the link and full context!)"
+      },
+      "paragraphs": [
+        {
+          "en": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)\n\n(Visit Techmeme dot com for the link and full context!)",
+          "ar": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)\n\n(Visit Techmeme dot com for the link and full context!)"
+        }
+      ],
+      "source": {
+        "name": "@Techmeme",
+        "url": "https://x.com/Techmeme/status/2139053003084894707"
+      },
+      "publishedAt": "2027-01-01T17:35:52.000Z"
+    },
+    {
+      "id": "s-2139046983234896000",
+      "category": "sports",
+      "title": {
+        "en": "🚨 Liverpool are making progress in talks over new deal for Alisson to be signed in early 2027.\n\nAlisson wants to stay ar #LFC as club and technical staff all happy with his recent performances.\n\n🎥➕ https://t.co/Aw6gSxfSOH https://t.co/SekBzlE2yj",
+        "ar": "🚨 Liverpool are making progress in talks over new deal for Alisson to be signed in early 2027.\n\nAlisson wants to stay ar #LFC as club and technical staff all happy with his recent performances.\n\n🎥➕ https://t.co/Aw6gSxfSOH https://t.co/SekBzlE2yj"
+      },
+      "summary": {
+        "en": "🚨 Liverpool are making progress in talks over new deal for Alisson to be signed in early 2027.\n\nAlisson wants to stay ar #LFC as club and technical staff all happy with his recent performances.\n\n🎥➕ https://t.co/Aw6gSxfSOH https://t.co/SekBzlE2yj",
+        "ar": "🚨 Liverpool are making progress in talks over new deal for Alisson to be signed in early 2027.\n\nAlisson wants to stay ar #LFC as club and technical staff all happy with his recent performances.\n\n🎥➕ https://t.co/Aw6gSxfSOH https://t.co/SekBzlE2yj"
+      },
+      "paragraphs": [
+        {
+          "en": "🚨 Liverpool are making progress in talks over new deal for Alisson to be signed in early 2027.\n\nAlisson wants to stay ar #LFC as club and technical staff all happy with his recent performances.\n\n🎥➕ https://t.co/Aw6gSxfSOH https://t.co/SekBzlE2yj",
+          "ar": "🚨 Liverpool are making progress in talks over new deal for Alisson to be signed in early 2027.\n\nAlisson wants to stay ar #LFC as club and technical staff all happy with his recent performances.\n\n🎥➕ https://t.co/Aw6gSxfSOH https://t.co/SekBzlE2yj"
+        }
+      ],
+      "source": {
+        "name": "@FabrizioRomano",
+        "url": "https://x.com/FabrizioRomano/status/2139046983234896000"
+      },
+      "publishedAt": "2027-01-01T17:11:57.000Z",
+      "image": "https://pbs.twimg.com/media/Ha9r5GVWoAAc0JF.jpg"
+    },
+    {
+      "id": "s-2139041643030307093",
+      "category": "forwife",
+      "title": {
+        "en": "my type of love language  https://t.co/xFtRgKN8P7",
+        "ar": "my type of love language  https://t.co/xFtRgKN8P7"
+      },
+      "summary": {
+        "en": "my type of love language  https://t.co/xFtRgKN8P7",
+        "ar": "my type of love language  https://t.co/xFtRgKN8P7"
+      },
+      "paragraphs": [
+        {
+          "en": "my type of love language  https://t.co/xFtRgKN8P7",
+          "ar": "my type of love language  https://t.co/xFtRgKN8P7"
+        }
+      ],
+      "source": {
+        "name": "@aureevielle",
+        "url": "https://x.com/aureevielle/status/2139041643030307093"
+      },
+      "publishedAt": "2027-01-01T16:50:43.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2137845502838456320/img/FsHHXuiE5fiAJLbu.jpg",
+      "video": "https://video.twimg.com/amplify_video/2137845502838456320/vid/avc1/960x720/lt54GQJd7n-URgjr.mp4"
+    },
     {
       "id": "s-2139040560954626067",
       "category": "ai",
